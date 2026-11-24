@@ -1,8 +1,8 @@
 {
  "note": "Orquestra Clássica da Madeira season, from scripts/fetch_ocm.py. Accumulates.",
  "source": "https://www.ocmadeira.pt/concertos/temporada-atual.html",
- "fetched": "2026-11-19T07:55:41+00:00",
- "count": 15,
+ "fetched": "2026-11-23T08:09:37+00:00",
+ "count": 17,
  "items": [
   {
    "title": "Quinteto de Sopros \"Solistas OCM\" convida Anikó Harangi",
@@ -125,6 +125,16 @@
    "tickets": ""
   },
   {
+   "title": "Quarteto de Inverno",
+   "date": "2026-12-17",
+   "time": "21:30",
+   "place": "Barceló Funchal Oldtown",
+   "price": "20.00€",
+   "series": "Música de Câmara",
+   "url": "https://www.ocmadeira.pt/concertos/proximos-eventos/musica-camara/288-quarteto-de-inverno.html",
+   "tickets": ""
+  },
+  {
    "title": "Concerto Fim de Ano 2026",
    "date": "2026-12-28",
    "time": "18:00",
@@ -153,6 +163,16 @@
    "series": "Orquestra Clássica da Madeira",
    "url": "https://www.ocmadeira.pt/concertos/proximos-eventos/orquestra-cla-ssica-da-madeira/286-concerto-de-carnaval.html",
    "tickets": "https://www.ticketline.pt/evento/concerto-de-carnaval-109174"
+  },
+  {
+   "title": "Miriam Prandi & Gianluca Marcianò",
+   "date": "2027-04-17",
+   "time": "18:00",
+   "place": "Teatro Municipal Baltazar Dias",
+   "price": "25.00€",
+   "series": "Orquestra Clássica da Madeira",
+   "url": "https://www.ocmadeira.pt/concertos/proximos-eventos/orquestra-cla-ssica-da-madeira/289-miriam-prandi-gianluca-marciano.html",
+   "tickets": "https://www.ticketline.pt/pt/evento/g-marciano-m-prandi-110044"
   }
  ]
 }

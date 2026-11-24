@@ -1,8 +1,8 @@
 {
   "note": "Cultural agenda of the Regional Directorate for Culture. Accumulates: the site lists only what is current. Dates carry no year on the page and are derived from the printed weekday, which identifies the year uniquely.",
   "source": "https://cultura.madeira.gov.pt/index.php/agenda-cultural",
-  "fetched": "2026-11-19T07:55:39",
-  "count": 193,
+  "fetched": "2026-11-23T08:09:35",
+  "count": 203,
   "items": [
     {
       "id": "114",
@@ -1845,6 +1845,16 @@
       "category": "Music"
     },
     {
+      "id": "460",
+      "title": "Natal em Santa Cruz 2026",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/outros-eventos/natal-em-santa-cruz-2026",
+      "start": "2026-11-21",
+      "end": "2027-01-08",
+      "time": "",
+      "place": "Santa Cruz - Centro",
+      "category": "Other"
+    },
+    {
       "id": "384",
       "title": "Concerto de Santa Cecília",
       "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/concerto-de-santa-cecilia",
@@ -1875,6 +1885,26 @@
       "category": "Music"
     },
     {
+      "id": "466",
+      "title": "Essência do Vinho - Madeira 2026",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/outros-eventos/essencia-do-vinho-madeira-2026",
+      "start": "2026-11-26",
+      "end": "2026-11-28",
+      "time": "",
+      "place": "Pestana Casino Park",
+      "category": "Other"
+    },
+    {
+      "id": "462",
+      "title": "Espetáculo \"Alice no País do... Teatro\"",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/teatro/espetaculo-alice-no-pais-do-teatro",
+      "start": "2026-11-27",
+      "end": "2026-12-05",
+      "time": "20:00",
+      "place": "Teatro Municipal Baltazar Dias",
+      "category": "Theatre"
+    },
+    {
       "id": "452",
       "title": "Aires na 13.ª Edição do Funchal City Sessions",
       "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/aires-na-13-a-edicao-do-funchal-city-sessions",
@@ -1883,6 +1913,16 @@
       "time": "21:30",
       "place": "Galeria Tratuário",
       "category": "Music"
+    },
+    {
+      "id": "461",
+      "title": "Ciclo \"Literatura e Sociedade | Alice no País do... Teatro\"",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/atividades/ciclo-literatura-e-sociedade-alice-no-pais-do-teatro",
+      "start": "2026-11-28",
+      "end": "2026-12-05",
+      "time": "",
+      "place": "Quinta Magnólia - Centro Cultural",
+      "category": "Activity"
     },
     {
       "id": "411",
@@ -1895,8 +1935,38 @@
       "category": "Theatre"
     },
     {
+      "id": "467",
+      "title": "Orquestra Clássica da Madeira | Concertos Dezembro",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/orquestra-classica-da-madeira-concertos-dezembro",
+      "start": "2026-12-05",
+      "end": "2026-12-28",
+      "time": "",
+      "place": "",
+      "category": "Music"
+    },
+    {
+      "id": "456",
+      "title": "Elisa junta-se à Orquestra Clássica da Madeira para um Natal memorável",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/elisa-silva-junta-se-a-orquestra-classica-da-madeira-para-um-natal-musical",
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "time": "21:00",
+      "place": "Pavilhão Gimnodesportivo dos Prazeres",
+      "category": "Music"
+    },
+    {
+      "id": "465",
+      "title": "Concerto \"A História do Natal Coral\"",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/concerto-a-historia-do-natal-coral",
+      "start": "2026-12-06",
+      "end": "2026-11-06",
+      "time": "18:00",
+      "place": "Museu de Arte Sacra do Funchal",
+      "category": "Music"
+    },
+    {
       "id": "413",
-      "title": "Concerto de Natal 2026",
+      "title": "Concerto de Natal da Orquestra Clássica da Madeira",
       "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/concerto-de-natal-2026",
       "start": "2026-12-12",
       "end": "2026-12-13",
@@ -1905,8 +1975,18 @@
       "category": "Music"
     },
     {
+      "id": "464",
+      "title": "Concerto de Natal na Igreja do Sagrado Coração de Jesus",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/concerto-de-natal-na-igreja-do-sagrado-coracao-de-jesus",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "time": "20:00",
+      "place": "Igreja do Sagrado Coração de Jesus, Boa Nova",
+      "category": "Music"
+    },
+    {
       "id": "445",
-      "title": "Musical \"Já é meia-noite?\"",
+      "title": "Espetáculo de Natal \"Já é meia-noite?\"",
       "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/musical-ja-e-meia-noite",
       "start": "2026-12-17",
       "end": "2026-12-20",
@@ -1923,6 +2003,26 @@
       "time": "10:00",
       "place": "Galeria Tratuário",
       "category": "Activity"
+    },
+    {
+      "id": "455",
+      "title": "Concerto de Natal – Trompete e Órgão",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/concerto-de-natal-trompete-e-orgao",
+      "start": "2026-12-30",
+      "end": "2026-12-30",
+      "time": "19:30",
+      "place": "Igreja de São João Evangelista",
+      "category": "Music"
+    },
+    {
+      "id": "463",
+      "title": "Concerto de Ano Novo da Orquestra Clássica da Madeira",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/concerto-de-ano-novo-da-orquestra-classica-da-madeira",
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "time": "17:00",
+      "place": "Teatro Municipal Baltazar Dias",
+      "category": "Music"
     },
     {
       "id": "444",

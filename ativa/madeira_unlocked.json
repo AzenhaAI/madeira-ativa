@@ -1,8 +1,8 @@
 {
   "note": "One-off events from madeira-unlocked.com, in Ativa's categories only. Facts from the page's schema.org markup; no editorial text. Accumulates.",
   "source": "https://www.madeira-unlocked.com/sitemap/events.xml",
-  "fetched": "2026-11-19T07:55:30",
-  "count": 617,
+  "fetched": "2026-11-23T08:09:21",
+  "count": 628,
   "items": [
     {
       "id": "visita-livre-na-quinta-pedagogica-da-camacha-2026-01-01",
@@ -8123,10 +8123,10 @@
       "id": "art-mnistia-madeira-art-fest-2026-11-21",
       "title": "ART'MNISTIA - MADEIRA ART FEST",
       "url": "https://www.madeira-unlocked.com/en/events/art-mnistia-madeira-art-fest-2026-11-21",
-      "start": "2026-11-21T17:00:00+00:00",
-      "end": "2026-11-21T19:00:00+00:00",
+      "start": "2026-11-21T16:00:00+00:00",
+      "end": "2026-11-22T00:00:00+00:00",
       "date": "2026-11-21",
-      "time": "17:00",
+      "time": "16:00",
       "venue": "Largo do Socorro",
       "municipality": "Funchal",
       "price": 0,
@@ -8225,6 +8225,21 @@
       "source_category": "sport-fitness"
     },
     {
+      "id": "joy-market-2026-11-22",
+      "title": "JOY Market",
+      "url": "https://www.madeira-unlocked.com/en/events/joy-market-2026-11-22",
+      "start": "2026-11-22T10:00:00+00:00",
+      "end": "2026-11-22T14:00:00+00:00",
+      "date": "2026-11-22",
+      "time": "10:00",
+      "venue": "JOY Family Space and Brunch",
+      "municipality": "Funchal",
+      "price": 0,
+      "organizer": "JOY Family Space & Brunch Cafe",
+      "category": "market",
+      "source_category": "market"
+    },
+    {
       "id": "fimo-clay-workshop-2026-11-22",
       "title": "Fimo Clay Workshop",
       "url": "https://www.madeira-unlocked.com/en/events/fimo-clay-workshop-2026-11-22",
@@ -8268,6 +8283,21 @@
       "organizer": "Associação Cultural do Socorro",
       "category": "concert",
       "source_category": "music-concerts"
+    },
+    {
+      "id": "brazilian-zouk-workshop-basic-structures-2026-11-22",
+      "title": "Brazilian Zouk Workshop: Basic Structures",
+      "url": "https://www.madeira-unlocked.com/en/events/brazilian-zouk-workshop-basic-structures-2026-11-22",
+      "start": "2026-11-22T19:00:00+00:00",
+      "end": "2026-11-22T21:00:00+00:00",
+      "date": "2026-11-22",
+      "time": "19:00",
+      "venue": "Estrada Monumental 368",
+      "municipality": "Funchal",
+      "price": 20,
+      "organizer": "Dance Together Madeira",
+      "category": "dance",
+      "source_category": "dance"
     },
     {
       "id": "noites-musicais-quarteto-pedro-marques-2026-11-22",
@@ -8418,6 +8448,21 @@
       "organizer": "ATEF – Associação Teatro Experimental do Funchal",
       "category": "theatre",
       "source_category": "theater"
+    },
+    {
+      "id": "oficina-de-olaria-as-oficinas-do-fes-tas-2026-11-27",
+      "title": "Oficina de Olaria - As Oficinas do Fes.Tas",
+      "url": "https://www.madeira-unlocked.com/en/events/oficina-de-olaria-as-oficinas-do-fes-tas-2026-11-27",
+      "start": "2026-11-27T15:00:00+00:00",
+      "end": "2026-11-27T18:00:00+00:00",
+      "date": "2026-11-27",
+      "time": "15:00",
+      "venue": "Casa do Povo da Ilha",
+      "municipality": "Santana",
+      "price": 0,
+      "organizer": "AGON – Associação Cultural e Artística",
+      "category": "workshop",
+      "source_category": "handicraft-workshops"
     },
     {
       "id": "elton-john-tribute-2026-11-27",
@@ -8675,6 +8720,36 @@
       "source_category": "theater"
     },
     {
+      "id": "15th-fado-lovers-gala-in-canical-2026-11-28",
+      "title": "15th Fado Lovers Gala in Caniçal",
+      "url": "https://www.madeira-unlocked.com/en/events/15th-fado-lovers-gala-in-canical-2026-11-28",
+      "start": "2026-11-28T20:00:00+00:00",
+      "end": "2026-11-28T22:00:00+00:00",
+      "date": "2026-11-28",
+      "time": "20:00",
+      "venue": "Auditório do Centro Cívico do Caniçal",
+      "municipality": "Machico",
+      "price": 0,
+      "organizer": "Casa do Povo do Caniçal",
+      "category": "concert",
+      "source_category": "music-concerts"
+    },
+    {
+      "id": "afro-latin-fusion-2026-11-28",
+      "title": "Afro-Latin Fusion",
+      "url": "https://www.madeira-unlocked.com/en/events/afro-latin-fusion-2026-11-28",
+      "start": "2026-11-28T20:00:00+00:00",
+      "end": "2026-11-28T23:00:00+00:00",
+      "date": "2026-11-28",
+      "time": "20:00",
+      "venue": "Panorama Rooftop Bar",
+      "municipality": "Funchal",
+      "price": 0,
+      "organizer": "Hotel Madeira",
+      "category": "dance",
+      "source_category": "dance"
+    },
+    {
       "id": "screenings-funchal-entroncamento-2026-11-28",
       "title": "Screenings Funchal: Entroncamento",
       "url": "https://www.madeira-unlocked.com/en/events/screenings-funchal-entroncamento-2026-11-28",
@@ -8750,6 +8825,21 @@
       "source_category": "music-concerts"
     },
     {
+      "id": "concentracao-de-veteranos-walking-football-2026-12-01",
+      "title": "Concentração de Veteranos & Walking Football",
+      "url": "https://www.madeira-unlocked.com/en/events/concentracao-de-veteranos-walking-football-2026-12-01",
+      "start": "2026-12-01T12:00:00+00:00",
+      "end": "2026-12-01T16:00:00+00:00",
+      "date": "2026-12-01",
+      "time": "12:00",
+      "venue": "Campo de Futebol dos Prazeres",
+      "municipality": "Calheta",
+      "price": 0,
+      "organizer": "Inter Madeira Walking Football",
+      "category": "sport",
+      "source_category": "sport-fitness"
+    },
+    {
       "id": "bachata-styling-in-couple-solo-2026-12-02",
       "title": "Bachata Styling (in Couple & Solo)",
       "url": "https://www.madeira-unlocked.com/en/events/bachata-styling-in-couple-solo-2026-12-02",
@@ -8778,6 +8868,21 @@
       "organizer": "Level Up Dance Studio",
       "category": "dance",
       "source_category": "dance"
+    },
+    {
+      "id": "the-magic-of-christmas-at-the-market-2026-12-02",
+      "title": "The Magic of Christmas at the Market",
+      "url": "https://www.madeira-unlocked.com/en/events/the-magic-of-christmas-at-the-market-2026-12-02",
+      "start": "2026-12-02T19:00:00+00:00",
+      "end": "2026-12-02T22:00:00+00:00",
+      "date": "2026-12-02",
+      "time": "19:00",
+      "venue": "Mercado dos Lavradores",
+      "municipality": "Funchal",
+      "price": 0,
+      "organizer": "Câmara Municipal do Funchal",
+      "category": "festival",
+      "source_category": "festivals-parades"
     },
     {
       "id": "abm-bebes-december-baby-story-session-2026-12-03",
@@ -8913,6 +9018,21 @@
       "organizer": "TEATRO MUNICIPAL BALTAZAR DIAS",
       "category": "theatre",
       "source_category": "theater"
+    },
+    {
+      "id": "christmas-lunch-paint-2026-12-06",
+      "title": "Christmas Lunch & Paint",
+      "url": "https://www.madeira-unlocked.com/en/events/christmas-lunch-paint-2026-12-06",
+      "start": "2026-12-06T13:00:00+00:00",
+      "end": "2026-12-06T16:00:00+00:00",
+      "date": "2026-12-06",
+      "time": "13:00",
+      "venue": "Terracotta ceramic cafe brunch&speacialty Coffe",
+      "municipality": "Funchal",
+      "price": 0,
+      "organizer": "Terracotta Ceramic Cafe",
+      "category": "workshop",
+      "source_category": "handicraft-workshops"
     },
     {
       "id": "a-historia-do-natal-coral-2026-12-06",
@@ -9155,6 +9275,21 @@
       "source_category": "dance"
     },
     {
+      "id": "noite-do-mercado-no-mercado-dos-lavradores-2026-12-23",
+      "title": "Noite do Mercado no Mercado dos Lavradores",
+      "url": "https://www.madeira-unlocked.com/en/events/noite-do-mercado-no-mercado-dos-lavradores-2026-12-23",
+      "start": "2026-12-23T20:00:00+00:00",
+      "end": "2026-12-23T23:00:00+00:00",
+      "date": "2026-12-23",
+      "time": "20:00",
+      "venue": "Farmers' Market",
+      "municipality": "Funchal",
+      "price": 0,
+      "organizer": "Município do Funchal",
+      "category": "market",
+      "source_category": "market"
+    },
+    {
       "id": "madeira-classical-orchestra-2026-12-28",
       "title": "Madeira Classical Orchestra",
       "url": "https://www.madeira-unlocked.com/en/events/madeira-classical-orchestra-2026-12-28",
@@ -9230,6 +9365,21 @@
       "source_category": "music-concerts"
     },
     {
+      "id": "new-year-s-eve-fireworks-display-2026-12-31",
+      "title": "New Year's Eve Fireworks Display",
+      "url": "https://www.madeira-unlocked.com/en/events/new-year-s-eve-fireworks-display-2026-12-31",
+      "start": "2026-12-31T23:59:00+00:00",
+      "end": "2027-01-01T00:07:00+00:00",
+      "date": "2026-12-31",
+      "time": "23:59",
+      "venue": "Funchal Bay",
+      "municipality": "Funchal",
+      "price": 0,
+      "organizer": "Secretaria Regional de Turismo, Ambiente e Cultura",
+      "category": "festival",
+      "source_category": "festivals-parades"
+    },
+    {
       "id": "concerto-especial-ano-novo-madeira-mandolin-orchestra-2027-01-01",
       "title": "CONCERTO ESPECIAL  ANO NOVO - Madeira Mandolin Orchestra",
       "url": "https://www.madeira-unlocked.com/en/events/concerto-especial-ano-novo-madeira-mandolin-orchestra-2027-01-01",
@@ -9241,6 +9391,21 @@
       "municipality": "Funchal",
       "price": 30,
       "organizer": "Madeira Mandolin Orchestra",
+      "category": "concert",
+      "source_category": "music-concerts"
+    },
+    {
+      "id": "cantar-os-reis-2027-01-05",
+      "title": "Cantar os Reis",
+      "url": "https://www.madeira-unlocked.com/en/events/cantar-os-reis-2027-01-05",
+      "start": "2027-01-05T19:00:00+00:00",
+      "end": "2027-01-05T20:00:00+00:00",
+      "date": "2027-01-05",
+      "time": "19:00",
+      "venue": "Praça do Povo",
+      "municipality": "Funchal",
+      "price": 0,
+      "organizer": "Direção Regional da Cultura da Madeira",
       "category": "concert",
       "source_category": "music-concerts"
     },

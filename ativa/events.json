@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-19",
+  "generated_at": "2026-11-23",
   "events": [
     {
       "mode": "festivals",
       "name": "\"31 de Fevereiro com a Ribeira Seca - II\"",
-      "date": "2026-11-19",
+      "date": "2026-11-23",
       "location": "Casa da Cultura de Santa Cruz",
       "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/exposicoes/31-de-fevereiro-com-a-ribeira-seca-ii",
       "event_type": "festival",
@@ -15,7 +15,7 @@
     {
       "mode": "festivals",
       "name": "\"40 Anos | 40 Fotografias\"",
-      "date": "2026-11-19",
+      "date": "2026-11-23",
       "location": "Direção Regional dos Arquivos, das Bibliotecas e do Livro",
       "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/exposicoes/40-anos-40-fotografias",
       "event_type": "festival",
@@ -26,7 +26,7 @@
     {
       "mode": "festivals",
       "name": "\"Dear Lourdes,\"",
-      "date": "2026-11-19",
+      "date": "2026-11-23",
       "location": "Galeria Tratuário",
       "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/exposicoes/dear-lourdes",
       "event_type": "festival",
@@ -37,7 +37,7 @@
     {
       "mode": "festivals",
       "name": "\"Imagens e Memórias do Porto Santo\"",
-      "date": "2026-11-19",
+      "date": "2026-11-23",
       "location": "Câmara Municipal do Porto Santo",
       "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/exposicoes/imagens-e-memorias-do-porto-santo",
       "event_type": "festival",
@@ -48,8 +48,19 @@
     },
     {
       "mode": "festivals",
+      "name": "\"Mudar a Escola para Mudar o Mundo\"",
+      "date": "2026-11-23",
+      "location": "PORTA 33",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/exposicoes/mudar-a-escola-para-mudar-o-mundo",
+      "event_type": "festival",
+      "category": "exhibition",
+      "date_end": "2027-03-06",
+      "about": "Projeto artístico-pedagógico desenvolvido por Carlos Bunga e Ainhoa González, em colaboração com a Porta 33."
+    },
+    {
+      "mode": "festivals",
       "name": "\"O Caminho nas Águas. Depois da Última Ceia\"",
-      "date": "2026-11-19",
+      "date": "2026-11-23",
       "location": "Núcleo Histórico de Santo Amaro - Torre do Capitão",
       "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/exposicoes/o-caminho-nas-aguas-depois-da-ultima-ceia",
       "event_type": "festival",
@@ -60,7 +71,7 @@
     {
       "mode": "festivals",
       "name": "\"Outra Vez Alice Que Chatice\"",
-      "date": "2026-11-19",
+      "date": "2026-11-23",
       "location": "Cine Teatro de Santo António",
       "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/teatro/outra-vez-alice-que-chatice",
       "event_type": "festival",
@@ -71,7 +82,7 @@
     {
       "mode": "festivals",
       "name": "\"Profundo: Light, Layer, & Form\"",
-      "date": "2026-11-19",
+      "date": "2026-11-23",
       "location": "Galeria Restock",
       "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/exposicoes/profundo-light-layer-form",
       "event_type": "festival",
@@ -81,29 +92,8 @@
     },
     {
       "mode": "festivals",
-      "name": "Alice Again? How Annoying!",
-      "date": "2026-11-19",
-      "location": "Cine Teatro de Santo António, Funchal",
-      "url": "",
-      "event_type": "festival",
-      "time": "15:15",
-      "price": "€5",
-      "organizer": "ATEF – Associação Teatro Experimental do Funchal",
-      "category": "theatre"
-    },
-    {
-      "mode": "festivals",
-      "name": "Ciclo Uma tradução de ações em peças, curadoria de Miguel Angelo Martins",
-      "date": "2026-11-19",
-      "location": "Santa Maria Maior",
-      "url": "https://t.me/festas_madeira/2792",
-      "event_type": "festival",
-      "category": "exhibition"
-    },
-    {
-      "mode": "festivals",
       "name": "Ciclo de Concertos – Escola das Artes da Madeira",
-      "date": "2026-11-19",
+      "date": "2026-11-23",
       "location": "Salão Nobre do Conservatório - Escola Profissional das Artes da Madeira, Funchal",
       "url": "https://eventsmadeira.com/evento/ciclo-de-concertos-escola-das-artes-da-madeira/",
       "event_type": "festival",
@@ -114,7 +104,7 @@
     {
       "mode": "festivals",
       "name": "Ciclo de Recitais dos alunos do Conservatório",
-      "date": "2026-11-19",
+      "date": "2026-11-23",
       "location": "Conservatório - Escola Profissional das Artes da Madeira Eng. Luiz Peter Clode",
       "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/ciclo-de-recitais-dos-alunos-do-conservatorio",
       "event_type": "festival",
@@ -126,7 +116,7 @@
     {
       "mode": "festivals",
       "name": "Coletiva na Galeria ESPAÇOMAR",
-      "date": "2026-11-19",
+      "date": "2026-11-23",
       "location": "Galeria Espaçomar - Escola Básica Secundária Gonçalves Zarco (EBSGZ)",
       "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/exposicoes/pequenos-rumores-na-casa-dos-passaros",
       "event_type": "festival",
@@ -137,7 +127,7 @@
     {
       "mode": "festivals",
       "name": "Concerto “Fala-me de Música” – Duo Bandonica",
-      "date": "2026-11-19",
+      "date": "2026-11-23",
       "location": "Madeira",
       "url": "https://eventsmadeira.com/evento/concerto-fala-me-de-musica-duo-bandonica/",
       "event_type": "festival",
@@ -148,19 +138,8 @@
     },
     {
       "mode": "festivals",
-      "name": "Concertos Novembro | Orquestra Clássica da Madeira",
-      "date": "2026-11-19",
-      "location": "Madeira",
-      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/concertos-novembro-orquestra-classica-da-madeira",
-      "event_type": "festival",
-      "category": "concert",
-      "date_end": "2026-11-21",
-      "about": "Calendarização: Dia 7 de novembro | 18h00. Auditório do Centro de Congressos da Madeira. Maestro: Misha Katz. Solista: Dmitry Demyashkin. Dia 14 de novembro | 18h00. Capela da Fundação Princesa Dona Maria Amélia."
-    },
-    {
-      "mode": "festivals",
       "name": "Concertos Semanais da Orquestra de Bandolins",
-      "date": "2026-11-19",
+      "date": "2026-11-23",
       "location": "Assembleia Legislativa Regional - Igreja Inglesa, Funchal",
       "url": "https://eventsmadeira.com/evento/concertos-semanais-da-orquestra-de-bandolins/",
       "event_type": "festival",
@@ -170,553 +149,8 @@
     },
     {
       "mode": "festivals",
-      "name": "Espetáculo Solidário \"Nem Mais 1 Minuto de Silêncio\"",
-      "date": "2026-11-19",
-      "location": "MUDAS.Museu de Arte Contemporânea da Madeira",
-      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/nem-mais-1-minuto-de-silencio",
-      "event_type": "festival",
-      "time": "15:00",
-      "category": "concert",
-      "date_end": "2026-11-21",
-      "about": "Para assinalar o Dia Internacional para a Eliminação da Violência contra as Mulheres (25 de novembro), o Instituto de Segurança Social da Madeira promove o espetáculo de dança contemporânea \"Nem Mais 1 Minuto de Silêncio\", produzido pela…"
-    },
-    {
-      "mode": "festivals",
-      "name": "Espetáculo · Ponta Do Sol",
-      "date": "2026-11-19",
-      "location": "Ponta Do Sol",
-      "url": "https://t.me/festas_madeira/2777",
-      "event_type": "festival",
-      "category": "show"
-    },
-    {
-      "mode": "festivals",
-      "name": "Exposição Waterline",
-      "date": "2026-11-19",
-      "location": "Museu de História Natural, Funchal",
-      "url": "https://eventsmadeira.com/evento/exposicao-waterline/",
-      "event_type": "festival",
-      "category": "exhibition",
-      "date_end": "2028-06-20",
-      "about": "O Museu de História Natural do Funchal acolhe a exposição subordinada ao tema “Waterline” da autoria de Gonçalo Gomes, numa mostra que apresenta imagens inéditas e exclusivas da biodiversidade marinha do arquipélago da Madeira.Esta…"
-    },
-    {
-      "mode": "festivals",
-      "name": "Exposição itinerante \"INTRA - Olhar para Nós\"",
-      "date": "2026-11-19",
-      "location": "Galeria Pimenta 22",
-      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/exposicoes/exposicao-itinerante-da-intra-olhar-para-nos",
-      "event_type": "festival",
-      "category": "exhibition",
-      "date_end": "2026-11-30",
-      "about": "Esta edição conta com a participação de 26 artistas de diversos países, como Portugal, Alemanha, França, Itália, Ucrânia, Romênia, Espanha, Venezuela, Japão e Argentina."
-    },
-    {
-      "mode": "festivals",
-      "name": "Exposição “Rituais de Passagem: A MORTE”",
-      "date": "2026-11-19",
-      "location": "Museu Etnográfico da Madeira",
-      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/exposicoes/rituais-de-passagem-a-morte",
-      "event_type": "festival",
-      "category": "exhibition",
-      "date_end": "2026-12-05",
-      "about": "Os ritos de passagem marcam fases biológicas e sociais do indivíduo em sociedade, sendo os três momentos principais o nascimento, o casamento e a morte."
-    },
-    {
-      "mode": "festivals",
-      "name": "Jazz Divas!",
-      "date": "2026-11-19",
-      "location": "MAMMA – Museum of Art and Music of Madeira, Funchal",
-      "url": "",
-      "event_type": "festival",
-      "time": "18:30",
-      "price": "€25",
-      "organizer": "MAMMA - Museum of Art and Music of Madeira",
-      "category": "concert"
-    },
-    {
-      "mode": "festivals",
-      "name": "MUDAR A ESCOLA PARA MUDAR O MUNDO",
-      "date": "2026-11-19",
-      "location": "Porto Santo",
-      "url": "https://t.me/festas_madeira/2765",
-      "event_type": "festival",
-      "category": "exhibition"
-    },
-    {
-      "mode": "festivals",
-      "name": "Oficina de Tinturaria: Técnica Botânica em Seda",
-      "date": "2026-11-19",
-      "location": "Casa da Semente, Funchal",
-      "url": "",
-      "event_type": "festival",
-      "time": "16:00",
-      "price": "€45",
-      "organizer": "Casa da Semente",
-      "category": "workshop"
-    },
-    {
-      "mode": "festivals",
-      "name": "Oficinas de Desenho Out. 2026 - Jun. 2027",
-      "date": "2026-11-19",
-      "location": "PORTA33",
-      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/atividades/oficinas-de-desenho",
-      "event_type": "festival",
-      "category": "workshop",
-      "date_end": "2027-06-30",
-      "about": "Prática do desenho como atividade de mapeamento das relações perceptivas com o mundo e com o próprio universo do pensamento."
-    },
-    {
-      "mode": "festivals",
-      "name": "Programa InfantoJuvenil Out · Nov · Dez 2026",
-      "date": "2026-11-19",
-      "location": "Direção Regional dos Arquivos, das Bibliotecas e do Livro",
-      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/atividades/programa-infantojuvenil-out-nov-dez-2026",
-      "event_type": "festival",
-      "category": "family",
-      "date_end": "2026-12-19",
-      "about": "De outubro a dezembro, há muitas histórias para descobrir, momentos para partilhar e atividades para viver em família. O programa inclui: ABM Bebés. ABM Miúdos. BORA LER. Sessões de Histórias em Inglês. Festa de Natal."
-    },
-    {
-      "mode": "festivals",
-      "name": "Saint Martin - Lantern Festival",
-      "date": "2026-11-19",
-      "location": "Parque de Santa Catarina, Funchal",
-      "url": "",
-      "event_type": "festival",
-      "time": "17:30",
-      "price": "Free",
-      "organizer": "Nina Suza",
-      "category": "family"
-    },
-    {
-      "mode": "festivals",
-      "name": "Visitas Dançadas \"em forma de gesto\" com Natércia Kuprian",
-      "date": "2026-11-19",
-      "location": "Madeira",
-      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/outros-eventos/visitas-dancadas-em-forma-de-gesto-com-natercia-kuprian",
-      "event_type": "festival",
-      "category": "culture",
-      "date_end": "2026-11-28",
-      "about": "Os elementos visuais são o mote para a experimentação do movimento dançado. Vivenciar as obras da exposição a partir da expressão do corpo. VISITA DANÇADA - 14 NOV // GALERIA DOS PRAZERES - Calheta Sessão às 9h30 - Público em geral."
-    },
-    {
-      "mode": "festivals",
-      "name": "“Blessed Ground”",
-      "date": "2026-11-19",
-      "location": "Museu de Fotografia da Madeira - Atelier Vicente's",
-      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/exposicoes/blessed-ground",
-      "event_type": "festival",
-      "category": "exhibition",
-      "date_end": "2027-01-30",
-      "about": "O Museu de Fotografia da Madeira – Atelier Vicente’s, inaugura dia 8 de outubro, quinta-feira, pelas 17h00, a exposição “Blessed Ground”, do fotógrafo documental e fotojornalista Ricardo Lopes."
-    },
-    {
-      "mode": "festivals",
-      "name": "“Che Cosa Sono le Nuvole?” de Nuno Henrique",
-      "date": "2026-11-19",
-      "location": "Núcleo Histórico de Santo Amaro - Torre do Capitão",
-      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/exposicoes/che-cosa-sono-le-nuvole",
-      "event_type": "festival",
-      "category": "exhibition",
-      "date_end": "2027-02-28",
-      "about": "No dia 5 de novembro, a Torre do Capitão - Núcleo Histórico e Museológico de Santo Amaro, acolhe a abertura da exposição itinerante “Che Cosa Sono le Nuvole?”, do artista plástico madeirense Nuno Henrique Este projeto integra o ciclo…"
-    },
-    {
-      "mode": "festivals",
-      "name": "“Nostalgic Madeira Music”",
-      "date": "2026-11-19",
-      "location": "Instituto do Vinho da Madeira",
-      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/nostalgic-madeira-music",
-      "event_type": "festival",
-      "category": "concert",
-      "date_end": "2026-12-18",
-      "about": "Evento inédito e verdadeiramente singular, a realizar-se todas as quintas-feiras no Instituto do Vinho, do Bordado e do Artesanato da Madeira."
-    },
-    {
-      "mode": "festivals",
-      "name": "Bora Ler! Young Readers’ Book Club, November",
-      "date": "2026-11-20",
-      "location": "Arquivo e Biblioteca da Madeira, Funchal",
-      "url": "",
-      "event_type": "festival",
-      "time": "18:30",
-      "price": "Free",
-      "organizer": "Direção Regional dos Arquivos",
-      "category": "family"
-    },
-    {
-      "mode": "festivals",
-      "name": "Concerto do Duo Plectro a Bec, “A Ilha que se Escuta”",
-      "date": "2026-11-20",
-      "location": "Museu Etnográfico da Madeira",
-      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/concerto-do-duo-plectro-a-bec-a-ilha-que-se-escuta",
-      "event_type": "festival",
-      "time": "19:00",
-      "price": "Free",
-      "category": "concert",
-      "about": "Dia 20 de novembro, pelas 19h00, o Museu Etnográfico da Madeira, recebe o Duo Plectro a Bec, com o concerto \"A Ilha que se Escuta\". Já no dia 21 de novembro, às 17h00, o Duo sobe ao placo da Capela da Imaculada Conceição, Câmara de Lobos."
-    },
-    {
-      "mode": "festivals",
-      "name": "Concerto · Ribeira Brava",
-      "date": "2026-11-20",
-      "location": "Ribeira Brava",
-      "url": "https://t.me/festas_madeira/2798",
-      "event_type": "festival",
-      "category": "concert"
-    },
-    {
-      "mode": "festivals",
-      "name": "Concurso Rainha da Bateria & Roda de Samba",
-      "date": "2026-11-20",
-      "location": "Pico dos Barcelos viewpoint, Funchal",
-      "url": "",
-      "event_type": "festival",
-      "time": "21:30",
-      "price": "Free",
-      "organizer": "Associação de Animação Tramas e Enredos",
-      "category": "dance"
-    },
-    {
-      "mode": "festivals",
-      "name": "Espetáculo \"Menu de Degustação\"",
-      "date": "2026-11-20",
-      "location": "Fórum Machico",
-      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/espetaculo-menu-de-degustacao",
-      "event_type": "festival",
-      "time": "19:00",
-      "category": "concert",
-      "about": "A NOMADIS Dance estreia-se na Madeira com o \"Menu de Degustação\", um espetáculo de dança contemporânea."
-    },
-    {
-      "mode": "festivals",
-      "name": "Espetáculo: \"As Ilhas Desconhecidas\"",
-      "date": "2026-11-20",
-      "location": "Teatro Municipal Baltazar Dias",
-      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/espetaculo-as-ilhas-desconhecidas",
-      "event_type": "festival",
-      "time": "19:00",
-      "category": "concert",
-      "date_end": "2026-11-21",
-      "about": "Nos dias 20 e 21 de novembro, o Teatro Municipal Baltazar Dias, recebe o espetáculo \"As Ilhas Desconhecidas\", uma criação teatral inspirada na obra de Raul Brandão, com encenação de Sara Gonçalves e música original de Mário Laginha."
-    },
-    {
-      "mode": "festivals",
-      "name": "Exposição · Água De Pena",
-      "date": "2026-11-20",
-      "location": "Água De Pena",
-      "url": "https://t.me/festas_madeira/2793",
-      "event_type": "festival",
-      "category": "exhibition"
-    },
-    {
-      "mode": "festivals",
-      "name": "FURIOUS FLETCH",
-      "date": "2026-11-20",
-      "location": "Largo do Socorro · Árvore, Funchal",
-      "url": "",
-      "event_type": "festival",
-      "time": "19:00",
-      "price": "Free",
-      "organizer": "Associação Cultural do Socorro",
-      "category": "concert"
-    },
-    {
-      "mode": "festivals",
-      "name": "Fantasy & Echoes of Low Brass",
-      "date": "2026-11-20",
-      "location": "Conservatório - Escola Profissional das Artes da Madeira, Eng.º Luiz Peter Clode, Funchal",
-      "url": "",
-      "event_type": "festival",
-      "time": "20:30",
-      "price": "Free",
-      "organizer": "O Conservatório – Escola das Artes da Madeira",
-      "category": "concert"
-    },
-    {
-      "mode": "festivals",
-      "name": "Melro Preto Jam Session — Comeback",
-      "date": "2026-11-20",
-      "location": "Museu Café e Petisco, Funchal",
-      "url": "",
-      "event_type": "festival",
-      "time": "19:00",
-      "price": "Free",
-      "organizer": "ASSOCIAÇÃO DE JAZZ DA MADEIRA - MELRO PRETO",
-      "category": "concert"
-    },
-    {
-      "mode": "festivals",
-      "name": "NOMADIS Dance Debut Performance",
-      "date": "2026-11-20",
-      "location": "Fórum Machico",
-      "url": "",
-      "event_type": "festival",
-      "time": "19:30",
-      "price": "Free",
-      "organizer": "NOMADIS Dance",
-      "category": "dance"
-    },
-    {
-      "mode": "festivals",
-      "name": "Projeto NOMADIS Dance",
-      "date": "2026-11-20",
-      "location": "Fórum Machico",
-      "url": "https://eventsmadeira.com/evento/projeto-nomadis-dance/",
-      "event_type": "festival",
-      "time": "19:00",
-      "category": "dance",
-      "about": "A NOMADIS Dance, companhia internacional de dança contemporânea criada pela coreógrafa madeirense Sara Silva, estreia-se no dia 20 de novembro, pelas 19 horas, no Fórum Machico. O projeto reúne oito bailarinas de cinco nacionalidades…"
-    },
-    {
-      "mode": "festivals",
-      "name": "Screenings Funchal: Confidente",
-      "date": "2026-11-20",
-      "location": "Cinemas NOS Fórum Madeira, Funchal",
-      "url": "",
-      "event_type": "festival",
-      "time": "21:00",
-      "price": "€4.9",
-      "organizer": "Screenings Funchal",
-      "category": "cinema"
-    },
-    {
-      "mode": "festivals",
-      "name": "Tony Bennett Tribute",
-      "date": "2026-11-20",
-      "location": "MAMMA – Museum of Art and Music of Madeira, Funchal",
-      "url": "",
-      "event_type": "festival",
-      "time": "17:30",
-      "price": "€25",
-      "organizer": "MAMMA - Museum of Art and Music of Madeira",
-      "category": "concert"
-    },
-    {
-      "mode": "kids",
-      "name": "Campeonato Regional P25m - INF. JUV. JUN. e SEN",
-      "date": "2026-11-20",
-      "location": "Complexo de Piscinas Olímpicas do Funchal",
-      "url": "https://www.anatacaodamadeira.pt/index.php/competicoes/calendario/icalrepeat.detail/2026/11/20/904/-/campeonato-regional-p25m-inf-juv-jun-e-sen",
-      "event_type": "swimming_kids"
-    },
-    {
-      "mode": "other",
-      "name": "Inauguração Oficial MACPADEL",
-      "date": "2026-11-20",
-      "location": "Lobos Park - Parque Desportivo de Câmara de Lobos",
-      "url": "",
-      "event_type": "",
-      "time": "15:00",
-      "price": "Free",
-      "organizer": "MACPADEL",
-      "category": "sport"
-    },
-    {
-      "mode": "festivals",
-      "name": "ABM Miúdos, Problemas de Gato",
-      "date": "2026-11-21",
-      "location": "Arquivo e Biblioteca da Madeira, Funchal",
-      "url": "",
-      "event_type": "festival",
-      "time": "11:00",
-      "price": "Free",
-      "organizer": "Direção Regional dos Arquivos",
-      "category": "family"
-    },
-    {
-      "mode": "festivals",
-      "name": "ART'MNISTIA - MADEIRA ART FEST",
-      "date": "2026-11-21",
-      "location": "Largo do Socorro, Funchal",
-      "url": "",
-      "event_type": "festival",
-      "time": "17:00",
-      "price": "Free",
-      "organizer": "Associação Cultural do Socorro",
-      "category": "festival"
-    },
-    {
-      "mode": "festivals",
-      "name": "Apresentação do Documentário \"A História Florestal da Ilha do Porto Santo\"",
-      "date": "2026-11-21",
-      "location": "Centro Cultural e de Congressos do Porto Santo",
-      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/outros-eventos/apresentacao-do-documentario-a-historia-florestal-da-ilha-do-porto-santo",
-      "event_type": "festival",
-      "time": "18:00",
-      "price": "Free",
-      "category": "cinema",
-      "about": "Com realização de Francisco Manso. Guião de Francisco Castro Rego e Natália Nunes. Entrada livre."
-    },
-    {
-      "mode": "festivals",
-      "name": "Atelier de Expressão Plástica “II Embossing: entre água e relevo”",
-      "date": "2026-11-21",
-      "location": "MUDAS.Museu de Arte Contemporânea da Madeira",
-      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/atividades/atelier-de-expressao-plastica-ii-embossing-entre-agua-e-relevo",
-      "event_type": "festival",
-      "time": "10:00",
-      "price": "Free",
-      "category": "workshop",
-      "about": "Inspirada na exposição da coleção do Museu, esta atividade de expressão plástica convida os participantes a explorar a natureza e a paisagem através da técnica de embossing, gravação, baixo-relevo e aguarela sobre papel."
-    },
-    {
-      "mode": "festivals",
-      "name": "Destinatários: Famílias com",
-      "date": "2026-11-21",
-      "location": "São Pedro",
-      "url": "https://t.me/festas_madeira/2791",
-      "event_type": "festival",
-      "category": "workshop"
-    },
-    {
-      "mode": "festivals",
-      "name": "Espetáculo · Funchal",
-      "date": "2026-11-21",
-      "location": "Funchal",
-      "url": "https://t.me/festas_madeira/2788",
-      "event_type": "festival",
-      "category": "show"
-    },
-    {
-      "mode": "festivals",
-      "name": "Exposição · Caniçal",
-      "date": "2026-11-21",
-      "location": "Caniçal",
-      "url": "https://t.me/festas_madeira/2794",
-      "event_type": "festival",
-      "category": "exhibition"
-    },
-    {
-      "mode": "festivals",
-      "name": "Família · Santa Luzia",
-      "date": "2026-11-21",
-      "location": "Santa Luzia",
-      "url": "https://t.me/festas_madeira/2799",
-      "event_type": "festival",
-      "category": "family"
-    },
-    {
-      "mode": "festivals",
-      "name": "Fashion Weekend, 10th Anniversary",
-      "date": "2026-11-21",
-      "location": "Quinta Palmeira Gardens, Funchal",
-      "url": "",
-      "event_type": "festival",
-      "time": "18:00",
-      "price": "€15",
-      "organizer": "Madeira Fashion Weekend",
-      "category": "festival"
-    },
-    {
-      "mode": "festivals",
-      "name": "Nem Mais 1 Minuto de Silêncio",
-      "date": "2026-11-21",
-      "location": "MUDAS - Museu de Arte Contemporânea da Madeira, Calheta",
-      "url": "",
-      "event_type": "festival",
-      "time": "21:00",
-      "price": "Free",
-      "organizer": "Associação One",
-      "category": "dance"
-    },
-    {
-      "mode": "festivals",
-      "name": "OCM Música de Câmara | Legno Duo",
-      "date": "2026-11-21",
-      "location": "Assembleia Legislativa da Madeira",
-      "url": "https://www.ocmadeira.pt/concertos/proximos-eventos/musica-camara/283-legno-duo.html",
-      "event_type": "festival",
-      "time": "18:00",
-      "price": "€20",
-      "organizer": "Orquestra Clássica da Madeira",
-      "category": "concert"
-    },
-    {
-      "mode": "festivals",
-      "name": "Oficina “Olhares com Natureza”",
-      "date": "2026-11-21",
-      "location": "Museu Henrique e Francisco Franco",
-      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/atividades/oficina-olhares-com-natureza",
-      "event_type": "festival",
-      "time": "11:00",
-      "category": "workshop",
-      "about": "Para famílias e público em geral, com Sandra Carvalho, um convite à descoberta das cores, formas e possibilidades criativas que podemos encontrar nos materiais do nosso dia-a-dia, miúdos e graúdos são desafiados a observar, experimentar e…"
-    },
-    {
-      "mode": "festivals",
-      "name": "Pottery Workshop in Porto Moniz",
-      "date": "2026-11-21",
-      "location": "Ola Art Studio, Santa, Porto Moniz",
-      "url": "",
-      "event_type": "festival",
-      "time": "14:00",
-      "price": "€35",
-      "organizer": "Ola Art Studio",
-      "category": "workshop"
-    },
-    {
-      "mode": "festivals",
-      "name": "String Trio Concert: Riverdance, Danny Boy & Secret Garden",
-      "date": "2026-11-21",
-      "location": "Holy Trinity Church, Funchal",
-      "url": "",
-      "event_type": "festival",
-      "time": "18:00",
-      "price": "€20",
-      "organizer": "Madeira Concerts",
-      "category": "concert"
-    },
-    {
-      "mode": "festivals",
-      "name": "VEGANIQUE Especial Famílias",
-      "date": "2026-11-21",
-      "location": "Santa Catarina Children's Park and Playground, Funchal",
-      "url": "",
-      "event_type": "festival",
-      "time": "10:00",
-      "price": "Free",
-      "organizer": "Associação VegMadeira",
-      "category": "family"
-    },
-    {
-      "mode": "road",
-      "name": "Corrida das Castanhas (4.5 km)",
-      "date": "2026-11-21",
-      "location": "Madeira",
-      "url": "https://atletismodamadeira.pt/wp-content/uploads/2026/11/MC-27_Quadro.pdf",
-      "event_type": "running"
-    },
-    {
-      "mode": "festivals",
-      "name": "Chakras Drag Show",
-      "date": "2026-11-22",
-      "location": "Largo do Socorro · T1, Funchal",
-      "url": "",
-      "event_type": "festival",
-      "time": "17:30",
-      "price": "Free",
-      "organizer": "Associação Cultural do Socorro",
-      "category": "concert"
-    },
-    {
-      "mode": "festivals",
-      "name": "Concerto de Santa Cecília",
-      "date": "2026-11-22",
-      "location": "Igreja de Nossa Senhora do Monte",
-      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/concerto-de-santa-cecilia",
-      "event_type": "festival",
-      "time": "16:30",
-      "price": "€15",
-      "organizer": "Banda Municipal do Funchal – Artistas Funchalenses",
-      "category": "concert",
-      "about": "Em homenagem a Santa Cecília, padroeira dos músicos, a Banda Municipal do Funchal – Artistas Funchalenses apresenta um concerto especial na Igreja de Nossa Senhora do Monte, num momento de celebração da música enquanto expressão de fé…"
-    },
-    {
-      "mode": "festivals",
       "name": "Espetáculo · Ilha",
-      "date": "2026-11-22",
+      "date": "2026-11-23",
       "location": "Ilha",
       "url": "https://t.me/festas_madeira/2761",
       "event_type": "festival",
@@ -724,92 +158,14 @@
     },
     {
       "mode": "festivals",
-      "name": "Fimo Clay Workshop",
-      "date": "2026-11-22",
-      "location": "Joy Family Space & Brunch, Funchal",
-      "url": "",
+      "name": "Exposição Waterline",
+      "date": "2026-11-23",
+      "location": "Museu de História Natural, Funchal",
+      "url": "https://eventsmadeira.com/evento/exposicao-waterline/",
       "event_type": "festival",
-      "time": "10:30",
-      "price": "€25",
-      "organizer": "JOY Family Space & Brunch Cafe",
-      "category": "workshop"
-    },
-    {
-      "mode": "festivals",
-      "name": "Noites Musicais: Quarteto Pedro Marques",
-      "date": "2026-11-22",
-      "location": "Auditorium Forum, Machico",
-      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/noites-musicais-2027",
-      "event_type": "festival",
-      "time": "21:00",
-      "price": "Free",
-      "organizer": "Câmara Municipal de Machico",
-      "category": "concert",
-      "about": "A Câmara Municipal de Machico promove, no próximo dia 22 de novembro, pelas 21h00, na Sala Multiusos do Fórum Machico, a última sessão do projeto “Noites Musicais 2026”."
-    },
-    {
-      "mode": "festivals",
-      "name": "QUARTETO PEDRO SALA MULTIUSOS - FÓRUM MACHICO",
-      "date": "2026-11-22",
-      "location": "Machico",
-      "url": "https://t.me/festas_madeira/2762",
-      "event_type": "festival",
-      "category": "concert"
-    },
-    {
-      "mode": "festivals",
-      "name": "XXXII Semana Cultural da Ilha",
-      "date": "2026-11-22",
-      "location": "Casa do Povo da Ilha, Santana",
-      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/outros-eventos/xxxii-semana-cultural-da-ilha",
-      "event_type": "festival",
-      "category": "culture",
-      "date_end": "2026-11-29",
-      "about": "A Casa do Povo da Ilha, organiza entre os dias 22 e 29 de novembro, a sua XXXII Semana Cultural da Ilha. A edição de 2026, tem como temática central “Clareira de Cultura”."
-    },
-    {
-      "mode": "trail",
-      "name": "ADN Race Ponta do Sol (15/25 km)",
-      "date": "2026-11-22",
-      "location": "Ponta do Sol, Madeira",
-      "url": "https://adnrace.pt/",
-      "event_type": "trail",
-      "time": "06:00",
-      "price": "€17",
-      "organizer": "ADN Ponta do Sol",
-      "category": "sport",
-      "registration": {
-        "opens": "2026-09-01",
-        "closes": "2026-10-25",
-        "closes_at": "23:59",
-        "status": "closed",
-        "url": "https://lap2go.com/pt/event/adn-race-ponta-do-sol-2026",
-        "distances": [
-          {
-            "name": "trail longo | 25km",
-            "closed": false
-          },
-          {
-            "name": "trail sprint | 15km",
-            "closed": false
-          }
-        ],
-        "prices": [
-          {
-            "distance": "trail longo",
-            "from": "2026-09-01",
-            "until": "2026-10-25",
-            "eur": 32.0
-          },
-          {
-            "distance": "trail sprint",
-            "from": "2026-09-01",
-            "until": "2026-10-25",
-            "eur": 22.0
-          }
-        ],
-        "source": "lap2go"
-      }
+      "category": "exhibition",
+      "date_end": "2028-06-20",
+      "about": "O Museu de História Natural do Funchal acolhe a exposição subordinada ao tema “Waterline” da autoria de Gonçalo Gomes, numa mostra que apresenta imagens inéditas e exclusivas da biodiversidade marinha do arquipélago da Madeira.Esta…"
     },
     {
       "mode": "festivals",
@@ -821,6 +177,134 @@
       "time": "18:30",
       "organizer": "Fábio Diniz Art",
       "category": "exhibition"
+    },
+    {
+      "mode": "festivals",
+      "name": "Exposição itinerante \"INTRA - Olhar para Nós\"",
+      "date": "2026-11-23",
+      "location": "Galeria Pimenta 22",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/exposicoes/exposicao-itinerante-da-intra-olhar-para-nos",
+      "event_type": "festival",
+      "category": "exhibition",
+      "date_end": "2026-11-30",
+      "about": "Esta edição conta com a participação de 26 artistas de diversos países, como Portugal, Alemanha, França, Itália, Ucrânia, Romênia, Espanha, Venezuela, Japão e Argentina."
+    },
+    {
+      "mode": "festivals",
+      "name": "Exposição “Rituais de Passagem: A MORTE”",
+      "date": "2026-11-23",
+      "location": "Museu Etnográfico da Madeira",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/exposicoes/rituais-de-passagem-a-morte",
+      "event_type": "festival",
+      "category": "exhibition",
+      "date_end": "2026-12-05",
+      "about": "Os ritos de passagem marcam fases biológicas e sociais do indivíduo em sociedade, sendo os três momentos principais o nascimento, o casamento e a morte."
+    },
+    {
+      "mode": "festivals",
+      "name": "Formação gratuita Teórico-prática",
+      "date": "2026-11-23",
+      "location": "São Vicente",
+      "url": "https://t.me/festas_madeira/2522",
+      "event_type": "festival",
+      "category": "workshop"
+    },
+    {
+      "mode": "festivals",
+      "name": "Natal em Santa Cruz 2026",
+      "date": "2026-11-23",
+      "location": "Santa Cruz - Centro",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/outros-eventos/natal-em-santa-cruz-2026",
+      "event_type": "festival",
+      "category": "culture",
+      "date_end": "2027-01-08",
+      "about": "No próximo dia 21 de novembro, Santa Cruz dá as boas-vindas à época mais mágica do ano, assinalando o início das suas festividades de Natal."
+    },
+    {
+      "mode": "festivals",
+      "name": "Oficinas de Desenho Out. 2026 - Jun. 2027",
+      "date": "2026-11-23",
+      "location": "PORTA33",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/atividades/oficinas-de-desenho",
+      "event_type": "festival",
+      "category": "workshop",
+      "date_end": "2027-06-30",
+      "about": "Prática do desenho como atividade de mapeamento das relações perceptivas com o mundo e com o próprio universo do pensamento."
+    },
+    {
+      "mode": "festivals",
+      "name": "Programa InfantoJuvenil Out · Nov · Dez 2026",
+      "date": "2026-11-23",
+      "location": "Direção Regional dos Arquivos, das Bibliotecas e do Livro",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/atividades/programa-infantojuvenil-out-nov-dez-2026",
+      "event_type": "festival",
+      "category": "family",
+      "date_end": "2026-12-19",
+      "about": "De outubro a dezembro, há muitas histórias para descobrir, momentos para partilhar e atividades para viver em família. O programa inclui: ABM Bebés. ABM Miúdos. BORA LER. Sessões de Histórias em Inglês. Festa de Natal."
+    },
+    {
+      "mode": "festivals",
+      "name": "SESSÃO DED DIVULGAÇÃO BURLAS INFORMÁTICAS PREVENÇÃO E DETEÇÃO",
+      "date": "2026-11-23",
+      "location": "Ponta Do Sol",
+      "url": "https://t.me/festas_madeira/2810",
+      "event_type": "festival",
+      "category": "workshop"
+    },
+    {
+      "mode": "festivals",
+      "name": "Visitas Dançadas \"em forma de gesto\" com Natércia Kuprian",
+      "date": "2026-11-23",
+      "location": "Madeira",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/outros-eventos/visitas-dancadas-em-forma-de-gesto-com-natercia-kuprian",
+      "event_type": "festival",
+      "category": "culture",
+      "date_end": "2026-11-28",
+      "about": "Os elementos visuais são o mote para a experimentação do movimento dançado. Vivenciar as obras da exposição a partir da expressão do corpo. VISITA DANÇADA - 14 NOV // GALERIA DOS PRAZERES - Calheta Sessão às 9h30 - Público em geral."
+    },
+    {
+      "mode": "festivals",
+      "name": "XXXII Semana Cultural da Ilha",
+      "date": "2026-11-23",
+      "location": "Casa do Povo da Ilha, Santana",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/outros-eventos/xxxii-semana-cultural-da-ilha",
+      "event_type": "festival",
+      "category": "culture",
+      "date_end": "2026-11-29",
+      "about": "A Casa do Povo da Ilha, organiza entre os dias 22 e 29 de novembro, a sua XXXII Semana Cultural da Ilha. A edição de 2026, tem como temática central “Clareira de Cultura”."
+    },
+    {
+      "mode": "festivals",
+      "name": "“Blessed Ground”",
+      "date": "2026-11-23",
+      "location": "Museu de Fotografia da Madeira - Atelier Vicente's",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/exposicoes/blessed-ground",
+      "event_type": "festival",
+      "category": "exhibition",
+      "date_end": "2027-01-30",
+      "about": "O Museu de Fotografia da Madeira – Atelier Vicente’s, inaugura dia 8 de outubro, quinta-feira, pelas 17h00, a exposição “Blessed Ground”, do fotógrafo documental e fotojornalista Ricardo Lopes."
+    },
+    {
+      "mode": "festivals",
+      "name": "“Che Cosa Sono le Nuvole?” de Nuno Henrique",
+      "date": "2026-11-23",
+      "location": "Núcleo Histórico de Santo Amaro - Torre do Capitão",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/exposicoes/che-cosa-sono-le-nuvole",
+      "event_type": "festival",
+      "category": "exhibition",
+      "date_end": "2027-02-28",
+      "about": "No dia 5 de novembro, a Torre do Capitão - Núcleo Histórico e Museológico de Santo Amaro, acolhe a abertura da exposição itinerante “Che Cosa Sono le Nuvole?”, do artista plástico madeirense Nuno Henrique Este projeto integra o ciclo…"
+    },
+    {
+      "mode": "festivals",
+      "name": "“Nostalgic Madeira Music”",
+      "date": "2026-11-23",
+      "location": "Instituto do Vinho da Madeira",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/nostalgic-madeira-music",
+      "event_type": "festival",
+      "category": "concert",
+      "date_end": "2026-12-18",
+      "about": "Evento inédito e verdadeiramente singular, a realizar-se todas as quintas-feiras no Instituto do Vinho, do Bordado e do Artesanato da Madeira."
     },
     {
       "mode": "festivals",
@@ -947,6 +431,15 @@
     },
     {
       "mode": "festivals",
+      "name": "Dramaturgia e Encenação de Sandro Nóbrega",
+      "date": "2026-11-27",
+      "location": "Sé",
+      "url": "https://t.me/festas_madeira/2808",
+      "event_type": "festival",
+      "category": "show"
+    },
+    {
+      "mode": "festivals",
       "name": "Elton John Tribute",
       "date": "2026-11-27",
       "location": "MAMMA – Museum of Art and Music of Madeira, Funchal",
@@ -956,6 +449,18 @@
       "price": "€25",
       "organizer": "MAMMA - Museum of Art and Music of Madeira",
       "category": "concert"
+    },
+    {
+      "mode": "festivals",
+      "name": "Oficina de Olaria - As Oficinas do Fes.Tas",
+      "date": "2026-11-27",
+      "location": "Casa do Povo da Ilha, Santana",
+      "url": "",
+      "event_type": "festival",
+      "time": "15:00",
+      "price": "Free",
+      "organizer": "AGON – Associação Cultural e Artística",
+      "category": "workshop"
     },
     {
       "mode": "festivals",
@@ -1007,6 +512,18 @@
     },
     {
       "mode": "festivals",
+      "name": "15th Fado Lovers Gala in Caniçal",
+      "date": "2026-11-28",
+      "location": "Auditório do Centro Cívico do Caniçal, Machico",
+      "url": "",
+      "event_type": "festival",
+      "time": "20:00",
+      "price": "Free",
+      "organizer": "Casa do Povo do Caniçal",
+      "category": "concert"
+    },
+    {
+      "mode": "festivals",
       "name": "ABM Miúdos, Problemas de Gato, with Sign Language",
       "date": "2026-11-28",
       "location": "Arquivo e Biblioteca da Madeira, Funchal",
@@ -1016,6 +533,18 @@
       "price": "Free",
       "organizer": "Direção Regional dos Arquivos",
       "category": "family"
+    },
+    {
+      "mode": "festivals",
+      "name": "Afro-Latin Fusion",
+      "date": "2026-11-28",
+      "location": "Panorama Rooftop Bar, Funchal",
+      "url": "",
+      "event_type": "festival",
+      "time": "20:00",
+      "price": "Free",
+      "organizer": "Hotel Madeira",
+      "category": "dance"
     },
     {
       "mode": "festivals",
@@ -1218,9 +747,23 @@
       "url": "https://eventsmadeira.com/evento/mercadinho-de-natal/",
       "event_type": "festival",
       "time": "10:00",
+      "price": "Free",
+      "organizer": "Câmara Municipal do Funchal",
       "category": "market",
       "date_end": "2027-01-10",
       "about": "O Mercadinho de Natal permitirá aos turistas o contacto com os produtos regionais, como o artesanato, a gastronomia regional caraterística da época natalícia, as plantas, as frutas, o mel de cana e seus derivados em regime de take-away."
+    },
+    {
+      "mode": "other",
+      "name": "Concentração de Veteranos & Walking Football",
+      "date": "2026-12-01",
+      "location": "Campo de Futebol dos Prazeres, Calheta",
+      "url": "",
+      "event_type": "",
+      "time": "12:00",
+      "price": "Free",
+      "organizer": "Inter Madeira Walking Football",
+      "category": "sport"
     },
     {
       "mode": "road",
@@ -1364,6 +907,38 @@
       "category": "concert"
     },
     {
+      "mode": "festivals",
+      "name": "Elisa junta-se à Orquestra Clássica da Madeira para um Natal memorável",
+      "date": "2026-12-05",
+      "location": "Pavilhão Gimnodesportivo dos Prazeres",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/elisa-silva-junta-se-a-orquestra-classica-da-madeira-para-um-natal-musical",
+      "event_type": "festival",
+      "time": "21:00",
+      "price": "Free",
+      "category": "concert",
+      "about": "A Orquestra Clássica da Madeira volta a subir ao palco na Calheta, para protagonizar o tradicional Concerto de Natal, este ano com a convidada especial: a cantora Elisa Silva. Sob a direção do maestro Francisco Loreto."
+    },
+    {
+      "mode": "festivals",
+      "name": "Entrada",
+      "date": "2026-12-05",
+      "location": "Prazeres",
+      "url": "https://t.me/festas_madeira/2807",
+      "event_type": "festival",
+      "category": "concert"
+    },
+    {
+      "mode": "festivals",
+      "name": "Orquestra Clássica da Madeira | Concertos Dezembro",
+      "date": "2026-12-05",
+      "location": "Madeira",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/orquestra-classica-da-madeira-concertos-dezembro",
+      "event_type": "festival",
+      "category": "concert",
+      "date_end": "2026-12-28",
+      "about": "Dias 5, 12, 13, 15, 16, 17 e 28 de dezembro. Dia 5 de dezembro | 21h00. Elisa e Orquestra Clássica da Madeira num concerto especial de Natal. Pavilhão Gimnodesportivo dos Prazeres. Maestro Francisco Loreto. Dias 12 e 13 de dezembro | 18h00."
+    },
+    {
       "mode": "road",
       "name": "G.P. de Natal (5.5 km)",
       "date": "2026-12-05",
@@ -1389,14 +964,36 @@
     },
     {
       "mode": "festivals",
-      "name": "A História do Natal Coral",
+      "name": "Christmas Lunch & Paint",
       "date": "2026-12-06",
-      "location": "Sacred Art Museum of Funchal",
+      "location": "Terracotta ceramic cafe brunch&speacialty Coffe, Funchal",
       "url": "",
+      "event_type": "festival",
+      "time": "13:00",
+      "price": "Free",
+      "organizer": "Terracotta Ceramic Cafe",
+      "category": "workshop"
+    },
+    {
+      "mode": "festivals",
+      "name": "Concerto \"A História do Natal Coral\"",
+      "date": "2026-12-06",
+      "location": "Museu de Arte Sacra do Funchal",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/concerto-a-historia-do-natal-coral",
       "event_type": "festival",
       "time": "18:00",
       "price": "€21.48",
       "organizer": "Associação dos Amigos do Conservatório de Música da Madeira",
+      "category": "concert",
+      "about": "Com o subtítulo \"Da história até aos clássicos de sempre\", o concerto tem início, com aquela que é considerada a primeira composição associada ao Natal: a sequência medieval “Laetabundus”."
+    },
+    {
+      "mode": "festivals",
+      "name": "DIREÇÃO ARTÍSTICA: ZÉLIA GOMES PIANO; ROBERT ANDRES",
+      "date": "2026-12-06",
+      "location": "Sé",
+      "url": "https://t.me/festas_madeira/2809",
+      "event_type": "festival",
       "category": "concert"
     },
     {
@@ -1502,7 +1099,7 @@
     },
     {
       "mode": "festivals",
-      "name": "Concerto de Natal 2026",
+      "name": "Concerto de Natal da Orquestra Clássica da Madeira",
       "date": "2026-12-12",
       "location": "Auditório do Centro de Congressos da Madeira",
       "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/concerto-de-natal-2026",
@@ -1513,6 +1110,18 @@
       "category": "concert",
       "date_end": "2026-12-13",
       "about": "O DIÁRIO de Notícias da Madeira apresenta, em coorganização com a Orquestra Clássica da Madeira, o tradicional Concerto de Natal, integrado nas comemorações dos 150 anos do DIÁRIO."
+    },
+    {
+      "mode": "festivals",
+      "name": "Concerto de Natal na Igreja do Sagrado Coração de Jesus",
+      "date": "2026-12-12",
+      "location": "Igreja do Sagrado Coração de Jesus, Boa Nova",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/concerto-de-natal-na-igreja-do-sagrado-coracao-de-jesus",
+      "event_type": "festival",
+      "time": "20:00",
+      "price": "Free",
+      "category": "concert",
+      "about": "Protagonizado pelos coros Infantil e Juvenil do Conservatório de Música da Madeira e o Ensemble Vocal Feminino \"Ninfas do Atlântico\". Meastrina: Zélia Gomes. Entrada livre."
     },
     {
       "mode": "festivals",
@@ -1664,7 +1273,7 @@
     },
     {
       "mode": "festivals",
-      "name": "Musical \"Já é meia-noite?\"",
+      "name": "Espetáculo de Natal \"Já é meia-noite?\"",
       "date": "2026-12-17",
       "location": "Teatro Municipal Baltazar Dias",
       "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/musical-ja-e-meia-noite",
@@ -1806,6 +1415,18 @@
     },
     {
       "mode": "festivals",
+      "name": "Noite do Mercado no Mercado dos Lavradores",
+      "date": "2026-12-23",
+      "location": "Farmers' Market, Funchal",
+      "url": "",
+      "event_type": "festival",
+      "time": "20:00",
+      "price": "Free",
+      "organizer": "Município do Funchal",
+      "category": "market"
+    },
+    {
+      "mode": "festivals",
       "name": "Orquestra Clássica da Madeira | Concerto Fim de Ano 2026",
       "date": "2026-12-28",
       "location": "Teatro Municipal Baltazar Dias",
@@ -1892,6 +1513,17 @@
     },
     {
       "mode": "festivals",
+      "name": "Concerto de Natal – Trompete e Órgão",
+      "date": "2026-12-30",
+      "location": "Igreja de São João Evangelista",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/concerto-de-natal-trompete-e-orgao",
+      "event_type": "festival",
+      "time": "19:30",
+      "category": "concert",
+      "about": "Pedro Dantas e Laura Silva Mendes, antigos alunos do Conservatório de Música da Madeira, juntam o trompete e o órgão, num concerto que celebra a música e o espírito da época festiva que se aproxima."
+    },
+    {
+      "mode": "festivals",
       "name": "Kizomba Beginners/ Open Level",
       "date": "2026-12-30",
       "location": "Funchal, Marina (below beerhouse)",
@@ -1910,6 +1542,8 @@
       "url": "https://eventsmadeira.com/evento/espetaculo-de-fim-de-ano/",
       "event_type": "festival",
       "time": "23:59",
+      "price": "Free",
+      "organizer": "Secretaria Regional de Turismo, Ambiente e Cultura",
       "category": "show",
       "about": "O espetáculo de fogo-de-artifício para a passagem do ano, com a duração de cerca de oito minutos, está distribuído por 58 postos de queima de fogo localizados no anfiteatro do Funchal (26 postos), entre o Cais 8 e a Praia."
     },
@@ -1953,6 +1587,8 @@
       "url": "https://eventsmadeira.com/evento/cantar-dos-reis/",
       "event_type": "festival",
       "time": "19:00",
+      "price": "Free",
+      "organizer": "Direção Regional da Cultura da Madeira",
       "category": "folklore",
       "about": "No dia 5 de janeiro, pelas 19 horas, cantam-se os Reis, na Praça do Povo, num concerto aberto ao público que reaviva esta tradição madeirense. A Chegada dos Reis Magos comemora-se no dia 6 de janeiro, e manda a tradição."
     },
@@ -2244,6 +1880,19 @@
       "event_type": "running"
     },
     {
+      "mode": "festivals",
+      "name": "Orquestra Clássica da Madeira | Miriam Prandi & Gianluca Marcianò",
+      "date": "2027-04-17",
+      "location": "Teatro Municipal Baltazar Dias",
+      "url": "https://www.ticketline.pt/pt/evento/g-marciano-m-prandi-110044",
+      "event_type": "festival",
+      "time": "18:00",
+      "price": "€25",
+      "organizer": "Orquestra Clássica da Madeira",
+      "category": "concert",
+      "about": "Acompanhada pela violoncelista e pianista Miriam Prandi, como solista convidada, a Orquestra irá interpretar o Concerto para Violoncelo N.º 1 de Joseph Haydn, uma das obras mais emblemáticas do repertório para este instrumento."
+    },
+    {
       "mode": "road",
       "name": "Corrida de Sao Lourenco (4.1 km)",
       "date": "2027-04-17",
@@ -2462,6 +2111,18 @@
     },
     {
       "mode": "festivals",
+      "name": "Festival do Atlântico",
+      "date": "2027-06-04",
+      "location": "Funchal",
+      "url": "https://eventsmadeira.com/evento/festival-do-atlantico/",
+      "event_type": "festival",
+      "time": "19:00",
+      "category": "festival",
+      "date_end": "2027-06-27",
+      "about": "Já com 20 de anos de existência, este é o evento que abre as portas ao verão na Madeira. Todos os sábados do mês de junho, o desafio é procurar o lugar com melhor vista para a baía da cidade,."
+    },
+    {
+      "mode": "festivals",
       "name": "Mercado Quinhentista",
       "date": "2027-06-04",
       "location": "Machico",
@@ -2483,18 +2144,6 @@
       "category": "festival",
       "date_end": "2027-06-19",
       "about": "O Concurso Internacional de Fogo de Artifício da Madeira engloba a realização de três espetáculos piromusicais, que acontecem nos três primeiros sábados de junho e podem ser apreciados ao longo de toda a baía do Funchal, durante 20…"
-    },
-    {
-      "mode": "festivals",
-      "name": "Festival do Atlântico",
-      "date": "2027-06-05",
-      "location": "Funchal",
-      "url": "https://eventsmadeira.com/evento/festival-do-atlantico/",
-      "event_type": "festival",
-      "time": "19:00",
-      "category": "festival",
-      "date_end": "2027-06-26",
-      "about": "Já com 20 de anos de existência, este é o evento que abre as portas ao verão na Madeira. Todos os sábados do mês de junho, o desafio é procurar o lugar com melhor vista para a baía da cidade,."
     },
     {
       "mode": "road",
@@ -2652,7 +2301,7 @@
       "event_type": "festival",
       "time": "10:00",
       "category": "concert",
-      "date_end": "2027-08-18",
+      "date_end": "2027-07-18",
       "about": "Com data marcada para 17 e 18 de julho, os jardins da Quinta Magnólia voltam, assim, a apresentar, além do seu encanto natural, todo o glamour e atmosfera única, naquele fim-de-semana, com a presença de automóveis, motas e bicicletas da."
     },
     {
@@ -2678,6 +2327,15 @@
       "location": "Madeira",
       "url": "https://atletismodamadeira.pt/wp-content/uploads/2026/11/MC-27_Quadro.pdf",
       "event_type": "running"
+    },
+    {
+      "mode": "festivals",
+      "name": "Classics at Magnolia",
+      "date": "2027-07-31",
+      "location": "Funchal, Madeira",
+      "url": "https://visitmadeira.com/en/whats-on/events/",
+      "event_type": "festival",
+      "category": "concert"
     },
     {
       "mode": "trail",
@@ -2706,12 +2364,15 @@
     },
     {
       "mode": "festivals",
-      "name": "Madeira Wine Festival",
+      "name": "Festa do Vinho",
       "date": "2027-08-22",
-      "location": "Madeira",
-      "url": "https://visitmadeira.com/en/whats-on/events/",
+      "location": "Câmara de Lobos and Funchal",
+      "url": "https://eventsmadeira.com/evento/festa-do-vinho/",
       "event_type": "festival",
-      "category": "festival"
+      "time": "18:00",
+      "category": "festival",
+      "date_end": "2027-09-12",
+      "about": "A Festa do Vinho da Madeira é sobretudo um acontecimento cultural e etnográfico.Esta festa presta homenagem a este sector que é, e sempre foi, de extrema importância para a Região, atraindo muitos turistas e locais aos diversos pontos onde…"
     },
     {
       "mode": "road",

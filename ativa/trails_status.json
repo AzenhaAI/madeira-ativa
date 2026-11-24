@@ -1,7 +1,7 @@
 {
-  "fetched": "2026-11-17T14:59:28",
-  "source_updated": "2026-11-13",
-  "source_stale_days": 4,
+  "fetched": "2026-11-23T19:50:43",
+  "source_updated": "2026-11-18",
+  "source_stale_days": 5,
   "source": "https://ifcn.madeira.gov.pt/pt/atividades-de-natureza/percursos-pedestres-recomendados/percursos-pedestres-recomendados.html",
   "notice": "https://ifcn.madeira.gov.pt/pt/atividades-de-natureza/percursos-pedestres-recomendados/percursos-pedestres-recomendados.html",
   "announcement": {
@@ -9,9 +9,9 @@
     "text": ""
   },
   "counts": {
-    "open": 22,
+    "open": 25,
     "partial": 4,
-    "closed": 18
+    "closed": 15
   },
   "total": 44,
   "alerts": [
@@ -22,26 +22,8 @@
       "island": "Madeira"
     },
     {
-      "code": "PR 13",
-      "name": "Vereda do Fanal",
-      "status": "closed",
-      "island": "Madeira"
-    },
-    {
-      "code": "PR 13.1",
-      "name": "Vereda da Palha Carga",
-      "status": "closed",
-      "island": "Madeira"
-    },
-    {
       "code": "PR 14",
       "name": "Levada dos Cedros",
-      "status": "closed",
-      "island": "Madeira"
-    },
-    {
-      "code": "PR 15",
-      "name": "Vereda da Ribeira da Janela",
       "status": "closed",
       "island": "Madeira"
     },
@@ -119,7 +101,7 @@
     },
     {
       "code": "PR 1",
-      "name": "Vereda do Areeiro — ENCERRADO Percurso nos dois sentidos entre o Pico do Areeiro e o Miradouro da Pedra Rija",
+      "name": "Vereda do Areeiro — Pico do Areeiro – Pico Ruivo * Vereda oeste (pelos túneis) * Vereda este (pelo Pico das Torres) - Encerrado",
       "status": "partial",
       "island": "Madeira"
     },
@@ -150,26 +132,8 @@
       "island": "Madeira"
     },
     {
-      "code": "PR 13",
-      "name": "Vereda do Fanal",
-      "status": "closed",
-      "island": "Madeira"
-    },
-    {
-      "code": "PR 13.1",
-      "name": "Vereda da Palha Carga",
-      "status": "closed",
-      "island": "Madeira"
-    },
-    {
       "code": "PR 14",
       "name": "Levada dos Cedros",
-      "status": "closed",
-      "island": "Madeira"
-    },
-    {
-      "code": "PR 15",
-      "name": "Vereda da Ribeira da Janela",
       "status": "closed",
       "island": "Madeira"
     },
@@ -247,7 +211,7 @@
     },
     {
       "code": "PR 1",
-      "name": "Vereda do Areeiro — ENCERRADO Percurso nos dois sentidos entre o Pico do Areeiro e o Miradouro da Pedra Rija",
+      "name": "Vereda do Areeiro — Pico do Areeiro – Pico Ruivo * Vereda oeste (pelos túneis) * Vereda este (pelo Pico das Torres) - Encerrado",
       "status": "partial",
       "island": "Madeira"
     },
@@ -284,6 +248,24 @@
     {
       "code": "PR 11",
       "name": "Vereda dos Balcões",
+      "status": "open",
+      "island": "Madeira"
+    },
+    {
+      "code": "PR 13",
+      "name": "Vereda do Fanal",
+      "status": "open",
+      "island": "Madeira"
+    },
+    {
+      "code": "PR 13.1",
+      "name": "Vereda da Palha Carga",
+      "status": "open",
+      "island": "Madeira"
+    },
+    {
+      "code": "PR 15",
+      "name": "Vereda da Ribeira da Janela",
       "status": "open",
       "island": "Madeira"
     },

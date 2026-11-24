@@ -1,8 +1,8 @@
 {
  "note": "eventsmadeira.com events with dates read off each page, from scripts/fetch_eventsmadeira.py. Past editions accumulate.",
  "source": "https://eventsmadeira.com/wp-json/wp/v2/event",
- "fetched": "2026-11-19T07:56:23+00:00",
- "count": 231,
+ "fetched": "2026-11-23T08:10:20+00:00",
+ "count": 236,
  "items": [
   {
    "id": 2732,
@@ -4128,6 +4128,30 @@
    "fetched": "2026-11-18"
   },
   {
+   "id": 30438,
+   "lang": "pt",
+   "title": "Moda Madeira",
+   "title_en": "Moda Madeira",
+   "url": "https://eventsmadeira.com/evento/moda-madeira/",
+   "url_en": "https://eventsmadeira.com/en/event/moda-madeira/",
+   "start": "2026-11-20",
+   "start_time": "22:00",
+   "end": "2026-11-21",
+   "end_time": "",
+   "venue": "Museu Casa da Luz",
+   "municipalities": [
+    "Funchal"
+   ],
+   "categories": [
+    "desfile",
+    "outros"
+   ],
+   "about": "O Moda Madeira é uma iniciativa organizada em parceria com a Associação de Jovens Empresários da Madeira e que, durante dois dias, coloca o arquipélago no epicentro da Moda Nacional e da Macaronésia. Este evento pretende ser também uma…",
+   "free": false,
+   "modified": "2026-11-19T09:23:37",
+   "fetched": "2026-11-19"
+  },
+  {
    "id": 26349,
    "lang": "pt",
    "title": "Concerto de Música de Câmara Legno Duo | OCM",
@@ -4342,6 +4366,31 @@
    "fetched": "2026-11-15"
   },
   {
+   "id": 25890,
+   "lang": "pt",
+   "title": "Concerto de Natal – Elisa Silva | OCM",
+   "title_en": "Christmas Concert – Elisa Silva | OCM",
+   "url": "https://eventsmadeira.com/evento/concerto-de-natal-elisa-silva-ocm/",
+   "url_en": "https://eventsmadeira.com/en/event/christmas-concert-elisa-silva-ocm/",
+   "start": "2026-12-05",
+   "start_time": "21:00",
+   "end": "2026-12-05",
+   "end_time": "22:30",
+   "venue": "Pavilhão do CDR Prazeres",
+   "municipalities": [
+    "Calheta"
+   ],
+   "categories": [
+    "cultura",
+    "musica",
+    "natal"
+   ],
+   "about": "A tradição natalícia regressa à Calheta com mais uma edição do Concerto de Natal, um dos momentos mais aguardados da programação festiva do concelho. Este ano, o espetáculo realiza-se no dia 5 de dezembro, pelas 21h00, no Pavilhão do CDR.",
+   "free": false,
+   "modified": "2026-11-19T17:16:35",
+   "fetched": "2026-11-19"
+  },
+  {
    "id": 5959,
    "lang": "pt",
    "title": "Noites do Mercado",
@@ -4495,6 +4544,30 @@
    "free": false,
    "modified": "2026-11-02T12:40:38",
    "fetched": "2026-11-15"
+  },
+  {
+   "id": 30457,
+   "lang": "pt",
+   "title": "Música de Câmara – Quarteto Inverno | OCM",
+   "title_en": "Winter Quartet | OCM",
+   "url": "https://eventsmadeira.com/evento/musica-de-camara-quarteto-inverno-ocm/",
+   "url_en": "https://eventsmadeira.com/en/event/winter-quartet-ocm/",
+   "start": "2026-12-17",
+   "start_time": "21:30",
+   "end": "2026-12-17",
+   "end_time": "23:00",
+   "venue": "Barceló Funhal OldTown Hotel",
+   "municipalities": [
+    "Funchal"
+   ],
+   "categories": [
+    "cultura",
+    "musica"
+   ],
+   "about": "No próximo dia 17 de dezembro, às 21h30, o Barceló Hotel abre as portas ao Quarteto de Inverno da Orquestra Clássica da Madeira (OCM), para um concerto de música de câmara que promete encantar os amantes da música clássica e.",
+   "free": false,
+   "modified": "2026-11-19T10:36:24",
+   "fetched": "2026-11-19"
   },
   {
    "id": 30306,
@@ -4662,6 +4735,30 @@
    "free": false,
    "modified": "2026-11-05T13:49:21",
    "fetched": "2026-11-15"
+  },
+  {
+   "id": 7608,
+   "lang": "pt",
+   "title": "Concerto de Ano Novo | OCM",
+   "title_en": "New Year Concert | OCM",
+   "url": "https://eventsmadeira.com/evento/concerto-de-ano-novo-ocm/",
+   "url_en": "https://eventsmadeira.com/en/event/new-year-concert-2/",
+   "start": "2027-01-01",
+   "start_time": "17:00",
+   "end": "2027-01-01",
+   "end_time": "21:00",
+   "venue": "Teatro Municipal Baltazar Dias",
+   "municipalities": [
+    "Funchal"
+   ],
+   "categories": [
+    "cultura",
+    "musica"
+   ],
+   "about": "A Orquestra Clássica da Madeira dá as boas-vindas a 2027 com o emblemático e festivo Concerto de Ano Novo que, tal como acontece nas principais cidades do Mundo, será ao som das populares valsas e polcas. Este concerto terá lugar.",
+   "free": false,
+   "modified": "2026-11-19T17:37:36",
+   "fetched": "2026-11-19"
   },
   {
    "id": 30346,
@@ -5198,6 +5295,30 @@
    "fetched": "2026-11-15"
   },
   {
+   "id": 4919,
+   "lang": "pt",
+   "title": "Festival do Atlântico",
+   "title_en": "Atlantic Festival",
+   "url": "https://eventsmadeira.com/evento/festival-do-atlantico/",
+   "url_en": "https://eventsmadeira.com/en/event/atlantic-festival/",
+   "start": "2027-06-04",
+   "start_time": "19:00",
+   "end": "2027-06-27",
+   "end_time": "23:30",
+   "venue": "",
+   "municipalities": [
+    "Funchal"
+   ],
+   "categories": [
+    "cartaz_oficial",
+    "outros"
+   ],
+   "about": "Já com 20 de anos de existência, este é o evento que abre as portas ao verão na Madeira. Todos os sábados do mês de junho, o desafio é procurar o lugar com melhor vista para a baía da cidade,.",
+   "free": false,
+   "modified": "2026-11-19T13:26:21",
+   "fetched": "2026-11-19"
+  },
+  {
    "id": 10714,
    "lang": "pt",
    "title": "Mercado Quinhentista",
@@ -5218,8 +5339,8 @@
    ],
    "about": "A cidade de Machico recebe, entre os dias 4 e 6 de junho, o Mercado Quinhentista, um dos eventos culturais mais emblemáticos da região, que recria o período da descoberta do arquipélago e celebra as suas raízes históricas. Organizado pela.",
    "free": false,
-   "modified": "2026-06-29T14:09:21",
-   "fetched": "2026-11-15"
+   "modified": "2026-11-19T13:10:05",
+   "fetched": "2026-11-19"
   },
   {
    "id": 28465,
@@ -5246,30 +5367,6 @@
    "about": "Iniciativa de cinema documental dedicada à valorização do património natural, científico e paisagístico da Região Autónoma da Madeira. O projeto divulga obras de naturalistas e documentaristas que contribuíram para o estudo e conhecimento…",
    "free": false,
    "modified": "2026-06-29T14:26:51",
-   "fetched": "2026-11-15"
-  },
-  {
-   "id": 4919,
-   "lang": "pt",
-   "title": "Festival do Atlântico",
-   "title_en": "Atlantic Festival",
-   "url": "https://eventsmadeira.com/evento/festival-do-atlantico/",
-   "url_en": "https://eventsmadeira.com/en/event/atlantic-festival/",
-   "start": "2027-06-05",
-   "start_time": "19:00",
-   "end": "2027-06-26",
-   "end_time": "23:30",
-   "venue": "",
-   "municipalities": [
-    "Funchal"
-   ],
-   "categories": [
-    "cartaz_oficial",
-    "outros"
-   ],
-   "about": "Já com 20 de anos de existência, este é o evento que abre as portas ao verão na Madeira. Todos os sábados do mês de junho, o desafio é procurar o lugar com melhor vista para a baía da cidade,.",
-   "free": false,
-   "modified": "2026-06-29T14:05:14",
    "fetched": "2026-11-15"
   },
   {
@@ -5374,7 +5471,7 @@
    "url_en": "https://eventsmadeira.com/en/event/classics-at-magnolia/",
    "start": "2027-07-17",
    "start_time": "10:00",
-   "end": "2027-08-18",
+   "end": "2027-07-18",
    "end_time": "22:00",
    "venue": "",
    "municipalities": [
@@ -5386,8 +5483,8 @@
    ],
    "about": "Com data marcada para 17 e 18 de julho, os jardins da Quinta Magnólia voltam, assim, a apresentar, além do seu encanto natural, todo o glamour e atmosfera única, naquele fim-de-semana, com a presença de automóveis, motas e bicicletas da.",
    "free": false,
-   "modified": "2026-08-28T14:38:58",
-   "fetched": "2026-11-15"
+   "modified": "2026-11-19T13:16:16",
+   "fetched": "2026-11-19"
   },
   {
    "id": 5897,
@@ -5417,6 +5514,30 @@
    "free": false,
    "modified": "2026-10-06T10:14:12",
    "fetched": "2026-11-15"
+  },
+  {
+   "id": 25256,
+   "lang": "pt",
+   "title": "Festa do Vinho",
+   "title_en": "Wine Festival",
+   "url": "https://eventsmadeira.com/evento/festa-do-vinho/",
+   "url_en": "https://eventsmadeira.com/en/event/wine-festival-2/",
+   "start": "2027-08-22",
+   "start_time": "18:00",
+   "end": "2027-09-12",
+   "end_time": "23:00",
+   "venue": "",
+   "municipalities": [
+    "Câmara de Lobos",
+    "Funchal"
+   ],
+   "categories": [
+    "cartaz_oficial"
+   ],
+   "about": "A Festa do Vinho da Madeira é sobretudo um acontecimento cultural e etnográfico.Esta festa presta homenagem a este sector que é, e sempre foi, de extrema importância para a Região, atraindo muitos turistas e locais aos diversos pontos onde…",
+   "free": false,
+   "modified": "2026-11-19T13:35:21",
+   "fetched": "2026-11-19"
   },
   {
    "id": 4930,
