@@ -64,7 +64,7 @@ Every figure comes from public, sourced data. New long video every other week.
 
 Apps & site: https://azenha.ai/apps/?utm_source=youtube&utm_medium=social&utm_campaign=profile
 ```
-- **Ссылки → «Добавить ссылку»** ×4 (в этом порядке):
+- **Ссылки → «Добавить ссылку»** ×5 (в этом порядке):
 
 | Название | URL |
 |---|---|
@@ -72,6 +72,7 @@ Apps & site: https://azenha.ai/apps/?utm_source=youtube&utm_medium=social&utm_ca
 | `Madeira Ativa: trails & races` | `https://azenha.ai/ativa/?utm_source=youtube&utm_medium=social&utm_campaign=profile` |
 | `BullDozer: world data` | `https://azenha.ai/bulldozer/?utm_source=youtube&utm_medium=social&utm_campaign=profile` |
 | `PapaGaio: Portuguese` | `https://azenha.ai/papagaio/?utm_source=youtube&utm_medium=social&utm_campaign=profile` |
+| `AlfaCat` | `https://azenha.ai/alfacat/?utm_source=youtube&utm_medium=social&utm_campaign=profile` |
 
 - Ссылки на баннере: показывать **1**
 - **Опубликовать** (кнопка справа вверху).

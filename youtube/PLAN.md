@@ -53,6 +53,7 @@ Apps & site: https://azenha.ai/apps/?utm_source=youtube&utm_medium=social&utm_ca
 | Madeira Ativa: trails & races | https://azenha.ai/ativa/?utm_source=youtube&utm_medium=social&utm_campaign=profile |
 | BullDozer: world data | https://azenha.ai/bulldozer/?utm_source=youtube&utm_medium=social&utm_campaign=profile |
 | PapaGaio: Portuguese | https://azenha.ai/papagaio/?utm_source=youtube&utm_medium=social&utm_campaign=profile |
+| AlfaCat | https://azenha.ai/alfacat/?utm_source=youtube&utm_medium=social&utm_campaign=profile |
 
 Первой ставь ссылку на `/apps/`: только она видна рядом с описанием, остальные прячутся за «ещё N ссылок».
 
