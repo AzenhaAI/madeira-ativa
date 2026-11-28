@@ -1,0 +1,432 @@
+1
+00:00:01,000 --> 00:00:02,311
+Sixty-three countries.
+
+2
+00:00:02,988 --> 00:00:05,170
+Two simple questions about what people value.
+
+3
+00:00:05,847 --> 00:00:11,593
+Plot every country on those two questions, and you get one of the most famous charts in social science: the cultural map of the world.
+
+4
+00:00:12,270 --> 00:00:15,218
+Germany, Egypt and the Czech Republic end up in three different corners.
+
+5
+00:00:15,895 --> 00:00:20,143
+By the end of this video, you will know what that means, and how to find your own country.
+
+6
+00:00:20,820 --> 00:00:25,765
+Each dot on this chart is one country, and where the dot sits tells you something about how people there think about life.
+
+7
+00:00:26,442 --> 00:00:27,950
+Let's take it one step at a time.
+
+8
+00:00:31,000 --> 00:00:32,950
+The data comes from the World Values Survey.
+
+9
+00:00:33,591 --> 00:00:39,105
+It asks people around the world the same questions about their values: about religion, family, work, freedom and trust.
+
+10
+00:00:39,747 --> 00:00:44,553
+This map uses wave seven, collected between 2017 and 2022.
+
+11
+00:00:45,195 --> 00:00:50,082
+Every few years, a new wave of the survey goes into the field, and the answers are made public as country averages.
+
+12
+00:00:50,724 --> 00:00:55,773
+The political scientists Ronald Inglehart and Christian Welzel showed that cultures vary along two big dimensions.
+
+13
+00:00:56,415 --> 00:01:04,379
+Welzel later turned both dimensions into indices, and those are what we plot here: one score for secular values, and one score for self-expression values.
+
+14
+00:01:05,020 --> 00:01:08,561
+Each score runs from zero to one, and each country gets a single average.
+
+15
+00:01:09,203 --> 00:01:13,509
+That means every number in this video comes straight from the survey, not from an opinion about a country.
+
+16
+00:01:14,151 --> 00:01:17,877
+On BullDozer, this lives in a data story called The map of the world's values.
+
+17
+00:01:18,519 --> 00:01:21,281
+Hover over any dot, and you see the country and its two scores.
+
+18
+00:01:21,923 --> 00:01:26,136
+Keep an eye on the dots as we go: by the end, you will be able to read this chart on your own.
+
+19
+00:01:26,778 --> 00:01:27,950
+So let's learn to read it.
+
+20
+00:01:31,000 --> 00:01:32,694
+Start with the horizontal axis.
+
+21
+00:01:33,596 --> 00:01:36,822
+On the left are survival values. On the right, self-expression values.
+
+22
+00:01:37,724 --> 00:01:43,389
+Survival values put security first: when life feels uncertain, safety and economic survival come first.
+
+23
+00:01:44,290 --> 00:01:48,179
+Self-expression values put choice first: freedom, tolerance, and having a say.
+
+24
+00:01:49,080 --> 00:01:52,818
+A score of zero would be pure survival, and a score of one pure self-expression.
+
+25
+00:01:53,719 --> 00:01:59,070
+In practice, every country lands in between, from about 0.24 to about 0.68.
+
+26
+00:01:59,972 --> 00:02:04,139
+So no country is at either extreme. The differences are real, but they are differences of degree.
+
+27
+00:02:05,041 --> 00:02:06,421
+Now the vertical axis.
+
+28
+00:02:07,323 --> 00:02:10,956
+At the bottom are traditional values, where religion, family and authority are central.
+
+29
+00:02:11,857 --> 00:02:14,132
+At the top are secular values, where they matter less.
+
+30
+00:02:15,034 --> 00:02:22,150
+Again, zero would be fully traditional and one fully secular, and real countries sit between about 0.17 and 0.57.
+
+31
+00:02:23,051 --> 00:02:25,523
+Put the two together, and each country becomes a single dot.
+
+32
+00:02:26,425 --> 00:02:29,199
+Right means more self-expression. Up means more secular.
+
+33
+00:02:30,100 --> 00:02:35,695
+The colours show the region: blue for Europe, green for Asia, orange for Africa, and yellow for the Americas.
+
+34
+00:02:36,597 --> 00:02:40,624
+Look at the chart for a second. Most dots run in a band from the bottom left towards the top right.
+
+35
+00:02:41,526 --> 00:02:45,647
+Countries that are more secular often have more self-expression values too, but not always.
+
+36
+00:02:46,548 --> 00:02:49,798
+One more thing to keep in mind: the two axes are independent.
+
+37
+00:02:50,700 --> 00:02:54,751
+A country can be very secular and still lean towards survival, or the other way round.
+
+38
+00:02:55,652 --> 00:02:57,950
+That is exactly what makes this map interesting.
+
+39
+00:03:01,000 --> 00:03:01,951
+Now the corners.
+
+40
+00:03:03,316 --> 00:03:07,413
+The most secular country in the survey is the Czech Republic, at 0.574.
+
+41
+00:03:08,778 --> 00:03:14,199
+Close behind are South Korea, at 0.564, and Mongolia, at 0.544.
+
+42
+00:03:15,564 --> 00:03:17,978
+Notice that these three are on two different continents.
+
+43
+00:03:19,342 --> 00:03:20,607
+So that's the top of the map.
+
+44
+00:03:21,972 --> 00:03:27,126
+At the other end of the vertical axis, the most traditional country is Egypt, at 0.174.
+
+45
+00:03:28,490 --> 00:03:34,329
+Jordan is almost tied, at 0.175, and then comes Ethiopia, at 0.181.
+
+46
+00:03:35,694 --> 00:03:38,630
+These are the countries where religion, family and authority matter most.
+
+47
+00:03:39,995 --> 00:03:45,532
+On the horizontal axis, the strongest self-expression values are in Germany, at 0.676.
+
+48
+00:03:46,897 --> 00:03:52,039
+Then come the Netherlands, at 0.660, and the United Kingdom, at 0.650.
+
+49
+00:03:53,404 --> 00:03:56,375
+These are the places where freedom, tolerance and having a say matter most.
+
+50
+00:03:57,740 --> 00:03:59,364
+And the strongest survival values?
+
+51
+00:04:00,729 --> 00:04:08,460
+Egypt again, at 0.237, followed by Pakistan, at 0.254, and Libya, at 0.256.
+
+52
+00:04:09,825 --> 00:04:12,878
+These are the places where security and economic survival come first.
+
+53
+00:04:14,242 --> 00:04:16,575
+So: four extremes, but only three countries.
+
+54
+00:04:17,940 --> 00:04:24,568
+Egypt holds two of them at once. It is both the most traditional and the most survival-oriented country on the map, alone in the bottom-left corner.
+
+55
+00:04:25,933 --> 00:04:28,939
+The Czech Republic tops the map, and Germany sits furthest to the right.
+
+56
+00:04:30,304 --> 00:04:32,033
+Here is a detail people often miss.
+
+57
+00:04:33,397 --> 00:04:38,540
+The most secular country is not the most self-expressive one, and the most self-expressive one is not the most secular.
+
+58
+00:04:39,904 --> 00:04:42,341
+Germany is far to the right, but only in the middle vertically.
+
+59
+00:04:43,706 --> 00:04:46,933
+The Czech Republic is at the very top, but only in the middle horizontally.
+
+60
+00:04:48,298 --> 00:04:50,561
+The two dimensions really do measure different things.
+
+61
+00:04:51,925 --> 00:04:57,950
+Keep that in mind whenever someone says that a country is simply modern or simply traditional. On this map, there are two ways to be different.
+
+62
+00:05:01,000 --> 00:05:02,891
+Comparisons are where the map gets fun.
+
+63
+00:05:04,355 --> 00:05:05,991
+Take the United States and Japan.
+
+64
+00:05:07,454 --> 00:05:14,071
+On self-expression they are almost identical: 0.560 for the US, and 0.556 for Japan.
+
+65
+00:05:15,534 --> 00:05:20,572
+But Japan is clearly more secular: 0.439, against 0.381.
+
+66
+00:05:22,035 --> 00:05:24,124
+Same horizontal position, different heights.
+
+67
+00:05:25,587 --> 00:05:31,171
+So if you only looked at self-expression, you would think these two countries are twins. The second axis tells a different story.
+
+68
+00:05:32,634 --> 00:05:33,852
+Now Russia and China.
+
+69
+00:05:35,316 --> 00:05:40,748
+Again, almost the same on self-expression: 0.398 and 0.392.
+
+70
+00:05:42,212 --> 00:05:48,062
+On secular values, Russia is a little higher: 0.446, against 0.401.
+
+71
+00:05:49,525 --> 00:05:51,788
+Neighbours on the globe, and neighbours on this map too.
+
+72
+00:05:53,252 --> 00:05:57,721
+The map does not care about borders or politics. It only shows how people answer the same questions.
+
+73
+00:05:59,184 --> 00:06:04,628
+And Brazil: 0.466 on self-expression, and 0.349 on secular values.
+
+74
+00:06:06,091 --> 00:06:09,237
+Further to the right than Russia and China, but lower than all four of them.
+
+75
+00:06:10,700 --> 00:06:15,436
+Brazil shows that a country can lean towards self-expression while staying more traditional than its neighbours on the chart.
+
+76
+00:06:16,899 --> 00:06:18,605
+These pairs show what the map does well.
+
+77
+00:06:20,068 --> 00:06:22,006
+It does not rank countries from good to bad.
+
+78
+00:06:23,469 --> 00:06:27,950
+It shows how values combine, and which countries end up as neighbours. Sometimes surprising ones.
+
+79
+00:06:31,000 --> 00:06:32,369
+Want to find your own country?
+
+80
+00:06:34,273 --> 00:06:38,138
+Open BullDozer, go to Top, and pick the bivariate map. The link is in the description.
+
+81
+00:06:40,043 --> 00:06:42,468
+Here the same two indices are drawn on a world map.
+
+82
+00:06:44,372 --> 00:06:47,947
+It's the same data you have seen in this video, just on a map instead of a chart.
+
+83
+00:06:49,852 --> 00:06:53,055
+The colour mixes amber for secular values and blue for self-expression.
+
+84
+00:06:54,959 --> 00:07:00,276
+Darker means lower, brighter means higher, and the little grid in the corner shows how the two colours combine.
+
+85
+00:07:02,180 --> 00:07:06,765
+The bottom-left square means low on both scales, and the top-right square means high on both.
+
+86
+00:07:08,669 --> 00:07:12,290
+For the exact scores, hover over the dots in the data story we opened earlier.
+
+87
+00:07:14,195 --> 00:07:17,607
+You can copy a link to share exactly this view, or save the map as a picture.
+
+88
+00:07:19,511 --> 00:07:23,318
+Sixty-three countries have both indices, so check whether yours is one of them.
+
+89
+00:07:25,223 --> 00:07:27,950
+And if it is not there, the limits we look at next explain why.
+
+90
+00:07:31,000 --> 00:07:33,031
+Before you draw big conclusions, three limits.
+
+91
+00:07:34,873 --> 00:07:35,789
+First, coverage.
+
+92
+00:07:37,632 --> 00:07:40,824
+This wave covers sixty-three countries, roughly a third of the world.
+
+93
+00:07:42,666 --> 00:07:44,941
+That is a lot of the world, but far from all of it.
+
+94
+00:07:46,783 --> 00:07:51,925
+Many are missing. Portugal, for example, is not in wave seven at all, so we cannot place it on this map.
+
+95
+00:07:53,768 --> 00:07:55,938
+Where do you think it would land? Tell us in the comments.
+
+96
+00:07:57,780 --> 00:07:59,358
+Second, these are averages.
+
+97
+00:08:01,201 --> 00:08:05,693
+Each dot is the mean of many people, and inside every country there are people in every corner of the map.
+
+98
+00:08:07,535 --> 00:08:10,182
+Two people from the same country can be far apart on this map.
+
+99
+00:08:12,024 --> 00:08:12,812
+Third, time.
+
+100
+00:08:14,655 --> 00:08:19,472
+Wave seven was collected between 2017 and 2022, and values change.
+
+101
+00:08:21,315 --> 00:08:23,636
+The next wave of the survey might move some of these dots.
+
+102
+00:08:25,478 --> 00:08:27,950
+So read the map as a snapshot, not as a verdict.
+
+103
+00:08:31,000 --> 00:08:33,159
+The cultural map is one way to compare cultures.
+
+104
+00:08:35,009 --> 00:08:38,630
+It answers one question: how do people's values differ across countries.
+
+105
+00:08:40,480 --> 00:08:46,203
+In the next video we will look at another one: Hofstede's cultural dimensions, like power distance and individualism.
+
+106
+00:08:48,053 --> 00:08:51,837
+Both live on BullDozer, on the Azenha website and in the BullDozer app.
+
+107
+00:08:53,687 --> 00:08:55,091
+The links are in the description.
+
+108
+00:08:56,941 --> 00:08:57,950
+Thanks for watching.
+

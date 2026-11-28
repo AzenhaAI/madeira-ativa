@@ -1,0 +1,486 @@
+{
+ "_note": "Each chapter: start (s, target from the published description), title, sentences. A sentence may carry a 'cue' tag used by the visuals. Facts only from youtube/HANDOFF_video_generation.md and the WVS data files.",
+ "chapters": [
+  {
+   "start": 0,
+   "title": "63 countries, two questions",
+   "sentences": [
+    [
+     "Sixty-three countries.",
+     "open"
+    ],
+    [
+     "Two simple questions about what people value.",
+     null
+    ],
+    [
+     "Plot every country on those two questions, and you get one of the most famous charts in social science: the cultural map of the world.",
+     "map"
+    ],
+    [
+     "Germany, Egypt and the Czech Republic end up in three different corners.",
+     "three"
+    ],
+    [
+     "By the end of this video, you will know what that means, and how to find your own country.",
+     null
+    ],
+    [
+     "Each dot on this chart is one country, and where the dot sits tells you something about how people there think about life.",
+     null
+    ],
+    [
+     "Let's take it one step at a time.",
+     null
+    ]
+   ]
+  },
+  {
+   "start": 30,
+   "title": "What the World Values Survey is",
+   "sentences": [
+    [
+     "The data comes from the World Values Survey.",
+     null
+    ],
+    [
+     "It asks people around the world the same questions about their values: about religion, family, work, freedom and trust.",
+     null
+    ],
+    [
+     "This map uses wave seven, collected between 2017 and 2022.",
+     null
+    ],
+    [
+     "Every few years, a new wave of the survey goes into the field, and the answers are made public as country averages.",
+     null
+    ],
+    [
+     "The political scientists Ronald Inglehart and Christian Welzel showed that cultures vary along two big dimensions.",
+     null
+    ],
+    [
+     "Welzel later turned both dimensions into indices, and those are what we plot here: one score for secular values, and one score for self-expression values.",
+     null
+    ],
+    [
+     "Each score runs from zero to one, and each country gets a single average.",
+     null
+    ],
+    [
+     "That means every number in this video comes straight from the survey, not from an opinion about a country.",
+     null
+    ],
+    [
+     "On BullDozer, this lives in a data story called The map of the world's values.",
+     "story"
+    ],
+    [
+     "Hover over any dot, and you see the country and its two scores.",
+     "hover"
+    ],
+    [
+     "Keep an eye on the dots as we go: by the end, you will be able to read this chart on your own.",
+     null
+    ],
+    [
+     "So let's learn to read it.",
+     null
+    ]
+   ]
+  },
+  {
+   "start": 90,
+   "title": "How to read the two axes",
+   "sentences": [
+    [
+     "Start with the horizontal axis.",
+     "x"
+    ],
+    [
+     "On the left are survival values. On the right, self-expression values.",
+     "xlabels"
+    ],
+    [
+     "Survival values put security first: when life feels uncertain, safety and economic survival come first.",
+     "survival"
+    ],
+    [
+     "Self-expression values put choice first: freedom, tolerance, and having a say.",
+     "selfexp"
+    ],
+    [
+     "A score of zero would be pure survival, and a score of one pure self-expression.",
+     null
+    ],
+    [
+     "In practice, every country lands in between, from about 0.24 to about 0.68.",
+     "xrange"
+    ],
+    [
+     "So no country is at either extreme. The differences are real, but they are differences of degree.",
+     null
+    ],
+    [
+     "Now the vertical axis.",
+     "y"
+    ],
+    [
+     "At the bottom are traditional values, where religion, family and authority are central.",
+     "trad"
+    ],
+    [
+     "At the top are secular values, where they matter less.",
+     "secular"
+    ],
+    [
+     "Again, zero would be fully traditional and one fully secular, and real countries sit between about 0.17 and 0.57.",
+     "yrange"
+    ],
+    [
+     "Put the two together, and each country becomes a single dot.",
+     "dots"
+    ],
+    [
+     "Right means more self-expression. Up means more secular.",
+     null
+    ],
+    [
+     "The colours show the region: blue for Europe, green for Asia, orange for Africa, and yellow for the Americas.",
+     "legend"
+    ],
+    [
+     "Look at the chart for a second. Most dots run in a band from the bottom left towards the top right.",
+     null
+    ],
+    [
+     "Countries that are more secular often have more self-expression values too, but not always.",
+     null
+    ],
+    [
+     "One more thing to keep in mind: the two axes are independent.",
+     null
+    ],
+    [
+     "A country can be very secular and still lean towards survival, or the other way round.",
+     null
+    ],
+    [
+     "That is exactly what makes this map interesting.",
+     null
+    ]
+   ]
+  },
+  {
+   "start": 180,
+   "title": "The four extremes",
+   "sentences": [
+    [
+     "Now the corners.",
+     "corners"
+    ],
+    [
+     "The most secular country in the survey is the Czech Republic, at 0.574.",
+     "cze"
+    ],
+    [
+     "Close behind are South Korea, at 0.564, and Mongolia, at 0.544.",
+     "kor"
+    ],
+    [
+     "Notice that these three are on two different continents.",
+     null
+    ],
+    [
+     "So that's the top of the map.",
+     null
+    ],
+    [
+     "At the other end of the vertical axis, the most traditional country is Egypt, at 0.174.",
+     "egy_t"
+    ],
+    [
+     "Jordan is almost tied, at 0.175, and then comes Ethiopia, at 0.181.",
+     "jor"
+    ],
+    [
+     "These are the countries where religion, family and authority matter most.",
+     null
+    ],
+    [
+     "On the horizontal axis, the strongest self-expression values are in Germany, at 0.676.",
+     "deu"
+    ],
+    [
+     "Then come the Netherlands, at 0.660, and the United Kingdom, at 0.650.",
+     "nld"
+    ],
+    [
+     "These are the places where freedom, tolerance and having a say matter most.",
+     null
+    ],
+    [
+     "And the strongest survival values?",
+     null
+    ],
+    [
+     "Egypt again, at 0.237, followed by Pakistan, at 0.254, and Libya, at 0.256.",
+     "egy_s"
+    ],
+    [
+     "These are the places where security and economic survival come first.",
+     null
+    ],
+    [
+     "So: four extremes, but only three countries.",
+     "summary"
+    ],
+    [
+     "Egypt holds two of them at once. It is both the most traditional and the most survival-oriented country on the map, alone in the bottom-left corner.",
+     "egy_both"
+    ],
+    [
+     "The Czech Republic tops the map, and Germany sits furthest to the right.",
+     null
+    ],
+    [
+     "Here is a detail people often miss.",
+     null
+    ],
+    [
+     "The most secular country is not the most self-expressive one, and the most self-expressive one is not the most secular.",
+     "cross"
+    ],
+    [
+     "Germany is far to the right, but only in the middle vertically.",
+     "deu_mid"
+    ],
+    [
+     "The Czech Republic is at the very top, but only in the middle horizontally.",
+     "cze_mid"
+    ],
+    [
+     "The two dimensions really do measure different things.",
+     null
+    ],
+    [
+     "Keep that in mind whenever someone says that a country is simply modern or simply traditional. On this map, there are two ways to be different.",
+     null
+    ]
+   ]
+  },
+  {
+   "start": 300,
+   "title": "USA vs Japan, Russia vs China",
+   "sentences": [
+    [
+     "Comparisons are where the map gets fun.",
+     null
+    ],
+    [
+     "Take the United States and Japan.",
+     "usjp"
+    ],
+    [
+     "On self-expression they are almost identical: 0.560 for the US, and 0.556 for Japan.",
+     "usjp_x"
+    ],
+    [
+     "But Japan is clearly more secular: 0.439, against 0.381.",
+     "usjp_y"
+    ],
+    [
+     "Same horizontal position, different heights.",
+     null
+    ],
+    [
+     "So if you only looked at self-expression, you would think these two countries are twins. The second axis tells a different story.",
+     null
+    ],
+    [
+     "Now Russia and China.",
+     "ruch"
+    ],
+    [
+     "Again, almost the same on self-expression: 0.398 and 0.392.",
+     "ruch_x"
+    ],
+    [
+     "On secular values, Russia is a little higher: 0.446, against 0.401.",
+     "ruch_y"
+    ],
+    [
+     "Neighbours on the globe, and neighbours on this map too.",
+     null
+    ],
+    [
+     "The map does not care about borders or politics. It only shows how people answer the same questions.",
+     null
+    ],
+    [
+     "And Brazil: 0.466 on self-expression, and 0.349 on secular values.",
+     "bra"
+    ],
+    [
+     "Further to the right than Russia and China, but lower than all four of them.",
+     "bra_cmp"
+    ],
+    [
+     "Brazil shows that a country can lean towards self-expression while staying more traditional than its neighbours on the chart.",
+     null
+    ],
+    [
+     "These pairs show what the map does well.",
+     null
+    ],
+    [
+     "It does not rank countries from good to bad.",
+     null
+    ],
+    [
+     "It shows how values combine, and which countries end up as neighbours. Sometimes surprising ones.",
+     "all"
+    ]
+   ]
+  },
+  {
+   "start": 390,
+   "title": "Find your own country",
+   "sentences": [
+    [
+     "Want to find your own country?",
+     null
+    ],
+    [
+     "Open BullDozer, go to Top, and pick the bivariate map. The link is in the description.",
+     "explore"
+    ],
+    [
+     "Here the same two indices are drawn on a world map.",
+     null
+    ],
+    [
+     "It's the same data you have seen in this video, just on a map instead of a chart.",
+     null
+    ],
+    [
+     "The colour mixes amber for secular values and blue for self-expression.",
+     "legend"
+    ],
+    [
+     "Darker means lower, brighter means higher, and the little grid in the corner shows how the two colours combine.",
+     null
+    ],
+    [
+     "The bottom-left square means low on both scales, and the top-right square means high on both.",
+     "grid"
+    ],
+    [
+     "For the exact scores, hover over the dots in the data story we opened earlier.",
+     null
+    ],
+    [
+     "You can copy a link to share exactly this view, or save the map as a picture.",
+     "copy"
+    ],
+    [
+     "Sixty-three countries have both indices, so check whether yours is one of them.",
+     null
+    ],
+    [
+     "And if it is not there, the limits we look at next explain why.",
+     null
+    ]
+   ]
+  },
+  {
+   "start": 450,
+   "title": "What this map can't tell you",
+   "sentences": [
+    [
+     "Before you draw big conclusions, three limits.",
+     "limits"
+    ],
+    [
+     "First, coverage.",
+     "cov"
+    ],
+    [
+     "This wave covers sixty-three countries, roughly a third of the world.",
+     null
+    ],
+    [
+     "That is a lot of the world, but far from all of it.",
+     null
+    ],
+    [
+     "Many are missing. Portugal, for example, is not in wave seven at all, so we cannot place it on this map.",
+     "prt"
+    ],
+    [
+     "Where do you think it would land? Tell us in the comments.",
+     null
+    ],
+    [
+     "Second, these are averages.",
+     "avg"
+    ],
+    [
+     "Each dot is the mean of many people, and inside every country there are people in every corner of the map.",
+     null
+    ],
+    [
+     "Two people from the same country can be far apart on this map.",
+     null
+    ],
+    [
+     "Third, time.",
+     "time"
+    ],
+    [
+     "Wave seven was collected between 2017 and 2022, and values change.",
+     null
+    ],
+    [
+     "The next wave of the survey might move some of these dots.",
+     null
+    ],
+    [
+     "So read the map as a snapshot, not as a verdict.",
+     null
+    ]
+   ]
+  },
+  {
+   "start": 510,
+   "title": "Next: Hofstede's cultural dimensions",
+   "sentences": [
+    [
+     "The cultural map is one way to compare cultures.",
+     null
+    ],
+    [
+     "It answers one question: how do people's values differ across countries.",
+     null
+    ],
+    [
+     "In the next video we will look at another one: Hofstede's cultural dimensions, like power distance and individualism.",
+     "next"
+    ],
+    [
+     "Both live on BullDozer, on the Azenha website and in the BullDozer app.",
+     "cta"
+    ],
+    [
+     "The links are in the description.",
+     null
+    ],
+    [
+     "Thanks for watching.",
+     null
+    ]
+   ]
+  }
+ ],
+ "end_screen_secs": 20
+}
