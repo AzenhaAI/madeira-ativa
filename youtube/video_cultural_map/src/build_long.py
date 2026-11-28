@@ -513,7 +513,7 @@ ins, flt = [], []
 for k, (t0, t1, text, wav) in enumerate(lines):
     ins += ["-i", wav]
     flt.append(f"[{k + 1}:a]aresample=48000,adelay={int(t0 * 1000)}|{int(t0 * 1000)}[a{k}]")
-mix = "".join(f"[a{k}]" for k in range(len(lines))) + f"amix=inputs={len(lines)}:normalize=0,apad,atrim=0:{TOTAL:.3f},loudnorm=I=-16:TP=-1.5:LRA=7,aresample=48000[a]"
+mix = "".join(f"[a{k}]" for k in range(len(lines))) + f"amix=inputs={len(lines)}:normalize=0,apad,atrim=0:{TOTAL:.3f},loudnorm=I=-16:TP=-1.5:LRA=7,aresample=48000,aformat=channel_layouts=stereo[a]"
 fl = f"{OUTDIR}/filter.txt"; open(fl, "w").write(";".join(flt) + ";" + mix)
 subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", tmp] + ins + ["-filter_complex_script", fl, "-map", "0:v", "-map", "[a]",
                 "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-movflags", "+faststart", f"{OUTDIR}/{name}.mp4"], check=True)

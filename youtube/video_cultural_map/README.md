@@ -5,7 +5,7 @@ BullDozer long video, YouTube 16:9. Built from `youtube/HANDOFF_video_generation
 ## Files
 | File | What |
 |---|---|
-| `bulldozer_cultural_map_1920x1080.mp4` | Final video: 1920×1080, 30 fps, H.264 + AAC 48 kHz, 9:20 |
+| `bulldozer_cultural_map_1920x1080.mp4` | Final video: 1920×1080, 30 fps, H.264 High + AAC 48 kHz stereo, 9:20 |
 | `bulldozer_cultural_map_1920x1080.en.srt` | English subtitles (the voice-over text, sentence by sentence) |
 | `chapters.txt` | Final chapter timestamps (they match the published description) |
 | `thumbnail_1280x720.jpg` | Copy of `40_thumb_bulldozer_cultural_map.jpg` |
