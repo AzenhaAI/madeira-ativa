@@ -46,6 +46,7 @@ Live data in the tours (weather, events, AI answers) is from 25–26 Nov 2026.
 | `azenha_youtube_intro_1920x1080.mp4` (10 s) | alt. trailer with generated mill | **yes** |
 | `azenha_youtube_intro_cover_*_1280x720.jpg` | thumbnails / community posts | — |
 | `../video_cultural_map/` | first long video (9:20) + SRT + chapters | no (synthetic narrator only) |
+| `../video_madeira_docs/` | 3 documentaries: levadas (2:32), water mills (2:31), sport (2:25) + SRT, chapters, thumbnails | no (synthetic narrator only) |
 
 ## Credits to put in descriptions
 - App tours and the long video: "Voice: Piper TTS, LibriTTS-R (CC BY 4.0)".

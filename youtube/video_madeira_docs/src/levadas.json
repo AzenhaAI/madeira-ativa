@@ -1,0 +1,131 @@
+{
+ "name": "levadas",
+ "brand": "ativa",
+ "out": "ativa_how_levadas_were_built_1920x1080",
+ "title": "How Madeira's Levadas Were Built",
+ "scenes": [
+  {
+   "type": "photo",
+   "img": "A:hero/day_levada.jpg",
+   "title": [
+    "THE STORY OF THE LEVADAS",
+    "How Madeira's levadas were built"
+   ],
+   "vo": [
+    "This narrow path beside a water channel was never meant for hikers.",
+    "It is a workplace, and it is more than five hundred years old."
+   ]
+  },
+  {
+   "type": "rain",
+   "chip": "The problem",
+   "vo": [
+    "Madeira has a problem built into its shape.",
+    "Rain falls on the north side of the island. The sun and the farms are on the south.",
+    "So the islanders decided to move the water across the mountains."
+   ]
+  },
+  {
+   "type": "photo",
+   "img": "A:history/art-village-watercolor-c1850.jpg",
+   "credit": "Madeiran hillside village, watercolour, mid-1800s · Public domain",
+   "chip": "1419 · A forest island",
+   "vo": [
+    "When the first settlers arrived in 1419, the island was one dense laurel forest. Madeira means wood.",
+    "They cleared it, and carved the steep slopes into thousands of small stone-walled terraces, the poios.",
+    "Every terrace needed water."
+   ]
+  },
+  {
+   "type": "photo",
+   "img": "A:history/1900-sugar-cane-harvest.jpg",
+   "credit": "Sugar-cane cutting, postcard c. 1900 · Public domain",
+   "chip": "1460s · White gold",
+   "vo": [
+    "By the middle of the fourteen hundreds, Madeira was Europe's first great sugar island.",
+    "Cane needs a lot of water, and the mills that crushed it, the engenhos, ran on water too.",
+    "In the fourteen sixties, the first levadas were cut."
+   ],
+   "crop_bottom": 22
+  },
+  {
+   "type": "cliff",
+   "chip": "The rocheiros",
+   "vo": [
+    "The builders were called rocheiros, the rock men.",
+    "Where a channel had to cross a sheer cliff, they worked hanging from wicker baskets on ropes, over the void.",
+    "Blow by blow, by hand, they cut a ledge for the water out of solid rock."
+   ]
+  },
+  {
+   "type": "contour",
+   "chip": "Following the mountain",
+   "vo": [
+    "A levada does not run straight.",
+    "It follows the contour of the mountain, falling only gently, so the water keeps moving all the way to the fields.",
+    "Where a ridge stood in the way, they dug a tunnel straight through it."
+   ]
+  },
+  {
+   "type": "photo",
+   "img": "A:history/1890-levada-path.jpg",
+   "credit": "“Lavada road”, 1890s · Albumen photograph, Rijksmuseum · Public domain",
+   "chip": "1890s · A water lane",
+   "vo": [
+    "This photograph from the eighteen nineties shows a walled water lane above Funchal.",
+    "Two carriers walk the road with a shoulder pole, quintas and cypresses on the ridge behind them."
+   ]
+  },
+  {
+   "type": "photo",
+   "img": "A:history/gallery/ackermann-1821/13.jpg",
+   "credit": "“An Accident upon the Road”, A History of Madeira, R. Ackermann, 1821 · Public domain",
+   "chip": "The levadeiro",
+   "vo": [
+    "Every levada had a keeper, the levadeiro.",
+    "He walked the narrow path beside the channel every day, to keep the water flowing.",
+    "Paths like this one, drawn in 1821, were how everything on the island moved: on foot, and on someone's back."
+   ]
+  },
+  {
+   "type": "map",
+   "chip": "Five centuries later",
+   "vo": [
+    "Five centuries later, the network had grown to more than three thousand kilometres of channels, through cliffs and tunnels.",
+    "Only a small part of it is walked as official routes.",
+    "Of the forty-four official walking routes on Madeira and Porto Santo, sixteen follow a levada, together about eighty-six kilometres."
+   ]
+  },
+  {
+   "type": "pair",
+   "imgs": [
+    "U:2.jpg",
+    "U:3.jpg"
+   ],
+   "labels": [
+    "PR 9 · Levada do Caldeirão Verde",
+    "PR 10 · Levada do Furado (closed, Nov 2026)"
+   ],
+   "chip": "The water still runs",
+   "vo": [
+    "The water still runs in the old channels, like here on Levada do Caldeirão Verde and Levada do Furado.",
+    "And the levadeiro's path has become one of the most beautiful walks in the world."
+   ]
+  },
+  {
+   "type": "status",
+   "chip": "Before you go",
+   "vo": [
+    "So when you walk a levada, you are walking a five-hundred-and-fifty-year-old workplace.",
+    "Paths close after storms and rockfalls, so check the trail status before you go.",
+    "And since January 2026, the classified trails have a fee and booking system."
+   ]
+  },
+  {
+   "type": "end_ativa",
+   "vo": [
+    "Madeira Ativa shows every official trail, its status today, and the story behind it."
+   ]
+  }
+ ]
+}

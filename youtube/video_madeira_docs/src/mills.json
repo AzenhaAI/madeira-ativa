@@ -1,0 +1,144 @@
+{
+ "name": "mills",
+ "brand": "studio",
+ "out": "azenha_water_mills_of_madeira_1920x1080",
+ "title": "The Water Mills of Madeira",
+ "scenes": [
+  {
+   "type": "photo",
+   "img": "U:10.webp",
+   "credit": "Inside a Madeiran water mill",
+   "title": [
+    "A SHORT HISTORY",
+    "The water mills of Madeira"
+   ],
+   "vo": [
+    "Before electricity, bread on Madeira began with falling water.",
+    "This is the inside of a water mill: wooden hoppers, a pair of millstones, and flour."
+   ]
+  },
+  {
+   "type": "photo",
+   "img": "A:history/gallery/ackermann-1821/06.jpg",
+   "credit": "Plate from A History of Madeira, R. Ackermann, 1821 · Public domain",
+   "chip": "By hand",
+   "vo": [
+    "The simplest mill is a hand mill.",
+    "In this print from 1821, one woman kneads dough, an old woman spins wool, and the third grinds grain at a hand mill, outside a stone cottage."
+   ]
+  },
+  {
+   "type": "photo",
+   "img": "A:history/1960-torreao-sugar-factory.jpg",
+   "credit": "Torreão sugar factory, Funchal, c. 1960 · ABM · Public domain",
+   "chip": "Sugar mills",
+   "vo": [
+    "Water power came to the island early.",
+    "By the middle of the fourteen hundreds, water-driven mills called engenhos were crushing sugar cane on the south coast.",
+    "Cane was still being milled in the middle of Funchal within living memory, under this brick chimney."
+   ],
+   "crop": [
+    34,
+    37,
+    928,
+    589
+   ]
+  },
+  {
+   "type": "feed",
+   "chip": "Levada to mill",
+   "vo": [
+    "The same levadas that watered the fields also turned the mills.",
+    "A channel brought the water to the top of a steep chute, and gravity did the rest."
+   ]
+  },
+  {
+   "type": "rodizio",
+   "chip": "The rodízio",
+   "vo": [
+    "Madeira's mills use a horizontal wheel, the rodízio, hidden in a chamber under the mill house.",
+    "A jet of water from the chute strikes the curved blades and spins the wheel.",
+    "A vertical shaft carries the turn straight up, to the millstone on the floor above."
+   ]
+  },
+  {
+   "type": "rodizio",
+   "chip": "A turbine before turbines",
+   "head": true,
+   "vo": [
+    "A 2021 study in the regional archive's journal describes these free-jet wheels as precursors of the Pelton turbine.",
+    "Depending on the site, the water fell between four and thirty-five metres before it reached the wheel."
+   ]
+  },
+  {
+   "type": "photo",
+   "img": "U:12.jpg",
+   "credit": "Rodízio mill, Marín (Galicia) · Photo: Bene Riobó, CC BY-SA 4.0",
+   "chip": "What it looks like",
+   "vo": [
+    "This is what a rodízio looks like, in its wheel chamber under the mill.",
+    "This one is in Galicia, in north-west Spain, where the same kind of mill was built."
+   ]
+  },
+  {
+   "type": "versus",
+   "chip": "Azenha or moinho?",
+   "vo": [
+    "Portuguese has a second word for a water mill: azenha.",
+    "An azenha has a large vertical wheel, turned by a stream, like the mills of Europe's river valleys.",
+    "The word comes from Arabic."
+   ]
+  },
+  {
+   "type": "map",
+   "pins": [
+    "canico"
+   ],
+   "trail": "PR 23",
+   "chip": "Caniço",
+   "vo": [
+    "Madeira's old encyclopedia, the Elucidário Madeirense, records the claim that Caniço was the place of the island's first mill.",
+    "The locality there is still called Azenha, and a short walking route, PR 23, is named Levada da Azenha."
+   ]
+  },
+  {
+   "type": "photo",
+   "img": "U:8.webp",
+   "credit": "A ruined mill and its water chute",
+   "chip": "Silent stones",
+   "vo": [
+    "Most of the mills are silent now.",
+    "The same study, published in the Arquivo Histórico da Madeira, documented the remains of twenty-one mills, and the levadas that fed them."
+   ]
+  },
+  {
+   "type": "map",
+   "pins": [
+    "saojorge"
+   ],
+   "chip": "The last one turning",
+   "vo": [
+    "One still works.",
+    "The water mill of São Jorge, at Achadinha in Santana, is more than three hundred years old.",
+    "Next to it stands an old water-powered sawmill, the Serragem da Achadinha."
+   ]
+  },
+  {
+   "type": "photo",
+   "img": "U:9.webp",
+   "chip": "Look for the sign",
+   "fit": "contain",
+   "vo": [
+    "Walk the levadas, and look for this sign: moinho a água, water mill."
+   ]
+  },
+  {
+   "type": "end_studio",
+   "vo": [
+    "We named our studio after this machine.",
+    "An azenha takes a flow and turns it into something useful. We do the same with data.",
+    "Azenha dot A I. Apps and A I analytics, from Funchal."
+   ]
+  }
+ ]
+}

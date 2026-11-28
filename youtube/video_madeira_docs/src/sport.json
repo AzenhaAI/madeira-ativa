@@ -1,0 +1,168 @@
+{
+ "name": "sport",
+ "brand": "ativa",
+ "out": "ativa_sport_and_outdoors_1920x1080",
+ "title": "Madeira: An Island Built for Sport",
+ "scenes": [
+  {
+   "type": "photo",
+   "img": "A:hero/day_cloudfall_ridge.jpg",
+   "title": [
+    "SPORT & OUTDOORS",
+    "An island built for sport"
+   ],
+   "vo": [
+    "Madeira rises straight out of the Atlantic and into the clouds.",
+    "That makes the whole island one big outdoor gym. Here is what you can do in it."
+   ]
+  },
+  {
+   "type": "map",
+   "all": true,
+   "chip": "01 · Hiking",
+   "tag": "HIKE",
+   "vo": [
+    "Start on foot.",
+    "There are forty-four official walking routes, the PR trails, on Madeira and Porto Santo, about two hundred and twenty-five kilometres in all."
+   ]
+  },
+  {
+   "type": "photo",
+   "img": "U:2.jpg",
+   "credit": "PR 9 Levada do Caldeirão Verde",
+   "chip": "Levadas and peaks",
+   "tag": "HIKE",
+   "vo": [
+    "Sixteen of them follow a levada, an old irrigation channel, almost flat through the forest."
+   ]
+  },
+  {
+   "type": "photo",
+   "img": "A:hero/cloud_ridge.jpg",
+   "chip": "Ridges and peaks",
+   "tag": "HIKE",
+   "vo": [
+    "Others climb the ridges, like the path from Pico do Arieiro to Pico Ruivo, above the clouds."
+   ]
+  },
+  {
+   "type": "miut",
+   "chip": "02 · Trail running",
+   "tag": "RUN",
+   "vo": [
+    "Then run. The Madeira Island Ultra Trail, MIUT, was first held in 2008, with ninety-five finishers from nine countries.",
+    "In 2026, two thousand six hundred and thirty-eight runners finished, from forty-nine countries."
+   ]
+  },
+  {
+   "type": "profile",
+   "chip": "MIUT Legend · 110 km",
+   "tag": "RUN",
+   "vo": [
+    "Its longest course, the Legend, is a hundred and ten kilometres with seven thousand two hundred metres of climbing.",
+    "It crosses the island from coast to coast, over the top."
+   ]
+  },
+  {
+   "type": "shot",
+   "img": "D:miut.png",
+   "crop": [
+    0,
+    0,
+    960,
+    3192
+   ],
+   "chip": "Race results",
+   "tag": "RUN",
+   "vo": [
+    "And MIUT is only one race.",
+    "The Madeira Ativa archive holds results from a hundred and twenty-nine race editions: vertical kilometres, sky races, night trails, even a backyard ultra."
+   ]
+  },
+  {
+   "type": "shot",
+   "img": "D:orient.png",
+   "crop": [
+    0,
+    0,
+    960,
+    4200
+   ],
+   "chip": "03 · Orienteering",
+   "tag": "ORIENT",
+   "vo": [
+    "Or find your own way.",
+    "Orienteering adds a map and a compass to the forest, and the app explains the map symbols for beginners."
+   ]
+  },
+  {
+   "type": "photo",
+   "img": "A:hero/ps_beach_clouds.jpg",
+   "credit": "Porto Santo",
+   "chip": "04 · The sea",
+   "tag": "SWIM · SURF · DIVE",
+   "vo": [
+    "Down by the sea, the gym changes.",
+    "Swim from the rocks and natural pools, surf the Atlantic swell, dive, or paddle along the cliffs.",
+    "And a ferry ride away, Porto Santo has a long golden beach."
+   ]
+  },
+  {
+   "type": "photo",
+   "img": "A:hero/rain_yachts.jpg",
+   "chip": "Sail and watch",
+   "tag": "SAIL",
+   "vo": [
+    "Sail out of Funchal, or go to sea to watch dolphins and, in season, whales."
+   ]
+  },
+  {
+   "type": "photo",
+   "img": "A:hero/day_cloudfall_village.jpg",
+   "chip": "05 · The air",
+   "vo": [
+    "Up in the air, paragliders launch from the high cliffs and ride the wind above the coast."
+   ]
+  },
+  {
+   "type": "photo",
+   "img": "A:hero/fog_valley.jpg",
+   "chip": "06 · Ravines and forests",
+   "vo": [
+    "In the ravines, canyoning follows the water down waterfalls.",
+    "And on the old paths through the forest, mountain bikers ride long descents."
+   ]
+  },
+  {
+   "type": "shot",
+   "img": "D:events_trail.png",
+   "crop": [
+    0,
+    0,
+    960,
+    4200
+   ],
+   "chip": "Every month",
+   "tag": "EVENTS",
+   "vo": [
+    "Something is on almost every month.",
+    "Madeira Ativa collects the calendar. Tap Trail, and the next year of races appears, from Calheta to Porto Santo."
+   ],
+   "scroll": 0.6
+  },
+  {
+   "type": "status",
+   "chip": "Before you go",
+   "vo": [
+    "Before you head out, check the trail status. Paths close after storms and rockfalls.",
+    "And since January 2026, the classified trails have a fee and booking system."
+   ]
+  },
+  {
+   "type": "end_ativa",
+   "vo": [
+    "Madeira Ativa. Trails, races and events, in one app."
+   ]
+  }
+ ]
+}
