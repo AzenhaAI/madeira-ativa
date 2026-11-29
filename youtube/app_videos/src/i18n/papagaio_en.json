@@ -1,0 +1,133 @@
+{
+ "app": "PapaGaio",
+ "lines": {
+  "P01_0": "My translator taught me the wrong Portuguese.",
+  "P01_1": "So today, a parrot does the talking.",
+  "P02_0": "Quick test. Two words for the same thing. One is from Portugal, one is from Brazil.",
+  "P02_1": "Many translators default to Brazilian.",
+  "P02_2": "PapaGaio only speaks the Portuguese you hear in Portugal and Madeira. And it is free.",
+  "P03_0": "Here is the plan. One ordinary day on the island, and every tool in the app gets a job.",
+  "P04_0": "Eight in the morning. This is today's Madeira news, dated the twenty-ninth of November, rewritten for learners.",
+  "P04_1": "Tap a level and the same story gets easier or harder.",
+  "P04_2": "Underneath, it picks out the words worth keeping. Breakfast and vocabulary, done.",
+  "P05_0": "Nine o'clock, coffee. The AI coach plays the barista. There are fifteen scenes, from the bank to the immigration office.",
+  "P05_1": "I pick a speed, and it opens the conversation.",
+  "P05_2": "I type my order, or I can tap the microphone and say it out loud. It answers in a European Portuguese voice.",
+  "P06_0": "Now I make a mistake on purpose. Wrong verb ending.",
+  "P06_1": "The barista stays in character and keeps serving. But under my line, a small note explains the fix.",
+  "P06_2": "When I finish the scene, I get a recap with every slip, wrong version and right version side by side.",
+  "P07_0": "Ten thirty, the bus. I type a normal English sentence.",
+  "P07_1": "The answer comes back in European Portuguese, with a literal version underneath.",
+  "P07_2": "And look at this box. Every word a Brazilian would say differently gets flagged, with the Brazilian word next to it.",
+  "P08_0": "Type a single word and the translator turns into a dictionary.",
+  "P08_1": "You get separate meanings, synonyms, the dictionary entry, and real sentences written by real people.",
+  "P09_0": "Noon, the market. This is where Madeira stops matching the textbook.",
+  "P09_1": "The dictionary has a Madeira tag with 96 cards, and a regional tag with 43 more.",
+  "P09_2": "Each card tells you what the mainland says instead, and when it is safe to use the island word yourself.",
+  "P10_0": "Every word has its own page. This one is the Madeiran word for potato.",
+  "P10_1": "The On Madeira note comes from a dictionary of island speech printed in nineteen fifty.",
+  "P10_2": "And here is that whole book. 1,782 entries, searchable, with English meanings, and each word links to its standard Portuguese equivalent.",
+  "P10_3": "So when your neighbour uses a word no app has heard of, the parrot probably has.",
+  "P12_0": "Three in the afternoon. A notice appears in the lift, and I understand none of it.",
+  "P12_1": "I paste it into the Reader. It marks nine words as new and eight as already in the deck.",
+  "P12_2": "Tap any word for the meaning and the sound. One more tap and it becomes a flashcard.",
+  "P13_0": "Five o'clock, the hard part. Verbs.",
+  "P13_1": "Type any verb, even one that is not on the list.",
+  "P13_2": "Past, present, future. Each tense comes with a plain explanation of when to use it, the signal words, and an English equivalent.",
+  "P13_3": "Including the future subjunctive, which Portugal really uses and many conjugators skip.",
+  "P14_0": "Six o'clock. Cards. The deck has more than eleven hundred of them.",
+  "P14_1": "Listen, guess, then tell it honestly how it went. Again, hard, good or easy.",
+  "P14_2": "A scheduler decides when each word comes back, right before you would forget it.",
+  "P15_0": "Progress looks different here. No streaks, and no guilt if you miss a day.",
+  "P15_1": "It counts the words you have actually recalled, and what is due next.",
+  "P15_2": "And this bar is a rough proxy for exam readiness, read off my own answers. Not a prediction.",
+  "P16_0": "Evening. The phrasebook is the stuff textbooks leave for chapter twelve and people say before breakfast.",
+  "P16_1": "And you can search 181,000 real sentence pairs to see any word in the wild.",
+  "P17_0": "One more thing for hikers. In the phone app, the cards, the audio and the dictionary keep working with no signal.",
+  "P17_1": "Your answers sync later, when the mountain lets you.",
+  "P18_0": "It runs on iPhone, Android, Mac, Windows, the browser and a Telegram bot.",
+  "P18_1": "No account, no subscription, no premium tier.",
+  "P19_0": "So, did the parrot get me through the day? I ordered coffee, caught the bus, decoded the notice and learned a word my Lisbon friends do not know.",
+  "P19_1": "Not bad for a bird.",
+  "P20_0": "PapaGaio is free on the App Store and Google Play.",
+  "P20_1": "Or open it right now at azenha.ai/papagaio. See you soon."
+ },
+ "onscreen": {
+  "P01": {
+   "chip": "A day in Madeira",
+   "title": "ONE DAY. ONE ISLAND. ONE PARROT."
+  },
+  "P02": {
+   "chip": "Portugal or Brazil?",
+   "title": "Can you tell?"
+  },
+  "P03": {
+   "chip": "The plan",
+   "title": "One day. Twelve tools."
+  },
+  "P04": {
+   "chip": "08:00 Island news",
+   "title": "Today on the island"
+  },
+  "P05": {
+   "chip": "09:00 AI Coach: the cafe",
+   "title": "Order coffee from an AI barista"
+  },
+  "P06": {
+   "chip": "Gentle corrections",
+   "title": "Make a mistake on purpose"
+  },
+  "P07": {
+   "chip": "10:30 Translator, pt-PT only",
+   "title": "Portugal, not Brazil"
+  },
+  "P08": {
+   "chip": "Word = mini dictionary",
+   "title": "One word, the full picture"
+  },
+  "P09": {
+   "chip": "12:00 Madeira words",
+   "title": "The island has its own vocabulary"
+  },
+  "P10": {
+   "chip": "Word page + Madeirense, 1950",
+   "title": "Potato, but make it Madeiran"
+  },
+  "P12": {
+   "chip": "15:00 Reader",
+   "title": "A letter from the building"
+  },
+  "P13": {
+   "chip": "17:00 Verbs",
+   "title": "Every tense, laid out"
+  },
+  "P14": {
+   "chip": "18:00 Cards",
+   "title": "Twenty seconds at a time"
+  },
+  "P15": {
+   "chip": "Progress, no streaks",
+   "title": "No guilt. Just the load ahead."
+  },
+  "P16": {
+   "chip": "20:00 Phrasebook",
+   "title": "What people really say"
+  },
+  "P17": {
+   "chip": "Offline on the levada",
+   "title": "Works where the signal does not"
+  },
+  "P18": {
+   "chip": "Everywhere, free",
+   "title": "One parrot, every screen"
+  },
+  "P19": {
+   "chip": "The payoff",
+   "title": "Day survived."
+  },
+  "P20": {
+   "chip": "Free on iPhone and Android",
+   "title": "PapaGaio. European Portuguese as Portugal speaks it."
+  }
+ }
+}

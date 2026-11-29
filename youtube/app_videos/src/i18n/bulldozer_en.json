@@ -1,0 +1,138 @@
+{
+ "app": "BullDozer",
+ "lines": {
+  "B01_0": "One number. One mystery country.",
+  "B01_1": "Most people score worse than a chimp on world facts. Can you beat one?",
+  "B02_0": "Ten rounds, fifty points. A chimp picking at random scores about twelve.",
+  "B02_1": "Play along, keep your score, and I will show you where every number comes from.",
+  "B03_0": "Round one. The first clue: fertility rate, 3.8 births per woman.",
+  "B03_1": "Four options. Answer now for five points, or buy another clue for one point less.",
+  "B03_2": "Second clue: life expectancy, 71.8 years. Three, two, one.",
+  "B03_3": "It was Samoa.",
+  "B04_0": "Where do those clues come from? This globe scores 195 countries on open data.",
+  "B04_1": "Switch the lens. Happiness. Corruption. Life expectancy.",
+  "B04_2": "Coloured by life expectancy, today's leaders are Kuwait, Switzerland and Sweden. Click any country for its key numbers.",
+  "B05_0": "Here is the full file on Samoa. A row of headline tiles, each with a world rank.",
+  "B05_1": "Then every statistic by topic. Economy, health, education, governance.",
+  "B05_2": "Every row links to its source. And you can download the lot as a spreadsheet.",
+  "B06_0": "My favourite trick: statistical twins. Across every shared indicator, the closest match to Samoa is Tonga, an 82% match.",
+  "B06_1": "Below, put up to five countries side by side, with the better value highlighted.",
+  "B07_0": "Round two. One clue only this time: population, 1.6 million people.",
+  "B07_1": "No help. Trust your gut. Three, two, one.",
+  "B07_2": "Kosovo. If you got that from a single number, you are officially ahead of the chimp.",
+  "B08_0": "Why is the quiz so hard? Because the world in our heads is out of date.",
+  "B08_1": "Each bubble is a country. Right is richer, up is longer lives, size is population.",
+  "B08_2": "We start in 1800, and run the clock to 2018.",
+  "B08_3": "Watch everybody drift up and to the right. The picture you learned at school has moved.",
+  "B09_0": "Same idea, different view. Every country as a dot, or as an animated ranking.",
+  "B09_1": "Pick any of hundreds of datasets and watch the order change over the years.",
+  "B10_0": "Now the detective board. Green squares move together, red squares move apart.",
+  "B10_1": "The strongest link on the grid right now is internet use and health coverage.",
+  "B10_2": "Correlation is not cause. But it is a great place to find your next question.",
+  "B11_0": "Round three. First clue: life expectancy, 76.3 years.",
+  "B11_1": "Too hard? Reveal more. Each clue costs a point, and the fifth clue is the flag.",
+  "B11_2": "Final answer. It was Seychelles.",
+  "B12_0": "Prefer a story? This one is the World Happiness Report.",
+  "B12_1": "Number one this year is Finland.",
+  "B12_2": "The chart shows what money has to do with it: each doubling of income goes with a similar gain in happiness.",
+  "B12_3": "Another explains why a high share of deaths from cancer can be a sign of a long life.",
+  "B13_0": "Now the part where you get to be the judge. The index builder.",
+  "B13_1": "Pick the things you care about. Happiness. Long lives. Democracy. Low inflation. Give each one a weight.",
+  "B13_2": "It ranks 141 countries on my formula. My top three: Switzerland, Denmark and Sweden.",
+  "B13_3": "Change one weight and the podium reshuffles. Then copy the link and start an argument with a friend.",
+  "B14_0": "Or just ask. Type a country, pick a question.",
+  "B14_1": "The AI writes the answer using only the site's own published figures, and holds back any number it cannot find there.",
+  "B14_2": "The answer on screen says: Portugal sits in the upper third of the world on income.",
+  "B14_3": "One click takes you to every figure behind it.",
+  "B15_0": "There is more in the pit. Stock markets and the biggest companies by country.",
+  "B15_1": "A map of the world's values, built from opinion surveys.",
+  "B15_2": "And a weekly table of the economy for dozens of countries, each figure with its date.",
+  "B16_0": "And this is the promise behind all of it. Every dataset shows its source, its licence and the date it was read.",
+  "B16_1": "Download the data, or copy a ready-made citation.",
+  "B17_0": "Back to the game. Seven more rounds, fast.",
+  "B17_1": "Final score: 10 out of 50. The verdict on screen: the chimps won this time.",
+  "B17_2": "Yes, I lost to the chimp, who gets about twelve. Post your score in the comments. The copy button gives you the coloured squares.",
+  "B18_0": "So that is BullDozer. Play with the numbers, see them move, then build your own ranking.",
+  "B18_1": "Every figure is public, sourced and explained. Bulldoze the noise. Mine the signal.",
+  "B19_0": "BullDozer is free on the App Store and Google Play, and it works offline.",
+  "B19_1": "Or play right now at azenha.ai/bulldozer. Beat the chimp."
+ },
+ "onscreen": {
+  "B01": {
+   "chip": "Guess the country",
+   "title": "ONE COUNTRY. FIVE NUMBERS."
+  },
+  "B02": {
+   "chip": "Play along",
+   "title": "You vs the chimp"
+  },
+  "B03": {
+   "chip": "Round 1",
+   "title": "Lock in your answer"
+  },
+  "B04": {
+   "chip": "The whole world, scored",
+   "title": "Spin the globe"
+  },
+  "B05": {
+   "chip": "Country profile",
+   "title": "One country, every indicator"
+  },
+  "B06": {
+   "chip": "Similar countries",
+   "title": "Statistical twins"
+  },
+  "B07": {
+   "chip": "Round 2",
+   "title": "Double or nothing"
+  },
+  "B08": {
+   "chip": "200 years in 20 seconds",
+   "title": "Press play on the world"
+  },
+  "B09": {
+   "chip": "Bar race",
+   "title": "Rankings that move"
+  },
+  "B10": {
+   "chip": "What moves together",
+   "title": "The correlation grid"
+  },
+  "B11": {
+   "chip": "Round 3",
+   "title": "Last featured round"
+  },
+  "B12": {
+   "chip": "Data stories",
+   "title": "The numbers, with a plot"
+  },
+  "B13": {
+   "chip": "Index builder",
+   "title": "Build your own \"best country\" ranking"
+  },
+  "B14": {
+   "chip": "Ask AI (beta)",
+   "title": "Ask a question about any country"
+  },
+  "B15": {
+   "chip": "Biz + Polls + Macro",
+   "title": "Companies, opinions, economies"
+  },
+  "B16": {
+   "chip": "Every number sourced",
+   "title": "Source. Licence. Download."
+  },
+  "B17": {
+   "chip": "Final score",
+   "title": "You vs the chimp: result"
+  },
+  "B18": {
+   "chip": "Bulldoze the noise. Mine the signal.",
+   "title": "The payoff"
+  },
+  "B19": {
+   "chip": "Free. No account. No ads.",
+   "title": "BullDozer. The world in numbers, sourced."
+  }
+ }
+}

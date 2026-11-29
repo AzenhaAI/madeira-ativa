@@ -63,15 +63,15 @@ def say(t):
     return t
 
 
-VO = f"{D}/vo/{NAME}"; os.makedirs(VO, exist_ok=True)
+sys.path.insert(0, f"{D}/../tts"); from ktts import synth
+KVOICE = SC.get("voice", "bf_emma"); KSPEED = float(os.environ.get("KSPEED", SC.get("speed", 1.08)))
+KPRON = {"MIUT": "M I U T", "rocheiros": "roh-SHAY-rohs", "rocheiro": "roh-SHAY-roh", "Azenha dot A I": "a-zenya dot AI", "azenha": "a-zenya", "Azenha": "a-zenya",
+         "PapaGaio": "Papa-guy-oo", "PR 23": "P R 23", "PR 9": "P R 9", "PR 10": "P R 10"}
+VO = f"{D}/vo/{NAME}_{KVOICE}_{KSPEED}"; os.makedirs(VO, exist_ok=True)
 for i, s in enumerate(SC["scenes"]):
     s["wavs"] = []
     for j, text in enumerate(s["vo"]):
-        p = f"{VO}/s{i:02d}_{j}.wav"; key = say(text) + "|14|0.98"
-        if not (os.path.exists(p) and os.path.exists(p + ".txt") and open(p + ".txt").read() == key):
-            subprocess.run(["python3", "-m", "piper", "-m", TTS, "--speaker", "14", "-f", p, "--length-scale", "0.98",
-                            "--sentence-silence", "0.15"], input=say(text).encode(), check=True, capture_output=True)
-            open(p + ".txt", "w").write(key)
+        p = f"{VO}/s{i:02d}_{j}.wav"; synth(text, p, KVOICE, KSPEED, KPRON)
         w = wave.open(p); s["wavs"].append((p, w.getnframes() / w.getframerate()))
 
 # ---------------------------------------------------------------- timeline
@@ -841,7 +841,7 @@ if PREVIEW is not None:
     sys.exit()
 
 # ---------------------------------------------------------------- audio, video, subtitles
-SR = 22050
+SR = 24000
 mix = np.zeros(int((TOTAL + 1) * SR), dtype=np.float32)
 for t0, t1, text, p in LINES:
     w = wave.open(p); a = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.float32) / 32768

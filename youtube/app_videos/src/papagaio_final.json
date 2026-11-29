@@ -1,0 +1,1339 @@
+{
+ "app": "PapaGaio",
+ "title": "I Tried to Survive a Day in Madeira With Only a Parrot",
+ "altTitles": [
+  "One Day in Madeira, Zero Brazilian Portuguese: Every PapaGaio Feature",
+  "Your Translator Is Teaching You the Wrong Portuguese. This Parrot Fixes It"
+ ],
+ "brand": {
+  "bg": "#0e1a14",
+  "primary": "#34d17b",
+  "accent": "#c8102e",
+  "mascot": "green parrot (cartoon)"
+ },
+ "format": {
+  "long": "16:9, 1920x1080, viewport 1440x900 scaled, about 6 min 15 s",
+  "short": "9:16, 1080x1920, viewport 432x768, about 80 s"
+ },
+ "totalDurSec": 375,
+ "rules": {
+  "language": "en",
+  "numbers": "only from the app at recording time; placeholders in braces are filled after recording, before TTS",
+  "noAiCharts": true,
+  "generatedClipsMax": 2
+ },
+ "viewport": {
+  "long": {
+   "w": 1440,
+   "h": 900
+  },
+  "short": {
+   "w": 432,
+   "h": 768
+  }
+ },
+ "placeholders": {
+  "PG_NEWS_DATE": "/news/ : the date line above the article",
+  "PG_DECK_CARDS": "/?home : Cards tile text (\"spaced repetition on a ...-card pt-PT deck\")",
+  "PG_MADEIRA_TAG_COUNT": "/dictionary/ : number on the \"madeira\" tag chip",
+  "PG_REGIONAL_TAG_COUNT": "/dictionary/ : number on the \"regional\" tag chip",
+  "PG_MADEIRENSE_ENTRIES": "/madeirense/ : intro line (\"... entries\")",
+  "PG_VERB_COUNT": "/verbs/ : \"All verbs\" counter",
+  "PG_SCENES": "/coach/ : count the scene buttons under \"Pick a scene\"",
+  "PG_READER_NEW": "/read/ : legend after \"Read it\" (\"new N\")",
+  "PG_READER_DECK": "/read/ : legend (\"in your deck N\")",
+  "PG_SENTENCES": "/phrasebook/ : \"Search real sentences\" blurb",
+  "PG_WORDS_RECALLED": "/progress/ : first tile, after the practice session of scene P14"
+ },
+ "endCard": {
+  "link": "azenha.ai/papagaio",
+  "appStore": "https://apps.apple.com/app/papagaio-portugal/id6802084974",
+  "googlePlay": "https://play.google.com/store/apps/details?id=ai.azenha.papagaio"
+ },
+ "scenes": [
+  {
+   "id": "P01",
+   "type": "gfx",
+   "url": null,
+   "actions": [],
+   "dur": 6,
+   "chip": "A day in Madeira",
+   "title": "ONE DAY. ONE ISLAND. ONE PARROT.",
+   "vo": [
+    "My translator taught me the wrong Portuguese.",
+    "So today, a parrot does the talking."
+   ],
+   "transition": "whip pan to screen recording",
+   "visual": "Optional generated hook clip. Cartoon green parrot on a cafe table in a sunny Funchal-style street, holding a phone with a plain green screen (screen replaced in post with the PapaGaio translate page). No text, no logos, no real people in the generated frames.",
+   "aiLabel": true,
+   "aiLabelPlacement": "Burn an 'AI-generated' label into the top-left corner for the full duration of the clip, tick YouTube's altered or synthetic content disclosure, and repeat it in the description.",
+   "prompt": "3D cartoon green parrot with a small red neck feather, standing on a round cafe table on a sunny Atlantic island street with black-and-white cobblestones, holding a smartphone with a solid chroma-green screen towards the camera, cheeky confident expression, gentle handheld camera push-in, shallow depth of field, no text, no logos, no people, 5 seconds",
+   "fallback": "Programmatic graphic: parrot mascot PNG slides in over #0e1a14 with the title in #34d17b.",
+   "tiles": []
+  },
+  {
+   "id": "P02",
+   "type": "rec",
+   "url": "https://azenha.ai/papagaio/?home",
+   "actions": [
+    {
+     "do": "goto",
+     "url": "https://azenha.ai/papagaio/?home"
+    },
+    {
+     "do": "dismiss",
+     "conditional": true,
+     "sels": [
+      "#consent-no",
+      "#pg-appbar-x",
+      "#a2hs-x"
+     ],
+     "note": "click each only if it is present and visible"
+    },
+    {
+     "do": "scroll",
+     "to": "text=can you tell?"
+    },
+    {
+     "do": "wait",
+     "ms": 600
+    },
+    {
+     "do": "click",
+     "sel": "button:has-text(\"autocarro\")"
+    },
+    {
+     "do": "wait",
+     "ms": 900
+    },
+    {
+     "do": "click",
+     "sel": "button:has-text(\"telemóvel\")"
+    },
+    {
+     "do": "wait",
+     "ms": 900
+    },
+    {
+     "do": "loop",
+     "note": "answer the remaining 3 questions, picking the pt-PT word each time"
+    }
+   ],
+   "dur": 17,
+   "chip": "Portugal or Brazil?",
+   "title": "Can you tell?",
+   "vo": [
+    "Quick test. Two words for the same thing. One is from Portugal, one is from Brazil.",
+    "Many translators default to Brazilian.",
+    "PapaGaio only speaks the Portuguese you hear in Portugal and Madeira. And it's free."
+   ],
+   "transition": "cut on the last correct answer"
+  },
+  {
+   "id": "P03",
+   "type": "gfx",
+   "url": null,
+   "actions": [],
+   "dur": 8,
+   "chip": "The plan",
+   "title": "One day. Twelve tools.",
+   "vo": [
+    "Here's the plan. One ordinary day on the island, and every tool in the app gets a job."
+   ],
+   "transition": "clock hand sweeps to 08:00",
+   "visual": "Programmatic timeline graphic on #0e1a14: a clock dial from 08:00 to 20:00 with icons (news, coffee, bus, market, letter, verbs, cards). Parrot mascot perched on the dial. Accent line #c8102e.",
+   "tiles": [
+    [
+     "08:00",
+     "island news"
+    ],
+    [
+     "09:00",
+     "coffee with the AI coach"
+    ],
+    [
+     "10:30",
+     "the bus: translator"
+    ],
+    [
+     "12:00",
+     "market words"
+    ],
+    [
+     "15:00",
+     "the notice: Reader"
+    ],
+    [
+     "18:00",
+     "verbs and cards"
+    ]
+   ]
+  },
+  {
+   "id": "P04",
+   "type": "rec",
+   "url": "https://azenha.ai/papagaio/news/",
+   "actions": [
+    {
+     "do": "goto",
+     "url": "https://azenha.ai/papagaio/news/"
+    },
+    {
+     "do": "css",
+     "css": "#out{filter:blur(7px)}",
+     "note": "blur the article body for the whole shot: real local politicians are named. Level buttons and #words stay sharp. Re-check after each level click that the blur is still applied."
+    },
+    {
+     "do": "dismiss",
+     "conditional": true,
+     "sels": [
+      "#consent-no",
+      "#pg-appbar-x",
+      "#a2hs-x"
+     ],
+     "note": "click each only if it is present and visible"
+    },
+    {
+     "do": "wait",
+     "ms": 800
+    },
+    {
+     "do": "click",
+     "sel": "main button:has-text(\"A2\")"
+    },
+    {
+     "do": "wait",
+     "ms": 1200
+    },
+    {
+     "do": "click",
+     "sel": "main button:has-text(\"B2\")"
+    },
+    {
+     "do": "wait",
+     "ms": 1200
+    },
+    {
+     "do": "click",
+     "sel": "main button:has-text(\"A2\")"
+    },
+    {
+     "do": "scroll",
+     "to": "text=Words worth keeping"
+    },
+    {
+     "do": "zoom",
+     "sel": "text=Words worth keeping",
+     "note": "post-production punch-in"
+    }
+   ],
+   "dur": 22,
+   "chip": "08:00 Island news",
+   "title": "Today on the island",
+   "vo": [
+    "Eight in the morning. This is today's Madeira news, dated the twenty-ninth of November, rewritten for learners.",
+    "Tap a level and the same story gets easier or harder.",
+    "Underneath, it picks out the words worth keeping. Breakfast and vocabulary, done."
+   ],
+   "transition": "slide left"
+  },
+  {
+   "id": "P05",
+   "type": "rec",
+   "url": "https://azenha.ai/papagaio/coach/",
+   "actions": [
+    {
+     "do": "goto",
+     "url": "https://azenha.ai/papagaio/coach/"
+    },
+    {
+     "do": "dismiss",
+     "conditional": true,
+     "sels": [
+      "#consent-no",
+      "#pg-appbar-x",
+      "#a2hs-x"
+     ],
+     "note": "click each only if it is present and visible"
+    },
+    {
+     "do": "zoom",
+     "sel": "text=Pick a scene",
+     "note": "post-production punch-in"
+    },
+    {
+     "do": "click",
+     "sel": "button:has-text(\"Café\")"
+    },
+    {
+     "do": "wait",
+     "ms": 600
+    },
+    {
+     "do": "click",
+     "sel": "button:has-text(\"Normal\")"
+    },
+    {
+     "do": "wait",
+     "ms": 5000
+    },
+    {
+     "do": "type",
+     "sel": "#say",
+     "text": "Bom dia! Queria uma bica e um pastel de nata, se faz favor.",
+     "delayMs": 45
+    },
+    {
+     "do": "click",
+     "sel": "#send"
+    },
+    {
+     "do": "wait",
+     "ms": 9000
+    },
+    {
+     "do": "click",
+     "sel": "main button:has-text(\"🔊\") >> nth=-1",
+     "note": "play the reply aloud; capture app audio"
+    }
+   ],
+   "dur": 30,
+   "chip": "09:00 AI Coach: the cafe",
+   "title": "Order coffee from an AI barista",
+   "vo": [
+    "Nine o'clock, coffee. The AI coach plays the barista. There are fifteen scenes, from the bank to the immigration office.",
+    "I pick a speed, and it opens the conversation.",
+    "I type my order, or I can tap the microphone and say it out loud. It answers in a European Portuguese voice."
+   ],
+   "transition": "cut",
+   "audio": "app",
+   "note": "Replies are generated live and vary. Record P05 and P06 two or three times and keep the best take; the 30 s slot has about 5 s of slack for a slow reply."
+  },
+  {
+   "id": "P06",
+   "type": "rec",
+   "url": "https://azenha.ai/papagaio/coach/",
+   "actions": [
+    {
+     "do": "continue",
+     "note": "same session as P05"
+    },
+    {
+     "do": "type",
+     "sel": "#say",
+     "text": "Eu quer pagar com cartão, pode ser?",
+     "delayMs": 45
+    },
+    {
+     "do": "click",
+     "sel": "#send"
+    },
+    {
+     "do": "wait",
+     "ms": 9000
+    },
+    {
+     "do": "zoom",
+     "sel": "text=✏️ >> nth=-1",
+     "note": "post-production punch-in"
+    },
+    {
+     "do": "click",
+     "sel": "#finish"
+    },
+    {
+     "do": "wait",
+     "ms": 10000
+    },
+    {
+     "do": "zoom",
+     "sel": "text=🏁 Recap",
+     "note": "post-production punch-in"
+    }
+   ],
+   "dur": 24,
+   "chip": "Gentle corrections",
+   "title": "Make a mistake on purpose",
+   "vo": [
+    "Now I make a mistake on purpose. Wrong verb ending.",
+    "The barista stays in character and keeps serving. But under my line, a small note explains the fix.",
+    "When I finish the scene, I get a recap with every slip, wrong version and right version side by side."
+   ],
+   "transition": "push up"
+  },
+  {
+   "id": "P07",
+   "type": "rec",
+   "url": "https://azenha.ai/papagaio/translate/",
+   "actions": [
+    {
+     "do": "goto",
+     "url": "https://azenha.ai/papagaio/translate/"
+    },
+    {
+     "do": "dismiss",
+     "conditional": true,
+     "sels": [
+      "#consent-no",
+      "#pg-appbar-x",
+      "#a2hs-x"
+     ],
+     "note": "click each only if it is present and visible"
+    },
+    {
+     "do": "type",
+     "sel": "#src",
+     "text": "I take the bus to the supermarket and then have breakfast",
+     "delayMs": 45
+    },
+    {
+     "do": "click",
+     "sel": "#go"
+    },
+    {
+     "do": "wait",
+     "ms": 7000
+    },
+    {
+     "do": "zoom",
+     "sel": "text=Portugal, not Brazil",
+     "note": "post-production punch-in"
+    },
+    {
+     "do": "click",
+     "sel": "#speak"
+    }
+   ],
+   "dur": 25,
+   "chip": "10:30 Translator, pt-PT only",
+   "title": "Portugal, not Brazil",
+   "vo": [
+    "Ten thirty, the bus. I type a normal English sentence.",
+    "The answer comes back in European Portuguese, with a literal version underneath.",
+    "And look at this box. Every word a Brazilian would say differently gets flagged, with the Brazilian word next to it."
+   ],
+   "transition": "cut",
+   "audio": "app",
+   "subtop": true
+  },
+  {
+   "id": "P08",
+   "type": "rec",
+   "url": "https://azenha.ai/papagaio/translate/",
+   "actions": [
+    {
+     "do": "continue"
+    },
+    {
+     "do": "click",
+     "sel": "#clear"
+    },
+    {
+     "do": "type",
+     "sel": "#src",
+     "text": "saudade",
+     "delayMs": 45
+    },
+    {
+     "do": "click",
+     "sel": "#go"
+    },
+    {
+     "do": "wait",
+     "ms": 8000
+    },
+    {
+     "do": "scroll",
+     "to": "text=Meanings"
+    },
+    {
+     "do": "wait",
+     "ms": 1500
+    },
+    {
+     "do": "scroll",
+     "to": "text=From real texts"
+    },
+    {
+     "do": "wait",
+     "ms": 1500
+    }
+   ],
+   "dur": 20,
+   "chip": "Word = mini dictionary",
+   "title": "One word, the full picture",
+   "vo": [
+    "Type a single word and the translator turns into a dictionary.",
+    "You get separate meanings, synonyms, the dictionary entry, and real sentences written by real people."
+   ],
+   "transition": "slide left",
+   "note": "Do NOT use the built-in \"gato\" example chip: the result lists vulgar slang meanings. Do NOT type Madeiran words here (see Issues)."
+  },
+  {
+   "id": "P09",
+   "type": "rec",
+   "url": "https://azenha.ai/papagaio/dictionary/",
+   "actions": [
+    {
+     "do": "goto",
+     "url": "https://azenha.ai/papagaio/dictionary/"
+    },
+    {
+     "do": "dismiss",
+     "conditional": true,
+     "sels": [
+      "#consent-no",
+      "#pg-appbar-x",
+      "#a2hs-x"
+     ],
+     "note": "click each only if it is present and visible"
+    },
+    {
+     "do": "zoom",
+     "sel": "button:has-text(\"madeira · \")",
+     "note": "post-production punch-in"
+    },
+    {
+     "do": "click",
+     "sel": "button:has-text(\"madeira · \")"
+    },
+    {
+     "do": "wait",
+     "ms": 1200
+    },
+    {
+     "do": "scroll",
+     "by": 500
+    },
+    {
+     "do": "click",
+     "sel": "main button:has-text(\"🔊\") >> nth=1",
+     "note": "poncha audio"
+    },
+    {
+     "do": "wait",
+     "ms": 1500
+    },
+    {
+     "do": "click",
+     "sel": "button:has-text(\"regional · \")"
+    },
+    {
+     "do": "wait",
+     "ms": 1200
+    },
+    {
+     "do": "scroll",
+     "by": 400
+    }
+   ],
+   "dur": 26,
+   "chip": "12:00 Madeira words",
+   "title": "The island has its own vocabulary",
+   "vo": [
+    "Noon, the market. This is where Madeira stops matching the textbook.",
+    "The dictionary has a Madeira tag with 96 cards, and a regional tag with 43 more.",
+    "Each card tells you what the mainland says instead, and when it's safe to use the island word yourself."
+   ],
+   "transition": "cut",
+   "audio": "app"
+  },
+  {
+   "id": "P10",
+   "type": "rec",
+   "url": "https://azenha.ai/papagaio/palavra/semilha/",
+   "actions": [
+    {
+     "do": "goto",
+     "url": "https://azenha.ai/papagaio/palavra/semilha/"
+    },
+    {
+     "do": "dismiss",
+     "conditional": true,
+     "sels": [
+      "#consent-no",
+      "#pg-appbar-x",
+      "#a2hs-x"
+     ],
+     "note": "click each only if it is present and visible"
+    },
+    {
+     "do": "click",
+     "sel": "main button:has-text(\"🔊\") >> nth=0"
+    },
+    {
+     "do": "wait",
+     "ms": 1500
+    },
+    {
+     "do": "scroll",
+     "to": "text=ON MADEIRA"
+    },
+    {
+     "do": "zoom",
+     "sel": "text=ON MADEIRA",
+     "note": "post-production punch-in"
+    },
+    {
+     "do": "wait",
+     "ms": 2500
+    },
+    {
+     "do": "goto",
+     "url": "https://azenha.ai/papagaio/madeirense/"
+    },
+    {
+     "do": "wait",
+     "ms": 800
+    },
+    {
+     "do": "scroll",
+     "by": 600
+    },
+    {
+     "do": "wait",
+     "ms": 800
+    },
+    {
+     "do": "scroll",
+     "to": "top"
+    },
+    {
+     "do": "type",
+     "sel": "#q",
+     "text": "poncha",
+     "delayMs": 45
+    },
+    {
+     "do": "wait",
+     "ms": 1500
+    },
+    {
+     "do": "zoom",
+     "sel": "text=Found:",
+     "note": "post-production punch-in"
+    }
+   ],
+   "dur": 30,
+   "chip": "Word page + Madeirense, 1950",
+   "title": "Potato, but make it Madeiran",
+   "vo": [
+    "Every word has its own page. This one is the Madeiran word for potato.",
+    "The On Madeira note comes from a dictionary of island speech printed in nineteen fifty.",
+    "And here is that whole book. 1,782 entries, searchable, with English meanings, and each word links to its standard Portuguese equivalent.",
+    "So when your neighbour uses a word no app has heard of, the parrot probably has."
+   ],
+   "transition": "slide left",
+   "audio": "app",
+   "note": "Merged from the former P10 and P11. The page change at about 12 s is the shot change."
+  },
+  {
+   "id": "P12",
+   "type": "rec",
+   "url": "https://azenha.ai/papagaio/read/",
+   "actions": [
+    {
+     "do": "goto",
+     "url": "https://azenha.ai/papagaio/read/"
+    },
+    {
+     "do": "dismiss",
+     "conditional": true,
+     "sels": [
+      "#consent-no",
+      "#pg-appbar-x",
+      "#a2hs-x"
+     ],
+     "note": "click each only if it is present and visible"
+    },
+    {
+     "do": "paste",
+     "sel": "#src",
+     "text": "Aviso aos moradores: no próximo sábado haverá um corte de água entre as nove e as doze horas devido a obras na canalização do prédio. Pedimos desculpa pelo incómodo."
+    },
+    {
+     "do": "click",
+     "sel": "#go"
+    },
+    {
+     "do": "wait",
+     "ms": 5000
+    },
+    {
+     "do": "zoom",
+     "sel": "#legend",
+     "note": "post-production punch-in"
+    },
+    {
+     "do": "click",
+     "sel": "span.w[data-k=\"canalização\"]"
+    },
+    {
+     "do": "wait",
+     "ms": 1500
+    },
+    {
+     "do": "click",
+     "sel": "#pop >> text=🔊"
+    },
+    {
+     "do": "click",
+     "sel": "text=➕ Learn this word"
+    }
+   ],
+   "dur": 25,
+   "chip": "15:00 Reader",
+   "title": "A letter from the building",
+   "vo": [
+    "Three in the afternoon. A notice appears in the lift, and I understand none of it.",
+    "I paste it into the Reader. It marks nine words as new and eight as already in the deck.",
+    "Tap any word for the meaning and the sound. One more tap and it becomes a flashcard."
+   ],
+   "transition": "cut",
+   "audio": "app"
+  },
+  {
+   "id": "P13",
+   "type": "rec",
+   "url": "https://azenha.ai/papagaio/verbs/",
+   "actions": [
+    {
+     "do": "goto",
+     "url": "https://azenha.ai/papagaio/verbs/"
+    },
+    {
+     "do": "dismiss",
+     "conditional": true,
+     "sels": [
+      "#consent-no",
+      "#pg-appbar-x",
+      "#a2hs-x"
+     ],
+     "note": "click each only if it is present and visible"
+    },
+    {
+     "do": "zoom",
+     "sel": "text=All verbs",
+     "note": "post-production punch-in"
+    },
+    {
+     "do": "type",
+     "sel": "#q",
+     "text": "pôr",
+     "delayMs": 45
+    },
+    {
+     "do": "press",
+     "key": "Enter",
+     "note": "Enter is required: the table does not render without it (re-tested)"
+    },
+    {
+     "do": "css",
+     "css": "main p.muted:has-text(\"No verb matches.\"){display:none}",
+     "note": "hide the stray \"No verb matches.\" line that stays under a correct table; if the :has-text CSS is not supported in the recorder, hide it with a locator evaluate or crop it"
+    },
+    {
+     "do": "wait",
+     "ms": 1500
+    },
+    {
+     "do": "optional",
+     "action": {
+      "do": "click",
+      "sel": "main button:has-text(\"🔊\") >> nth=1"
+     }
+    },
+    {
+     "do": "click",
+     "sel": "main button:has-text(\"Past\")"
+    },
+    {
+     "do": "wait",
+     "ms": 1200
+    },
+    {
+     "do": "scroll",
+     "by": 500
+    },
+    {
+     "do": "click",
+     "sel": "main button:has-text(\"Future\")"
+    },
+    {
+     "do": "wait",
+     "ms": 1200
+    },
+    {
+     "do": "scroll",
+     "to": "text=Futuro do Conjuntivo"
+    },
+    {
+     "do": "zoom",
+     "sel": "text=Futuro do Conjuntivo",
+     "note": "post-production punch-in"
+    }
+   ],
+   "dur": 28,
+   "chip": "17:00 Verbs",
+   "title": "Every tense, laid out",
+   "vo": [
+    "Five o'clock, the hard part. Verbs.",
+    "Type any verb, even one that isn't on the list.",
+    "Past, present, future. Each tense comes with a plain explanation of when to use it, the signal words, and an English equivalent.",
+    "Including the future subjunctive, which Portugal really uses and many conjugators skip."
+   ],
+   "transition": "push up",
+   "audio": "app"
+  },
+  {
+   "id": "P14",
+   "type": "rec",
+   "url": "https://azenha.ai/papagaio/practice/",
+   "actions": [
+    {
+     "do": "goto",
+     "url": "https://azenha.ai/papagaio/practice/"
+    },
+    {
+     "do": "dismiss",
+     "conditional": true,
+     "sels": [
+      "#consent-no",
+      "#pg-appbar-x",
+      "#a2hs-x"
+     ],
+     "note": "click each only if it is present and visible"
+    },
+    {
+     "do": "wait",
+     "ms": 1200
+    },
+    {
+     "do": "wait",
+     "ms": 1200
+    },
+    {
+     "do": "zoom",
+     "sel": "text=what does it mean?",
+     "note": "post-production punch-in"
+    },
+    {
+     "do": "click",
+     "sel": "main button:has-text(\"Good\")"
+    },
+    {
+     "do": "loop",
+     "times": 14,
+     "note": "answer 14 more cards at natural speed; speed up x6 in post. This also seeds the Progress page for P15."
+    }
+   ],
+   "dur": 24,
+   "chip": "18:00 Cards",
+   "title": "Twenty seconds at a time",
+   "vo": [
+    "Six o'clock. Cards. The deck has more than eleven hundred of them.",
+    "Listen, guess, then tell it honestly how it went. Again, hard, good or easy.",
+    "A scheduler decides when each word comes back, right before you'd forget it."
+   ],
+   "transition": "speed ramp, then cut",
+   "audio": "app"
+  },
+  {
+   "id": "P15",
+   "type": "rec",
+   "url": "https://azenha.ai/papagaio/progress/",
+   "actions": [
+    {
+     "do": "goto",
+     "url": "https://azenha.ai/papagaio/progress/"
+    },
+    {
+     "do": "wait",
+     "ms": 1500
+    },
+    {
+     "do": "zoom",
+     "sel": "main >> text=words recalled",
+     "note": "post-production punch-in"
+    },
+    {
+     "do": "scroll",
+     "to": "text=CIPLE A2 readiness"
+    },
+    {
+     "do": "wait",
+     "ms": 1500
+    }
+   ],
+   "dur": 18,
+   "chip": "Progress, no streaks",
+   "title": "No guilt. Just the load ahead.",
+   "vo": [
+    "Progress looks different here. No streaks, and no guilt if you miss a day.",
+    "It counts the words you have actually recalled, and what's due next.",
+    "And this bar is a rough proxy for exam readiness, read off my own answers. Not a prediction."
+   ],
+   "transition": "cut"
+  },
+  {
+   "id": "P16",
+   "type": "rec",
+   "url": "https://azenha.ai/papagaio/phrasebook/",
+   "actions": [
+    {
+     "do": "goto",
+     "url": "https://azenha.ai/papagaio/phrasebook/"
+    },
+    {
+     "do": "dismiss",
+     "conditional": true,
+     "sels": [
+      "#consent-no",
+      "#pg-appbar-x",
+      "#a2hs-x"
+     ],
+     "note": "click each only if it is present and visible"
+    },
+    {
+     "do": "click",
+     "sel": "main button:has-text(\"🔊\") >> nth=0"
+    },
+    {
+     "do": "wait",
+     "ms": 1500
+    },
+    {
+     "do": "click",
+     "sel": "main button:has-text(\"🔊\") >> nth=4"
+    },
+    {
+     "do": "wait",
+     "ms": 1500
+    },
+    {
+     "do": "scroll",
+     "to": "top"
+    },
+    {
+     "do": "type",
+     "sel": "#sq",
+     "text": "saudade",
+     "delayMs": 45
+    },
+    {
+     "do": "press",
+     "key": "Enter"
+    },
+    {
+     "do": "wait",
+     "ms": 4000
+    }
+   ],
+   "dur": 20,
+   "chip": "20:00 Phrasebook",
+   "title": "What people really say",
+   "vo": [
+    "Evening. The phrasebook is the stuff textbooks leave for chapter twelve and people say before breakfast.",
+    "And you can search 181,000 real sentence pairs to see any word in the wild."
+   ],
+   "transition": "slide left",
+   "audio": "app"
+  },
+  {
+   "id": "P17",
+   "type": "photo",
+   "url": null,
+   "actions": [
+    {
+     "do": "goto",
+     "url": "https://azenha.ai/papagaio/features/"
+    },
+    {
+     "do": "scroll",
+     "to": "text=On a levada with no signal"
+    },
+    {
+     "do": "scroll",
+     "by": 300
+    }
+   ],
+   "dur": 14,
+   "chip": "Offline on the levada",
+   "title": "Works where the signal does not",
+   "vo": [
+    "One more thing for hikers. In the phone app, the cards, the audio and the dictionary keep working with no signal.",
+    "Your answers sync later, when the mountain lets you."
+   ],
+   "transition": "cross dissolve",
+   "visual": "Real photo: a levada trail in the Madeira mountains (own or licensed photo, no identifiable people). Overlay: programmatic phone frame showing a screen recording of /papagaio/features/ scrolled to \"On a levada with no signal\"."
+  },
+  {
+   "id": "P18",
+   "type": "rec",
+   "url": "https://azenha.ai/papagaio/apps/",
+   "actions": [
+    {
+     "do": "goto",
+     "url": "https://azenha.ai/papagaio/apps/"
+    },
+    {
+     "do": "wait",
+     "ms": 1500
+    },
+    {
+     "do": "zoom",
+     "sel": "main",
+     "note": "post-production punch-in"
+    }
+   ],
+   "dur": 12,
+   "chip": "Everywhere, free",
+   "title": "One parrot, every screen",
+   "vo": [
+    "It runs on iPhone, Android, Mac, Windows, the browser and a Telegram bot.",
+    "No account, no subscription, no premium tier."
+   ],
+   "transition": "cut"
+  },
+  {
+   "id": "P19",
+   "type": "gfx",
+   "url": null,
+   "actions": [],
+   "dur": 14,
+   "chip": "The payoff",
+   "title": "Day survived.",
+   "vo": [
+    "So, did the parrot get me through the day? I ordered coffee, caught the bus, decoded the notice and learned a word my Lisbon friends don't know.",
+    "Not bad for a bird."
+   ],
+   "transition": "zoom into the phone",
+   "visual": "Programmatic recap card: the day timeline from P03 with every stop ticked green. Counters animate in from the placeholder values read during the session (words recalled, new words from the Reader). Parrot mascot does a small victory hop.",
+   "tiles": [
+    [
+     "Coffee",
+     "ordered"
+    ],
+    [
+     "Bus",
+     "caught"
+    ],
+    [
+     "Notice",
+     "decoded"
+    ],
+    [
+     "Island word",
+     "learned"
+    ]
+   ]
+  },
+  {
+   "id": "P20",
+   "type": "end",
+   "url": null,
+   "actions": [],
+   "dur": 12,
+   "chip": "Free on iPhone and Android",
+   "title": "PapaGaio. European Portuguese as Portugal speaks it.",
+   "vo": [
+    "PapaGaio is free on the App Store and Google Play.",
+    "Or open it right now at azenha dot A I slash papagaio. See you soon."
+   ],
+   "transition": "hold 3 s for end screen elements",
+   "visual": "End card on #0e1a14: app icon and parrot mascot, phone mockup showing the translate screen (screen recording at 432x768), official App Store and Google Play badges, link azenha.ai/papagaio in #34d17b."
+  }
+ ],
+ "cutdown": {
+  "aspect": "9:16",
+  "totalDurSec": 80,
+  "scenes": [
+   {
+    "id": "PS1",
+    "type": "rec",
+    "url": "https://azenha.ai/papagaio/?home",
+    "viewport": "432x768",
+    "actions": [
+     {
+      "do": "goto",
+      "url": "https://azenha.ai/papagaio/?home"
+     },
+     {
+      "do": "dismiss",
+      "conditional": true,
+      "sels": [
+       "#consent-no",
+       "#pg-appbar-x",
+       "#a2hs-x"
+      ],
+      "note": "click each only if it is present and visible"
+     },
+     {
+      "do": "scroll",
+      "to": "text=can you tell?"
+     },
+     {
+      "do": "click",
+      "sel": "button:has-text(\"autocarro\")"
+     },
+     {
+      "do": "wait",
+      "ms": 800
+     },
+     {
+      "do": "click",
+      "sel": "button:has-text(\"telemóvel\")"
+     }
+    ],
+    "dur": 9,
+    "chip": "Portugal or Brazil?",
+    "vo": [
+     "Two words, same meaning. One is Portugal, one is Brazil. Your translator probably picks the wrong one."
+    ]
+   },
+   {
+    "id": "PS2",
+    "type": "rec",
+    "url": "https://azenha.ai/papagaio/translate/",
+    "viewport": "432x768",
+    "actions": [
+     {
+      "do": "goto",
+      "url": "https://azenha.ai/papagaio/translate/"
+     },
+     {
+      "do": "dismiss",
+      "conditional": true,
+      "sels": [
+       "#consent-no",
+       "#pg-appbar-x",
+       "#a2hs-x"
+      ],
+      "note": "click each only if it is present and visible"
+     },
+     {
+      "do": "type",
+      "sel": "#src",
+      "text": "I take the bus to the supermarket and then have breakfast",
+      "delayMs": 45
+     },
+     {
+      "do": "click",
+      "sel": "#go"
+     },
+     {
+      "do": "wait",
+      "ms": 7000
+     },
+     {
+      "do": "scroll",
+      "to": "text=Portugal, not Brazil"
+     }
+    ],
+    "dur": 13,
+    "chip": "pt-PT only",
+    "vo": [
+     "PapaGaio always answers in European Portuguese, and flags every word Brazil says differently."
+    ]
+   },
+   {
+    "id": "PS3",
+    "type": "rec",
+    "url": "https://azenha.ai/papagaio/coach/",
+    "viewport": "432x768",
+    "actions": [
+     {
+      "do": "goto",
+      "url": "https://azenha.ai/papagaio/coach/"
+     },
+     {
+      "do": "dismiss",
+      "conditional": true,
+      "sels": [
+       "#consent-no",
+       "#pg-appbar-x",
+       "#a2hs-x"
+      ],
+      "note": "click each only if it is present and visible"
+     },
+     {
+      "do": "click",
+      "sel": "button:has-text(\"Café\")"
+     },
+     {
+      "do": "click",
+      "sel": "button:has-text(\"Normal\")"
+     },
+     {
+      "do": "wait",
+      "ms": 5000
+     },
+     {
+      "do": "type",
+      "sel": "#say",
+      "text": "Eu quer pagar com cartão, pode ser?",
+      "delayMs": 45
+     },
+     {
+      "do": "click",
+      "sel": "#send"
+     },
+     {
+      "do": "wait",
+      "ms": 9000
+     }
+    ],
+    "dur": 16,
+    "chip": "AI barista",
+    "vo": [
+     "Practise with an AI barista. It stays in character, and corrects you gently when you slip."
+    ],
+    "audio": "app"
+   },
+   {
+    "id": "PS4",
+    "type": "rec",
+    "url": "https://azenha.ai/papagaio/palavra/semilha/",
+    "viewport": "432x768",
+    "actions": [
+     {
+      "do": "goto",
+      "url": "https://azenha.ai/papagaio/palavra/semilha/"
+     },
+     {
+      "do": "dismiss",
+      "conditional": true,
+      "sels": [
+       "#consent-no",
+       "#pg-appbar-x",
+       "#a2hs-x"
+      ],
+      "note": "click each only if it is present and visible"
+     },
+     {
+      "do": "click",
+      "sel": "main button:has-text(\"🔊\") >> nth=0"
+     },
+     {
+      "do": "scroll",
+      "to": "text=ON MADEIRA"
+     }
+    ],
+    "dur": 12,
+    "chip": "Madeira words",
+    "vo": [
+     "It even knows Madeiran words the mainland does not use. This one means potato."
+    ],
+    "audio": "app"
+   },
+   {
+    "id": "PS5",
+    "type": "rec",
+    "url": "https://azenha.ai/papagaio/verbs/",
+    "viewport": "432x768",
+    "actions": [
+     {
+      "do": "goto",
+      "url": "https://azenha.ai/papagaio/verbs/"
+     },
+     {
+      "do": "dismiss",
+      "conditional": true,
+      "sels": [
+       "#consent-no",
+       "#pg-appbar-x",
+       "#a2hs-x"
+      ],
+      "note": "click each only if it is present and visible"
+     },
+     {
+      "do": "click",
+      "sel": "button:has-text(\"ser\")"
+     },
+     {
+      "do": "wait",
+      "ms": 1000
+     },
+     {
+      "do": "click",
+      "sel": "main button:has-text(\"Past\")"
+     },
+     {
+      "do": "scroll",
+      "by": 400
+     }
+    ],
+    "dur": 12,
+    "chip": "Verbs",
+    "vo": [
+     "Every verb, every tense, with a plain note on when to use it."
+    ]
+   },
+   {
+    "id": "PS6",
+    "type": "rec",
+    "url": "https://azenha.ai/papagaio/practice/",
+    "viewport": "432x768",
+    "actions": [
+     {
+      "do": "goto",
+      "url": "https://azenha.ai/papagaio/practice/"
+     },
+     {
+      "do": "dismiss",
+      "conditional": true,
+      "sels": [
+       "#consent-no",
+       "#pg-appbar-x",
+       "#a2hs-x"
+      ],
+      "note": "click each only if it is present and visible"
+     },
+     {
+      "do": "click",
+      "sel": "#hear"
+     },
+     {
+      "do": "click",
+      "sel": "main button:has-text(\"hello\")",
+      "note": "correct meaning of the first card in a fresh session"
+     },
+     {
+      "do": "click",
+      "sel": "main button:has-text(\"Good\")"
+     }
+    ],
+    "dur": 10,
+    "chip": "Cards",
+    "vo": [
+     "Flashcards that come back right before you forget them. No streaks, no guilt."
+    ],
+    "audio": "app"
+   },
+   {
+    "id": "PS7",
+    "type": "end",
+    "url": null,
+    "viewport": null,
+    "actions": [],
+    "dur": 8,
+    "chip": "Free",
+    "vo": [
+     "PapaGaio. Free on iPhone and Android. Link below."
+    ],
+    "visual": "Vertical end card: parrot mascot, store badges, azenha.ai/papagaio."
+   }
+  ]
+ },
+ "vars": {
+  "PG_NEWS_DATE": "the twenty-ninth of November",
+  "PG_DECK_CARDS": "more than eleven hundred",
+  "PG_MADEIRA_TAG_COUNT": "96",
+  "PG_REGIONAL_TAG_COUNT": "43",
+  "PG_MADEIRENSE_ENTRIES": "1,782",
+  "PG_SCENES": "fifteen",
+  "PG_READER_NEW": "nine",
+  "PG_READER_DECK": "eight",
+  "PG_SENTENCES": "181,000"
+ }
+}

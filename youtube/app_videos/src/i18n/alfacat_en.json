@@ -1,0 +1,145 @@
+{
+ "app": "AlfaCat",
+ "lines": {
+  "A01_0": "I asked a cat if I should buy Nvidia.",
+  "A01_1": "It refused to answer. Not yes, not no.",
+  "A02_0": "AlfaCat does not give advice, and neither does this video.",
+  "A02_1": "Nothing here is investment advice, and every market price is an end-of-day close as of 27 November 2026.",
+  "A02_2": "What the cat will do is open the whole case file. Let us read it.",
+  "A03_0": "First, the room. AlfaCat shows closing prices only, updated every morning. The instrument count is on screen.",
+  "A03_1": "This heatmap is the largest dollar listings. Size is market value, colour is the day.",
+  "A03_2": "There is our subject, one of the largest tiles on the board.",
+  "A04_0": "Search works by ticker or by name.",
+  "A04_1": "Nvidia closed at $150.49, up 0.8% on the day, and down 19.3% since January.",
+  "A04_2": "Every figure is a close, never a live quote.",
+  "A05_0": "The solid line is the close. The dashed line is the fifty day average. The bars are volume.",
+  "A05_1": "Drag across the chart and it reads out any single day.",
+  "A05_2": "The callout shows how far the price is from its fifty two week high.",
+  "A06_0": "Three toggles for the chart nerds. Bollinger bands show how stretched the price is.",
+  "A06_1": "RSI measures momentum on a scale of zero to one hundred. Nvidia reads 38, which the app describes as in neither zone. That is a description, not a signal.",
+  "A06_2": "And MACD shows whether the trend is speeding up or fading.",
+  "A07_0": "Now the business. Price to earnings: 15.9. Return on equity: 106.7%.",
+  "A07_1": "Market value and beta are on the card too.",
+  "A07_2": "And the next earnings date is already there: February 23, 2027. But a number alone means little. Compared to what?",
+  "A08_0": "Type a ticker into Ask, and every figure comes with its place in the crowd.",
+  "A08_1": "Nvidia's price to earnings sits lower than 67% of the companies in the book.",
+  "A08_2": "Lower or higher is not good or bad on its own. It often reflects expected growth.",
+  "A08_3": "Its beta is higher than 97% of the book. In the app's words: it has swung more than the market.",
+  "A09_0": "Lost on a term? The glossary explains each one in a sentence.",
+  "A09_1": "It tells you what the number means. It never tells you what to do about it.",
+  "A10_0": "Every case needs a comparison. Ask for Nvidia versus AMD and you get a table.",
+  "A10_1": "Price to earnings: 15.9 against 91.4. This year: down 19.3% against up 98.2%.",
+  "A10_2": "Same sector, very different pictures.",
+  "A11_0": "The compare chart puts everyone on the same start line, at one hundred.",
+  "A11_1": "So you compare the shape of the journey, not the price tag.",
+  "A11_2": "Over one year, Nvidia shows minus 15%. The biggest gain in this group over the year is AMD, up 95%.",
+  "A12_0": "Nvidia does not move alone. AlfaCat tracks an AI basket of 19 companies, equally weighted.",
+  "A12_1": "Over a year the basket shows plus 18.3%, against plus 6.6% for the S&P 500.",
+  "A12_2": "And this chart shows who moved the basket today. Nvidia's share of today's move: 0.04 points.",
+  "A13_0": "Want the lookalikes? Open the screener, pick semiconductors, and cap the price to earnings ratio.",
+  "A13_1": "Fourteen names are left. Sort by any column.",
+  "A13_2": "The stars build a watchlist, and the whole table exports to a spreadsheet.",
+  "A14_0": "The paper trail. Recent headlines with source and date. I have blurred the titles, because they are other people's opinions.",
+  "A14_1": "Below that, the official filings, straight from the regulator.",
+  "A14_2": "And the earnings calendar shows who reports next, with the estimate for each.",
+  "A15_0": "One more piece of context. Growth, inflation, jobs and bond yields for the home economy, each with its period.",
+  "A15_1": "That panel comes from BullDozer, the sister app for world statistics.",
+  "A16_0": "Now let us play pretend. Say you held ten shares, entered at the last close. This is an example, not a suggestion.",
+  "A16_1": "The portfolio page shows the value, the profit or loss, and the weight of each holding.",
+  "A16_2": "It all stays in your browser. Nothing is uploaded.",
+  "A17_0": "The lab is where it gets grown up. Pick the stock and it fills in the last close, plus a default example stop and target. Fixed percentages, not a prediction.",
+  "A17_1": "Tell it your account size and how much you are willing to lose on one idea.",
+  "A17_2": "It answers with pure arithmetic: a risk budget, a share count and a reward to risk ratio, all on screen.",
+  "A18_0": "Last tool. Load the pretend portfolio and replay about a year of real prices.",
+  "A18_1": "The worst drop along the way was 47.5%.",
+  "A18_2": "Then it simulates hundreds of possible next years, and shows the range and how many of those paths ended lower.",
+  "A18_3": "History and dice. Not a forecast, and the page says so itself.",
+  "A19_0": "So, should you buy Nvidia? The cat still will not say. And honestly, that is the point.",
+  "A19_1": "In a few minutes you saw the price, the trend, the valuation, the rival, the basket, the filings and the risk.",
+  "A19_2": "The decision stays where it belongs. With you.",
+  "A20_0": "AlfaCat is free on the App Store and Google Play, with no account and no ads.",
+  "A20_1": "Try your own ticker at azenha.ai/alfacat. Information, not investment advice."
+ },
+ "onscreen": {
+  "A01": {
+   "chip": "Ask AI",
+   "title": "SHOULD I BUY NVIDIA?"
+  },
+  "A02": {
+   "chip": "Not investment advice. Data as of 27 Nov 2026.",
+   "title": "One stock. Every tool. Zero opinions."
+  },
+  "A03": {
+   "chip": "Exhibit 1: the market",
+   "title": "Where Nvidia sits today"
+  },
+  "A04": {
+   "chip": "Exhibit 2: the price",
+   "title": "NVDA at the close"
+  },
+  "A05": {
+   "chip": "Exhibit 3: the chart",
+   "title": "Read any day on the line"
+  },
+  "A06": {
+   "chip": "Exhibit 4: momentum",
+   "title": "Bollinger, RSI, MACD"
+  },
+  "A07": {
+   "chip": "Exhibit 5: fundamentals",
+   "title": "The numbers under the price"
+  },
+  "A08": {
+   "chip": "Exhibit 6: context",
+   "title": "Compared to the whole book"
+  },
+  "A09": {
+   "chip": "Glossary",
+   "title": "Jargon, translated"
+  },
+  "A10": {
+   "chip": "Exhibit 7: the rival",
+   "title": "NVDA vs AMD, side by side"
+  },
+  "A11": {
+   "chip": "Compare",
+   "title": "Four chip names, one start line"
+  },
+  "A12": {
+   "chip": "Exhibit 8: the gang",
+   "title": "The AI build-out basket"
+  },
+  "A13": {
+   "chip": "Screener",
+   "title": "Find the lookalikes"
+  },
+  "A14": {
+   "chip": "Exhibit 9: the paper trail",
+   "title": "Headlines, filings, earnings"
+  },
+  "A15": {
+   "chip": "The economy behind it",
+   "title": "Macro, from sister app BullDozer"
+  },
+  "A16": {
+   "chip": "Portfolio (example position)",
+   "title": "A pretend position"
+  },
+  "A17": {
+   "chip": "Risk lab",
+   "title": "The arithmetic before any trade"
+  },
+  "A18": {
+   "chip": "Backtest + Monte Carlo",
+   "title": "Replay a year. Then roll the dice."
+  },
+  "A19": {
+   "chip": "Not investment advice. Data as of 27 Nov 2026.",
+   "title": "The verdict: no verdict."
+  },
+  "A20": {
+   "chip": "Not investment advice. Data as of 27 Nov 2026.",
+   "title": "AlfaCat. Market data with claws, not opinions."
+  }
+ }
+}

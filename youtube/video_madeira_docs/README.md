@@ -2,6 +2,8 @@
 
 Three short documentaries for the YouTube channel, 16:9. None has been published.
 
+**Update:** re-voiced with Kokoro TTS (Apache 2.0): Madeira Ativa videos use bf_emma, the Azenha.AI mills video uses bm_fable. Each video now also has `*_en_subs.mp4` with burned-in English subtitles (max 42 characters per line, 2 lines).
+
 ## Files
 | File | Length | Brand |
 |---|---|---|
@@ -40,7 +42,7 @@ The narrator voice is synthetic (Piper TTS). If the channel discloses AI voices,
 - Events filters on azenha.ai/ativa, screenshot taken 28 Nov 2026.
 
 ## Credits for the descriptions
-- Voice: Piper TTS, LibriTTS-R (CC BY 4.0).
+- Voice: Kokoro-82M TTS (Apache 2.0).
 - Routes © OpenStreetMap contributors.
 - Archival images (public domain):
   - "Lavada road", 1890s (Rijksmuseum);
