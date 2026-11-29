@@ -34,7 +34,7 @@
 
 ## 1. Викторина «Угадай страну» (первой)
 - **Файл:** `…111bulldozer_guess_country_prt_1080x1920.mp4`
-- **Когда:** сб 28 ноя, 18:00
+- **Когда:** вс 29 ноя, 18:00 (если уже позже — пн 30 ноя)
 - **Title:**
 ```
 Guess the Country From 5 Real Statistics 🌍
@@ -54,7 +54,7 @@ Play the full quiz on BullDozer: azenha.ai/bulldozer
 
 ## 2. Madeira Ativa
 - **Файл:** `…2ativa_tour_hiker_1080x1920.mp4`
-- **Когда:** пн 30 ноя, 18:00
+- **Когда:** вт 1 дек, 18:00
 - **Title:**
 ```
 Madeira Levadas: 44 Official Trails With Live Open/Closed Status
@@ -74,7 +74,7 @@ Free: azenha.ai/ativa · App Store & Google Play: Madeira Ativa
 
 ## 3. PapaGaio
 - **Файл:** `…2papagaio_tour_cafe_1080x1920.mp4`
-- **Когда:** ср 2 дек, 18:00
+- **Когда:** чт 3 дек, 18:00
 - **Title:**
 ```
 Learn European Portuguese, Not Brazilian 🇵🇹 PapaGaio App
@@ -94,7 +94,7 @@ azenha.ai/papagaio · App Store & Google Play: PapaGaio
 
 ## 4. BullDozer
 - **Файл:** `…2bulldozer_tour_library_1080x1920.mp4`
-- **Когда:** пт 4 дек, 18:00
+- **Когда:** сб 5 дек, 18:00
 - **Title:**
 ```
 One Country, Every Statistic: World Data Without the Noise
@@ -114,7 +114,7 @@ azenha.ai/bulldozer · App Store & Google Play: BullDozer
 
 ## 5. AlfaCat
 - **Файл:** `…2alfacat_tour_balcony_1080x1920.mp4`
-- **Когда:** вс 6 дек, 18:00
+- **Когда:** пн 7 дек, 18:00
 - **Title:**
 ```
 Stock Market Data Without the Noise: AlfaCat App Tour
