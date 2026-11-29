@@ -1,0 +1,27 @@
+# SMM TikTok + Reels + Shorts
+
+Все файлы лежат в `ready/shorts_9x16/`, формат 1080×1920. Подписи на экране вшиты в ролики.
+
+**Время публикации:**
+- YouTube Shorts — 19:00;
+- TikTok — в тот же день, 20:30;
+- Instagram Reels — на следующий день, 13:00 (кросспост в Facebook ведёт ветка Instagram + Facebook).
+
+| Дата | Файл | ИИ | Заметка |
+|---|---|---|---|
+| **Пн 30.11** | `bulldozer_guess_country_prt_1080x1920.mp4` | нет | **старт.** Призыв: «Guess before the reveal — comment your answer» |
+| Ср 2.12 | `papagaio_coffee_1080x1920.mp4` | нет | bica / cimbalino / chinesa |
+| Чт 3.12 | `ativa_tour_short_1080x1920.mp4` | **да** | |
+| Сб 5.12 | `papagaio_comboio_1080x1920.mp4` | нет | |
+| Вс 6.12 | `alfacat_tour_short_1080x1920.mp4` | **да** | + «Not investment advice» |
+| Пн 7.12 | `bulldozer_guess_country_1080x1920.mp4` | нет | Финляндия |
+| Ср 9.12 | `ativa_guess_PR9_1080x1920.mp4` | **да** | проверить, что PR 9 открыт |
+| Чт 10.12 | `papagaio_quiz_1080x1920.mp4` | нет | «Portugal or Brazil?», просить счёт в комментариях |
+| Сб 12.12 | `bulldozer_tour_short_1080x1920.mp4` | **да** | |
+| Вс 13.12 | `azenha_studio_reel_1080x1920.mp4` | нет | закрепить в профилях |
+| Пн 14.12 | `papagaio_tour_short_1080x1920.mp4` | **да** | |
+| Ср 16.12 | `ativa_guess_PR10_1080x1920.mp4` | **да** | проверить статус «закрыта» и «15 из 44» |
+| Чт 17.12 | `alfacat_guess_stock_1080x1920.mp4` | нет | **до выхода пересобрать** (сессия Video Generation) |
+
+- **Обложки** для Reels и TikTok: файлы `*_cover.jpg` рядом с роликами. В Shorts обложка выбирается кадром в приложении.
+- **Полные туры** (`*_tour_*`, 45–65 с) в эту ленту не ставим, это дубли коротких версий.
