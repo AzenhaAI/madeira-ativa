@@ -19,7 +19,7 @@ Nothing here has been published. Captions, hashtags and the posting calendar com
 | `alfacat_tour_balcony_1080x1920.mp4` | 50 s | **yes** | full app tour, balcony intro |
 | `alfacat_tour_1080x1920.mp4` | 49 s | no | title-card intro |
 | `bulldozer_guess_country_1080x1920.mp4` + cover | 20 s | no | Finland |
-| `bulldozer_guess_country_prt_1080x1920.mp4` + cover | 20 s | no | Portugal |
+| `bulldozer_guess_country_prt_1080x1920.mp4` + cover | 20 s | no | Portugal, clues where it ranks high: life expectancy #29/216, broadband #10/151, Global Peace Index #7/160, renewable electricity 85.2% (#29/195); reveal on the BullDozer peace ranking |
 | `bulldozer_tour_short_1080x1920.mp4` | 21 s | **yes** | **short tour**: library intro, Quiz, Stats, Stories |
 | `bulldozer_tour_library_1080x1920.mp4` | 48 s | **yes** | full app tour, library intro |
 | `bulldozer_tour_1080x1920.mp4` | 47 s | no | title-card intro |
