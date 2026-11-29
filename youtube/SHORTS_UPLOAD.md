@@ -59,7 +59,7 @@ Guess the Country From 5 Real Statistics 🌍 #1
 ```
 - **Description:**
 ```
-Population, life expectancy, internet use, corruption index and happiness: five real numbers, one country. Got it before the reveal? Tell us in the comments.
+Five real statistics, one country. Got it before the reveal? Tell us in the comments.
 
 Play the full quiz on BullDozer: azenha.ai/bulldozer
 
