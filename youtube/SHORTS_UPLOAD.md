@@ -1,43 +1,61 @@
-# Загрузка 5 Shorts на AzenhaAI (английский интерфейс YouTube)
+# Загрузка 6 Shorts на AzenhaAI: полная инструкция
 
-Все 5 роликов вертикальные и короче 3 минут, YouTube сам сделает их **Shorts**.
+## Расписание (всё в 18:00 по Лиссабону)
 
-**Важно для Shorts:**
-- **ссылки в описании Shorts не кликабельны**, поэтому адреса пишем коротко текстом (`azenha.ai/ativa`), без длинных меток;
-- **свою обложку с компьютера поставить нельзя.** Если нужна, при загрузке через приложение YouTube на телефоне выбери кадр. Не обязательно;
-- конечных заставок и подсказок у Shorts нет, шаг «Video elements» пропускается.
-
-## Один раз перед всеми загрузками
-1. Открой закладку `https://studio.youtube.com/channel/UC2lvxPrwUX1Xwtv7Jyh1FCg`.
-2. Проверь, что слева вверху колесо и **AzenhaAI**.
-
-## Как загрузить каждый ролик (одинаково для всех пяти)
-1. Справа вверху **Create → Upload videos → Select files** → выбери файл из таблицы ниже.
-2. Окно **Details**:
-   - **Title**: вставь из карточки ролика
-   - **Description**: вставь из карточки ролика
-   - **Thumbnail**: пропусти
-   - **Playlists**: отметь плейлист из карточки → **Done**
-   - **Audience**: «**No, it's not made for kids**»
-   - нажми **Show more**:
-     - **Altered content**: по карточке (Yes или No)
-     - **Tags**: из карточки
-     - **Language and captions certification → Video language**: English
-     - **Category**: из карточки
-     - остальное не трогай
-   - **Next**
-3. **Video elements** → **Next** (для Shorts тут нечего делать).
-4. **Checks** → дождись «No issues found» → **Next**.
-5. **Visibility** → **Schedule** → дата и время из карточки → **Schedule**.
+| № | Когда | Файл | Как узнать файл по первому экрану |
+|---|---|---|---|
+| 1 | **пн 30 ноя** | `1_quiz_guess_country.mp4` | Викторина, Population **10.7 M** (Португалия) |
+| 2 | ср 2 дек | `2_ativa_tour.mp4` | Турист, Madeira Ativa |
+| 3 | пт 4 дек | `!1_quiz_guess_country.mp4` (уже загружен, лежит как Private) | Викторина, Population **5.6 M** (Финляндия) |
+| 4 | вс 6 дек | `3_papagaio_tour.mp4` | Девушка в кафе, PapaGaio |
+| 5 | вт 8 дек | `4_bulldozer_tour.mp4` | Девушка в библиотеке, BullDozer |
+| — | чт 10 дек | длинное видео про культурную карту (если готово) | — |
+| 6 | сб 12 дек | `5_alfacat_tour.mp4` | Парень на балконе, AlfaCat |
 
 ---
 
-## 1. Викторина «Угадай страну» (первой)
-- **Файл:** `…111bulldozer_guess_country_prt_1080x1920.mp4`
-- **Когда:** вс 29 ноя, 18:00 (если уже позже — пн 30 ноя)
+## Перед началом (один раз)
+1. Открой https://studio.youtube.com/channel/UC2lvxPrwUX1Xwtv7Jyh1FCg
+2. Проверь, что слева вверху **колесо** и **Channel AzenhaAI**.
+
+## Как загружать (одинаково для каждого ролика)
+
+### A. Загрузка файла
+- **Новый файл:** справа вверху **Create → Upload videos → Select files** → выбери файл.
+- **Финляндия (уже загружена):** слева **Content** → вкладка **Shorts** → наведи на ролик со статусом **Private** → значок карандаша (**Details**).
+
+### B. Details: поля по порядку сверху вниз
+1. **Title**: из карточки ролика.
+2. **Description**: из карточки ролика.
+3. **Thumbnail**: пропусти.
+4. **Playlists → Select** → плейлист из карточки → **Done**.
+5. **Audience** → **No, it's not made for kids**.
+6. **Show more** (раскрыть остальное):
+   - **AI use**: по карточке (Yes или No)
+   - **Collaboration**: пропусти
+   - **Automatic chapters**: оставь как есть
+   - **Featured places**: оставь как есть
+   - **Automatic concepts**: **сними галочку**
+   - **Tags**: из карточки
+   - **Video language**: English · **Caption certification**: None
+   - **Recording date / Video location**: пусто (для Ativa в Location можно указать Madeira)
+   - **License**: Standard YouTube License · **Allow embedding**: ✔ · **Publish to subscriptions feed**: ✔
+   - **Shorts remixing**: Allow video and audio remixing
+   - **Category**: из карточки. Если Education: Type None, Problems пусто, Academic system None, Level None
+   - **Comments**: On · **Moderation**: Basic · **Who can comment**: Anyone · **Sort by**: Top · **Show likes**: ✔
+7. **Next**.
+
+### C. Video elements → **Next** (у Shorts здесь пусто).
+### D. Checks → дождись «No issues found» → **Next**.
+### E. Visibility → **Schedule** → дата из таблицы, **18:00** → **Schedule** → **Close**.
+
+---
+
+## 1. Португалия — пн 30 ноя
+- **Файл:** `1_quiz_guess_country.mp4`
 - **Title:**
 ```
-Guess the Country From 5 Real Statistics 🌍
+Guess the Country From 5 Real Statistics 🌍 #1
 ```
 - **Description:**
 ```
@@ -48,13 +66,15 @@ Play the full quiz on BullDozer: azenha.ai/bulldozer
 #guessthecountry #geography #dataviz
 ```
 - **Playlist:** Cultural Map & Hofstede Dimensions (BullDozer)
-- **Altered content:** No
-- **Tags:** `guess the country, geography quiz, country statistics, world data, bulldozer`
+- **AI use:** No
+- **Tags:**
+```
+guess the country, geography quiz, country statistics, world data, portugal, bulldozer
+```
 - **Category:** Education
 
-## 2. Madeira Ativa
-- **Файл:** `…2ativa_tour_hiker_1080x1920.mp4`
-- **Когда:** вт 1 дек, 18:00
+## 2. Madeira Ativa — ср 2 дек
+- **Файл:** `2_ativa_tour.mp4`
 - **Title:**
 ```
 Madeira Levadas: 44 Official Trails With Live Open/Closed Status
@@ -68,13 +88,30 @@ Free: azenha.ai/ativa · App Store & Google Play: Madeira Ativa
 #madeira #levada #madeirahiking
 ```
 - **Playlist:** Madeira Levadas & Trails, PR by PR (Madeira Ativa)
-- **Altered content:** **Yes** (сгенерированный человек в кадре)
-- **Tags:** `madeira levadas, levada walks madeira, madeira hiking app, madeira trails status, PR trails madeira`
-- **Category:** Travel & Events
+- **AI use:** Yes
+- **Tags:**
+```
+madeira levadas, levada walks madeira, madeira hiking app, madeira trails status, PR trails madeira
+```
+- **Category:** Travel & Events · **Video location:** Madeira
 
-## 3. PapaGaio
-- **Файл:** `…2papagaio_tour_cafe_1080x1920.mp4`
-- **Когда:** чт 3 дек, 18:00
+## 3. Финляндия — пт 4 дек
+- **Файл:** уже загружен (Content → Shorts → Private, `!1_quiz_guess_country.mp4`)
+- **Title:**
+```
+Guess the Country From 5 Real Statistics 🌍 #2
+```
+- **Description:** такое же, как у №1
+- **Playlist:** Cultural Map & Hofstede Dimensions (BullDozer)
+- **AI use:** No
+- **Tags:**
+```
+guess the country, geography quiz, country statistics, world data, finland, bulldozer
+```
+- **Category:** Education
+
+## 4. PapaGaio — вс 6 дек
+- **Файл:** `3_papagaio_tour.mp4`
 - **Title:**
 ```
 Learn European Portuguese, Not Brazilian 🇵🇹 PapaGaio App
@@ -88,13 +125,15 @@ azenha.ai/papagaio · App Store & Google Play: PapaGaio
 #europeanportuguese #learnportuguese #portugal
 ```
 - **Playlist:** European Portuguese vs Brazilian (PapaGaio)
-- **Altered content:** **Yes**
-- **Tags:** `european portuguese, learn portuguese, portuguese from portugal, pt-pt, portuguese app`
+- **AI use:** Yes
+- **Tags:**
+```
+european portuguese, learn portuguese, portuguese from portugal, pt-pt, portuguese app
+```
 - **Category:** Education
 
-## 4. BullDozer
-- **Файл:** `…2bulldozer_tour_library_1080x1920.mp4`
-- **Когда:** сб 5 дек, 18:00
+## 5. BullDozer — вт 8 дек
+- **Файл:** `4_bulldozer_tour.mp4`
 - **Title:**
 ```
 One Country, Every Statistic: World Data Without the Noise
@@ -108,13 +147,15 @@ azenha.ai/bulldozer · App Store & Google Play: BullDozer
 #dataviz #worlddata #statistics
 ```
 - **Playlist:** Cultural Map & Hofstede Dimensions (BullDozer)
-- **Altered content:** **Yes**
-- **Tags:** `world data, country statistics, data visualization, world happiness report, compare countries`
+- **AI use:** Yes
+- **Tags:**
+```
+world data, country statistics, data visualization, world happiness report, compare countries
+```
 - **Category:** Education
 
-## 5. AlfaCat
-- **Файл:** `…2alfacat_tour_balcony_1080x1920.mp4`
-- **Когда:** пн 7 дек, 18:00
+## 6. AlfaCat — сб 12 дек
+- **Файл:** `5_alfacat_tour.mp4`
 - **Title:**
 ```
 Stock Market Data Without the Noise: AlfaCat App Tour
@@ -130,17 +171,22 @@ azenha.ai/alfacat · App Store & Google Play: AlfaCat
 #stocks #stockmarket #investing
 ```
 - **Playlist:** Stocks & Markets, Read the Data (AlfaCat)
-- **Altered content:** **Yes**
-- **Tags:** `stock market app, stock charts, RSI MACD, market movers, stocks explained`
+- **AI use:** Yes
+- **Tags:**
+```
+stock market app, stock charts, RSI MACD, market movers, stocks explained
+```
 - **Category:** Education
 
 ---
 
-## После публикации каждого
-1. Открой Short на YouTube и напиши комментарий-вопрос, затем ⋮ → **Pin**:
-   - Викторина: `Which stat gave it away for you? 👇`
-   - Ativa: `Which levada should we break down next? 👇`
-   - PapaGaio: `What's a word that's different in Portugal and Brazil? 👇`
-   - BullDozer: `Which country should we look at next? 👇`
-   - AlfaCat: `Which ticker do you want explained? 👇`
-2. Когда выйдут длинные видео: Content → Shorts → нужный Short → **Related video** → выбрать длинное видео по теме.
+## Проверка
+**Content → Shorts**: у всех шести в **Visibility** стоит **Scheduled** с правильной датой.
+
+## В день выхода (после 18:00)
+Открой Short под AzenhaAI → напиши комментарий → **⋮ → Pin**:
+- Викторины №1 и №3: `Which stat gave it away for you? 👇`
+- Ativa: `Which levada should we break down next? 👇`
+- PapaGaio: `What's a word that's different in Portugal and Brazil? 👇`
+- BullDozer: `Which country should we look at next? 👇`
+- AlfaCat: `Which ticker do you want explained? 👇`
