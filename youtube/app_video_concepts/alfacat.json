@@ -1,0 +1,1254 @@
+{
+ "app": "AlfaCat",
+ "title": "I Asked a Cat If I Should Buy Nvidia. It Refused. Then It Showed Me Everything.",
+ "altTitles": [
+  "Nvidia, Interrogated: One Stock, Every Tool, Zero Opinions",
+  "How to Read Nvidia Like an Analyst (Free, No Account)"
+ ],
+ "brand": {
+  "bg": "#0b1f1d",
+  "primary": "#2dd4bf",
+  "mascot": "cat (cartoon)"
+ },
+ "format": {
+  "long": "16:9, 1920x1080, viewport 1440x900 scaled, about 7 min",
+  "short": "9:16, 1080x1920, viewport 432x768, about 85 s"
+ },
+ "totalDurSec": 421,
+ "rules": {
+  "language": "en",
+  "numbers": "only from the app at recording time; placeholders in braces are filled after recording, before TTS",
+  "noAiCharts": true,
+  "generatedClipsMax": 2
+ },
+ "disclaimer": "Not investment advice. Data as of {DATA_DATE}. A persistent lower-third on every AlfaCat screen recording, plus the full-screen card in scene A02 and the spoken line in A02 and A20. {DATA_DATE} is read from /markets/ (\"End-of-day data as of ...\").",
+ "viewport": {
+  "long": {
+   "w": 1440,
+   "h": 900
+  },
+  "short": {
+   "w": 432,
+   "h": 768
+  }
+ },
+ "placeholders": {
+  "DATA_DATE": "/markets/ : first line \"End-of-day data as of ...\" (also the header chip \"Closes as of ...\")",
+  "AC_INSTRUMENTS": "/markets/ : INSTRUMENTS tile (on screen only, punch-in in A03)",
+  "NVDA_PRICE": "/ticker/NVDA/ : headline price",
+  "NVDA_1D": "/ticker/NVDA/ : 1D tile",
+  "NVDA_YTD": "/ticker/NVDA/ : YTD tile",
+  "NVDA_52W_HIGH": "/ask/?q=NVDA : line \"...% below its 52-week high of ...\" (code-rendered callout in A05, not spoken)",
+  "NVDA_FROM_HIGH": "/ask/?q=NVDA : same line, the percentage (callout in A05, not spoken)",
+  "NVDA_PE": "/ticker/NVDA/ : P/E tile",
+  "NVDA_PE_PCTL": "/ask/?q=NVDA : \"P/E ... lower/higher than N% of the ... in the book\"",
+  "BOOK_PE_MEDIAN": "/ask/?q=NVDA : same line, \"(median ...)\" (on screen only)",
+  "NVDA_ROE": "/ticker/NVDA/ : ROE tile",
+  "NVDA_BETA": "/ticker/NVDA/ : BETA tile (on screen only)",
+  "NVDA_BETA_PCTL": "/ask/?q=NVDA : \"Beta ... higher/lower than N% of ...\"",
+  "NVDA_BETA_PLAIN": "/ask/?q=NVDA : Beta line, the wording after the colon, read on the day (it changes with the value)",
+  "NVDA_RSI": "/ticker/NVDA/ : RSI (14) tile",
+  "NVDA_RSI_ZONE": "/ask/?q=NVDA : RSI line wording (\"in neither zone\" / overbought / oversold)",
+  "NVDA_MCAP": "/ticker/NVDA/ : MARKET CAP tile (on screen only)",
+  "NVDA_NEXT_EARNINGS": "/ticker/NVDA/ : NEXT EARNINGS tile",
+  "AMD_PE": "/ask/?q=NVDA vs AMD : Side by side table, P/E row",
+  "AMD_YTD": "/ask/?q=NVDA vs AMD : YTD row",
+  "CMP_NVDA_1Y": "/compare/?symbols=NVDA,AMD,AVGO,TSM : legend value for NVDA on 1Y",
+  "CMP_BEST_NAME": "/compare/ : legend, the name with the highest 1Y value",
+  "AI_BASKET_NAMES": "/themes/ai/ : header \"N names, equal weight\"",
+  "AI_BASKET_1Y": "/themes/ai/ : 1 YEAR tile",
+  "SPX_1Y": "/themes/ai/ : S&P 500, 1 YEAR tile",
+  "NVDA_BASKET_POINTS": "/themes/ai/ : \"Who moved it today\" bar for NVDA",
+  "SCREEN_MATCHES": "/screener/?class=%23semis&pe=30 : counter \"N of ...\"",
+  "LAB_UNITS": "/lab/ : POSITION SIZE tile (on screen and on the A19 recap card, not spoken)",
+  "LAB_RISK_BUDGET": "/lab/ : RISK BUDGET tile (on screen and on the A19 recap card, not spoken)",
+  "LAB_R_MULTIPLE": "/lab/ : R MULTIPLE tile (on screen and on the A19 recap card, not spoken)",
+  "BT_MAX_DD": "/lab/ : backtest MAX DRAWDOWN tile",
+  "MC_PROB_LOSS": "/lab/ : Monte-Carlo PROB. OF LOSS tile (on screen only, never spoken)",
+  "MC_RANGE": "/lab/ : Monte-Carlo 10TH-90TH PCT tile (on screen only, never spoken)"
+ },
+ "endCard": {
+  "link": "azenha.ai/alfacat",
+  "appStore": "https://apps.apple.com/app/alfacat-stocks/id6797792137",
+  "googlePlay": "https://play.google.com/store/apps/details?id=ai.azenha.alfacat"
+ },
+ "scenes": [
+  {
+   "id": "A01",
+   "type": "rec",
+   "url": "https://azenha.ai/alfacat/ask/",
+   "actions": [
+    {
+     "do": "goto",
+     "url": "https://azenha.ai/alfacat/ask/"
+    },
+    {
+     "do": "dismiss",
+     "conditional": true,
+     "sels": [
+      "#ac-appbar-x"
+     ],
+     "note": "click only if it is present and visible"
+    },
+    {
+     "do": "css",
+     "css": ".tape{visibility:hidden}",
+     "note": "hide the scrolling third-party headline strip in the header, if present"
+    },
+    {
+     "do": "type",
+     "sel": "#ask-in",
+     "text": "Should I buy NVDA?",
+     "delayMs": 60
+    },
+    {
+     "do": "press",
+     "key": "Enter"
+    },
+    {
+     "do": "wait",
+     "ms": 1200
+    },
+    {
+     "do": "click",
+     "sel": "#ask-aibtn"
+    },
+    {
+     "do": "wait",
+     "ms": 2500
+    },
+    {
+     "do": "zoom",
+     "sel": "text=Not something I answer",
+     "note": "post-production punch-in"
+    }
+   ],
+   "dur": 8,
+   "chip": "Ask AI",
+   "title": "SHOULD I BUY NVIDIA?",
+   "vo": [
+    "I asked a cat if I should buy Nvidia.",
+    "It refused to answer. Not yes, not no."
+   ],
+   "transition": "smash cut on the red stop sign",
+   "note": "Timing: the card must appear at 5 to 6 s, on the word \"refused\". Trim the typing in the edit if it lands late. Verified: the decline card \"Not something I answer\" renders after pressing the Ask AI button with a buy/sell/hold question."
+  },
+  {
+   "id": "A02",
+   "type": "gfx",
+   "url": null,
+   "actions": [],
+   "dur": 18,
+   "chip": "Not investment advice. Data as of {DATA_DATE}.",
+   "title": "One stock. Every tool. Zero opinions.",
+   "vo": [
+    "AlfaCat does not give advice, and neither does this video.",
+    "Nothing here is investment advice, and every market price is an end-of-day close as of {DATA_DATE}.",
+    "What the cat will do is open the whole case file. Let us read it."
+   ],
+   "transition": "folder opens to screen",
+   "visual": "Programmatic title card on #0b1f1d: cartoon cat in a detective coat with a magnifying glass over the letters NVDA (plain type, not the company logo). Case-file folder motif in #2dd4bf. Full-width disclaimer line: \"Not investment advice. Data as of {DATA_DATE}. End-of-day closes, not live quotes.\"",
+   "optionalGen": {
+    "aiLabel": true,
+    "aiLabelPlacement": "Burn an 'AI-generated' label into the top-left corner for the full duration of the clip, tick YouTube's altered or synthetic content disclosure, and repeat it in the description.",
+    "prompt": "2D cartoon tabby cat wearing a detective trench coat, sitting at a desk lit by a teal desk lamp, sliding a blank manila folder across the desk towards the camera, dark teal background, film noir mood but playful, no text, no logos, no numbers, 4 seconds"
+   }
+  },
+  {
+   "id": "A03",
+   "type": "rec",
+   "url": "https://azenha.ai/alfacat/markets/?view=heat",
+   "actions": [
+    {
+     "do": "goto",
+     "url": "https://azenha.ai/alfacat/markets/?view=heat"
+    },
+    {
+     "do": "css",
+     "css": ".tape{visibility:hidden}",
+     "note": "hide the scrolling third-party headline strip in the header, if present"
+    },
+    {
+     "do": "dismiss",
+     "conditional": true,
+     "sels": [
+      "#ac-appbar-x"
+     ],
+     "note": "click only if it is present and visible"
+    },
+    {
+     "do": "zoom",
+     "sel": "main >> text=End-of-day data as of",
+     "note": "post-production punch-in"
+    },
+    {
+     "do": "scroll",
+     "to": "text=Today’s movers"
+    },
+    {
+     "do": "wait",
+     "ms": 1200
+    },
+    {
+     "do": "hover",
+     "sel": "a[href=\"/alfacat/ticker/NVDA/\"]"
+    },
+    {
+     "do": "wait",
+     "ms": 1200
+    },
+    {
+     "do": "click",
+     "sel": "main button:has-text(\"List\")"
+    },
+    {
+     "do": "wait",
+     "ms": 1500
+    },
+    {
+     "do": "click",
+     "sel": "main button:has-text(\"Heatmap\")"
+    }
+   ],
+   "dur": 22,
+   "chip": "Exhibit 1: the market",
+   "title": "Where Nvidia sits today",
+   "vo": [
+    "First, the room. AlfaCat shows closing prices only, updated every morning. The instrument count is on screen.",
+    "This heatmap is the largest dollar listings. Size is market value, colour is the day.",
+    "There is our subject, one of the largest tiles on the board."
+   ],
+   "transition": "click through the tile"
+  },
+  {
+   "id": "A04",
+   "type": "rec",
+   "url": "https://azenha.ai/alfacat/ticker/NVDA/",
+   "actions": [
+    {
+     "do": "continue",
+     "note": "still on /markets/ from A03, headline strip hidden"
+    },
+    {
+     "do": "click",
+     "sel": "#search-btn"
+    },
+    {
+     "do": "type",
+     "sel": "#search-in",
+     "text": "nvidia",
+     "delayMs": 60
+    },
+    {
+     "do": "wait",
+     "ms": 1000
+    },
+    {
+     "do": "press",
+     "key": "Enter"
+    },
+    {
+     "do": "wait",
+     "ms": 2000
+    },
+    {
+     "do": "css",
+     "css": ".tape{visibility:hidden}",
+     "note": "hide the scrolling third-party headline strip in the header, if present"
+    },
+    {
+     "do": "zoom",
+     "sel": "main >> text=NVDA NVIDIA",
+     "note": "post-production punch-in"
+    },
+    {
+     "do": "click",
+     "sel": "main button:has-text(\"1Y\")"
+    },
+    {
+     "do": "wait",
+     "ms": 1200
+    }
+   ],
+   "dur": 18,
+   "chip": "Exhibit 2: the price",
+   "title": "NVDA at the close",
+   "vo": [
+    "Search works by ticker or by name.",
+    "Nvidia closed at {NVDA_PRICE}, {NVDA_1D} on the day, and {NVDA_YTD} since January.",
+    "Every figure is a close, never a live quote."
+   ],
+   "transition": "cut",
+   "note": "Do not start this scene on the AlfaCat home page: its headline strip and news list show third-party headlines. If the strip cannot be hidden, open /alfacat/ticker/NVDA/ directly and drop the first narration line."
+  },
+  {
+   "id": "A05",
+   "type": "rec",
+   "url": "https://azenha.ai/alfacat/ticker/NVDA/",
+   "actions": [
+    {
+     "do": "continue"
+    },
+    {
+     "do": "hover",
+     "sel": "main svg >> nth=0",
+     "path": "sweep left to right across the chart over 6 s"
+    },
+    {
+     "do": "click",
+     "sel": "main button:has-text(\"6M\")"
+    },
+    {
+     "do": "wait",
+     "ms": 1200
+    },
+    {
+     "do": "click",
+     "sel": "main button:has-text(\"1Y\")"
+    },
+    {
+     "do": "wait",
+     "ms": 800
+    },
+    {
+     "do": "click",
+     "sel": "label:has-text(\"Log\")",
+     "note": "the Log control is a checkbox switch (#logtog) inside a label, not a button"
+    },
+    {
+     "do": "wait",
+     "ms": 1200
+    },
+    {
+     "do": "click",
+     "sel": "label:has-text(\"Log\")"
+    },
+    {
+     "do": "overlay",
+     "note": "code-rendered callout pinned to the chart top: \"52-week high {NVDA_52W_HIGH}, now {NVDA_FROM_HIGH} below\". These two values are NOT on this screen; read them from /alfacat/ask/?q=NVDA in the same session and typeset them in code."
+    }
+   ],
+   "dur": 24,
+   "chip": "Exhibit 3: the chart",
+   "title": "Read any day on the line",
+   "vo": [
+    "The solid line is the close. The dashed line is the fifty day average. The bars are volume.",
+    "Drag across the chart and it reads out any single day.",
+    "The callout shows how far the price is from its fifty two week high."
+   ],
+   "transition": "cut"
+  },
+  {
+   "id": "A06",
+   "type": "rec",
+   "url": "https://azenha.ai/alfacat/ticker/NVDA/",
+   "actions": [
+    {
+     "do": "continue"
+    },
+    {
+     "do": "click",
+     "sel": "main button:has-text(\"Bollinger\")"
+    },
+    {
+     "do": "wait",
+     "ms": 2500
+    },
+    {
+     "do": "click",
+     "sel": "main button:has-text(\"RSI\")"
+    },
+    {
+     "do": "wait",
+     "ms": 2500
+    },
+    {
+     "do": "click",
+     "sel": "main button:has-text(\"MACD\")"
+    },
+    {
+     "do": "wait",
+     "ms": 2500
+    },
+    {
+     "do": "zoom",
+     "sel": "main >> text=RSI (14)",
+     "note": "post-production punch-in"
+    }
+   ],
+   "dur": 24,
+   "chip": "Exhibit 4: momentum",
+   "title": "Bollinger, RSI, MACD",
+   "vo": [
+    "Three toggles for the chart nerds. Bollinger bands show how stretched the price is.",
+    "R S I measures momentum on a scale of zero to one hundred. Nvidia reads {NVDA_RSI}, which the app describes as {NVDA_RSI_ZONE}. That is a description, not a signal.",
+    "And M A C D shows whether the trend is speeding up or fading."
+   ],
+   "transition": "slide down the page"
+  },
+  {
+   "id": "A07",
+   "type": "rec",
+   "url": "https://azenha.ai/alfacat/ticker/NVDA/",
+   "actions": [
+    {
+     "do": "continue"
+    },
+    {
+     "do": "scroll",
+     "to": "main >> text=MARKET CAP"
+    },
+    {
+     "do": "zoom",
+     "sel": "main >> text=P/E",
+     "note": "post-production punch-in"
+    },
+    {
+     "do": "wait",
+     "ms": 3000
+    },
+    {
+     "do": "zoom",
+     "sel": "main >> text=NEXT EARNINGS",
+     "note": "post-production punch-in"
+    }
+   ],
+   "dur": 22,
+   "chip": "Exhibit 5: fundamentals",
+   "title": "The numbers under the price",
+   "vo": [
+    "Now the business. Price to earnings: {NVDA_PE}. Return on equity: {NVDA_ROE}.",
+    "Market value and beta are on the card too.",
+    "And the next earnings date is already there: {NVDA_NEXT_EARNINGS}. But a number alone means little. Compared to what?"
+   ],
+   "transition": "cut on the question"
+  },
+  {
+   "id": "A08",
+   "type": "rec",
+   "url": "https://azenha.ai/alfacat/ask/?q=NVDA",
+   "actions": [
+    {
+     "do": "goto",
+     "url": "https://azenha.ai/alfacat/ask/"
+    },
+    {
+     "do": "type",
+     "sel": "#ask-in",
+     "text": "NVDA",
+     "delayMs": 60
+    },
+    {
+     "do": "press",
+     "key": "Enter"
+    },
+    {
+     "do": "wait",
+     "ms": 2000
+    },
+    {
+     "do": "zoom",
+     "sel": "main >> text=P/E >> nth=-1",
+     "note": "post-production punch-in"
+    },
+    {
+     "do": "wait",
+     "ms": 3000
+    },
+    {
+     "do": "zoom",
+     "sel": "main >> text=Beta >> nth=-1",
+     "note": "post-production punch-in"
+    },
+    {
+     "do": "optional",
+     "action": {
+      "do": "click",
+      "sel": "#ask-aibtn"
+     },
+     "note": "If the AI summary renders, hold 4 s on it. In our test run the button produced no output for factual questions (see Issues); the scene works without it."
+    }
+   ],
+   "dur": 28,
+   "chip": "Exhibit 6: context",
+   "title": "Compared to the whole book",
+   "vo": [
+    "Type a ticker into Ask, and every figure comes with its place in the crowd.",
+    "Nvidia's price to earnings sits {NVDA_PE_PCTL} of the companies in the book.",
+    "Lower or higher is not good or bad on its own. It often reflects expected growth.",
+    "Its beta is {NVDA_BETA_PCTL}. In the app's words: {NVDA_BETA_PLAIN}."
+   ],
+   "transition": "cut"
+  },
+  {
+   "id": "A09",
+   "type": "rec",
+   "url": "https://azenha.ai/alfacat/glossary/",
+   "actions": [
+    {
+     "do": "goto",
+     "url": "https://azenha.ai/alfacat/glossary/"
+    },
+    {
+     "do": "wait",
+     "ms": 800
+    },
+    {
+     "do": "click",
+     "sel": "main >> text=\"P/E\" >> nth=0"
+    },
+    {
+     "do": "wait",
+     "ms": 2500
+    },
+    {
+     "do": "scroll",
+     "to": "text=Beta"
+    },
+    {
+     "do": "wait",
+     "ms": 2000
+    }
+   ],
+   "dur": 16,
+   "chip": "Glossary",
+   "title": "Jargon, translated",
+   "vo": [
+    "Lost on a term? The glossary explains each one in a sentence.",
+    "It tells you what the number means. It never tells you what to do about it."
+   ],
+   "transition": "slide left"
+  },
+  {
+   "id": "A10",
+   "type": "rec",
+   "url": "https://azenha.ai/alfacat/ask/?q=NVDA%20vs%20AMD",
+   "actions": [
+    {
+     "do": "goto",
+     "url": "https://azenha.ai/alfacat/ask/"
+    },
+    {
+     "do": "click",
+     "sel": "main button:has-text(\"NVDA vs AMD\")"
+    },
+    {
+     "do": "wait",
+     "ms": 2500
+    },
+    {
+     "do": "zoom",
+     "sel": "main >> text=Side by side",
+     "note": "post-production punch-in"
+    },
+    {
+     "do": "wait",
+     "ms": 4000
+    },
+    {
+     "do": "click",
+     "sel": "main >> text=Compare charts →"
+    }
+   ],
+   "dur": 20,
+   "chip": "Exhibit 7: the rival",
+   "title": "NVDA vs AMD, side by side",
+   "vo": [
+    "Every case needs a comparison. Ask for Nvidia versus A M D and you get a table.",
+    "Price to earnings: {NVDA_PE} against {AMD_PE}. This year: {NVDA_YTD} against {AMD_YTD}.",
+    "Same sector, very different pictures."
+   ],
+   "transition": "follow the link"
+  },
+  {
+   "id": "A11",
+   "type": "rec",
+   "url": "https://azenha.ai/alfacat/compare/?symbols=NVDA,AMD,AVGO,TSM",
+   "actions": [
+    {
+     "do": "goto",
+     "url": "https://azenha.ai/alfacat/compare/?symbols=NVDA,AMD,AVGO,TSM"
+    },
+    {
+     "do": "wait",
+     "ms": 1500
+    },
+    {
+     "do": "click",
+     "sel": "main button:has-text(\"1Y\")"
+    },
+    {
+     "do": "wait",
+     "ms": 2000
+    },
+    {
+     "do": "click",
+     "sel": "main button:has-text(\"YTD\")"
+    },
+    {
+     "do": "wait",
+     "ms": 2000
+    },
+    {
+     "do": "click",
+     "sel": "main button:has-text(\"3M\")"
+    },
+    {
+     "do": "wait",
+     "ms": 2000
+    },
+    {
+     "do": "click",
+     "sel": "main button:has-text(\"1Y\")"
+    },
+    {
+     "do": "zoom",
+     "sel": "main svg",
+     "note": "post-production punch-in"
+    }
+   ],
+   "dur": 24,
+   "chip": "Compare",
+   "title": "Four chip names, one start line",
+   "vo": [
+    "The compare chart puts everyone on the same start line, at one hundred.",
+    "So you compare the shape of the journey, not the price tag.",
+    "Over one year, Nvidia shows {CMP_NVDA_1Y}. The biggest gain in this group over the year is {CMP_BEST_NAME}."
+   ],
+   "transition": "cut"
+  },
+  {
+   "id": "A12",
+   "type": "rec",
+   "url": "https://azenha.ai/alfacat/themes/ai/",
+   "actions": [
+    {
+     "do": "goto",
+     "url": "https://azenha.ai/alfacat/themes/ai/"
+    },
+    {
+     "do": "wait",
+     "ms": 1200
+    },
+    {
+     "do": "zoom",
+     "sel": "main >> text=The week in the baskets",
+     "note": "post-production punch-in"
+    },
+    {
+     "do": "scroll",
+     "to": "main >> text=How broad"
+    },
+    {
+     "do": "wait",
+     "ms": 2500
+    },
+    {
+     "do": "scroll",
+     "to": "main >> text=Who moved it today"
+    },
+    {
+     "do": "hover",
+     "sel": ".th-shares a.th-share:has-text(\"NVDA\")",
+     "note": "the NVDA bar in \"Who moved it today\" (verified: exactly one match)"
+    },
+    {
+     "do": "wait",
+     "ms": 2500
+    },
+    {
+     "do": "scroll",
+     "to": "main >> text=Chips & foundry"
+    }
+   ],
+   "dur": 28,
+   "chip": "Exhibit 8: the gang",
+   "title": "The AI build-out basket",
+   "vo": [
+    "Nvidia does not move alone. AlfaCat tracks an A I basket of {AI_BASKET_NAMES} companies, equally weighted.",
+    "Over a year the basket shows {AI_BASKET_1Y}, against {SPX_1Y} for the S and P five hundred.",
+    "And this chart shows who moved the basket today. Nvidia's share of today's move: {NVDA_BASKET_POINTS} points."
+   ],
+   "transition": "slide left"
+  },
+  {
+   "id": "A13",
+   "type": "rec",
+   "url": "https://azenha.ai/alfacat/screener/",
+   "actions": [
+    {
+     "do": "goto",
+     "url": "https://azenha.ai/alfacat/screener/"
+    },
+    {
+     "do": "css",
+     "css": ".tape{visibility:hidden}",
+     "note": "hide the scrolling third-party headline strip in the header, if present"
+    },
+    {
+     "do": "dismiss",
+     "conditional": true,
+     "sels": [
+      "#ac-appbar-x"
+     ],
+     "note": "click only if it is present and visible"
+    },
+    {
+     "do": "click",
+     "sel": "main button:has-text(\"Semis\")"
+    },
+    {
+     "do": "wait",
+     "ms": 1200
+    },
+    {
+     "do": "click",
+     "sel": "details.filters > summary",
+     "conditional": true,
+     "note": "only when #pe is hidden: the filter panel is collapsed by default (verified)"
+    },
+    {
+     "do": "wait",
+     "ms": 600
+    },
+    {
+     "do": "setRange",
+     "sel": "#pe",
+     "value": 30,
+     "note": "#pe is a slider, range 0 to 60"
+    },
+    {
+     "do": "wait",
+     "ms": 1500
+    },
+    {
+     "do": "click",
+     "sel": "main th:has-text(\"MKT CAP\")"
+    },
+    {
+     "do": "wait",
+     "ms": 1200
+    },
+    {
+     "do": "zoom",
+     "sel": "main button.star >> nth=0",
+     "note": "post-production punch-in"
+    },
+    {
+     "do": "zoom",
+     "sel": "#csv",
+     "note": "post-production punch-in"
+    }
+   ],
+   "dur": 24,
+   "chip": "Screener",
+   "title": "Find the lookalikes",
+   "vo": [
+    "Want the lookalikes? Open the screener, pick semiconductors, and cap the price to earnings ratio.",
+    "{SCREEN_MATCHES} names are left. Sort by any column.",
+    "The stars build a watchlist, and the whole table exports to a spreadsheet."
+   ],
+   "transition": "cut",
+   "note": "No star is clicked: starring one stock on camera could read as a pick."
+  },
+  {
+   "id": "A14",
+   "type": "rec",
+   "url": "https://azenha.ai/alfacat/ticker/NVDA/",
+   "actions": [
+    {
+     "do": "goto",
+     "url": "https://azenha.ai/alfacat/ticker/NVDA/"
+    },
+    {
+     "do": "css",
+     "css": ".tape{visibility:hidden}",
+     "note": "hide the scrolling third-party headline strip in the header, if present"
+    },
+    {
+     "do": "css",
+     "css": ".news-list .news-t{filter:blur(6px)}",
+     "note": "blur every headline title: they name real people and lean towards buying. Source and date lines stay readable."
+    },
+    {
+     "do": "scroll",
+     "to": "main >> text=Latest headlines"
+    },
+    {
+     "do": "wait",
+     "ms": 2500
+    },
+    {
+     "do": "scroll",
+     "to": "main >> text=Recent SEC filings"
+    },
+    {
+     "do": "wait",
+     "ms": 2500
+    },
+    {
+     "do": "goto",
+     "url": "https://azenha.ai/alfacat/calendar/"
+    },
+    {
+     "do": "wait",
+     "ms": 2000
+    },
+    {
+     "do": "scroll",
+     "by": 600
+    }
+   ],
+   "dur": 22,
+   "chip": "Exhibit 9: the paper trail",
+   "title": "Headlines, filings, earnings",
+   "vo": [
+    "The paper trail. Recent headlines with source and date. I have blurred the titles, because they are other people's opinions.",
+    "Below that, the official filings, straight from the regulator.",
+    "And the earnings calendar shows who reports next, with the estimate for each."
+   ],
+   "transition": "cut",
+   "note": "Headline titles are blurred with CSS for the whole shot. Do not zoom on them and do not read them aloud."
+  },
+  {
+   "id": "A15",
+   "type": "rec",
+   "url": "https://azenha.ai/alfacat/ticker/NVDA/",
+   "actions": [
+    {
+     "do": "goto",
+     "url": "https://azenha.ai/alfacat/ticker/NVDA/"
+    },
+    {
+     "do": "scroll",
+     "to": "main >> text=The economy behind it"
+    },
+    {
+     "do": "zoom",
+     "sel": "main >> text=The economy behind it",
+     "note": "post-production punch-in"
+    },
+    {
+     "do": "wait",
+     "ms": 3000
+    }
+   ],
+   "dur": 14,
+   "chip": "The economy behind it",
+   "title": "Macro, from sister app BullDozer",
+   "vo": [
+    "One more piece of context. Growth, inflation, jobs and bond yields for the home economy, each with its period.",
+    "That panel comes from BullDozer, the sister app for world statistics."
+   ],
+   "transition": "slide left"
+  },
+  {
+   "id": "A16",
+   "type": "rec",
+   "url": "https://azenha.ai/alfacat/portfolio/",
+   "actions": [
+    {
+     "do": "goto",
+     "url": "https://azenha.ai/alfacat/portfolio/"
+    },
+    {
+     "do": "dismiss",
+     "conditional": true,
+     "sels": [
+      "#ac-appbar-x"
+     ],
+     "note": "click only if it is present and visible"
+    },
+    {
+     "do": "select",
+     "sel": "#pk",
+     "value": "NVDA"
+    },
+    {
+     "do": "fill",
+     "sel": "#qty",
+     "value": "10"
+    },
+    {
+     "do": "fill",
+     "sel": "#cost",
+     "value": "{NVDA_PRICE}",
+     "note": "enter the last close, so the example shows no gain or loss; on screen only, never spoken"
+    },
+    {
+     "do": "click",
+     "sel": "#add-btn"
+    },
+    {
+     "do": "wait",
+     "ms": 1500
+    },
+    {
+     "do": "zoom",
+     "sel": "main >> text=TOTAL P&L",
+     "note": "post-production punch-in"
+    },
+    {
+     "do": "scroll",
+     "to": "main >> text=Allocation by class"
+    }
+   ],
+   "dur": 22,
+   "chip": "Portfolio (example position)",
+   "title": "A pretend position",
+   "vo": [
+    "Now let us play pretend. Say you held ten shares, entered at the last close. This is an example, not a suggestion.",
+    "The portfolio page shows the value, the profit or loss, and the weight of each holding.",
+    "It all stays in your browser. Nothing is uploaded."
+   ],
+   "transition": "cut"
+  },
+  {
+   "id": "A17",
+   "type": "rec",
+   "url": "https://azenha.ai/alfacat/lab/",
+   "actions": [
+    {
+     "do": "goto",
+     "url": "https://azenha.ai/alfacat/lab/"
+    },
+    {
+     "do": "dismiss",
+     "conditional": true,
+     "sels": [
+      "#ac-appbar-x"
+     ],
+     "note": "click only if it is present and visible"
+    },
+    {
+     "do": "select",
+     "sel": "#pick",
+     "value": "NVDA"
+    },
+    {
+     "do": "wait",
+     "ms": 1000
+    },
+    {
+     "do": "fill",
+     "sel": "#acct",
+     "value": "10000"
+    },
+    {
+     "do": "fill",
+     "sel": "#risk",
+     "value": "1"
+    },
+    {
+     "do": "wait",
+     "ms": 1500
+    },
+    {
+     "do": "zoom",
+     "sel": "main >> text=POSITION SIZE",
+     "note": "post-production punch-in"
+    },
+    {
+     "do": "scroll",
+     "to": "main >> text=Reward-to-risk"
+    },
+    {
+     "do": "zoom",
+     "sel": "main >> text=R MULTIPLE",
+     "note": "post-production punch-in"
+    }
+   ],
+   "dur": 28,
+   "chip": "Risk lab",
+   "title": "The arithmetic before any trade",
+   "vo": [
+    "The lab is where it gets grown up. Pick the stock and it fills in the last close, plus a default example stop and target. Fixed percentages, not a prediction.",
+    "Tell it your account size and how much you are willing to lose on one idea.",
+    "It answers with pure arithmetic: a risk budget, a share count and a reward to risk ratio, all on screen."
+   ],
+   "transition": "scroll on"
+  },
+  {
+   "id": "A18",
+   "type": "rec",
+   "url": "https://azenha.ai/alfacat/lab/",
+   "actions": [
+    {
+     "do": "continue"
+    },
+    {
+     "do": "scroll",
+     "to": "main >> text=Portfolio backtest"
+    },
+    {
+     "do": "click",
+     "sel": "#bt-load",
+     "note": "loads the example position from A16"
+    },
+    {
+     "do": "wait",
+     "ms": 1000
+    },
+    {
+     "do": "click",
+     "sel": "#bt-run"
+    },
+    {
+     "do": "wait",
+     "ms": 5000
+    },
+    {
+     "do": "zoom",
+     "sel": "main >> text=MAX DRAWDOWN",
+     "note": "post-production punch-in"
+    },
+    {
+     "do": "scroll",
+     "to": "main >> text=Monte-Carlo"
+    },
+    {
+     "do": "wait",
+     "ms": 3000
+    }
+   ],
+   "dur": 26,
+   "chip": "Backtest + Monte Carlo",
+   "title": "Replay a year. Then roll the dice.",
+   "vo": [
+    "Last tool. Load the pretend portfolio and replay about a year of real prices.",
+    "The worst drop along the way was {BT_MAX_DD}.",
+    "Then it simulates hundreds of possible next years, and shows the range and how many of those paths ended lower.",
+    "History and dice. Not a forecast, and the page says so itself."
+   ],
+   "transition": "cut to black, then graphic"
+  },
+  {
+   "id": "A19",
+   "type": "gfx",
+   "url": null,
+   "actions": [],
+   "dur": 20,
+   "chip": "Not investment advice. Data as of {DATA_DATE}.",
+   "title": "The verdict: no verdict.",
+   "vo": [
+    "So, should you buy Nvidia? The cat still will not say. And honestly, that is the point.",
+    "In a few minutes you saw the price, the trend, the valuation, the rival, the basket, the filings and the risk.",
+    "The decision stays where it belongs. With you."
+   ],
+   "transition": "folder closes into app icon",
+   "visual": "Programmatic case-file summary on #0b1f1d: nine stamped exhibit cards flip in (Price, Chart, Momentum, Fundamentals, Context, Rival, Basket, Paper trail, Risk). Each card shows its placeholder value typed in code from the recorded session, never generated by video AI. Cartoon cat closes the folder and shrugs."
+  },
+  {
+   "id": "A20",
+   "type": "end",
+   "url": null,
+   "actions": [],
+   "dur": 13,
+   "chip": "Not investment advice. Data as of {DATA_DATE}.",
+   "title": "AlfaCat. Market data with claws, not opinions.",
+   "vo": [
+    "AlfaCat is free on the App Store and Google Play, with no account and no ads.",
+    "Try your own ticker at azenha dot A I slash alfacat. Information, not investment advice."
+   ],
+   "transition": "hold 3 s for end screen elements",
+   "visual": "End card on #0b1f1d: app icon and cat mascot, phone mockup with the NVDA ticker page recorded at 432x768, official App Store and Google Play badges, link azenha.ai/alfacat in #2dd4bf, disclaimer line at the bottom."
+  }
+ ],
+ "cutdown": {
+  "aspect": "9:16",
+  "totalDurSec": 85,
+  "scenes": [
+   {
+    "id": "AS1",
+    "type": "rec",
+    "url": "https://azenha.ai/alfacat/ask/",
+    "viewport": "432x768",
+    "actions": [
+     {
+      "do": "goto",
+      "url": "https://azenha.ai/alfacat/ask/"
+     },
+     {
+      "do": "dismiss",
+      "conditional": true,
+      "sels": [
+       "#ac-appbar-x"
+      ],
+      "note": "click only if it is present and visible"
+     },
+     {
+      "do": "type",
+      "sel": "#ask-in",
+      "text": "Should I buy NVDA?",
+      "delayMs": 60
+     },
+     {
+      "do": "press",
+      "key": "Enter"
+     },
+     {
+      "do": "click",
+      "sel": "#ask-aibtn"
+     },
+     {
+      "do": "wait",
+      "ms": 2500
+     }
+    ],
+    "dur": 9,
+    "chip": "Should I buy NVDA?",
+    "vo": [
+     "I asked a cat if I should buy Nvidia. It refused to answer."
+    ]
+   },
+   {
+    "id": "AS2",
+    "type": "gfx",
+    "url": null,
+    "viewport": null,
+    "actions": [],
+    "dur": 6,
+    "chip": "Not investment advice. Data as of {DATA_DATE}.",
+    "vo": [
+     "Not investment advice. Data as of {DATA_DATE}. But look what it does show."
+    ],
+    "visual": "Vertical disclaimer card with the cat detective."
+   },
+   {
+    "id": "AS3",
+    "type": "rec",
+    "url": "https://azenha.ai/alfacat/ticker/NVDA/",
+    "viewport": "432x768",
+    "actions": [
+     {
+      "do": "goto",
+      "url": "https://azenha.ai/alfacat/ticker/NVDA/"
+     },
+     {
+      "do": "dismiss",
+      "conditional": true,
+      "sels": [
+       "#ac-appbar-x"
+      ],
+      "note": "click only if it is present and visible"
+     },
+     {
+      "do": "click",
+      "sel": "main button:has-text(\"1Y\")"
+     },
+     {
+      "do": "click",
+      "sel": "main button:has-text(\"RSI\")"
+     },
+     {
+      "do": "scroll",
+      "by": 350
+     }
+    ],
+    "dur": 14,
+    "chip": "Price + chart",
+    "vo": [
+     "The close, the trend, and the momentum. Nvidia ended at {NVDA_PRICE}, {NVDA_YTD} this year."
+    ]
+   },
+   {
+    "id": "AS4",
+    "type": "rec",
+    "url": "https://azenha.ai/alfacat/ask/?q=NVDA",
+    "viewport": "432x768",
+    "actions": [
+     {
+      "do": "goto",
+      "url": "https://azenha.ai/alfacat/ask/?q=NVDA"
+     },
+     {
+      "do": "scroll",
+      "by": 300
+     },
+     {
+      "do": "wait",
+      "ms": 3000
+     }
+    ],
+    "dur": 17,
+    "chip": "Context",
+    "vo": [
+     "Every figure with its place in the crowd. Price to earnings of {NVDA_PE}, {NVDA_PE_PCTL} of the book.",
+     "Lower or higher is not good or bad on its own. It often reflects expected growth."
+    ]
+   },
+   {
+    "id": "AS5",
+    "type": "rec",
+    "url": "https://azenha.ai/alfacat/compare/?symbols=NVDA,AMD",
+    "viewport": "432x768",
+    "actions": [
+     {
+      "do": "goto",
+      "url": "https://azenha.ai/alfacat/compare/?symbols=NVDA,AMD"
+     },
+     {
+      "do": "click",
+      "sel": "main button:has-text(\"1Y\")"
+     },
+     {
+      "do": "wait",
+      "ms": 2500
+     }
+    ],
+    "dur": 13,
+    "chip": "NVDA vs AMD",
+    "vo": [
+     "Put it next to a rival, both starting at one hundred, and compare the journey."
+    ]
+   },
+   {
+    "id": "AS6",
+    "type": "rec",
+    "url": "https://azenha.ai/alfacat/lab/",
+    "viewport": "432x768",
+    "actions": [
+     {
+      "do": "goto",
+      "url": "https://azenha.ai/alfacat/lab/"
+     },
+     {
+      "do": "select",
+      "sel": "#pick",
+      "value": "NVDA"
+     },
+     {
+      "do": "scroll",
+      "by": 400
+     },
+     {
+      "do": "wait",
+      "ms": 2500
+     },
+     {
+      "do": "scroll",
+      "to": "main >> text=Monte-Carlo"
+     }
+    ],
+    "dur": 17,
+    "chip": "Risk lab",
+    "vo": [
+     "Then do the risk arithmetic. How many shares fit your risk budget, and what a bad year could look like."
+    ]
+   },
+   {
+    "id": "AS7",
+    "type": "end",
+    "url": null,
+    "viewport": null,
+    "actions": [],
+    "dur": 9,
+    "chip": "Not investment advice. Data as of {DATA_DATE}.",
+    "vo": [
+     "No opinions. Just the file. AlfaCat, free on iPhone and Android."
+    ],
+    "visual": "Vertical end card: cat mascot, store badges, azenha.ai/alfacat, disclaimer."
+   }
+  ]
+ }
+}

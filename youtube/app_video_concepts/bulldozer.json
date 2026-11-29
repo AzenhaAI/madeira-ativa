@@ -1,0 +1,1183 @@
+{
+ "app": "BullDozer",
+ "title": "Can You Beat a Chimp? Guess the Country From 5 Numbers",
+ "altTitles": [
+  "Most People Score Worse Than a Chimp on World Facts. Can You Beat One?",
+  "I Built My Own \"Best Country\" Ranking in 60 Seconds (and Lost a Quiz to a Monkey)"
+ ],
+ "brand": {
+  "bg": "#1a1300",
+  "primary": "#ffb000",
+  "slogan": "Bulldoze the noise. Mine the signal.",
+  "mascot": "bulldozer / bull motif (cartoon)"
+ },
+ "format": {
+  "long": "16:9, 1920x1080, viewport 1440x900 scaled, about 6 min 20 s",
+  "short": "9:16, 1080x1920, viewport 432x768, about 75 s"
+ },
+ "totalDurSec": 379,
+ "rules": {
+  "language": "en",
+  "numbers": "only from the app at recording time; placeholders in braces are filled after recording, before TTS",
+  "noAiCharts": true,
+  "generatedClipsMax": 2
+ },
+ "recordingNote": "The quiz is random on every load. Record the quiz session FIRST, write down the clues and the answers of the three featured rounds, then fill the R1/R2/R3 placeholders and render the TTS afterwards. The deep-dive scenes between rounds do not depend on which country came up, except B05 and B06, which open the round 1 country by its ISO-3 code.",
+ "viewport": {
+  "long": {
+   "w": 1440,
+   "h": 900
+  },
+  "short": {
+   "w": 432,
+   "h": 768
+  }
+ },
+ "placeholders": {
+  "BD_COUNTRIES_SCORED": "/ : line under the globe (\"N countries scored across ...\")",
+  "GLOBE_LEADERS": "/ : line under the globe (\"leaders right now: ...\")",
+  "CHIMP_SCORE": "/quiz/ : intro text and result screen (\"a random chimp gets ~N\")",
+  "R1_CLUE1": "/quiz/ round 1 : first clue line (indicator name, value and rank)",
+  "R1_CLUE2": "/quiz/ round 1 : second clue after \"Reveal another clue\"",
+  "R1_COUNTRY": "/quiz/ round 1 : feedback line \"It was ...\"",
+  "R1_ISO3": "ISO-3 code of the round 1 country (for example PRT), used only in the URL /geo/?c=...",
+  "R1_SIMILAR_TOP": "/geo/ #similar : first card (name and match percent)",
+  "R1_INDICATORS": "/geo/ #similar footer (\"across N indicators\") or /country/<slug>/ header",
+  "R2_CLUE1": "/quiz/ round 2 : first clue",
+  "R2_COUNTRY": "/quiz/ round 2 : feedback line",
+  "BUBBLE_START_YEAR": "/explore/#bubble : year label with the slider at the far left",
+  "BUBBLE_END_YEAR": "/explore/#bubble : year label with the slider at the far right",
+  "CORR_STRONGEST": "/explore/#correlation : caption \"Strongest link: ... (r = ...)\"",
+  "R3_CLUE1": "/quiz/ round 3 : first clue",
+  "R3_COUNTRY": "/quiz/ round 3 : feedback line",
+  "WHR_TOP": "/stories/happiest-countries/ : headline country",
+  "WHR_INCOME_GAIN": "/stories/happiest-countries/ : scatter caption (\"a country with twice the income scores about ... higher\"), shortened to at most 14 spoken words",
+  "IDX_TOP3": "/explore/#index : first three rows of \"Your index, top countries\", read after the last edit in B13",
+  "IDX_RANKED": "/explore/#index : footer \"N countries ranked\", read after the last edit in B13 (the count changes with the indicators chosen)",
+  "ASK_ANSWER_GIST": "/ask/ : at most 10 words quoted from the first sentence of the AI answer on screen, no numbers",
+  "FINAL_SCORE": "/quiz/ : result screen \"You scored N / 50\"",
+  "FINAL_VERDICT": "/quiz/ : result headline (for example \"The chimps won this time\")"
+ },
+ "endCard": {
+  "link": "azenha.ai/bulldozer",
+  "appStore": "https://apps.apple.com/app/id6797664814",
+  "googlePlay": "https://play.google.com/store/apps/details?id=ai.azenha.bulldozer"
+ },
+ "scenes": [
+  {
+   "id": "B01",
+   "type": "rec",
+   "url": "https://azenha.ai/bulldozer/quiz/",
+   "actions": [
+    {
+     "do": "goto",
+     "url": "https://azenha.ai/bulldozer/quiz/"
+    },
+    {
+     "do": "dismiss",
+     "conditional": true,
+     "sels": [
+      "#bd-app-x",
+      "#a2hs-x"
+     ],
+     "note": "click each only if it is present and visible"
+    },
+    {
+     "do": "click",
+     "sel": "#q-start-btn"
+    },
+    {
+     "do": "wait",
+     "ms": 800
+    },
+    {
+     "do": "zoom",
+     "sel": "main >> text=Worth: 5 pts",
+     "note": "post-production punch-in"
+    }
+   ],
+   "dur": 8,
+   "chip": "Guess the country",
+   "title": "ONE COUNTRY. FIVE NUMBERS.",
+   "vo": [
+    "One number. One mystery country.",
+    "Most people score worse than a chimp on world facts. Can you beat one?"
+   ],
+   "transition": "freeze frame, title slams in"
+  },
+  {
+   "id": "B02",
+   "type": "gfx",
+   "url": null,
+   "actions": [],
+   "dur": 13,
+   "chip": "Play along",
+   "title": "You vs the chimp",
+   "vo": [
+    "Ten rounds, fifty points. A chimp picking at random scores about {CHIMP_SCORE}.",
+    "Play along, keep your score, and I will show you where every number comes from."
+   ],
+   "transition": "wipe to quiz",
+   "visual": "Programmatic scoreboard on #1a1300: left side \"YOU\", right side a cartoon chimp with a banana and the score the app quotes for random guessing. Amber #ffb000 type. Cartoon bulldozer pushes the title in.",
+   "optionalGen": {
+    "aiLabel": true,
+    "aiLabelPlacement": "Burn an 'AI-generated' label into the top-left corner for the full duration of the clip, tick YouTube's altered or synthetic content disclosure, and repeat it in the description.",
+    "prompt": "3D cartoon chimpanzee sitting at a quiz-show desk, smugly holding a banana like a microphone, warm amber studio lighting, dark brown background, playful, no text, no logos, no numbers, 4 seconds"
+   }
+  },
+  {
+   "id": "B03",
+   "type": "rec",
+   "url": "https://azenha.ai/bulldozer/quiz/",
+   "actions": [
+    {
+     "do": "continue",
+     "note": "round 1 is already on screen from B01"
+    },
+    {
+     "do": "wait",
+     "ms": 5000
+    },
+    {
+     "do": "click",
+     "sel": "#q-more"
+    },
+    {
+     "do": "wait",
+     "ms": 4000
+    },
+    {
+     "do": "overlay",
+     "note": "3-second countdown graphic"
+    },
+    {
+     "do": "click",
+     "sel": ".q-opt",
+     "note": "click the answer you believe is right; wrong answers are fine and make better TV"
+    },
+    {
+     "do": "wait",
+     "ms": 2500
+    },
+    {
+     "do": "zoom",
+     "sel": "main >> text=It was",
+     "note": "post-production punch-in"
+    }
+   ],
+   "dur": 28,
+   "chip": "Round 1",
+   "title": "Lock in your answer",
+   "vo": [
+    "Round one. The first clue: {R1_CLUE1}.",
+    "Four options. Answer now for five points, or buy another clue for one point less.",
+    "Second clue: {R1_CLUE2}. Three, two, one.",
+    "It was {R1_COUNTRY}."
+   ],
+   "transition": "cut",
+   "note": "Do not click \"Full profile\" here; the quiz tab must stay on round 1 for B07. The profile in B05 is opened by URL."
+  },
+  {
+   "id": "B04",
+   "type": "rec",
+   "url": "https://azenha.ai/bulldozer/",
+   "actions": [
+    {
+     "do": "goto",
+     "url": "https://azenha.ai/bulldozer/"
+    },
+    {
+     "do": "dismiss",
+     "conditional": true,
+     "sels": [
+      "#bd-app-x",
+      "#a2hs-x"
+     ],
+     "note": "click each only if it is present and visible"
+    },
+    {
+     "do": "scroll",
+     "to": "main >> text=Globe"
+    },
+    {
+     "do": "drag",
+     "sel": "main canvas >> nth=0",
+     "from": [
+      0.3,
+      0.5
+     ],
+     "to": [
+      0.8,
+      0.5
+     ],
+     "ms": 2500
+    },
+    {
+     "do": "click",
+     "sel": "main button:has-text(\"Happiness\")"
+    },
+    {
+     "do": "wait",
+     "ms": 1300
+    },
+    {
+     "do": "click",
+     "sel": "main button:has-text(\"Corruption (CPI)\")"
+    },
+    {
+     "do": "wait",
+     "ms": 1300
+    },
+    {
+     "do": "click",
+     "sel": "main button:has-text(\"Life expectancy\")"
+    },
+    {
+     "do": "wait",
+     "ms": 1300
+    },
+    {
+     "do": "click",
+     "sel": "main button:has-text(\"Flat map\")"
+    },
+    {
+     "do": "wait",
+     "ms": 1500
+    },
+    {
+     "do": "click",
+     "sel": "main canvas >> nth=0",
+     "at": [
+      0.5,
+      0.35
+     ],
+     "note": "click a country to open its indicator card"
+    }
+   ],
+   "dur": 20,
+   "chip": "The whole world, scored",
+   "title": "Spin the globe",
+   "vo": [
+    "Where do those clues come from? This globe scores {BD_COUNTRIES_SCORED} countries on open data.",
+    "Switch the lens. Happiness. Corruption. Life expectancy.",
+    "Today's overall leaders are {GLOBE_LEADERS}. Click any country for its key numbers."
+   ],
+   "transition": "zoom into the clicked country"
+  },
+  {
+   "id": "B05",
+   "type": "rec",
+   "url": "https://azenha.ai/bulldozer/geo/",
+   "actions": [
+    {
+     "do": "goto",
+     "url": "https://azenha.ai/bulldozer/geo/?c={R1_ISO3}",
+     "note": "open in a second tab; ?c=PRT style ISO-3 codes verified"
+    },
+    {
+     "do": "dismiss",
+     "conditional": true,
+     "sels": [
+      "#bd-app-x",
+      "#a2hs-x"
+     ],
+     "note": "click each only if it is present and visible"
+    },
+    {
+     "do": "wait",
+     "ms": 1500
+    },
+    {
+     "do": "zoom",
+     "sel": "main >> text=GDP PER CAPITA",
+     "note": "post-production punch-in"
+    },
+    {
+     "do": "scroll",
+     "to": "main >> text=Statistics"
+    },
+    {
+     "do": "wait",
+     "ms": 2000
+    },
+    {
+     "do": "scroll",
+     "by": 500,
+     "note": "do not click \"Show all\": the expanded lists contain duplicate rows"
+    },
+    {
+     "do": "hover",
+     "sel": "#country table tr a >> nth=0",
+     "note": "each indicator name is a link to its dataset page, which names the source"
+    },
+    {
+     "do": "zoom",
+     "sel": "#cc-export",
+     "note": "post-production punch-in"
+    }
+   ],
+   "dur": 26,
+   "chip": "Country profile",
+   "title": "One country, every indicator",
+   "vo": [
+    "Here is the full file on {R1_COUNTRY}. A row of headline tiles, each with a world rank.",
+    "Then every statistic by topic. Economy, health, education, governance.",
+    "Every row links to its source. And you can download the lot as a spreadsheet."
+   ],
+   "transition": "scroll on"
+  },
+  {
+   "id": "B06",
+   "type": "rec",
+   "url": "https://azenha.ai/bulldozer/geo/#similar",
+   "actions": [
+    {
+     "do": "continue"
+    },
+    {
+     "do": "scroll",
+     "to": "#similar"
+    },
+    {
+     "do": "wait",
+     "ms": 1500
+    },
+    {
+     "do": "zoom",
+     "sel": "#similar",
+     "note": "post-production punch-in"
+    },
+    {
+     "do": "scroll",
+     "to": "#compare"
+    },
+    {
+     "do": "wait",
+     "ms": 2500
+    }
+   ],
+   "dur": 18,
+   "chip": "Similar countries",
+   "title": "Statistical twins",
+   "vo": [
+    "My favourite trick: statistical twins. Across {R1_INDICATORS} indicators, the closest match to {R1_COUNTRY} is {R1_SIMILAR_TOP}.",
+    "Below, put up to five countries side by side, with the better value highlighted."
+   ],
+   "transition": "whoosh back to quiz"
+  },
+  {
+   "id": "B07",
+   "type": "rec",
+   "url": "https://azenha.ai/bulldozer/quiz/",
+   "actions": [
+    {
+     "do": "return",
+     "note": "back to the quiz tab"
+    },
+    {
+     "do": "click",
+     "sel": "#q-next"
+    },
+    {
+     "do": "wait",
+     "ms": 5000
+    },
+    {
+     "do": "overlay",
+     "note": "3-second countdown graphic"
+    },
+    {
+     "do": "click",
+     "sel": ".q-opt",
+     "note": "answer on the first clue for 5 points"
+    },
+    {
+     "do": "wait",
+     "ms": 2500
+    },
+    {
+     "do": "zoom",
+     "sel": "main >> text=It was",
+     "note": "post-production punch-in"
+    }
+   ],
+   "dur": 20,
+   "chip": "Round 2",
+   "title": "Double or nothing",
+   "vo": [
+    "Round two. One clue only this time: {R2_CLUE1}.",
+    "No help. Trust your gut. Three, two, one.",
+    "{R2_COUNTRY}. If you got that from a single number, you are officially ahead of the chimp."
+   ],
+   "transition": "cut"
+  },
+  {
+   "id": "B08",
+   "type": "rec",
+   "url": "https://azenha.ai/bulldozer/explore/#bubble",
+   "actions": [
+    {
+     "do": "goto",
+     "url": "https://azenha.ai/bulldozer/explore/#bubble"
+    },
+    {
+     "do": "dismiss",
+     "conditional": true,
+     "sels": [
+      "#bd-app-x",
+      "#a2hs-x"
+     ],
+     "note": "click each only if it is present and visible"
+    },
+    {
+     "do": "setRange",
+     "sel": "#bub-year",
+     "value": 0
+    },
+    {
+     "do": "wait",
+     "ms": 1000
+    },
+    {
+     "do": "click",
+     "sel": "#bub-play"
+    },
+    {
+     "do": "wait",
+     "ms": 18000
+    },
+    {
+     "do": "hover",
+     "sel": "#bubble svg circle >> nth=10"
+    }
+   ],
+   "dur": 28,
+   "chip": "200 years in 20 seconds",
+   "title": "Press play on the world",
+   "vo": [
+    "Why is the quiz so hard? Because the world in our heads is out of date.",
+    "Each bubble is a country. Right is richer, up is longer lives, size is population.",
+    "We start in {BUBBLE_START_YEAR}. Press play.",
+    "Watch everybody drift up and to the right, all the way to {BUBBLE_END_YEAR}. The picture you learned at school has moved."
+   ],
+   "transition": "match cut on the last frame"
+  },
+  {
+   "id": "B09",
+   "type": "rec",
+   "url": "https://azenha.ai/bulldozer/explore/#distribution",
+   "actions": [
+    {
+     "do": "goto",
+     "url": "https://azenha.ai/bulldozer/explore/#distribution"
+    },
+    {
+     "do": "click",
+     "sel": "#distribution button:has-text(\"Beeswarm\")"
+    },
+    {
+     "do": "wait",
+     "ms": 2500
+    },
+    {
+     "do": "click",
+     "sel": "#distribution button:has-text(\"Bar race\")"
+    },
+    {
+     "do": "wait",
+     "ms": 800
+    },
+    {
+     "do": "click",
+     "sel": "#distribution button:has-text(\"Play\")"
+    },
+    {
+     "do": "wait",
+     "ms": 8000
+    }
+   ],
+   "dur": 16,
+   "chip": "Bar race",
+   "title": "Rankings that move",
+   "vo": [
+    "Same idea, different view. Every country as a dot, or as an animated ranking.",
+    "Pick any of hundreds of datasets and watch the order change over the years."
+   ],
+   "transition": "slide left"
+  },
+  {
+   "id": "B10",
+   "type": "rec",
+   "url": "https://azenha.ai/bulldozer/explore/#correlation",
+   "actions": [
+    {
+     "do": "goto",
+     "url": "https://azenha.ai/bulldozer/explore/#correlation"
+    },
+    {
+     "do": "wait",
+     "ms": 1500
+    },
+    {
+     "do": "hover",
+     "sel": "#correlation table td >> nth=40",
+     "path": "sweep along one row"
+    },
+    {
+     "do": "zoom",
+     "sel": "#correlation >> text=Strongest link",
+     "note": "post-production punch-in"
+    },
+    {
+     "do": "scroll",
+     "to": "#heatmap"
+    },
+    {
+     "do": "click",
+     "sel": "#heatmap button:has-text(\"Top 10\")"
+    },
+    {
+     "do": "wait",
+     "ms": 2500
+    }
+   ],
+   "dur": 22,
+   "chip": "What moves together",
+   "title": "The correlation grid",
+   "vo": [
+    "Now the detective board. Green squares move together, red squares move apart.",
+    "The strongest link on the grid right now is {CORR_STRONGEST}.",
+    "Correlation is not cause. But it is a great place to find your next question."
+   ],
+   "transition": "whoosh back to quiz"
+  },
+  {
+   "id": "B11",
+   "type": "rec",
+   "url": "https://azenha.ai/bulldozer/quiz/",
+   "actions": [
+    {
+     "do": "return"
+    },
+    {
+     "do": "click",
+     "sel": "#q-next"
+    },
+    {
+     "do": "wait",
+     "ms": 4000
+    },
+    {
+     "do": "click",
+     "sel": "#q-more"
+    },
+    {
+     "do": "wait",
+     "ms": 2500
+    },
+    {
+     "do": "click",
+     "sel": "#q-more"
+    },
+    {
+     "do": "wait",
+     "ms": 2500
+    },
+    {
+     "do": "click",
+     "sel": ".q-opt"
+    },
+    {
+     "do": "wait",
+     "ms": 2500
+    },
+    {
+     "do": "zoom",
+     "sel": "main >> text=It was",
+     "note": "post-production punch-in"
+    }
+   ],
+   "dur": 20,
+   "chip": "Round 3",
+   "title": "Last featured round",
+   "vo": [
+    "Round three. First clue: {R3_CLUE1}.",
+    "Too hard? Reveal more. Each clue costs a point, and the fifth clue is the flag.",
+    "Final answer. It was {R3_COUNTRY}."
+   ],
+   "transition": "cut"
+  },
+  {
+   "id": "B12",
+   "type": "rec",
+   "url": "https://azenha.ai/bulldozer/stories/happiest-countries/",
+   "actions": [
+    {
+     "do": "goto",
+     "url": "https://azenha.ai/bulldozer/stories/happiest-countries/"
+    },
+    {
+     "do": "dismiss",
+     "conditional": true,
+     "sels": [
+      "#bd-app-x",
+      "#a2hs-x"
+     ],
+     "note": "click each only if it is present and visible"
+    },
+    {
+     "do": "wait",
+     "ms": 2000
+    },
+    {
+     "do": "scroll",
+     "to": "main >> text=The top 20"
+    },
+    {
+     "do": "wait",
+     "ms": 2500
+    },
+    {
+     "do": "scroll",
+     "to": "main >> text=Each doubling of income"
+    },
+    {
+     "do": "hover",
+     "sel": "main svg circle >> nth=20"
+    },
+    {
+     "do": "wait",
+     "ms": 2500
+    },
+    {
+     "do": "goto",
+     "url": "https://azenha.ai/bulldozer/stories/what-people-die-of/"
+    },
+    {
+     "do": "wait",
+     "ms": 3000
+    }
+   ],
+   "dur": 24,
+   "chip": "Data stories",
+   "title": "The numbers, with a plot",
+   "vo": [
+    "Prefer a story? This one is the World Happiness Report.",
+    "Number one this year is {WHR_TOP}.",
+    "The chart shows what money has to do with it: {WHR_INCOME_GAIN}.",
+    "Another explains why a high share of deaths from cancer can be a sign of a long life."
+   ],
+   "transition": "slide left"
+  },
+  {
+   "id": "B13",
+   "type": "rec",
+   "url": "https://azenha.ai/bulldozer/explore/#index",
+   "actions": [
+    {
+     "do": "goto",
+     "url": "https://azenha.ai/bulldozer/explore/#index"
+    },
+    {
+     "do": "dismiss",
+     "conditional": true,
+     "sels": [
+      "#bd-app-x",
+      "#a2hs-x"
+     ],
+     "note": "click each only if it is present and visible"
+    },
+    {
+     "do": "wait",
+     "ms": 1500
+    },
+    {
+     "do": "select",
+     "sel": "#ixb-add",
+     "value": "whr-happiness"
+    },
+    {
+     "do": "wait",
+     "ms": 1200
+    },
+    {
+     "do": "select",
+     "sel": "#ixb-add",
+     "value": "wb-life-expectancy"
+    },
+    {
+     "do": "wait",
+     "ms": 1200
+    },
+    {
+     "do": "select",
+     "sel": "#ixb-add",
+     "value": "v-dem-v2x-libdem"
+    },
+    {
+     "do": "wait",
+     "ms": 1200
+    },
+    {
+     "do": "setRange",
+     "sel": "#index input[type=range] >> nth=-1",
+     "value": 3,
+     "note": "drag the weight of the last indicator up"
+    },
+    {
+     "do": "wait",
+     "ms": 1500
+    },
+    {
+     "do": "click",
+     "sel": "#index button:has-text(\"×\") >> nth=0",
+     "note": "remove one default indicator to show the ranking reshuffle"
+    },
+    {
+     "do": "wait",
+     "ms": 1500
+    },
+    {
+     "do": "zoom",
+     "sel": "#index >> text=Your index",
+     "note": "post-production punch-in"
+    },
+    {
+     "do": "click",
+     "sel": "#index button:has-text(\"Copy link\")"
+    }
+   ],
+   "dur": 28,
+   "chip": "Index builder",
+   "title": "Build your own \"best country\" ranking",
+   "vo": [
+    "Now the part where you get to be the judge. The index builder.",
+    "Pick the things you care about. Happiness. Long lives. Democracy. Low inflation. Give each one a weight.",
+    "It ranks {IDX_RANKED} countries on my formula. My top three: {IDX_TOP3}.",
+    "Change one weight and the podium reshuffles. Then copy the link and start an argument with a friend."
+   ],
+   "transition": "cut"
+  },
+  {
+   "id": "B14",
+   "type": "rec",
+   "url": "https://azenha.ai/bulldozer/ask/",
+   "actions": [
+    {
+     "do": "goto",
+     "url": "https://azenha.ai/bulldozer/ask/"
+    },
+    {
+     "do": "css",
+     "css": "#ai-read{filter:blur(8px)}",
+     "note": "blur the \"Read about AI\" list under the form for the whole shot: it shows real names and third-party headlines. Or crop the frame above it."
+    },
+    {
+     "do": "dismiss",
+     "conditional": true,
+     "sels": [
+      "#bd-app-x",
+      "#a2hs-x"
+     ],
+     "note": "click each only if it is present and visible"
+    },
+    {
+     "do": "type",
+     "sel": "#ask-country",
+     "text": "Portugal",
+     "delayMs": 60
+    },
+    {
+     "do": "click",
+     "sel": "main button:has-text(\"How rich is it compared to the world?\")"
+    },
+    {
+     "do": "click",
+     "sel": "#ask-go"
+    },
+    {
+     "do": "wait",
+     "ms": 12000
+    },
+    {
+     "do": "zoom",
+     "sel": "main >> text=AI ANSWER",
+     "note": "post-production punch-in"
+    },
+    {
+     "do": "click",
+     "sel": "main >> text=See every figure for this country"
+    }
+   ],
+   "dur": 24,
+   "chip": "Ask AI (beta)",
+   "title": "Ask a question about any country",
+   "vo": [
+    "Or just ask. Type a country, pick a question.",
+    "The A I writes the answer using only the site's own published figures, and holds back any number it cannot find there.",
+    "The answer on screen says: {ASK_ANSWER_GIST}.",
+    "One click takes you to every figure behind it."
+   ],
+   "transition": "slide left",
+   "note": "Verified working: Portugal + \"How rich is it compared to the world?\" returned an answer in about 10 s."
+  },
+  {
+   "id": "B15",
+   "type": "rec",
+   "url": "https://azenha.ai/bulldozer/markets/",
+   "actions": [
+    {
+     "do": "goto",
+     "url": "https://azenha.ai/bulldozer/markets/"
+    },
+    {
+     "do": "dismiss",
+     "conditional": true,
+     "sels": [
+      "#bd-app-x",
+      "#a2hs-x"
+     ],
+     "note": "click each only if it is present and visible"
+    },
+    {
+     "do": "wait",
+     "ms": 2500
+    },
+    {
+     "do": "scroll",
+     "to": "main >> text=Largest companies"
+    },
+    {
+     "do": "wait",
+     "ms": 2500
+    },
+    {
+     "do": "goto",
+     "url": "https://azenha.ai/bulldozer/surveys/"
+    },
+    {
+     "do": "wait",
+     "ms": 3000
+    },
+    {
+     "do": "goto",
+     "url": "https://azenha.ai/bulldozer/economy/"
+    },
+    {
+     "do": "wait",
+     "ms": 2500
+    }
+   ],
+   "dur": 20,
+   "chip": "Biz + Polls + Macro",
+   "title": "Companies, opinions, economies",
+   "vo": [
+    "There is more in the pit. Stock markets and the biggest companies by country.",
+    "A map of the world's values, built from opinion surveys.",
+    "And a weekly table of the economy for dozens of countries, each figure with its date."
+   ],
+   "transition": "cut"
+  },
+  {
+   "id": "B16",
+   "type": "rec",
+   "url": "https://azenha.ai/bulldozer/dataset/wb-life-expectancy/",
+   "actions": [
+    {
+     "do": "goto",
+     "url": "https://azenha.ai/bulldozer/dataset/wb-life-expectancy/"
+    },
+    {
+     "do": "dismiss",
+     "conditional": true,
+     "sels": [
+      "#bd-app-x",
+      "#a2hs-x"
+     ],
+     "note": "click each only if it is present and visible"
+    },
+    {
+     "do": "zoom",
+     "sel": "main >> text=Source:",
+     "note": "post-production punch-in"
+    },
+    {
+     "do": "click",
+     "sel": "main button:has-text(\"Copy citation\")"
+    },
+    {
+     "do": "click",
+     "sel": "main button:has-text(\"Map\")"
+    },
+    {
+     "do": "wait",
+     "ms": 2500
+    }
+   ],
+   "dur": 16,
+   "chip": "Every number sourced",
+   "title": "Source. Licence. Download.",
+   "vo": [
+    "And this is the promise behind all of it. Every dataset shows its source, its licence and the date it was read.",
+    "Download the data, or copy a ready-made citation."
+   ],
+   "transition": "whoosh back to quiz"
+  },
+  {
+   "id": "B17",
+   "type": "rec",
+   "url": "https://azenha.ai/bulldozer/quiz/",
+   "actions": [
+    {
+     "do": "return"
+    },
+    {
+     "do": "loop",
+     "times": 7,
+     "note": "play rounds 4 to 10 at normal speed; speed up x8 in post with a round counter overlay"
+    },
+    {
+     "do": "click",
+     "sel": "#q-next",
+     "note": "after the round 10 answer, this opens the result screen"
+    },
+    {
+     "do": "wait",
+     "ms": 2000
+    },
+    {
+     "do": "zoom",
+     "sel": "main >> text=You scored",
+     "note": "post-production punch-in"
+    },
+    {
+     "do": "click",
+     "sel": "#q-share"
+    }
+   ],
+   "dur": 22,
+   "chip": "Final score",
+   "title": "You vs the chimp: result",
+   "vo": [
+    "Back to the game. Seven more rounds, fast.",
+    "Final score: {FINAL_SCORE}. The verdict on screen: {FINAL_VERDICT}.",
+    "Remember, the chimp gets about {CHIMP_SCORE}. Post your score in the comments. The copy button gives you the coloured squares."
+   ],
+   "transition": "confetti or banana rain (the app shows its own animation), then cut"
+  },
+  {
+   "id": "B18",
+   "type": "gfx",
+   "url": null,
+   "actions": [],
+   "dur": 14,
+   "chip": "Bulldoze the noise. Mine the signal.",
+   "title": "The payoff",
+   "vo": [
+    "So that is BullDozer. Play with the numbers, see them move, then build your own ranking.",
+    "Every figure is public, sourced and explained. Bulldoze the noise. Mine the signal."
+   ],
+   "transition": "nugget becomes the app icon",
+   "visual": "Programmatic recap on #1a1300: three tiles animate in, \"Play\" (quiz), \"See\" (globe, bubbles, stories), \"Build\" (your own index). Cartoon bulldozer pushes a pile of grey noise off screen and leaves one amber nugget."
+  },
+  {
+   "id": "B19",
+   "type": "end",
+   "url": null,
+   "actions": [],
+   "dur": 12,
+   "chip": "Free. No account. No ads.",
+   "title": "BullDozer. The world in numbers, sourced.",
+   "vo": [
+    "BullDozer is free on the App Store and Google Play, and it works offline.",
+    "Or play right now at azenha dot A I slash bulldozer. Beat the chimp."
+   ],
+   "transition": "hold 3 s for end screen elements",
+   "visual": "End card on #1a1300: app icon, phone mockup with the quiz recorded at 432x768, official App Store and Google Play badges, link azenha.ai/bulldozer in #ffb000."
+  }
+ ],
+ "cutdown": {
+  "aspect": "9:16",
+  "totalDurSec": 76,
+  "scenes": [
+   {
+    "id": "BS1",
+    "type": "rec",
+    "url": "https://azenha.ai/bulldozer/quiz/",
+    "viewport": "432x768",
+    "actions": [
+     {
+      "do": "goto",
+      "url": "https://azenha.ai/bulldozer/quiz/"
+     },
+     {
+      "do": "dismiss",
+      "conditional": true,
+      "sels": [
+       "#bd-app-x",
+       "#a2hs-x"
+      ],
+      "note": "click each only if it is present and visible"
+     },
+     {
+      "do": "click",
+      "sel": "#q-start-btn"
+     },
+     {
+      "do": "wait",
+      "ms": 1500
+     }
+    ],
+    "dur": 9,
+    "chip": "Guess the country",
+    "vo": [
+     "One number. One mystery country.",
+     "Most people score worse than a chimp on world facts. Can you beat one?"
+    ]
+   },
+   {
+    "id": "BS2",
+    "type": "rec",
+    "url": "https://azenha.ai/bulldozer/quiz/",
+    "viewport": "432x768",
+    "actions": [
+     {
+      "do": "continue"
+     },
+     {
+      "do": "wait",
+      "ms": 4000
+     },
+     {
+      "do": "click",
+      "sel": "#q-more"
+     },
+     {
+      "do": "wait",
+      "ms": 3000
+     },
+     {
+      "do": "click",
+      "sel": ".q-opt"
+     },
+     {
+      "do": "wait",
+      "ms": 2500
+     }
+    ],
+    "dur": 16,
+    "chip": "Round 1",
+    "vo": [
+     "Clue one: {R1_CLUE1}. Clue two: {R1_CLUE2}. Lock it in. It was {R1_COUNTRY}."
+    ]
+   },
+   {
+    "id": "BS3",
+    "type": "rec",
+    "url": "https://azenha.ai/bulldozer/explore/#bubble",
+    "viewport": "432x768",
+    "actions": [
+     {
+      "do": "goto",
+      "url": "https://azenha.ai/bulldozer/explore/#bubble"
+     },
+     {
+      "do": "dismiss",
+      "conditional": true,
+      "sels": [
+       "#bd-app-x",
+       "#a2hs-x"
+      ],
+      "note": "click each only if it is present and visible"
+     },
+     {
+      "do": "setRange",
+      "sel": "#bub-year",
+      "value": 0
+     },
+     {
+      "do": "click",
+      "sel": "#bub-play"
+     },
+     {
+      "do": "wait",
+      "ms": 12000
+     }
+    ],
+    "dur": 15,
+    "chip": "200 years, fast",
+    "vo": [
+     "Why is it hard? Because the world moved. Two centuries of income and life expectancy, in a few seconds."
+    ]
+   },
+   {
+    "id": "BS4",
+    "type": "rec",
+    "url": "https://azenha.ai/bulldozer/explore/#index",
+    "viewport": "432x768",
+    "actions": [
+     {
+      "do": "goto",
+      "url": "https://azenha.ai/bulldozer/explore/#index"
+     },
+     {
+      "do": "select",
+      "sel": "#ixb-add",
+      "value": "whr-happiness"
+     },
+     {
+      "do": "wait",
+      "ms": 1500
+     },
+     {
+      "do": "scroll",
+      "by": 300
+     }
+    ],
+    "dur": 14,
+    "chip": "Build your index",
+    "vo": [
+     "Then build your own best country ranking. Pick what matters, set the weights, get a podium."
+    ]
+   },
+   {
+    "id": "BS5",
+    "type": "rec",
+    "url": "https://azenha.ai/bulldozer/quiz/",
+    "viewport": "432x768",
+    "actions": [
+     {
+      "do": "return"
+     },
+     {
+      "do": "loop",
+      "times": 9,
+      "note": "speed up"
+     },
+     {
+      "do": "wait",
+      "ms": 2000
+     }
+    ],
+    "dur": 12,
+    "chip": "Final score",
+    "vo": [
+     "My final score: {FINAL_SCORE}. The chimp gets about {CHIMP_SCORE}. Can you do better?"
+    ]
+   },
+   {
+    "id": "BS6",
+    "type": "end",
+    "url": null,
+    "viewport": null,
+    "actions": [],
+    "dur": 10,
+    "chip": "Free",
+    "vo": [
+     "BullDozer. Free on iPhone and Android. Bulldoze the noise. Mine the signal."
+    ],
+    "visual": "Vertical end card: bulldozer mascot, store badges, azenha.ai/bulldozer."
+   }
+  ]
+ }
+}
