@@ -195,7 +195,7 @@ def levada_base(idx, n, lo, hi, lo2, hi2):
     return im
 
 
-def make_levada(tr, idx, n):
+def make_levada(tr, idx, n, end=False):
     prof = tr["profile"]
     line, dense, (lo, hi), (lo2, hi2) = chart_layers(prof)
     base = levada_base(idx, n, lo, hi, lo2, hi2)
@@ -279,6 +279,9 @@ def make_levada(tr, idx, n):
     audio = [(CD0 + k, 880, 0.18, 0.35) for k in range(3)]
     audio += [(REV, 1046.5, 0.6, 0.25), (REV, 1318.5, 0.6, 0.2), (REV, 1568, 0.7, 0.18)]
     audio += [(DRAW0 + i * 0.5, 440 + 30 * i, 0.06, 0.06) for i in range(12)]
+    if end:  # 3 s studio end card with app icons + socials
+        frame = with_end(frame, DUR, GREEN, CREAM, YEL)
+        DUR += 3.0
     encode(slug, DUR, frame, audio)
     return slug
 
@@ -366,7 +369,89 @@ if __name__ == "__main__":
         data = {x["code"]: x for x in json.load(open(os.path.join(HERE, "..", "ativa", "levadas.json")))["levadas"]
                 if x["island"] == "Madeira"}
         for k, code in enumerate(LEVADAS, 1):
-            make_levada(data[code], k, len(LEVADAS))
+            make_levada(data[code], k, len(LEVADAS), end=(k == 1))
     if "papagaio" in what:
         for k, (en, pt, br) in enumerate(WORDS, 1):
             make_papagaio(k, en, pt, br)
+
+
+# ---------------------------------------------------------------- end card (apps + socials)
+ICON_DIR = os.path.join(HERE, "assets", "icons")
+END_APPS = [("ativa", "Madeira Ativa"), ("papagaio", "PapaGaio"), ("bulldozer", "BullDozer"), ("alfacat", "AlfaCat")]
+END_SOCIAL = [("tiktok", "@azenha.ai"), ("instagram", "@azenhaai"), ("youtube", "@azenhaai")]
+
+
+def _rounded(im, size, radius):
+    im = im.convert("RGBA").resize((size, size), Image.LANCZOS)
+    m = Image.new("L", (size * 4, size * 4), 0)
+    ImageDraw.Draw(m).rounded_rectangle((0, 0, size * 4 - 1, size * 4 - 1), radius * 4, fill=255)
+    im.putalpha(m.resize((size, size), Image.LANCZOS))
+    return im
+
+
+def _glyph(kind, size, col):
+    """Simple generic glyphs (note / camera / play) drawn 4x and downsampled."""
+    s = size * 4
+    im = Image.new("RGBA", (s, s), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    w = s // 11
+    if kind == "instagram":
+        d.rounded_rectangle((w, w, s - w, s - w), s // 4, outline=col, width=w)
+        r = s * .22
+        d.ellipse((s / 2 - r, s / 2 - r, s / 2 + r, s / 2 + r), outline=col, width=w)
+        d.ellipse((s * .70, s * .22, s * .80, s * .32), fill=col)
+    elif kind == "youtube":
+        d.rounded_rectangle((0, s * .18, s, s * .82), s // 5, fill=col)
+        d.polygon([(s * .40, s * .34), (s * .40, s * .66), (s * .68, s * .5)], fill=(0, 0, 0, 0))
+    else:  # tiktok-ish music note
+        d.ellipse((s * .12, s * .58, s * .50, s * .92), fill=col)
+        d.rectangle((s * .40, s * .08, s * .50, s * .76), fill=col)
+        d.pieslice((s * .40, s * .08 - s * .30, s * .92, s * .40), 90, 180, fill=col)
+        d.rectangle((s * .50, s * .08, s * .66, s * .14), fill=col)
+    return im.resize((size, size), Image.LANCZOS)
+
+
+_END_CACHE = {}
+
+
+def end_card(bg, fg, accent):
+    key = (bg, fg, accent)
+    if key in _END_CACHE:
+        return _END_CACHE[key]
+    im = Image.new("RGB", (W, H), hexc(bg)[:3])
+    d = ImageDraw.Draw(im, "RGBA")
+    ctext(d, 330, "Azenha.AI", font(130, "Black"), hexc(fg))
+    ctext(d, 490, "Data studio · Funchal, Madeira", font(42, "Medium", False), hexc(fg, 190))
+    ctext(d, 640, "OUR APPS", font(34, "Bold", False), hexc(accent))
+    sz, gap = 190, 40
+    x0 = (W - (4 * sz + 3 * gap)) / 2
+    for i, (key_, name) in enumerate(END_APPS):
+        ic = _rounded(Image.open(os.path.join(ICON_DIR, key_ + ".png")), sz, 44)
+        x = int(x0 + i * (sz + gap))
+        d.rounded_rectangle((x - 4, 706, x + sz + 4, 714 + sz), 48, outline=hexc(fg, 90), width=3)
+        im.paste(ic, (x, 710), ic)
+        f = font(30, "SemiBold", False)
+        ctext(d, 920, name, f, hexc(fg, 220), cx=x + sz / 2)
+    ctext(d, 1080, "FOLLOW", font(34, "Bold", False), hexc(accent))
+    gs, colw = 96, 300
+    for i, (kind, handle) in enumerate(END_SOCIAL):
+        cx = W / 2 + (i - 1) * colw
+        g = _glyph(kind, gs, hexc(fg))
+        im.paste(g, (int(cx - gs / 2), 1150), g)
+        ctext(d, 1270, handle, font(36, "Bold", False), hexc(fg), cx=cx)
+    ctext(d, 1420, "azenha.ai", font(64, "Black"), hexc(accent))
+    _END_CACHE[key] = im
+    return im
+
+
+def with_end(frame_fn, t_end, bg, fg, accent, fade=0.4):
+    """Wrap a frame function: after t_end crossfade into the end card."""
+    def f(t):
+        if t < t_end:
+            return frame_fn(t)
+        card = end_card(bg, fg, accent)
+        a = clamp((t - t_end) / fade)
+        if a >= 1:
+            return card
+        return Image.blend(frame_fn(min(t, t_end)).convert("RGB"), card, a)
+    return f
