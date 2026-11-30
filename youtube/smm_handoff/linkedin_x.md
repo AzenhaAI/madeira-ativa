@@ -6,11 +6,11 @@
 
 | Дата | Файл | Угол подачи |
 |---|---|---|
-| Вт 1.12 | `app_videos/alfacat/alfacat_nvidia_case_file_1920x1080_en.mp4` | как мы строим инструменты анализа без «советов». Обязательно «Not investment advice» |
+| Вт 1.12 | `video_cultural_map/bulldozer_cultural_map_1920x1080.mp4` (ссылка на YouTube) | World Values Survey: что открытые данные говорят о ценностях 63 стран |
+| Пт 4.12 | `app_videos/alfacat/alfacat_nvidia_case_file_1920x1080_en.mp4` | как мы строим инструменты анализа без «советов». Обязательно «Not investment advice» |
 | Чт 3.12 | `ready/shorts_9x16/azenha_studio_reel_1080x1920.mp4` | кто мы |
 | Вт 8.12 | `app_videos/bulldozer/bulldozer_chimp_quiz_1920x1080_en.mp4` | открытые данные, источники у каждой цифры |
 | Чт 10.12 | карусель (текст) | как сделан квиз про Португалию: World Bank, Global Peace Index, Our World in Data |
-| Вт 15.12 | `video_cultural_map/…` | ссылка на YouTube или нарезка 60 с (заказать в сессии Video Generation) |
 | Чт 17.12 | `app_videos/papagaio/papagaio_day_in_madeira_1920x1080_en.mp4` | экспаты и релокация |
 | Вт 22.12 | `video_madeira_docs/azenha_water_mills_of_madeira_1920x1080_en_subs.mp4` | «why we're called Azenha» |
 

@@ -46,22 +46,22 @@
 
 ---
 
-## 3. Календарь (первым идёт квиз про Португалию)
+## 3. Календарь (первым идёт квиз про Португалию, первый длинный ролик — Cultural Map)
 
 | Дата | Тип | Файл | ИИ-метка | Заметка |
 |---|---|---|---|---|
 | **Пн 30.11, 19:00** | Short | `ready/shorts_9x16/bulldozer_guess_country_prt_1080x1920.mp4` | нет (мультяшный бульдозер) | **Португалия, старт канала.** В описании: «Guess the country from 5 real statistics: azenha.ai/bulldozer» |
-| Вт 1.12, 19:00 | Длинный | `app_videos/alfacat/alfacat_nvidia_case_file_1920x1080_multitrack.mp4` | нет | Данные на 27 ноября, поэтому публикуем рано. Если позже 5.12, сначала перезапишу. Дисклеймер «Not investment advice» добавить и в описание. |
+| **Вт 1.12, 19:00** | Длинный | `video_cultural_map/bulldozer_cultural_map_1920x1080.mp4` | нет (голос синтетический) | **Первый длинный ролик.** Главы в `chapters.txt`. В описании ссылка на квиз про Португалию, в квизе закреплённый комментарий со ссылкой сюда. |
 | Ср 2.12 | Short | `papagaio_coffee_1080x1920.mp4` | нет | |
 | Чт 3.12 | Short | `ativa_tour_short_1080x1920.mp4` | **да** | |
-| Пт 4.12, 19:00 | Длинный | `video_madeira_docs/ativa_how_levadas_were_built_1920x1080.mp4` | нет | |
+| Пт 4.12, 19:00 | Длинный | `app_videos/alfacat/alfacat_nvidia_case_file_1920x1080_multitrack.mp4` | нет | Данные на 27 ноября. Если позже 5.12, сначала перезапишу. Дисклеймер «Not investment advice» добавить и в описание. |
 | Сб 5.12 | Short | `papagaio_comboio_1080x1920.mp4` | нет | |
 | Вс 6.12 | Short | `alfacat_tour_short_1080x1920.mp4` | **да** | |
 | Пн 7.12 | Short | `bulldozer_guess_country_1080x1920.mp4` (Финляндия) | нет | |
 | Вт 8.12, 19:00 | Длинный | `app_videos/bulldozer/bulldozer_chimp_quiz_1920x1080_multitrack.mp4` | нет | В описании: «Post your score in the comments» |
 | Ср 9.12 | Short | `ativa_guess_PR9_1080x1920.mp4` | **да** | Проверить, что PR 9 открыт |
 | Чт 10.12 | Short | `papagaio_quiz_1080x1920.mp4` | нет | |
-| Пт 11.12, 19:00 | Длинный | `video_cultural_map/bulldozer_cultural_map_1920x1080.mp4` | нет (голос синтетический) | Главы в `chapters.txt` |
+| Пт 11.12, 19:00 | Длинный | `video_madeira_docs/ativa_how_levadas_were_built_1920x1080.mp4` | нет | |
 | Сб 12.12 | Short | `bulldozer_tour_short_1080x1920.mp4` | **да** | |
 | Вс 13.12 | Short | `azenha_studio_reel_1080x1920.mp4` | нет | Можно закрепить в профиле |
 | Пн 14.12 | Short | `papagaio_tour_short_1080x1920.mp4` | **да** | |
@@ -70,6 +70,7 @@
 | Чт 17.12 | Short | `alfacat_guess_stock_1080x1920.mp4` | нет | **Перед выходом пересобрать**: данные NVDA на 23 ноября |
 | Пт 18.12, 19:00 | Длинный | `video_madeira_docs/azenha_water_mills_of_madeira_1920x1080.mp4` | нет | Лицензия CC BY-SA 4.0 из-за фото rodízio, автора указать в описании |
 | Вт 22.12, 19:00 | Длинный | `video_madeira_docs/ativa_sport_and_outdoors_1920x1080.mp4` | нет | |
+| после похода | Длинный | Ativa PR 6 (ролика пока нет) | нет, если только своя съёмка | Через ~2 недели после Cultural Map или когда будет материал |
 
 Полные версии туров (`*_tour_1080x1920.mp4`, `*_tour_cafe/balcony/library/hiker_*.mp4`, 45–65 с) лучше не публиковать как Shorts рядом с короткими версиями, иначе одно и то же видео выйдет дважды. Их место на сайте, в Instagram и в YouTube-плейлисте «App tours».
 

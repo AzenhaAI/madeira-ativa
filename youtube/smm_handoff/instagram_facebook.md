@@ -17,9 +17,9 @@
 | Дата | Файл |
 |---|---|
 | Ср 2.12 | Reels: квиз Португалия (кросспост) |
-| Пт 4.12 | `video_madeira_docs/ativa_how_levadas_were_built_1920x1080_en_subs.mp4` |
 | Вс 6.12 | Reels: PapaGaio coffee |
-| Пт 11.12 | `app_videos/bulldozer/bulldozer_chimp_quiz_1920x1080_en.mp4` |
+| Вт 8.12 | `app_videos/bulldozer/bulldozer_chimp_quiz_1920x1080_en.mp4` |
+| Пт 11.12 | `video_madeira_docs/ativa_how_levadas_were_built_1920x1080_en_subs.mp4` |
 | Ср 16.12 | `app_videos/papagaio/papagaio_day_in_madeira_1920x1080_pt.mp4` (на португальскую аудиторию) |
 | Пт 18.12 | `video_madeira_docs/azenha_water_mills_of_madeira_1920x1080_en_subs.mp4` |
 | Вт 22.12 | `video_madeira_docs/ativa_sport_and_outdoors_1920x1080_en_subs.mp4` |

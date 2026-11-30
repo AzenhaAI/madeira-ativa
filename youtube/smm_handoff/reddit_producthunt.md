@@ -6,9 +6,9 @@
 
 | Сабреддит (проверить правила) | Ролик | Дата |
 |---|---|---|
-| r/madeira, r/hiking | левады (YouTube-ссылка или `_en_subs.mp4`) | после 4.12 |
+| r/madeira, r/hiking | левады (YouTube-ссылка или `_en_subs.mp4`) | после 11.12 |
 | r/Portuguese, r/portugal | PapaGaio, квизы `papagaio_quiz` / `coffee` | после 15.12 |
-| r/dataisbeautiful (по правилам — статичная графика, нужен OC-источник) | Cultural Map / квиз про Португалию | после 11.12 |
+| r/dataisbeautiful (по правилам — статичная графика, нужен OC-источник) | Cultural Map / квиз про Португалию | после 1.12 |
 | r/geoguessr, r/geography | квизы BullDozer (`bulldozer_guess_country_*`) | после 30.11 |
 | r/investing и подобные | **не публикуем** AlfaCat — риск, что примут за рекламу или совет | — |
 

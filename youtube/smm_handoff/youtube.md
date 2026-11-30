@@ -6,13 +6,14 @@
 
 | Дата | Файл для загрузки | Субтитры и дубляж | Обложка | ИИ |
 |---|---|---|---|---|
-| Вт 1.12 | `app_videos/alfacat/alfacat_nvidia_case_file_1920x1080_multitrack.mp4` | `.en/.pt/.de/.ru.srt`; дубляж `.pt/.de/.ru.m4a` | `thumb_alfacat_1280x720.jpg` | нет |
-| Пт 4.12 | `video_madeira_docs/ativa_how_levadas_were_built_1920x1080.mp4` | `.en.srt` | `thumb_levadas_1280x720.jpg` | нет |
+| Вт 1.12 | `video_cultural_map/bulldozer_cultural_map_1920x1080.mp4` — **первый длинный ролик канала**; в описании дать ссылку на квиз про Португалию, а в квизе закрепить комментарий со ссылкой на это видео | `.en.srt` | `thumbnail_1280x720.jpg` | нет |
+| Пт 4.12 | `app_videos/alfacat/alfacat_nvidia_case_file_1920x1080_multitrack.mp4` (данные на 27.11; позже 5.12 сначала перезаписать) | `.en/.pt/.de/.ru.srt`; дубляж `.pt/.de/.ru.m4a` | `thumb_alfacat_1280x720.jpg` | нет |
 | Вт 8.12 | `app_videos/bulldozer/bulldozer_chimp_quiz_1920x1080_multitrack.mp4` | 4 SRT + 3 m4a | `thumb_bulldozer_1280x720.jpg` | нет |
-| Пт 11.12 | `video_cultural_map/bulldozer_cultural_map_1920x1080.mp4` | `.en.srt` | `thumbnail_1280x720.jpg` | нет |
+| Пт 11.12 | `video_madeira_docs/ativa_how_levadas_were_built_1920x1080.mp4` | `.en.srt` | `thumb_levadas_1280x720.jpg` | нет |
 | Вт 15.12 | `app_videos/papagaio/papagaio_day_in_madeira_1920x1080_multitrack.mp4` | 4 SRT + 3 m4a | `thumb_papagaio_1280x720.jpg` | нет |
 | Пт 18.12 | `video_madeira_docs/azenha_water_mills_of_madeira_1920x1080.mp4` | `.en.srt` | `thumb_mills_1280x720.jpg` | нет (CC BY-SA, указать автора фото) |
 | Вт 22.12 | `video_madeira_docs/ativa_sport_and_outdoors_1920x1080.mp4` | `.en.srt` | `thumb_sport_1280x720.jpg` | нет |
+| ~15–29.12 | Ativa PR 6 (после похода со съёмкой; ролика ещё нет) | | `20_thumb_ativa_pr6.jpg` | нет, если только своя съёмка |
 
 - **Главы** для описания лежат в `*_chapters.txt` (у Cultural Map — `chapters.txt`).
 - **Конечная заставка** на последние 10–20 с.
