@@ -33,7 +33,7 @@ def make_miut(slug, kicker, years, vals, fmtv, label_tpl, punch, final_idx=-1, d
     final_idx %= len(vals)
     hi_year = years[final_idx]
     T0, T1, TP, TC = 1.0, 6.5, 7.2, 9.4
-    bx0, bx1, by0, by1 = 110, 970, 1080, 1430
+    bx0, bx1, by0, by1 = 110, 890, 960, 1270
     n = len(vals)
     vmax = max(vals)
     bw = (bx1 - bx0) / n
@@ -67,18 +67,18 @@ def make_miut(slug, kicker, years, vals, fmtv, label_tpl, punch, final_idx=-1, d
         # big number
         idx = final_idx if t >= T1 else min(int(k), n - 1)
         s = fmtv(vals[idx])
-        f = mv.fit(d, s, "Black", 260, 940)
+        f = mv.fit(d, s, "Black", 240, 900)
         bb = d.textbbox((0, 0), s, font=f)
-        d.text((W / 2 - (bb[0] + bb[2]) / 2, 610), s, font=f, fill=hexc(CREAM if t < T1 else YEL))
-        ctext(d, 940, label_tpl.format(year=years[idx]), font(44, "Bold", False),
+        d.text((W / 2 - (bb[0] + bb[2]) / 2, 560), s, font=f, fill=hexc(CREAM if t < T1 else YEL))
+        ctext(d, 850, label_tpl.format(year=years[idx]), font(44, "Bold", False),
               hexc(CREAM, int(230 * ease((t - 0.6) / 0.4))))
         if t >= TP:
             q = back((t - TP) / 0.45)
             lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
             ld = ImageDraw.Draw(lay)
-            ff = mv.fit(ld, punch, "Black", 80, 900)
+            ff = mv.fit(ld, punch, "Black", 66, 860)
             tw = ld.textlength(punch, font=ff)
-            y = 1500 + int(40 * (1 - clamp(q)))
+            y = 1355 + int(40 * (1 - clamp(q)))
             ld.rounded_rectangle((W / 2 - tw / 2 - 36, y, W / 2 + tw / 2 + 36, y + ff.size + 44), 40, fill=hexc(YEL))
             ctext(ld, y + 14, punch, ff, hexc(GREEN))
             overlay(im, lay, clamp(q))
@@ -86,8 +86,9 @@ def make_miut(slug, kicker, years, vals, fmtv, label_tpl, punch, final_idx=-1, d
             q = ease((t - TC) / 0.5)
             lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
             ld = ImageDraw.Draw(lay)
-            ctext(ld, 1690, "Every edition, every number", font(42, "Bold", False), hexc(YEL))
-            ctext(ld, 1745, mv.cta("azenha.ai/ativa"), font(36, "Medium", False), hexc(CREAM, 210))
+            line = "Every edition: " + mv.cta("azenha.ai/ativa")
+            ld.rectangle((0, 438, W, 508), fill=hexc(GREEN))
+            ctext(ld, 450, line, mv.fit(ld, line, "Bold", 40, 900), hexc(YEL))
             overlay(im, lay, q)
         return im
 

@@ -122,7 +122,10 @@ def encode(slug, dur, frame_fn, audio_events):
 
 # ---------------------------------------------------------------- Ativa: guess the levada
 GREEN, CREAM, YEL = "#1f4d32", "#f5f2ea", "#ffd229"
-CX0, CX1, CY0, CY1 = 110, 970, 560, 1150  # chart box (inside TikTok safe zone)
+# Safe zone measured on a real TikTok post: caption + labels cover everything below y~1490,
+# the button column covers x>930 from y~900 down. Keep all content above/left of that.
+SAFE_BOTTOM = 1490
+CX0, CX1, CY0, CY1 = 110, 890, 540, 1000  # chart box
 SS = 2  # supersampling for the chart line
 
 LEVADAS = ["PR 6", "PR 1", "PR 9", "PR 8", "PR 1.2", "PR 1.1"]
@@ -206,9 +209,9 @@ def make_levada(tr, idx, n, end=False, slug=None):
     cov = base.copy()
     cov.paste(line, (0, 0), line)
     d = ImageDraw.Draw(cov, "RGBA")
-    ctext(d, 1300, "Can you name", font(78, "Black"), hexc(CREAM))
-    ctext(d, 1395, "this trail?", font(78, "Black"), hexc(CREAM))
-    ctext(d, 1530, "Answer in 3 · 2 · 1", font(44, "SemiBold", False), hexc(YEL))
+    ctext(d, 1130, "Can you name", font(78, "Black"), hexc(CREAM))
+    ctext(d, 1225, "this trail?", font(78, "Black"), hexc(CREAM))
+    ctext(d, 1350, "Answer in 3 · 2 · 1", font(44, "SemiBold", False), hexc(YEL))
     cov.convert("RGB").save(os.path.join(OUT, f"{slug}_cover.png"))
 
     def frame(t):
@@ -232,8 +235,8 @@ def make_levada(tr, idx, n, end=False, slug=None):
             d.text((lx, ly), lab, font=f, fill=hexc(CREAM))
         if t < REV:
             a = int(255 * ease((t - 0.3) / 0.6))
-            ctext(d, 1290, "Which levada is this?", font(64, "Black"), hexc(CREAM, a))
-            ctext(d, 1375, "Comment your guess before the reveal", font(36, "Medium", False), hexc(CREAM, int(a * 0.75)))
+            ctext(d, 1110, "Which levada is this?", font(64, "Black"), hexc(CREAM, a))
+            ctext(d, 1195, "Comment your guess before the reveal", font(36, "Medium", False), hexc(CREAM, int(a * 0.75)))
         if CD0 <= t < REV:
             k = int(t - CD0)
             ph = (t - CD0) - k
@@ -244,33 +247,35 @@ def make_levada(tr, idx, n, end=False, slug=None):
             lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
             ld = ImageDraw.Draw(lay)
             bb = ld.textbbox((0, 0), num, font=f)
-            ld.text((W / 2 - (bb[0] + bb[2]) / 2, 1640 - (bb[1] + bb[3]) / 2 - 60), num, font=f, fill=hexc(YEL, alpha))
+            ld.text((W / 2 - (bb[0] + bb[2]) / 2, 1370 - (bb[1] + bb[3]) / 2), num, font=f, fill=hexc(YEL, alpha))
             im.paste(lay, (0, 0), lay)
         if t >= REV:
             p = ease((t - REV) / 0.5)
             lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
             ld = ImageDraw.Draw(lay)
-            y0 = 1230 + int(60 * (1 - p))
+            y0 = 1105 + int(60 * (1 - p))
             # PR code pill
             code = tr["code"]
-            f = font(120, "Black")
+            f = font(108, "Black")
             tw = ld.textlength(code, font=f)
-            ld.rounded_rectangle((W / 2 - tw / 2 - 44, y0, W / 2 + tw / 2 + 44, y0 + 160), 80, fill=hexc(YEL))
+            ld.rounded_rectangle((W / 2 - tw / 2 - 44, y0, W / 2 + tw / 2 + 44, y0 + 146), 73, fill=hexc(YEL))
             ctext(ld, y0 + 8, code, f, hexc(GREEN))
-            nf = fit(ld, tr["name"], "Black", 84, 920)
-            ctext(ld, y0 + 195, tr["name"], nf, hexc(CREAM))
+            nf = fit(ld, tr["name"], "Black", 84, 800)
+            ctext(ld, y0 + 170, tr["name"], nf, hexc(CREAM))
             stats = f"{tr['distance_km']} km   ↑ {fmt(tr['ascent_m'])} m   ↓ {fmt(tr['descent_m'])} m"
-            ctext(ld, y0 + 310, stats, font(48, "Bold", False), hexc(CREAM, 230))
+            ctext(ld, y0 + 278, stats, font(46, "Bold", False), hexc(CREAM, 230))
             if tr.get("status") == "closed":  # official status from levadas.json
-                ctext(ld, y0 + 380, "Closed right now · check before you go", font(36, "Bold", False), hexc("#ff8a7a"))
+                ctext(ld, y0 + 342, "Closed right now · check before you go", font(34, "Bold", False), hexc("#ff8a7a"))
             else:
-                ctext(ld, y0 + 380, f"{fmt(lo)}–{fmt(hi)} m altitude · one way", font(34, "Medium", False), hexc(CREAM, 170))
+                ctext(ld, y0 + 342, f"{fmt(lo)}–{fmt(hi)} m altitude · one way", font(34, "Medium", False), hexc(CREAM, 170))
             overlay(im, lay, p)
             p2 = ease((t - REV - 1.6) / 0.5)
             lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
             ld = ImageDraw.Draw(lay)
-            ctext(ld, 1690, "Play the levada game", font(42, "Bold", False), hexc(YEL))
-            ctext(ld, 1745, cta("azenha.ai/ativa"), font(36, "Medium", False), hexc(CREAM, 210))
+            # CTA replaces the subtitle under the title (the bottom belongs to the app UI)
+            cta_line = "Play the game: " + cta("azenha.ai/ativa")
+            ld.rectangle((0, 440, W, 510), fill=hexc(GREEN))
+            ctext(ld, 452, cta_line, fit(ld, cta_line, "Bold", 40, 900), hexc(YEL))
             overlay(im, lay, p2)
             d = ImageDraw.Draw(im, "RGBA")
             # flash
@@ -317,13 +322,13 @@ def make_papagaio(i, en, pt, br):
         lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
         ld = ImageDraw.Draw(lay)
         dx = int(140 * (1 - p))
-        x0, x1 = 90 + dx, 990 + dx
-        ld.rounded_rectangle((x0, y, x1, y + 300), 40, fill=hexc("#ffffff", 16 if not highlight else 24),
+        x0, x1 = 90 + dx, 920 + dx
+        ld.rounded_rectangle((x0, y, x1, y + 270), 40, fill=hexc("#ffffff", 16 if not highlight else 24),
                              outline=hexc(accent), width=5)
-        lay.alpha_composite(flag, (x0 + 50, y + 44))
-        ld.text((x0 + 50 + flag.width + 24, y + 52), country, font=font(40, "Bold", False), fill=hexc("#ffffff", 200))
-        f = fit(ld, word, "Black", 120, 800)
-        ld.text((x0 + 50, y + 135), word, font=f, fill=hexc("#ffffff"))
+        lay.alpha_composite(flag, (x0 + 50, y + 32))
+        ld.text((x0 + 50 + flag.width + 24, y + 40), country, font=font(40, "Bold", False), fill=hexc("#ffffff", 200))
+        f = fit(ld, word, "Black", 116, 740)
+        ld.text((x0 + 50, y + 118), word, font=f, fill=hexc("#ffffff"))
         overlay(im, lay, p)
 
     def frame(t):
@@ -331,31 +336,31 @@ def make_papagaio(i, en, pt, br):
         d = ImageDraw.Draw(im, "RGBA")
         # hook
         a = ease((t - 0.1) / 0.5)
-        ctext(d, 400, "Same thing. Two words.", font(60, "Black"), hexc("#ffffff", int(255 * a)))
+        ctext(d, 350, "Same thing. Two words.", font(60, "Black"), hexc("#ffffff", int(255 * a)))
         if t >= T_EN:
             p = back((t - T_EN) / 0.45)
             lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
             ld = ImageDraw.Draw(lay)
-            ctext(ld, 520, "in English:", font(40, "Medium", False), hexc("#ffffff", 160))
+            ctext(ld, 455, "in English:", font(40, "Medium", False), hexc("#ffffff", 160))
             f = fit(ld, en.upper(), "Black", int(150 * (0.7 + 0.3 * p)), 900)
-            ctext(ld, 575, en.upper(), f, hexc(PG))
+            ctext(ld, 505, en.upper(), f, hexc(PG))
             overlay(im, lay, clamp(p))
         if t >= T_PT:
-            card(im, 820, fpt, "PORTUGAL", pt, RED, ease((t - T_PT) / 0.5), True)
+            card(im, 730, fpt, "PORTUGAL", pt, RED, ease((t - T_PT) / 0.5), True)
         if t >= T_BR:
-            card(im, 1160, fbr, "BRAZIL", br, PG, ease((t - T_BR) / 0.5), False)
+            card(im, 1030, fbr, "BRAZIL", br, PG, ease((t - T_BR) / 0.5), False)
         if t >= T_Q:
             p = ease((t - T_Q) / 0.5)
             lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
             ld = ImageDraw.Draw(lay)
-            ctext(ld, 1510, "Which one do you say?", font(62, "Black"), hexc("#ffffff"))
+            ctext(ld, 1335, "Which one do you say?", font(62, "Black"), hexc("#ffffff"))
             overlay(im, lay, p)
         if t >= T_CTA:
             p = ease((t - T_CTA) / 0.5)
             lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
             ld = ImageDraw.Draw(lay)
-            ctext(ld, 1610, "Learn European Portuguese", font(42, "Bold", False), hexc(PG))
-            ctext(ld, 1665, cta("azenha.ai/papagaio", "PapaGaio app"), font(36, "Medium", False), hexc("#ffffff", 200))
+            line = "Learn European Portuguese · " + cta("azenha.ai/papagaio", "PapaGaio")
+            ctext(ld, 1432, line, fit(ld, line, "Bold", 38, 900), hexc(PG))
             overlay(im, lay, p)
         return im
 
@@ -372,7 +377,7 @@ if __name__ == "__main__":
         data = {x["code"]: x for x in json.load(open(os.path.join(HERE, "..", "ativa", "levadas.json")))["levadas"]
                 if x["island"] == "Madeira"}
         for k, code in enumerate(LEVADAS, 1):
-            make_levada(data[code], k, len(LEVADAS), end=(k == 1))
+            make_levada(data[code], k, len(LEVADAS), end=True)
     if "papagaio" in what:
         for k, (en, pt, br) in enumerate(WORDS, 1):
             make_papagaio(k, en, pt, br)
@@ -441,7 +446,7 @@ def end_card(bg, fg, accent):
         f = font(30, "SemiBold", False)
         ctext(d, 920, name, f, hexc(fg, 220), cx=x + sz / 2)
     ctext(d, 1080, "FOLLOW", font(34, "Bold", False), hexc(accent))
-    gs, colw = 96, 300
+    gs, colw = 96, 270
     for i, (kind, handle) in enumerate(END_SOCIAL):
         cx = W / 2 + (i - (len(END_SOCIAL) - 1) / 2) * colw
         g = _glyph(kind, gs, hexc(fg))
