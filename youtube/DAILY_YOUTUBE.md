@@ -30,8 +30,8 @@
 После 18:00 вышел Short про AlfaCat. Закрепи комментарий:
 `Which ticker do you want explained? 👇`
 
-## 2026-12-01
-Сегодня в 19:00 выходит первое длинное видео «The Cultural Map of the World, Explained» (9:20).
+## 2026-11-30 (Cultural Map)
+Cultural Map вышла 30.11 (на день раньше плана): https://youtu.be/88GpbAe7N3s
 До 19:00 (если ещё не загружено): файлы и тексты в ветке `youtube-cultural-map-video`, папка `youtube/video_cultural_map/` (UPLOAD.md: видео, обложка, .en.srt, описание с источниками, теги). В описании замени PORTUGAL_QUIZ_URL ссылкой на вчерашний Short про Португалию. Visibility → Schedule → 1 Dec, 7:00 PM, Lisbon.
 После 19:00:
 1. Закреплённый комментарий под видео (⋮ → Pin):
@@ -41,5 +41,5 @@
 3. Short про Португалию: Content → Shorts → карандаш → Video elements → Related video → Add → это видео → Save.
 4. Трейлер канала: Customization → Home tab → «Channel trailer for people who haven't subscribed» → это видео → Publish. Там же Add section → Videos.
 
-## 2026-12-03
+## 2026-12-02
 Прошло 48 часов после Cultural Map: Insights → видео → CTR показов, средний процент просмотра, удержание на 0:30 — прислать в сессию SMM YouTube. Subtitles: проверить, что английские субтитры из .srt опубликованы.
