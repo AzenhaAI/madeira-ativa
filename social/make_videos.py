@@ -195,11 +195,11 @@ def levada_base(idx, n, lo, hi, lo2, hi2):
     return im
 
 
-def make_levada(tr, idx, n, end=False):
+def make_levada(tr, idx, n, end=False, slug=None):
     prof = tr["profile"]
     line, dense, (lo, hi), (lo2, hi2) = chart_layers(prof)
     base = levada_base(idx, n, lo, hi, lo2, hi2)
-    slug = f"levada_{idx:02d}_{tr['code'].replace(' ', '').replace('.', '-').lower()}"
+    slug = slug or f"levada_{idx:02d}_{tr['code'].replace(' ', '').replace('.', '-').lower()}"
     DRAW0, DRAW1, CD0, REV, DUR = 0.9, 6.9, 7.4, 10.4, 16.0
 
     # cover (question only, no answer)
@@ -261,7 +261,10 @@ def make_levada(tr, idx, n, end=False):
             ctext(ld, y0 + 195, tr["name"], nf, hexc(CREAM))
             stats = f"{tr['distance_km']} km   ↑ {fmt(tr['ascent_m'])} m   ↓ {fmt(tr['descent_m'])} m"
             ctext(ld, y0 + 310, stats, font(48, "Bold", False), hexc(CREAM, 230))
-            ctext(ld, y0 + 380, f"{fmt(lo)}–{fmt(hi)} m altitude · one way", font(34, "Medium", False), hexc(CREAM, 170))
+            if tr.get("status") == "closed":  # official status from levadas.json
+                ctext(ld, y0 + 380, "Closed right now · check before you go", font(36, "Bold", False), hexc("#ff8a7a"))
+            else:
+                ctext(ld, y0 + 380, f"{fmt(lo)}–{fmt(hi)} m altitude · one way", font(34, "Medium", False), hexc(CREAM, 170))
             overlay(im, lay, p)
             p2 = ease((t - REV - 1.6) / 0.5)
             lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
@@ -378,7 +381,7 @@ if __name__ == "__main__":
 # ---------------------------------------------------------------- end card (apps + socials)
 ICON_DIR = os.path.join(HERE, "assets", "icons")
 END_APPS = [("ativa", "Madeira Ativa"), ("papagaio", "PapaGaio"), ("bulldozer", "BullDozer"), ("alfacat", "AlfaCat")]
-END_SOCIAL = [("tiktok", "@azenha.ai"), ("instagram", "@azenhaai"), ("youtube", "@azenhaai")]
+END_SOCIAL = [("tiktok", "@azenha.ai"), ("instagram", "@azenha.ai"), ("facebook", "@azenha.ai")]
 
 
 def _rounded(im, size, radius):
@@ -400,6 +403,11 @@ def _glyph(kind, size, col):
         r = s * .22
         d.ellipse((s / 2 - r, s / 2 - r, s / 2 + r, s / 2 + r), outline=col, width=w)
         d.ellipse((s * .70, s * .22, s * .80, s * .32), fill=col)
+    elif kind == "facebook":  # generic "f" in a rounded square
+        d.rounded_rectangle((w // 2, w // 2, s - w // 2, s - w // 2), s // 4, fill=col)
+        f = font(int(s * .78), "Black")
+        bb = d.textbbox((0, 0), "f", font=f)
+        d.text((s * .58 - (bb[0] + bb[2]) / 2, s * .60 - (bb[1] + bb[3]) / 2), "f", font=f, fill=(0, 0, 0, 0))
     elif kind == "youtube":
         d.rounded_rectangle((0, s * .18, s, s * .82), s // 5, fill=col)
         d.polygon([(s * .40, s * .34), (s * .40, s * .66), (s * .68, s * .5)], fill=(0, 0, 0, 0))
@@ -455,3 +463,19 @@ def with_end(frame_fn, t_end, bg, fg, accent, fade=0.4):
             return card
         return Image.blend(frame_fn(min(t, t_end)).convert("RGB"), card, a)
     return f
+
+
+def with_intro(intro_mp4, main_mp4, out_mp4, cut=3.5, fade=0.5):
+    """Prepend the first `cut` seconds of a filmed/generated intro, crossfading into the main clip."""
+    off = cut - fade
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", intro_mp4, "-i", main_mp4, "-filter_complex",
+                    f"[0:v]trim=0:{cut},setpts=PTS-STARTPTS,fps={FPS},format=yuv420p[v0];"
+                    f"[1:v]fps={FPS},format=yuv420p[v1];"
+                    f"[v0][v1]xfade=transition=fade:duration={fade}:offset={off}[v];"
+                    f"[0:a]atrim=0:{cut},asetpts=PTS-STARTPTS,aresample=44100,aformat=channel_layouts=stereo[a0];"
+                    f"[1:a]aresample=44100,aformat=channel_layouts=stereo[a1];"
+                    f"[a0][a1]acrossfade=d={fade}[a]",
+                    "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-crf", "18", "-preset", "medium",
+                    "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", out_mp4],
+                   check=True)
+    print("wrote", out_mp4)
