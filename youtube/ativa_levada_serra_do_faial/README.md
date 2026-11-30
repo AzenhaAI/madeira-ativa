@@ -55,3 +55,27 @@ Three vertical videos for Madeira Ativa, each in EN / PT / DE / RU with burned-i
   1. `src/slow_pick.py` scores sharpness and shake and writes `slow_plan.json`;
   2. `src/slowtv.py` renders the video;
   3. the repository copy is re-encoded in 2 passes at about 2.7 Mbit/s to stay under GitHub's 100 MB limit.
+
+## Slow walk with facts
+`ativa_levada_serra_slow_walk_facts_1920x1080.mp4` (4:28) is the same walk with information in the blurred side columns. The vertical picture itself stays clean.
+
+- **Left column, fact cards with icons:**
+  - what a levada is;
+  - how levadas were built;
+  - what they were for;
+  - the levadeiro's path;
+  - at the closed bridge (1:51): a "CLOSED" pill, why trails close, and "check the status on the day";
+  - the story of this levada;
+  - "not an official PR trail".
+- **Right column:**
+  - a thin progress line with the "closed bridge" mark;
+  - the GPS altitude stored in the clip, shown only on the clips that have one (826–881 m);
+  - a QR code to azenha.ai/ativa during the "check the status" card.
+- **Brand:** a small Madeira Ativa mark at the bottom left. The bottom-right corner is empty for the channel watermark.
+- **End card:** the app features plus the same QR code.
+- **Languages:** the on-screen cards are English. `.en/.pt/.de/.ru.srt` carry the card texts, so one upload serves four languages: upload them in Studio → Subtitles.
+- **Chapters:** `*_chapters.txt`, for the description.
+- **Facts:** the same sources as above. The closure wording, "closures follow storms and landslides and change without much warning", is the app's own text.
+- **No map:** the GPS under the trees is too noisy for an honest route line, so the video shows none.
+- **Icons:** Lucide (ISC licence).
+- **Rebuild:** `src/facts/gen_cards.py` → `src/facts/facts.py` (needs the rendered segments from `src/slowtv.py`) → `src/facts/srt_only.py`.
