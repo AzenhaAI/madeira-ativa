@@ -30,12 +30,16 @@
 После 18:00 вышел Short про AlfaCat. Закрепи комментарий:
 `Which ticker do you want explained? 👇`
 
-## ДЛИННОЕ ВИДЕО «Cultural Map» — дата ещё не решена (поставить сюда дату, когда решим)
-Сегодня в 18:00 выходит длинное видео «The Cultural Map of the World, Explained».
-1. Закреплённый комментарий от AzenhaAI (⋮ → Pin):
+## 2026-12-01
+Сегодня в 19:00 выходит первое длинное видео «The Cultural Map of the World, Explained» (9:20).
+До 19:00 (если ещё не загружено): файлы и тексты в ветке `youtube-cultural-map-video`, папка `youtube/video_cultural_map/` (UPLOAD.md: видео, обложка, .en.srt, описание с источниками, теги). В описании замени PORTUGAL_QUIZ_URL ссылкой на вчерашний Short про Португалию. Visibility → Schedule → 1 Dec, 7:00 PM, Lisbon.
+После 19:00:
+1. Закреплённый комментарий под видео (⋮ → Pin):
 `Portugal isn't in World Values Survey wave 7, so it's missing from this map. Where do you think it would land? Drop your guess for both axes (0–1) 👇`
-`Explore the map yourself: https://azenha.ai/bulldozer/stories/cultural-map?utm_source=youtube&utm_medium=social&utm_campaign=culture`
-2. Related video в Shorts: Content → Shorts → викторины #1, #2 и обзор BullDozer → карандаш → Video elements → Related video → Add → видео про культурную карту → Save.
-3. Трейлер канала: Customization → Home tab → «Channel trailer for people who haven't subscribed» → это видео → Publish.
-4. Там же Add section → Videos → Publish.
-5. Через 48 часов: Subtitles → поправить автосубтитры (Inglehart, Welzel, World Values Survey); Insights → CTR и удержание прислать в сессию SMM YouTube.
+2. Закреплённый комментарий под Short про Португалию (замени ссылку на ссылку видео):
+`How do countries differ in values, not just numbers? → <ссылка на видео>`
+3. Short про Португалию: Content → Shorts → карандаш → Video elements → Related video → Add → это видео → Save.
+4. Трейлер канала: Customization → Home tab → «Channel trailer for people who haven't subscribed» → это видео → Publish. Там же Add section → Videos.
+
+## 2026-12-03
+Прошло 48 часов после Cultural Map: Insights → видео → CTR показов, средний процент просмотра, удержание на 0:30 — прислать в сессию SMM YouTube. Subtitles: проверить, что английские субтитры из .srt опубликованы.
