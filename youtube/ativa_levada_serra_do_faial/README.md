@@ -79,3 +79,21 @@ Three vertical videos for Madeira Ativa, each in EN / PT / DE / RU with burned-i
 - **No map:** the GPS under the trees is too noisy for an honest route line, so the video shows none.
 - **Icons:** Lucide (ISC licence).
 - **Rebuild:** `src/facts/gen_cards.py` → `src/facts/facts.py` (needs the rendered segments from `src/slowtv.py`) → `src/facts/srt_only.py`.
+
+## Vertical facts walk (TikTok, Reels, Shorts)
+`levada_serra_facts_walk_{en,pt,de,ru}_1080x1920.mp4` (0:59) and `cover_facts_walk_*.jpg`.
+
+- **Picture:** full-frame footage at native 1080×1920, 0.6× slow motion, 7 scenes of about 8 s.
+- **Cards:** one fact card per scene in the top third, clear of the app buttons and the caption area:
+  1. what a levada is;
+  2. built by hand;
+  3. what for;
+  4. the levadeiro's path;
+  5. CLOSED at the bridge;
+  6. why trails close, over the fallen trees;
+  7. check today's status.
+- **End card:** Madeira Ativa with store badges.
+- **Sound:** music only, "Calm Game Music 1" (CC0).
+- **Text:** burned in, in each language. No QR code, because viewers are already on a phone: the card gives azenha.ai/ativa.
+- **AI label:** no.
+- **Rebuild:** `src/facts/vfacts.py seg <0-6>`, then `src/facts/vfacts.py build <lang>`.
