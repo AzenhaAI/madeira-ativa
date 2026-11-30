@@ -381,7 +381,7 @@ if __name__ == "__main__":
 # ---------------------------------------------------------------- end card (apps + socials)
 ICON_DIR = os.path.join(HERE, "assets", "icons")
 END_APPS = [("ativa", "Madeira Ativa"), ("papagaio", "PapaGaio"), ("bulldozer", "BullDozer"), ("alfacat", "AlfaCat")]
-END_SOCIAL = [("tiktok", "@azenha.ai"), ("instagram", "@azenha.ai"), ("facebook", "@azenha.ai"), ("youtube", "@azenhaai")]
+END_SOCIAL = [("tiktok", "@azenha.ai"), ("instagram", "@azenha.ai"), ("facebook", "@azenha.ai")]
 
 
 def _rounded(im, size, radius):
@@ -441,12 +441,12 @@ def end_card(bg, fg, accent):
         f = font(30, "SemiBold", False)
         ctext(d, 920, name, f, hexc(fg, 220), cx=x + sz / 2)
     ctext(d, 1080, "FOLLOW", font(34, "Bold", False), hexc(accent))
-    gs, colw = 90, 245
+    gs, colw = 96, 300
     for i, (kind, handle) in enumerate(END_SOCIAL):
         cx = W / 2 + (i - (len(END_SOCIAL) - 1) / 2) * colw
         g = _glyph(kind, gs, hexc(fg))
         im.paste(g, (int(cx - gs / 2), 1150), g)
-        ctext(d, 1265, handle, font(32, "Bold", False), hexc(fg), cx=cx)
+        ctext(d, 1270, handle, font(36, "Bold", False), hexc(fg), cx=cx)
     ctext(d, 1420, "azenha.ai", font(64, "Black"), hexc(accent))
     _END_CACHE[key] = im
     return im
