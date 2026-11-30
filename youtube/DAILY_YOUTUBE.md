@@ -36,8 +36,8 @@
 После 19:00:
 1. Закреплённый комментарий под видео (⋮ → Pin):
 `Portugal isn't in World Values Survey wave 7, so it's missing from this map. Where do you think it would land? Drop your guess for both axes (0–1) 👇`
-2. Закреплённый комментарий под Short про Португалию (замени ссылку на ссылку видео):
-`How do countries differ in values, not just numbers? → <ссылка на видео>`
+2. Закреплённый комментарий под Short про Португалию:
+`How do countries differ in values, not just numbers? → https://youtu.be/88GpbAe7N3s`
 3. Short про Португалию: Content → Shorts → карандаш → Video elements → Related video → Add → это видео → Save.
 4. Трейлер канала: Customization → Home tab → «Channel trailer for people who haven't subscribed» → это видео → Publish. Там же Add section → Videos.
 
