@@ -67,7 +67,7 @@ Voice: Piper TTS, LibriTTS-R voice (CC BY 4.0). Charts and screen recordings: Az
 
 ## After it goes live
 1. **Pinned comment on the video:**
-   `Portugal isn't in wave 7. Where do you think it would sit — closer to Spain or to Germany?`
+   `Portugal isn't in World Values Survey wave 7, so it's missing from this map. Where do you think it would land? Drop your guess for both axes (0–1) 👇`
 2. **Pinned comment on the Portugal Short:**
    `How do countries differ in values, not just numbers? → <link to this video>`
 3. **Music:** none in the video. If you want some, add it in Editor → Audio, quietly under the voice.
