@@ -1,0 +1,866 @@
+[
+ {
+  "id": 1,
+  "start": 1.0,
+  "end": 2.311,
+  "en": "Sixty-three countries.",
+  "slot_s": 1.84,
+  "en_dur_s": 1.31
+ },
+ {
+  "id": 2,
+  "start": 2.988,
+  "end": 5.17,
+  "en": "Two simple questions about what people value.",
+  "slot_s": 2.71,
+  "en_dur_s": 2.18
+ },
+ {
+  "id": 3,
+  "start": 5.8469999999999995,
+  "end": 11.593,
+  "en": "Plot every country on those two questions, and you get one of the most famous charts in social science: the cultural map of the world.",
+  "slot_s": 6.27,
+  "en_dur_s": 5.75
+ },
+ {
+  "id": 4,
+  "start": 12.27,
+  "end": 15.218,
+  "en": "Germany, Egypt and the Czech Republic end up in three different corners.",
+  "slot_s": 3.48,
+  "en_dur_s": 2.95
+ },
+ {
+  "id": 5,
+  "start": 15.895,
+  "end": 20.143,
+  "en": "By the end of this video, you will know what that means, and how to find your own country.",
+  "slot_s": 4.78,
+  "en_dur_s": 4.25
+ },
+ {
+  "id": 6,
+  "start": 20.82,
+  "end": 25.765,
+  "en": "Each dot on this chart is one country, and where the dot sits tells you something about how people there think about life.",
+  "slot_s": 5.47,
+  "en_dur_s": 4.95
+ },
+ {
+  "id": 7,
+  "start": 26.442,
+  "end": 27.95,
+  "en": "Let's take it one step at a time.",
+  "slot_s": 4.41,
+  "en_dur_s": 1.51
+ },
+ {
+  "id": 8,
+  "start": 31.0,
+  "end": 32.95,
+  "en": "The data comes from the World Values Survey.",
+  "slot_s": 2.44,
+  "en_dur_s": 1.95
+ },
+ {
+  "id": 9,
+  "start": 33.591,
+  "end": 39.105,
+  "en": "It asks people around the world the same questions about their values: about religion, family, work, freedom and trust.",
+  "slot_s": 6.01,
+  "en_dur_s": 5.51
+ },
+ {
+  "id": 10,
+  "start": 39.747,
+  "end": 44.553,
+  "en": "This map uses wave seven, collected between 2017 and 2022.",
+  "slot_s": 5.3,
+  "en_dur_s": 4.81
+ },
+ {
+  "id": 11,
+  "start": 45.195,
+  "end": 50.082,
+  "en": "Every few years, a new wave of the survey goes into the field, and the answers are made public as country averages.",
+  "slot_s": 5.38,
+  "en_dur_s": 4.89
+ },
+ {
+  "id": 12,
+  "start": 50.724,
+  "end": 55.773,
+  "en": "The political scientists Ronald Inglehart and Christian Welzel showed that cultures vary along two big dimensions.",
+  "slot_s": 5.54,
+  "en_dur_s": 5.05
+ },
+ {
+  "id": 13,
+  "start": 56.415,
+  "end": 64.379,
+  "en": "Welzel later turned both dimensions into indices, and those are what we plot here: one score for secular values, and one score for self-expression values.",
+  "slot_s": 8.45,
+  "en_dur_s": 7.96
+ },
+ {
+  "id": 14,
+  "start": 65.02,
+  "end": 68.561,
+  "en": "Each score runs from zero to one, and each country gets a single average.",
+  "slot_s": 4.03,
+  "en_dur_s": 3.54
+ },
+ {
+  "id": 15,
+  "start": 69.203,
+  "end": 73.509,
+  "en": "That means every number in this video comes straight from the survey, not from an opinion about a country.",
+  "slot_s": 4.8,
+  "en_dur_s": 4.31
+ },
+ {
+  "id": 16,
+  "start": 74.151,
+  "end": 77.877,
+  "en": "On BullDozer, this lives in a data story called The map of the world's values.",
+  "slot_s": 4.22,
+  "en_dur_s": 3.73
+ },
+ {
+  "id": 17,
+  "start": 78.519,
+  "end": 81.281,
+  "en": "Hover over any dot, and you see the country and its two scores.",
+  "slot_s": 3.25,
+  "en_dur_s": 2.76
+ },
+ {
+  "id": 18,
+  "start": 81.923,
+  "end": 86.136,
+  "en": "Keep an eye on the dots as we go: by the end, you will be able to read this chart on your own.",
+  "slot_s": 4.71,
+  "en_dur_s": 4.21
+ },
+ {
+  "id": 19,
+  "start": 86.778,
+  "end": 87.95,
+  "en": "So let's learn to read it.",
+  "slot_s": 4.07,
+  "en_dur_s": 1.17
+ },
+ {
+  "id": 20,
+  "start": 91.0,
+  "end": 92.694,
+  "en": "Start with the horizontal axis.",
+  "slot_s": 2.45,
+  "en_dur_s": 1.69
+ },
+ {
+  "id": 21,
+  "start": 93.596,
+  "end": 96.822,
+  "en": "On the left are survival values. On the right, self-expression values.",
+  "slot_s": 3.98,
+  "en_dur_s": 3.23
+ },
+ {
+  "id": 22,
+  "start": 97.724,
+  "end": 103.389,
+  "en": "Survival values put security first: when life feels uncertain, safety and economic survival come first.",
+  "slot_s": 6.42,
+  "en_dur_s": 5.66
+ },
+ {
+  "id": 23,
+  "start": 104.29,
+  "end": 108.179,
+  "en": "Self-expression values put choice first: freedom, tolerance, and having a say.",
+  "slot_s": 4.64,
+  "en_dur_s": 3.89
+ },
+ {
+  "id": 24,
+  "start": 109.08,
+  "end": 112.818,
+  "en": "A score of zero would be pure survival, and a score of one pure self-expression.",
+  "slot_s": 4.49,
+  "en_dur_s": 3.74
+ },
+ {
+  "id": 25,
+  "start": 113.719,
+  "end": 119.07,
+  "en": "In practice, every country lands in between, from about 0.24 to about 0.68.",
+  "slot_s": 6.1,
+  "en_dur_s": 5.35
+ },
+ {
+  "id": 26,
+  "start": 119.972,
+  "end": 124.139,
+  "en": "So no country is at either extreme. The differences are real, but they are differences of degree.",
+  "slot_s": 4.92,
+  "en_dur_s": 4.17
+ },
+ {
+  "id": 27,
+  "start": 125.041,
+  "end": 126.421,
+  "en": "Now the vertical axis.",
+  "slot_s": 2.13,
+  "en_dur_s": 1.38
+ },
+ {
+  "id": 28,
+  "start": 127.323,
+  "end": 130.956,
+  "en": "At the bottom are traditional values, where religion, family and authority are central.",
+  "slot_s": 4.38,
+  "en_dur_s": 3.63
+ },
+ {
+  "id": 29,
+  "start": 131.857,
+  "end": 134.132,
+  "en": "At the top are secular values, where they matter less.",
+  "slot_s": 3.03,
+  "en_dur_s": 2.28
+ },
+ {
+  "id": 30,
+  "start": 135.034,
+  "end": 142.15,
+  "en": "Again, zero would be fully traditional and one fully secular, and real countries sit between about 0.17 and 0.57.",
+  "slot_s": 7.87,
+  "en_dur_s": 7.12
+ },
+ {
+  "id": 31,
+  "start": 143.051,
+  "end": 145.523,
+  "en": "Put the two together, and each country becomes a single dot.",
+  "slot_s": 3.22,
+  "en_dur_s": 2.47
+ },
+ {
+  "id": 32,
+  "start": 146.425,
+  "end": 149.199,
+  "en": "Right means more self-expression. Up means more secular.",
+  "slot_s": 3.52,
+  "en_dur_s": 2.77
+ },
+ {
+  "id": 33,
+  "start": 150.1,
+  "end": 155.695,
+  "en": "The colours show the region: blue for Europe, green for Asia, orange for Africa, and yellow for the Americas.",
+  "slot_s": 6.35,
+  "en_dur_s": 5.59
+ },
+ {
+  "id": 34,
+  "start": 156.597,
+  "end": 160.624,
+  "en": "Look at the chart for a second. Most dots run in a band from the bottom left towards the top right.",
+  "slot_s": 4.78,
+  "en_dur_s": 4.03
+ },
+ {
+  "id": 35,
+  "start": 161.526,
+  "end": 165.647,
+  "en": "Countries that are more secular often have more self-expression values too, but not always.",
+  "slot_s": 4.87,
+  "en_dur_s": 4.12
+ },
+ {
+  "id": 36,
+  "start": 166.548,
+  "end": 169.798,
+  "en": "One more thing to keep in mind: the two axes are independent.",
+  "slot_s": 4.0,
+  "en_dur_s": 3.25
+ },
+ {
+  "id": 37,
+  "start": 170.7,
+  "end": 174.751,
+  "en": "A country can be very secular and still lean towards survival, or the other way round.",
+  "slot_s": 4.8,
+  "en_dur_s": 4.05
+ },
+ {
+  "id": 38,
+  "start": 175.652,
+  "end": 177.95,
+  "en": "That is exactly what makes this map interesting.",
+  "slot_s": 5.2,
+  "en_dur_s": 2.3
+ },
+ {
+  "id": 39,
+  "start": 181.0,
+  "end": 181.951,
+  "en": "Now the corners.",
+  "slot_s": 2.17,
+  "en_dur_s": 0.95
+ },
+ {
+  "id": 40,
+  "start": 183.316,
+  "end": 187.413,
+  "en": "The most secular country in the survey is the Czech Republic, at 0.574.",
+  "slot_s": 5.31,
+  "en_dur_s": 4.1
+ },
+ {
+  "id": 41,
+  "start": 188.778,
+  "end": 194.199,
+  "en": "Close behind are South Korea, at 0.564, and Mongolia, at 0.544.",
+  "slot_s": 6.64,
+  "en_dur_s": 5.42
+ },
+ {
+  "id": 42,
+  "start": 195.564,
+  "end": 197.978,
+  "en": "Notice that these three are on two different continents.",
+  "slot_s": 3.63,
+  "en_dur_s": 2.41
+ },
+ {
+  "id": 43,
+  "start": 199.342,
+  "end": 200.607,
+  "en": "So that's the top of the map.",
+  "slot_s": 2.48,
+  "en_dur_s": 1.26
+ },
+ {
+  "id": 44,
+  "start": 201.972,
+  "end": 207.126,
+  "en": "At the other end of the vertical axis, the most traditional country is Egypt, at 0.174.",
+  "slot_s": 6.37,
+  "en_dur_s": 5.15
+ },
+ {
+  "id": 45,
+  "start": 208.49,
+  "end": 214.329,
+  "en": "Jordan is almost tied, at 0.175, and then comes Ethiopia, at 0.181.",
+  "slot_s": 7.05,
+  "en_dur_s": 5.84
+ },
+ {
+  "id": 46,
+  "start": 215.694,
+  "end": 218.63,
+  "en": "These are the countries where religion, family and authority matter most.",
+  "slot_s": 4.15,
+  "en_dur_s": 2.94
+ },
+ {
+  "id": 47,
+  "start": 219.995,
+  "end": 225.532,
+  "en": "On the horizontal axis, the strongest self-expression values are in Germany, at 0.676.",
+  "slot_s": 6.75,
+  "en_dur_s": 5.54
+ },
+ {
+  "id": 48,
+  "start": 226.897,
+  "end": 232.039,
+  "en": "Then come the Netherlands, at 0.660, and the United Kingdom, at 0.650.",
+  "slot_s": 6.36,
+  "en_dur_s": 5.14
+ },
+ {
+  "id": 49,
+  "start": 233.404,
+  "end": 236.375,
+  "en": "These are the places where freedom, tolerance and having a say matter most.",
+  "slot_s": 4.19,
+  "en_dur_s": 2.97
+ },
+ {
+  "id": 50,
+  "start": 237.74,
+  "end": 239.364,
+  "en": "And the strongest survival values?",
+  "slot_s": 2.84,
+  "en_dur_s": 1.62
+ },
+ {
+  "id": 51,
+  "start": 240.729,
+  "end": 248.46,
+  "en": "Egypt again, at 0.237, followed by Pakistan, at 0.254, and Libya, at 0.256.",
+  "slot_s": 8.95,
+  "en_dur_s": 7.73
+ },
+ {
+  "id": 52,
+  "start": 249.825,
+  "end": 252.878,
+  "en": "These are the places where security and economic survival come first.",
+  "slot_s": 4.27,
+  "en_dur_s": 3.05
+ },
+ {
+  "id": 53,
+  "start": 254.242,
+  "end": 256.575,
+  "en": "So: four extremes, but only three countries.",
+  "slot_s": 3.55,
+  "en_dur_s": 2.33
+ },
+ {
+  "id": 54,
+  "start": 257.94,
+  "end": 264.568,
+  "en": "Egypt holds two of them at once. It is both the most traditional and the most survival-oriented country on the map, alone in the bottom-left corner.",
+  "slot_s": 7.84,
+  "en_dur_s": 6.63
+ },
+ {
+  "id": 55,
+  "start": 265.933,
+  "end": 268.939,
+  "en": "The Czech Republic tops the map, and Germany sits furthest to the right.",
+  "slot_s": 4.22,
+  "en_dur_s": 3.01
+ },
+ {
+  "id": 56,
+  "start": 270.304,
+  "end": 272.033,
+  "en": "Here is a detail people often miss.",
+  "slot_s": 2.94,
+  "en_dur_s": 1.73
+ },
+ {
+  "id": 57,
+  "start": 273.397,
+  "end": 278.54,
+  "en": "The most secular country is not the most self-expressive one, and the most self-expressive one is not the most secular.",
+  "slot_s": 6.36,
+  "en_dur_s": 5.14
+ },
+ {
+  "id": 58,
+  "start": 279.904,
+  "end": 282.341,
+  "en": "Germany is far to the right, but only in the middle vertically.",
+  "slot_s": 3.65,
+  "en_dur_s": 2.44
+ },
+ {
+  "id": 59,
+  "start": 283.706,
+  "end": 286.933,
+  "en": "The Czech Republic is at the very top, but only in the middle horizontally.",
+  "slot_s": 4.44,
+  "en_dur_s": 3.23
+ },
+ {
+  "id": 60,
+  "start": 288.298,
+  "end": 290.561,
+  "en": "The two dimensions really do measure different things.",
+  "slot_s": 3.48,
+  "en_dur_s": 2.26
+ },
+ {
+  "id": 61,
+  "start": 291.925,
+  "end": 297.95,
+  "en": "Keep that in mind whenever someone says that a country is simply modern or simply traditional. On this map, there are two ways to be different.",
+  "slot_s": 8.92,
+  "en_dur_s": 6.02
+ },
+ {
+  "id": 62,
+  "start": 301.0,
+  "end": 302.891,
+  "en": "Comparisons are where the map gets fun.",
+  "slot_s": 3.21,
+  "en_dur_s": 1.89
+ },
+ {
+  "id": 63,
+  "start": 304.355,
+  "end": 305.991,
+  "en": "Take the United States and Japan.",
+  "slot_s": 2.95,
+  "en_dur_s": 1.64
+ },
+ {
+  "id": 64,
+  "start": 307.454,
+  "end": 314.071,
+  "en": "On self-expression they are almost identical: 0.560 for the US, and 0.556 for Japan.",
+  "slot_s": 7.93,
+  "en_dur_s": 6.62
+ },
+ {
+  "id": 65,
+  "start": 315.534,
+  "end": 320.572,
+  "en": "But Japan is clearly more secular: 0.439, against 0.381.",
+  "slot_s": 6.35,
+  "en_dur_s": 5.04
+ },
+ {
+  "id": 66,
+  "start": 322.035,
+  "end": 324.124,
+  "en": "Same horizontal position, different heights.",
+  "slot_s": 3.4,
+  "en_dur_s": 2.09
+ },
+ {
+  "id": 67,
+  "start": 325.587,
+  "end": 331.171,
+  "en": "So if you only looked at self-expression, you would think these two countries are twins. The second axis tells a different story.",
+  "slot_s": 6.9,
+  "en_dur_s": 5.58
+ },
+ {
+  "id": 68,
+  "start": 332.634,
+  "end": 333.852,
+  "en": "Now Russia and China.",
+  "slot_s": 2.53,
+  "en_dur_s": 1.22
+ },
+ {
+  "id": 69,
+  "start": 335.316,
+  "end": 340.748,
+  "en": "Again, almost the same on self-expression: 0.398 and 0.392.",
+  "slot_s": 6.75,
+  "en_dur_s": 5.43
+ },
+ {
+  "id": 70,
+  "start": 342.212,
+  "end": 348.062,
+  "en": "On secular values, Russia is a little higher: 0.446, against 0.401.",
+  "slot_s": 7.16,
+  "en_dur_s": 5.85
+ },
+ {
+  "id": 71,
+  "start": 349.525,
+  "end": 351.788,
+  "en": "Neighbours on the globe, and neighbours on this map too.",
+  "slot_s": 3.58,
+  "en_dur_s": 2.26
+ },
+ {
+  "id": 72,
+  "start": 353.252,
+  "end": 357.721,
+  "en": "The map does not care about borders or politics. It only shows how people answer the same questions.",
+  "slot_s": 5.78,
+  "en_dur_s": 4.47
+ },
+ {
+  "id": 73,
+  "start": 359.184,
+  "end": 364.628,
+  "en": "And Brazil: 0.466 on self-expression, and 0.349 on secular values.",
+  "slot_s": 6.76,
+  "en_dur_s": 5.44
+ },
+ {
+  "id": 74,
+  "start": 366.091,
+  "end": 369.237,
+  "en": "Further to the right than Russia and China, but lower than all four of them.",
+  "slot_s": 4.46,
+  "en_dur_s": 3.15
+ },
+ {
+  "id": 75,
+  "start": 370.7,
+  "end": 375.436,
+  "en": "Brazil shows that a country can lean towards self-expression while staying more traditional than its neighbours on the chart.",
+  "slot_s": 6.05,
+  "en_dur_s": 4.74
+ },
+ {
+  "id": 76,
+  "start": 376.899,
+  "end": 378.605,
+  "en": "These pairs show what the map does well.",
+  "slot_s": 3.02,
+  "en_dur_s": 1.71
+ },
+ {
+  "id": 77,
+  "start": 380.068,
+  "end": 382.006,
+  "en": "It does not rank countries from good to bad.",
+  "slot_s": 3.25,
+  "en_dur_s": 1.94
+ },
+ {
+  "id": 78,
+  "start": 383.469,
+  "end": 387.95,
+  "en": "It shows how values combine, and which countries end up as neighbours. Sometimes surprising ones.",
+  "slot_s": 7.38,
+  "en_dur_s": 4.48
+ },
+ {
+  "id": 79,
+  "start": 391.0,
+  "end": 392.369,
+  "en": "Want to find your own country?",
+  "slot_s": 3.12,
+  "en_dur_s": 1.37
+ },
+ {
+  "id": 80,
+  "start": 394.273,
+  "end": 398.138,
+  "en": "Open BullDozer, go to Top, and pick the bivariate map. The link is in the description.",
+  "slot_s": 5.62,
+  "en_dur_s": 3.86
+ },
+ {
+  "id": 81,
+  "start": 400.043,
+  "end": 402.468,
+  "en": "Here the same two indices are drawn on a world map.",
+  "slot_s": 4.18,
+  "en_dur_s": 2.43
+ },
+ {
+  "id": 82,
+  "start": 404.372,
+  "end": 407.947,
+  "en": "It's the same data you have seen in this video, just on a map instead of a chart.",
+  "slot_s": 5.33,
+  "en_dur_s": 3.57
+ },
+ {
+  "id": 83,
+  "start": 409.852,
+  "end": 413.055,
+  "en": "The colour mixes amber for secular values and blue for self-expression.",
+  "slot_s": 4.96,
+  "en_dur_s": 3.2
+ },
+ {
+  "id": 84,
+  "start": 414.959,
+  "end": 420.276,
+  "en": "Darker means lower, brighter means higher, and the little grid in the corner shows how the two colours combine.",
+  "slot_s": 7.07,
+  "en_dur_s": 5.32
+ },
+ {
+  "id": 85,
+  "start": 422.18,
+  "end": 426.765,
+  "en": "The bottom-left square means low on both scales, and the top-right square means high on both.",
+  "slot_s": 6.34,
+  "en_dur_s": 4.58
+ },
+ {
+  "id": 86,
+  "start": 428.669,
+  "end": 432.29,
+  "en": "For the exact scores, hover over the dots in the data story we opened earlier.",
+  "slot_s": 5.38,
+  "en_dur_s": 3.62
+ },
+ {
+  "id": 87,
+  "start": 434.195,
+  "end": 437.607,
+  "en": "You can copy a link to share exactly this view, or save the map as a picture.",
+  "slot_s": 5.17,
+  "en_dur_s": 3.41
+ },
+ {
+  "id": 88,
+  "start": 439.511,
+  "end": 443.318,
+  "en": "Sixty-three countries have both indices, so check whether yours is one of them.",
+  "slot_s": 5.56,
+  "en_dur_s": 3.81
+ },
+ {
+  "id": 89,
+  "start": 445.223,
+  "end": 447.95,
+  "en": "And if it is not there, the limits we look at next explain why.",
+  "slot_s": 5.63,
+  "en_dur_s": 2.73
+ },
+ {
+  "id": 90,
+  "start": 451.0,
+  "end": 453.031,
+  "en": "Before you draw big conclusions, three limits.",
+  "slot_s": 3.72,
+  "en_dur_s": 2.03
+ },
+ {
+  "id": 91,
+  "start": 454.873,
+  "end": 455.789,
+  "en": "First, coverage.",
+  "slot_s": 2.61,
+  "en_dur_s": 0.92
+ },
+ {
+  "id": 92,
+  "start": 457.632,
+  "end": 460.824,
+  "en": "This wave covers sixty-three countries, roughly a third of the world.",
+  "slot_s": 4.88,
+  "en_dur_s": 3.19
+ },
+ {
+  "id": 93,
+  "start": 462.666,
+  "end": 464.941,
+  "en": "That is a lot of the world, but far from all of it.",
+  "slot_s": 3.97,
+  "en_dur_s": 2.27
+ },
+ {
+  "id": 94,
+  "start": 466.783,
+  "end": 471.925,
+  "en": "Many are missing. Portugal, for example, is not in wave seven at all, so we cannot place it on this map.",
+  "slot_s": 6.83,
+  "en_dur_s": 5.14
+ },
+ {
+  "id": 95,
+  "start": 473.768,
+  "end": 475.938,
+  "en": "Where do you think it would land? Tell us in the comments.",
+  "slot_s": 3.86,
+  "en_dur_s": 2.17
+ },
+ {
+  "id": 96,
+  "start": 477.78,
+  "end": 479.358,
+  "en": "Second, these are averages.",
+  "slot_s": 3.27,
+  "en_dur_s": 1.58
+ },
+ {
+  "id": 97,
+  "start": 481.201,
+  "end": 485.693,
+  "en": "Each dot is the mean of many people, and inside every country there are people in every corner of the map.",
+  "slot_s": 6.18,
+  "en_dur_s": 4.49
+ },
+ {
+  "id": 98,
+  "start": 487.535,
+  "end": 490.182,
+  "en": "Two people from the same country can be far apart on this map.",
+  "slot_s": 4.34,
+  "en_dur_s": 2.65
+ },
+ {
+  "id": 99,
+  "start": 492.024,
+  "end": 492.812,
+  "en": "Third, time.",
+  "slot_s": 2.48,
+  "en_dur_s": 0.79
+ },
+ {
+  "id": 100,
+  "start": 494.655,
+  "end": 499.472,
+  "en": "Wave seven was collected between 2017 and 2022, and values change.",
+  "slot_s": 6.51,
+  "en_dur_s": 4.82
+ },
+ {
+  "id": 101,
+  "start": 501.315,
+  "end": 503.636,
+  "en": "The next wave of the survey might move some of these dots.",
+  "slot_s": 4.01,
+  "en_dur_s": 2.32
+ },
+ {
+  "id": 102,
+  "start": 505.478,
+  "end": 507.95,
+  "en": "So read the map as a snapshot, not as a verdict.",
+  "slot_s": 5.37,
+  "en_dur_s": 2.47
+ },
+ {
+  "id": 103,
+  "start": 511.0,
+  "end": 513.159,
+  "en": "The cultural map is one way to compare cultures.",
+  "slot_s": 3.86,
+  "en_dur_s": 2.16
+ },
+ {
+  "id": 104,
+  "start": 515.009,
+  "end": 518.63,
+  "en": "It answers one question: how do people's values differ across countries.",
+  "slot_s": 5.32,
+  "en_dur_s": 3.62
+ },
+ {
+  "id": 105,
+  "start": 520.48,
+  "end": 526.203,
+  "en": "In the next video we will look at another one: Hofstede's cultural dimensions, like power distance and individualism.",
+  "slot_s": 7.42,
+  "en_dur_s": 5.72
+ },
+ {
+  "id": 106,
+  "start": 528.053,
+  "end": 531.837,
+  "en": "Both live on BullDozer, on the Azenha website and in the BullDozer app.",
+  "slot_s": 5.48,
+  "en_dur_s": 3.78
+ },
+ {
+  "id": 107,
+  "start": 533.687,
+  "end": 535.091,
+  "en": "The links are in the description.",
+  "slot_s": 3.1,
+  "en_dur_s": 1.4
+ },
+ {
+  "id": 108,
+  "start": 536.941,
+  "end": 537.95,
+  "en": "Thanks for watching.",
+  "slot_s": 2.36,
+  "en_dur_s": 1.01
+ }
+]

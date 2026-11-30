@@ -7,6 +7,8 @@ Three vertical videos for Madeira Ativa, each in EN / PT / DE / RU with burned-i
 | `levada_serra_tour_{en,pt,de,ru}_1080x1920.mp4` | 0:58 | Walk along the levada, its history, the closure about 3 km in |
 | `levada_serra_history_{en,pt,de,ru}_1080x1920.mp4` | 0:39 | How levadas were built, filmed on this levada |
 | `levada_serra_quiz_{en,pt,de,ru}_1080x1920.mp4` | 0:23 | "Guess the levada": 4 text clues, then the sign as the answer. No voice. |
+| `levada_serra_quiz_en_music_1080x1920.mp4` | 0:23 | Quiz, English only, no natural sound, music "Calm Game Music" by Airwolf89 (CC0, freesound.org/s/346454) |
+| `ativa_levada_serra_slow_walk_1920x1080.mp4` + `thumb_slow_walk_1280x720.jpg` | 4:28 | Slow-TV walk for YouTube (16:9): 18 calm pieces of all the people-free clips in walk order, stabilised, 0.6× slow motion with frame interpolation, vertical frame on a blurred fill. No voice, music only. Two small captions (place and date, then the closure); last 20 s: Madeira Ativa info card with store badges |
 | `*.srt` | | Subtitles for the tour and history videos, for upload to Studio or TikTok |
 | `cover_*.jpg` | | Covers for Reels and TikTok |
 
@@ -40,3 +42,16 @@ Three vertical videos for Madeira Ativa, each in EN / PT / DE / RU with burned-i
 
 ## Rebuild
 `src/lev_build.py [tour|history|quiz]` rebuilds the videos from `src/clips.json`, `src/script.json` and the stabilised clips. The clips are not in the repository because they are large; the originals are in the iCloud album.
+
+## Slow walk and the music quiz
+- **Music** (both CC0, from freesound.org via Openverse):
+  - "Calm Game Music 1" by Airwolf89 (freesound 346454);
+  - "COTTAGECORE" by lindseysewell (freesound 512929).
+  CC0 needs no credit, but naming the authors is good form: "Music: Airwolf89, lindseysewell (CC0, freesound.org)".
+- **Natural sound:** none, at the owner's request. Breathing and voices were on the phone soundtrack.
+- **Info card text:** from the Madeira Ativa site description: 44 official trails with today's status, IPMA warnings, buses, events, ships in Funchal and webcams, a free app.
+- **AI label:** no.
+- **Rebuild:**
+  1. `src/slow_pick.py` scores sharpness and shake and writes `slow_plan.json`;
+  2. `src/slowtv.py` renders the video;
+  3. the repository copy is re-encoded in 2 passes at about 2.7 Mbit/s to stay under GitHub's 100 MB limit.

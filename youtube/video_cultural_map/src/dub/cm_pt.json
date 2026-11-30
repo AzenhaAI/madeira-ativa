@@ -1,0 +1,542 @@
+[
+ {
+  "id": 1,
+  "text": "63 países.",
+  "say": "Sessenta e três países."
+ },
+ {
+  "id": 2,
+  "text": "Duas perguntas simples sobre valores.",
+  "say": "Duas perguntas simples sobre valores."
+ },
+ {
+  "id": 3,
+  "text": "Põe cada país no gráfico e surge um clássico das ciências sociais: o mapa cultural do mundo.",
+  "say": "Põe cada país no gráfico e surge um clássico das ciências sociais: o mapa cultural do mundo."
+ },
+ {
+  "id": 4,
+  "text": "Alemanha, Egito e Chéquia: três cantos diferentes.",
+  "say": "Alemanha, Egito e Chéquia: três cantos diferentes."
+ },
+ {
+  "id": 5,
+  "text": "No fim, saberás o que isto significa e onde está o teu país.",
+  "say": "No fim, saberás o que isto significa e onde está o teu país."
+ },
+ {
+  "id": 6,
+  "text": "Cada ponto é um país, e a sua posição diz algo sobre como ali se pensa a vida.",
+  "say": "Cada ponto é um país, e a sua posição diz algo sobre como ali se pensa a vida."
+ },
+ {
+  "id": 7,
+  "text": "Vamos por partes.",
+  "say": "Vamos por partes."
+ },
+ {
+  "id": 8,
+  "text": "Os dados vêm do World Values Survey.",
+  "say": "Os dados vêm do Uórld Válius Sârvei."
+ },
+ {
+  "id": 9,
+  "text": "Pergunta sobre valores em todo o mundo: religião, família, trabalho, liberdade e confiança.",
+  "say": "Pergunta sobre valores em todo o mundo: religião, família, trabalho, liberdade e confiança."
+ },
+ {
+  "id": 10,
+  "text": "O mapa usa a vaga 7, recolhida de 2017 a 2022.",
+  "say": "Vaga sete, recolhida de dois mil e dezassete a dois mil e vinte e dois."
+ },
+ {
+  "id": 11,
+  "text": "Há uma nova vaga a cada poucos anos, e as respostas saem como médias por país.",
+  "say": "Há uma nova vaga a cada poucos anos, e as respostas saem como médias por país."
+ },
+ {
+  "id": 12,
+  "text": "Ronald Inglehart e Christian Welzel viram as culturas variar em dois grandes eixos.",
+  "say": "Ronald Ínglerart e Crístian Vélzel viram as culturas variar em dois grandes eixos."
+ },
+ {
+  "id": 13,
+  "text": "Welzel converteu-os depois em índices, e é isso que mostramos: um de valores seculares e outro de autoexpressão.",
+  "say": "Vélzel converteu-os depois em índices, e é isso que mostramos: um de valores seculares e outro de autoexpressão."
+ },
+ {
+  "id": 14,
+  "text": "Cada índice vai de 0 a 1, e cada país tem uma média.",
+  "say": "Cada índice vai de zero a um, e cada país tem uma média."
+ },
+ {
+  "id": 15,
+  "text": "Todos os números vêm do inquérito, não de opiniões sobre países.",
+  "say": "Todos os números vêm do inquérito, não de opiniões sobre países."
+ },
+ {
+  "id": 16,
+  "text": "No BullDozer, está na história «O mapa dos valores do mundo».",
+  "say": "No Buldôzer, está na história: O mapa dos valores do mundo."
+ },
+ {
+  "id": 17,
+  "text": "Passa o rato e vês o país e os dois índices.",
+  "say": "Passa o rato e vês o país e os dois índices."
+ },
+ {
+  "id": 18,
+  "text": "Segue os pontos: no fim, vais saber ler este gráfico sozinho.",
+  "say": "Segue os pontos: no fim, vais saber ler este gráfico sozinho."
+ },
+ {
+  "id": 19,
+  "text": "Então, vamos aprender a lê-lo.",
+  "say": "Então, vamos aprender a lê-lo."
+ },
+ {
+  "id": 20,
+  "text": "Começa pelo eixo horizontal.",
+  "say": "Começa pelo eixo horizontal."
+ },
+ {
+  "id": 21,
+  "text": "À esquerda, sobrevivência (survival). À direita, autoexpressão (self-expression).",
+  "say": "À esquerda, sobrevivência. À direita, autoexpressão."
+ },
+ {
+  "id": 22,
+  "text": "A sobrevivência privilegia a segurança: na incerteza, proteção e sustento económico vêm primeiro.",
+  "say": "A sobrevivência privilegia a segurança: na incerteza, proteção e sustento económico vêm primeiro."
+ },
+ {
+  "id": 23,
+  "text": "A autoexpressão põe a escolha primeiro: liberdade, tolerância e voz.",
+  "say": "A autoexpressão põe a escolha primeiro: liberdade, tolerância e voz."
+ },
+ {
+  "id": 24,
+  "text": "0 seria sobrevivência pura, e 1, autoexpressão pura.",
+  "say": "Zero seria sobrevivência pura, e um, autoexpressão pura."
+ },
+ {
+  "id": 25,
+  "text": "Na prática, ficam todos entre cerca de 0,24 e 0,68.",
+  "say": "Na prática, ficam todos entre cerca de zero vírgula dois quatro e zero vírgula seis oito."
+ },
+ {
+  "id": 26,
+  "text": "Nenhum país está num extremo. As diferenças são reais, mas de grau.",
+  "say": "Nenhum país está num extremo. As diferenças são reais, mas de grau."
+ },
+ {
+  "id": 27,
+  "text": "Agora, o eixo vertical.",
+  "say": "Agora, o eixo vertical."
+ },
+ {
+  "id": 28,
+  "text": "Em baixo, o tradicional (traditional): religião, família e autoridade no centro.",
+  "say": "Em baixo, o tradicional: religião, família e autoridade no centro."
+ },
+ {
+  "id": 29,
+  "text": "Em cima, o secular (secular), onde pesam menos.",
+  "say": "Em cima, o secular, onde pesam menos."
+ },
+ {
+  "id": 30,
+  "text": "0 é tradicional puro, 1 é secular puro; os países vão de cerca de 0,17 a 0,57.",
+  "say": "Zero é tradicional puro, um é secular puro; os países vão de cerca de zero vírgula um sete a zero vírgula cinco sete."
+ },
+ {
+  "id": 31,
+  "text": "Juntando os dois, cada país é um só ponto.",
+  "say": "Juntando os dois, cada país é um só ponto."
+ },
+ {
+  "id": 32,
+  "text": "À direita, mais autoexpressão. Em cima, mais secular.",
+  "say": "À direita, mais autoexpressão. Em cima, mais secular."
+ },
+ {
+  "id": 33,
+  "text": "As cores indicam a região: azul, Europa; verde, Ásia; laranja, África; amarelo, Américas.",
+  "say": "As cores indicam a região: azul, Europa; verde, Ásia; laranja, África; amarelo, Américas."
+ },
+ {
+  "id": 34,
+  "text": "A maioria dos pontos sobe em faixa, de baixo à esquerda a cima à direita.",
+  "say": "A maioria dos pontos sobe em faixa, de baixo à esquerda a cima à direita."
+ },
+ {
+  "id": 35,
+  "text": "Países mais seculares tendem a ter mais autoexpressão, mas nem sempre.",
+  "say": "Países mais seculares tendem a ter mais autoexpressão, mas nem sempre."
+ },
+ {
+  "id": 36,
+  "text": "Atenção: os dois eixos são independentes.",
+  "say": "Atenção: os dois eixos são independentes."
+ },
+ {
+  "id": 37,
+  "text": "Um país muito secular pode tender para a sobrevivência, ou o contrário.",
+  "say": "Um país muito secular pode tender para a sobrevivência, ou o contrário."
+ },
+ {
+  "id": 38,
+  "text": "É precisamente isso que torna este mapa interessante.",
+  "say": "É precisamente isso que torna este mapa interessante."
+ },
+ {
+  "id": 39,
+  "text": "Agora, os cantos.",
+  "say": "Agora, os cantos."
+ },
+ {
+  "id": 40,
+  "text": "O mais secular do inquérito é a Chéquia, com 0,574.",
+  "say": "O mais secular do inquérito é a Chéquia, com zero vírgula cinco sete quatro."
+ },
+ {
+  "id": 41,
+  "text": "Depois, Coreia do Sul, 0,564, e Mongólia, 0,544.",
+  "say": "Depois, Coreia do Sul, zero vírgula cinco seis quatro, e Mongólia, zero vírgula cinco quatro quatro."
+ },
+ {
+  "id": 42,
+  "text": "Repara: estes três estão em dois continentes.",
+  "say": "Repara: estes três estão em dois continentes."
+ },
+ {
+  "id": 43,
+  "text": "Este é o topo do mapa.",
+  "say": "Este é o topo do mapa."
+ },
+ {
+  "id": 44,
+  "text": "No outro extremo vertical, o mais tradicional é o Egito, com 0,174.",
+  "say": "No outro extremo vertical, o mais tradicional é o Egito, com zero vírgula um sete quatro."
+ },
+ {
+  "id": 45,
+  "text": "A Jordânia quase empata, com 0,175, e depois a Etiópia, com 0,181.",
+  "say": "A Jordânia quase empata, com zero vírgula um sete cinco, e depois a Etiópia, com zero vírgula um oito um."
+ },
+ {
+  "id": 46,
+  "text": "Aqui, religião, família e autoridade pesam mais.",
+  "say": "Aqui, religião, família e autoridade pesam mais."
+ },
+ {
+  "id": 47,
+  "text": "No eixo horizontal, a maior autoexpressão é a da Alemanha, com 0,676.",
+  "say": "No eixo horizontal, a maior autoexpressão é a da Alemanha, com zero vírgula seis sete seis."
+ },
+ {
+  "id": 48,
+  "text": "Depois, Países Baixos, 0,660, e Reino Unido, 0,650.",
+  "say": "Depois, Países Baixos, zero vírgula seis seis zero, e Reino Unido, zero vírgula seis cinco zero."
+ },
+ {
+  "id": 49,
+  "text": "Aqui, liberdade, tolerância e ter voz pesam mais.",
+  "say": "Aqui, liberdade, tolerância e ter voz pesam mais."
+ },
+ {
+  "id": 50,
+  "text": "E os valores de sobrevivência mais fortes?",
+  "say": "E os valores de sobrevivência mais fortes?"
+ },
+ {
+  "id": 51,
+  "text": "De novo o Egito, 0,237, depois Paquistão, 0,254, e Líbia, 0,256.",
+  "say": "De novo o Egito, zero vírgula dois três sete, depois Paquistão, zero vírgula dois cinco quatro, e Líbia, zero vírgula dois cinco seis."
+ },
+ {
+  "id": 52,
+  "text": "Aqui, a segurança e o sustento económico vêm primeiro.",
+  "say": "Aqui, a segurança e o sustento económico vêm primeiro."
+ },
+ {
+  "id": 53,
+  "text": "Ou seja: quatro extremos, mas só três países.",
+  "say": "Ou seja: quatro extremos, mas só três países."
+ },
+ {
+  "id": 54,
+  "text": "O Egito ocupa dois: é o mais tradicional e o mais virado para a sobrevivência, sozinho no canto inferior esquerdo.",
+  "say": "O Egito ocupa dois: é o mais tradicional e o mais virado para a sobrevivência, sozinho no canto inferior esquerdo."
+ },
+ {
+  "id": 55,
+  "text": "A Chéquia está no topo e a Alemanha é a mais à direita.",
+  "say": "A Chéquia está no topo e a Alemanha é a mais à direita."
+ },
+ {
+  "id": 56,
+  "text": "Um pormenor que muitos não veem.",
+  "say": "Um pormenor que muitos não veem."
+ },
+ {
+  "id": 57,
+  "text": "O mais secular não é o mais autoexpressivo, e o mais autoexpressivo não é o mais secular.",
+  "say": "O mais secular não é o mais autoexpressivo, e o mais autoexpressivo não é o mais secular."
+ },
+ {
+  "id": 58,
+  "text": "A Alemanha está bem à direita, mas a meio na vertical.",
+  "say": "A Alemanha está bem à direita, mas a meio na vertical."
+ },
+ {
+  "id": 59,
+  "text": "A Chéquia está no topo, mas a meio na horizontal.",
+  "say": "A Chéquia está no topo, mas a meio na horizontal."
+ },
+ {
+  "id": 60,
+  "text": "As duas dimensões medem mesmo coisas diferentes.",
+  "say": "As duas dimensões medem mesmo coisas diferentes."
+ },
+ {
+  "id": 61,
+  "text": "Lembra-te disto quando alguém disser que um país é simplesmente moderno ou tradicional. Neste mapa, há duas formas de ser diferente.",
+  "say": "Lembra-te disto quando alguém disser que um país é simplesmente moderno ou tradicional. Neste mapa, há duas formas de ser diferente."
+ },
+ {
+  "id": 62,
+  "text": "É nas comparações que o mapa fica divertido.",
+  "say": "É nas comparações que o mapa fica divertido."
+ },
+ {
+  "id": 63,
+  "text": "Vejamos os Estados Unidos e o Japão.",
+  "say": "Vejamos os Estados Unidos e o Japão."
+ },
+ {
+  "id": 64,
+  "text": "Na autoexpressão, quase iguais: 0,560 nos EUA, 0,556 no Japão.",
+  "say": "Na autoexpressão, quase iguais: zero vírgula cinco seis zero nos Estados Unidos, zero vírgula cinco cinco seis no Japão."
+ },
+ {
+  "id": 65,
+  "text": "Mas o Japão é bem mais secular: 0,439 contra 0,381.",
+  "say": "Mas o Japão é bem mais secular: zero vírgula quatro três nove contra zero vírgula três oito um."
+ },
+ {
+  "id": 66,
+  "text": "Mesma posição horizontal, alturas diferentes.",
+  "say": "Mesma posição horizontal, alturas diferentes."
+ },
+ {
+  "id": 67,
+  "text": "Olhando só para a autoexpressão, pareceriam gémeos. O segundo eixo conta outra história.",
+  "say": "Olhando só para a autoexpressão, pareceriam gémeos. O segundo eixo conta outra história."
+ },
+ {
+  "id": 68,
+  "text": "Agora, Rússia e China.",
+  "say": "Agora, Rússia e China."
+ },
+ {
+  "id": 69,
+  "text": "De novo, quase iguais na autoexpressão: 0,398 e 0,392.",
+  "say": "De novo, quase iguais na autoexpressão: zero vírgula três nove oito e zero vírgula três nove dois."
+ },
+ {
+  "id": 70,
+  "text": "No secular, a Rússia está algo acima: 0,446 contra 0,401.",
+  "say": "No secular, a Rússia está algo acima: zero vírgula quatro quatro seis contra zero vírgula quatro zero um."
+ },
+ {
+  "id": 71,
+  "text": "Vizinhos no globo, e vizinhos também neste mapa.",
+  "say": "Vizinhos no globo, e vizinhos também neste mapa."
+ },
+ {
+  "id": 72,
+  "text": "O mapa ignora fronteiras e política: só mostra como se responde às mesmas perguntas.",
+  "say": "O mapa ignora fronteiras e política: só mostra como se responde às mesmas perguntas."
+ },
+ {
+  "id": 73,
+  "text": "E o Brasil: 0,466 na autoexpressão e 0,349 no secular.",
+  "say": "E o Brasil: zero vírgula quatro seis seis na autoexpressão, e zero vírgula três quatro nove no secular."
+ },
+ {
+  "id": 74,
+  "text": "Mais à direita que Rússia e China, mas mais abaixo que os quatro.",
+  "say": "Mais à direita que Rússia e China, mas mais abaixo que os quatro."
+ },
+ {
+  "id": 75,
+  "text": "O Brasil tende para a autoexpressão, mas é mais tradicional que os vizinhos no gráfico.",
+  "say": "O Brasil tende para a autoexpressão, mas é mais tradicional que os vizinhos no gráfico."
+ },
+ {
+  "id": 76,
+  "text": "Estes pares mostram o que o mapa faz bem.",
+  "say": "Estes pares mostram o que o mapa faz bem."
+ },
+ {
+  "id": 77,
+  "text": "Não ordena países de bons a maus.",
+  "say": "Não ordena países de bons a maus."
+ },
+ {
+  "id": 78,
+  "text": "Mostra como os valores se combinam e que países acabam vizinhos. Às vezes, surpreendentes.",
+  "say": "Mostra como os valores se combinam e que países acabam vizinhos. Às vezes, surpreendentes."
+ },
+ {
+  "id": 79,
+  "text": "Queres encontrar o teu país?",
+  "say": "Queres encontrar o teu país?"
+ },
+ {
+  "id": 80,
+  "text": "Abre o BullDozer, vai a Top e escolhe o mapa bivariado. O link está na descrição.",
+  "say": "Abre o Buldôzer, vai a Tóp e escolhe o mapa bivariado. O link está na descrição."
+ },
+ {
+  "id": 81,
+  "text": "Aqui, os dois índices aparecem num mapa-mundo.",
+  "say": "Aqui, os dois índices aparecem num mapa-mundo."
+ },
+ {
+  "id": 82,
+  "text": "São os mesmos dados deste vídeo, só que num mapa em vez de um gráfico.",
+  "say": "São os mesmos dados deste vídeo, só que num mapa em vez de um gráfico."
+ },
+ {
+  "id": 83,
+  "text": "A cor mistura âmbar para o secular e azul para a autoexpressão.",
+  "say": "A cor mistura âmbar para o secular e azul para a autoexpressão."
+ },
+ {
+  "id": 84,
+  "text": "Mais escuro é mais baixo, mais claro é mais alto, e a grelha no canto mostra como as cores se combinam.",
+  "say": "Mais escuro é mais baixo, mais claro é mais alto, e a grelha no canto mostra como as cores se combinam."
+ },
+ {
+  "id": 85,
+  "text": "O quadrado inferior esquerdo é baixo nas duas escalas; o superior direito, alto nas duas.",
+  "say": "O quadrado inferior esquerdo é baixo nas duas escalas; o superior direito, alto nas duas."
+ },
+ {
+  "id": 86,
+  "text": "Para os valores exatos, passa o rato nos pontos da história que abrimos.",
+  "say": "Para os valores exatos, passa o rato nos pontos da história que abrimos."
+ },
+ {
+  "id": 87,
+  "text": "Podes copiar um link desta vista ou guardar o mapa como imagem.",
+  "say": "Podes copiar um link desta vista ou guardar o mapa como imagem."
+ },
+ {
+  "id": 88,
+  "text": "63 países têm os dois índices: vê se o teu é um deles.",
+  "say": "Sessenta e três países têm os dois índices: vê se o teu é um deles."
+ },
+ {
+  "id": 89,
+  "text": "E se não estiver, os limites que vemos a seguir explicam porquê.",
+  "say": "E se não estiver, os limites que vemos a seguir explicam porquê."
+ },
+ {
+  "id": 90,
+  "text": "Antes de grandes conclusões, três limites.",
+  "say": "Antes de grandes conclusões, três limites."
+ },
+ {
+  "id": 91,
+  "text": "Primeiro, a cobertura.",
+  "say": "Primeiro, a cobertura."
+ },
+ {
+  "id": 92,
+  "text": "Esta vaga cobre 63 países, cerca de um terço do mundo.",
+  "say": "Esta vaga cobre sessenta e três países, cerca de um terço do mundo."
+ },
+ {
+  "id": 93,
+  "text": "É muito do mundo, mas longe de ser todo.",
+  "say": "É muito do mundo, mas longe de ser todo."
+ },
+ {
+  "id": 94,
+  "text": "Faltam muitos. Portugal, por exemplo, nem está na vaga 7, por isso não o podemos pôr no mapa.",
+  "say": "Faltam muitos. Portugal, por exemplo, nem está na vaga sete, por isso não o podemos pôr no mapa."
+ },
+ {
+  "id": 95,
+  "text": "Onde achas que ficaria? Diz-nos nos comentários.",
+  "say": "Onde achas que ficaria? Diz-nos nos comentários."
+ },
+ {
+  "id": 96,
+  "text": "Segundo, são médias.",
+  "say": "Segundo, são médias."
+ },
+ {
+  "id": 97,
+  "text": "Cada ponto é a média de muitas pessoas, e em cada país há gente em todos os cantos do mapa.",
+  "say": "Cada ponto é a média de muitas pessoas, e em cada país há gente em todos os cantos do mapa."
+ },
+ {
+  "id": 98,
+  "text": "Duas pessoas do mesmo país podem estar muito longe neste mapa.",
+  "say": "Duas pessoas do mesmo país podem estar muito longe neste mapa."
+ },
+ {
+  "id": 99,
+  "text": "Terceiro, o tempo.",
+  "say": "Terceiro, o tempo."
+ },
+ {
+  "id": 100,
+  "text": "A vaga 7 foi recolhida entre 2017 e 2022, e os valores mudam.",
+  "say": "A vaga sete foi recolhida entre dois mil e dezassete e dois mil e vinte e dois, e os valores mudam."
+ },
+ {
+  "id": 101,
+  "text": "A próxima vaga pode mover alguns destes pontos.",
+  "say": "A próxima vaga pode mover alguns destes pontos."
+ },
+ {
+  "id": 102,
+  "text": "Lê o mapa como um retrato, não como um veredicto.",
+  "say": "Lê o mapa como um retrato, não como um veredicto."
+ },
+ {
+  "id": 103,
+  "text": "O mapa cultural é uma forma de comparar culturas.",
+  "say": "O mapa cultural é uma forma de comparar culturas."
+ },
+ {
+  "id": 104,
+  "text": "Responde a uma pergunta: como diferem os valores das pessoas entre países.",
+  "say": "Responde a uma pergunta: como diferem os valores das pessoas entre países."
+ },
+ {
+  "id": 105,
+  "text": "No próximo vídeo, outra: as dimensões culturais de Hofstede, como a distância ao poder e o individualismo.",
+  "say": "No próximo vídeo, outra: as dimensões culturais de Hófstede, como a distância ao poder e o individualismo."
+ },
+ {
+  "id": 106,
+  "text": "Ambos estão no BullDozer, no site da Azenha e na app BullDozer.",
+  "say": "Ambos estão no Buldôzer, no site da Azenha e na aplicação Buldôzer."
+ },
+ {
+  "id": 107,
+  "text": "Os links estão na descrição.",
+  "say": "Os links estão na descrição."
+ },
+ {
+  "id": 108,
+  "text": "Obrigado por veres.",
+  "say": "Obrigado por veres."
+ }
+]

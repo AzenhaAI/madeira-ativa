@@ -5,7 +5,8 @@
 |---|---|---|
 | Video | `bulldozer_cultural_map_1920x1080.mp4` (9:20) | Create → Upload |
 | Thumbnail | `thumbnail_1280x720.jpg` | Details → Thumbnail |
-| Subtitles | `bulldozer_cultural_map_1920x1080.en.srt` | Subtitles → English → Upload file → With timing |
+| Subtitles | `bulldozer_cultural_map_1920x1080.en.srt`, plus `.pt.srt` (Portuguese (Portugal)), `.de.srt` (German), `.ru.srt` (Russian) | Subtitles → Add language → Upload file → With timing |
+| Dubbed audio | `bulldozer_cultural_map_1920x1080.pt.m4a`, `.de.m4a`, `.ru.m4a` (each 9:20, same timing as the video) | Languages → Add language → Add dub → upload the file. If the channel has no "Add dub" button yet, skip this step: viewers still get the translated subtitles. |
 
 ## Title
 ```
@@ -74,3 +75,11 @@ Voice: Piper TTS, LibriTTS-R voice (CC BY 4.0). Charts and screen recordings: Az
 
 ## Not promised
 The last chapter, "Next: Hofstede's cultural dimensions", announces a video that does not exist yet; it is planned in `PLAN.md` for January. If you would rather not promise it, rename the chapter in the description to "8:30 What's next".
+
+## Dubs (PT / DE / RU)
+- **Voices:** Piper TTS, CC0: pt_PT tugão, de_DE thorsten-high, ru_RU dmitri. For the description: "Dubbed audio: Piper TTS (CC0 voices)".
+- **Timing:** every sentence starts at the time of the English one, and none runs into the next.
+- **Speed-up:** at most +14 % in Portuguese, +4 % in German and +8 % in Russian.
+- **Spoken vs written text:** the dubs are voiced from a separate spoken version in which the numbers are written out (`src/dub/cm_{pt,de,ru}.json` → `say`). The subtitles keep the digits, e.g. "0,574".
+- **Check:** whisper transcription of each track. The numbers in the spoken texts match the English. The Portuguese voice is the weakest at place names.
+- **Rebuild:** `src/dub/cmdub.py [pt de ru]`.
