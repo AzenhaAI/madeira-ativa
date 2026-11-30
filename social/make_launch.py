@@ -87,7 +87,7 @@ def make_miut(slug, kicker, years, vals, fmtv, label_tpl, punch, final_idx=-1, d
             lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
             ld = ImageDraw.Draw(lay)
             ctext(ld, 1690, "Every edition, every number", font(42, "Bold", False), hexc(YEL))
-            ctext(ld, 1745, "azenha.ai/ativa  ·  link in bio", font(36, "Medium", False), hexc(CREAM, 210))
+            ctext(ld, 1745, mv.cta("azenha.ai/ativa"), font(36, "Medium", False), hexc(CREAM, 210))
             overlay(im, lay, q)
         return im
 

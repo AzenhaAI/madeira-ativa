@@ -9,8 +9,14 @@ from PIL import Image, ImageDraw, ImageFont
 
 W, H, FPS = 1080, 1920, 30
 HERE = os.path.dirname(os.path.abspath(__file__))
-OUT = os.path.join(HERE, "out")
+TIKTOK = os.environ.get("TIKTOK") == "1"  # TikTok cut: plain URL, no "link in bio"
+OUT = os.path.join(HERE, "out", "tiktok") if TIKTOK else os.path.join(HERE, "out")
 os.makedirs(OUT, exist_ok=True)
+
+
+def cta(url, label=None):
+    """Bottom CTA line: bare URL for TikTok (bio links need 1k followers), else label + link in bio."""
+    return url if TIKTOK else f"{label or url}  ·  link in bio"
 FD = "/usr/share/fonts/opentype/inter/"
 EMOJI = "/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf"
 _fc = {}
@@ -261,7 +267,7 @@ def make_levada(tr, idx, n):
             lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
             ld = ImageDraw.Draw(lay)
             ctext(ld, 1690, "Play the levada game", font(42, "Bold", False), hexc(YEL))
-            ctext(ld, 1745, "azenha.ai/ativa  ·  link in bio", font(36, "Medium", False), hexc(CREAM, 210))
+            ctext(ld, 1745, cta("azenha.ai/ativa"), font(36, "Medium", False), hexc(CREAM, 210))
             overlay(im, lay, p2)
             d = ImageDraw.Draw(im, "RGBA")
             # flash
@@ -343,7 +349,7 @@ def make_papagaio(i, en, pt, br):
             lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
             ld = ImageDraw.Draw(lay)
             ctext(ld, 1610, "Learn European Portuguese", font(42, "Bold", False), hexc(PG))
-            ctext(ld, 1665, "PapaGaio app  ·  link in bio", font(36, "Medium", False), hexc("#ffffff", 200))
+            ctext(ld, 1665, cta("azenha.ai/papagaio", "PapaGaio app"), font(36, "Medium", False), hexc("#ffffff", 200))
             overlay(im, lay, p)
         return im
 
