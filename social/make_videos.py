@@ -371,18 +371,6 @@ def make_papagaio(i, en, pt, br):
     return slug
 
 
-if __name__ == "__main__":
-    what = sys.argv[1:] or ["levada", "papagaio"]
-    if "levada" in what:
-        data = {x["code"]: x for x in json.load(open(os.path.join(HERE, "..", "ativa", "levadas.json")))["levadas"]
-                if x["island"] == "Madeira"}
-        for k, code in enumerate(LEVADAS, 1):
-            make_levada(data[code], k, len(LEVADAS), end=True)
-    if "papagaio" in what:
-        for k, (en, pt, br) in enumerate(WORDS, 1):
-            make_papagaio(k, en, pt, br)
-
-
 # ---------------------------------------------------------------- end card (apps + socials)
 ICON_DIR = os.path.join(HERE, "assets", "icons")
 END_APPS = [("ativa", "Madeira Ativa"), ("papagaio", "PapaGaio"), ("bulldozer", "BullDozer"), ("alfacat", "AlfaCat")]
@@ -484,3 +472,15 @@ def with_intro(intro_mp4, main_mp4, out_mp4, cut=3.5, fade=0.5):
                     "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", out_mp4],
                    check=True)
     print("wrote", out_mp4)
+
+
+if __name__ == "__main__":
+    what = sys.argv[1:] or ["levada", "papagaio"]
+    if "levada" in what:
+        data = {x["code"]: x for x in json.load(open(os.path.join(HERE, "..", "ativa", "levadas.json")))["levadas"]
+                if x["island"] == "Madeira"}
+        for k, code in enumerate(LEVADAS, 1):
+            make_levada(data[code], k, len(LEVADAS), end=True)
+    if "papagaio" in what:
+        for k, (en, pt, br) in enumerate(WORDS, 1):
+            make_papagaio(k, en, pt, br)
