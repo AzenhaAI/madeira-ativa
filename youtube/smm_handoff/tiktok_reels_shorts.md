@@ -25,3 +25,12 @@
 
 - **Обложки** для Reels и TikTok: файлы `*_cover.jpg` рядом с роликами. В Shorts обложка выбирается кадром в приложении.
 - **Полные туры** (`*_tour_*`, 45–65 с) в эту ленту не ставим, это дубли коротких версий.
+
+
+## Левада, ср 9.12
+- **TikTok, Reels, Snapchat:** `ativa_levada_walk/levada_facts_walk_en_1080x1920.mp4` (только музыка, текст на экране). Есть также версии PT, DE и RU.
+- **YouTube Shorts:** `ativa_levada_walk/levada_story_en_1080x1920.mp4` (с голосом).
+- **ИИ-метка:** нет.
+- **Подпись:** `600 years of Madeira's water story in one walk. Then: PR 10 Levada do Furado, closed. Check trail status before you go: azenha.ai/ativa`
+- **Ativa PR 9** перенесён с 9.12 на вс 20.12.
+- **Участок левады не называть:** это не официальная тропа.

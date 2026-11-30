@@ -13,6 +13,7 @@
 | Вт 15.12 | `app_videos/papagaio/papagaio_day_in_madeira_1920x1080_multitrack.mp4` | 4 SRT + 3 m4a | `thumb_papagaio_1280x720.jpg` | нет |
 | Пт 18.12 | `video_madeira_docs/azenha_water_mills_of_madeira_1920x1080.mp4` | `.en.srt` | `thumb_mills_1280x720.jpg` | нет (CC BY-SA, указать автора фото) |
 | Вт 22.12 | `video_madeira_docs/ativa_sport_and_outdoors_1920x1080.mp4` | `.en.srt` | `thumb_sport_1280x720.jpg` | нет |
+| Пт 25.12 | `ativa_levada_walk/ativa_madeira_levada_slow_walk_stories_1920x1080.mp4` | `.en/.pt/.de/.ru.srt` (дубляжа нет, голоса нет) | `thumb_slow_walk_stories_1280x720.jpg` | нет |
 | ~15–29.12 | Ativa PR 6 (после похода со съёмкой; ролика ещё нет) | | `20_thumb_ativa_pr6.jpg` | нет, если только своя съёмка |
 
 - **Главы** для описания лежат в `*_chapters.txt` (у Cultural Map — `chapters.txt`).
@@ -30,3 +31,6 @@
 - **Трейлер:** `ready/youtube_16x9/azenha_youtube_intro_site_1920x1080.mp4` (без ИИ), загрузить с доступом «По ссылке».
 - **Обложка трейлера:** `azenha_youtube_intro_cover_apps_1280x720.jpg`.
 - **Нужно сделать:** баннер канала 2560×1440. Заказать в сессии Video Generation.
+
+
+**Shorts по леваде.** Ср 9.12: `ativa_levada_walk/levada_story_en_1080x1920.mp4`. Ativa PR 9 перенесён на вс 20.12. Тексты лежат в `ativa_levada_walk/UPLOAD.md`.

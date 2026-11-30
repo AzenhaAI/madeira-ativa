@@ -59,7 +59,7 @@
 | Вс 6.12 | Short | `alfacat_tour_short_1080x1920.mp4` | **да** | |
 | Пн 7.12 | Short | `bulldozer_guess_country_1080x1920.mp4` (Финляндия) | нет | |
 | Вт 8.12, 19:00 | Длинный | `app_videos/bulldozer/bulldozer_chimp_quiz_1920x1080_multitrack.mp4` | нет | В описании: «Post your score in the comments» |
-| Ср 9.12 | Short | `ativa_guess_PR9_1080x1920.mp4` | **да** | Проверить, что PR 9 открыт |
+| Ср 9.12 | Short | `ativa_levada_walk/levada_story_en_1080x1920.mp4` (TikTok/Reels: `levada_facts_walk_en_1080x1920.mp4`) | нет | Левада и STOP у закрытой PR 10. Тексты в `ativa_levada_walk/UPLOAD.md`. Утром проверить статус PR 10 |
 | Чт 10.12 | Short | `papagaio_quiz_1080x1920.mp4` | нет | |
 | Пт 11.12, 19:00 | Длинный | `video_madeira_docs/ativa_how_levadas_were_built_1920x1080.mp4` | нет | |
 | Сб 12.12 | Short | `bulldozer_tour_short_1080x1920.mp4` | **да** | |
@@ -69,7 +69,9 @@
 | Ср 16.12 | Short | `ativa_guess_PR10_1080x1920.mp4` | **да** | В ролике PR 10 «закрыт» (15 из 44). Перед выходом проверить статус и число; если изменились, пересоберу. |
 | Чт 17.12 | Short | `alfacat_guess_stock_1080x1920.mp4` | нет | **Перед выходом пересобрать**: данные NVDA на 23 ноября |
 | Пт 18.12, 19:00 | Длинный | `video_madeira_docs/azenha_water_mills_of_madeira_1920x1080.mp4` | нет | Лицензия CC BY-SA 4.0 из-за фото rodízio, автора указать в описании |
+| Вс 20.12 | Short | `ativa_guess_PR9_1080x1920.mp4` (перенесён с 9.12) | **да** | Проверить, что PR 9 открыт |
 | Вт 22.12, 19:00 | Длинный | `video_madeira_docs/ativa_sport_and_outdoors_1920x1080.mp4` | нет | |
+| **Пт 25.12, 19:00** | Длинный | `ativa_levada_walk/ativa_madeira_levada_slow_walk_stories_1920x1080.mp4` | нет | Слоу-ТВ с историями. Всё для загрузки: `ativa_levada_walk/UPLOAD.md`. Утром проверить статус PR 10 |
 | после похода | Длинный | Ativa PR 6 (ролика пока нет) | нет, если только своя съёмка | Через ~2 недели после Cultural Map или когда будет материал |
 
 Полные версии туров (`*_tour_1080x1920.mp4`, `*_tour_cafe/balcony/library/hiker_*.mp4`, 45–65 с) лучше не публиковать как Shorts рядом с короткими версиями, иначе одно и то же видео выйдет дважды. Их место на сайте, в Instagram и в YouTube-плейлисте «App tours».
