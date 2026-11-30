@@ -1,0 +1,250 @@
+{
+ "facts_sources": {
+  "route_history": "https://www.aroundmadeira.org/p/levada-da-serra-do-faial.html — once brought water to the Caminho do Meio from the Levada do Furado at Ribeiro Frio; water diverted to the Levada dos Tornos when built; restructuring with the Fajã da Nogueira hydroelectric plant",
+  "not_pr": "https://madeiralevadas.com/walks/levada-da-serra-do-faial/ (not a numbered PR trail); https://levadas.live/trails/L-SERRAFAIAL/ (no official IFCN rating, no booking)",
+  "general": "ativa/madeira_history.html — levadas begun in the 1460s, over 3,000 km hand-cut, rocheiros in wicker baskets on ropes, levadeiro walked the path daily",
+  "own": "Owner's footage 29 Nov 2026, GPS altitude 826–881 m, sign 'Levada da Serra / Casinha da Água / Santo da Serra', closure tape and sign about 3 km in"
+ },
+ "videos": {
+  "tour": {
+   "scenes": [
+    {
+     "src": "straight",
+     "line": "t1"
+    },
+    {
+     "src": "walk1",
+     "line": "t2",
+     "mute": true
+    },
+    {
+     "src": "moss",
+     "line": "t3"
+    },
+    {
+     "src": "water1",
+     "line": "t4"
+    },
+    {
+     "src": "house",
+     "line": "t5"
+    },
+    {
+     "src": "curve",
+     "line": "t6"
+    },
+    {
+     "src": "water2",
+     "line": "t7"
+    },
+    {
+     "src": "fallen",
+     "line": "t8"
+    },
+    {
+     "src": "closed1",
+     "line": "t9"
+    },
+    {
+     "src": "closed2",
+     "line": "t10"
+    },
+    {
+     "src": "end",
+     "line": "t11"
+    }
+   ]
+  },
+  "history": {
+   "scenes": [
+    {
+     "src": "moss",
+     "line": "h1"
+    },
+    {
+     "src": "water2",
+     "line": "h2"
+    },
+    {
+     "src": "straight",
+     "line": "h3"
+    },
+    {
+     "src": "tree",
+     "line": "h4"
+    },
+    {
+     "src": "walk2",
+     "line": "h5",
+     "mute": true
+    },
+    {
+     "src": "curve",
+     "line": "h6"
+    },
+    {
+     "src": "end",
+     "line": "h7"
+    }
+   ]
+  }
+ },
+ "lines": {
+  "en": {
+   "t1": "In 1419, Madeira was one dense laurel forest. The name means wood.",
+   "t2": "Settlers carved the steep slopes into thousands of small stone terraces.",
+   "t3": "But the rain falls in the north, and the fields were in the south.",
+   "t4": "So, from the 1460s, the islanders cut channels by hand to carry the water across: the levadas.",
+   "t5": "The water turned the mills that crushed sugar cane, when Madeira was Europe's first great sugar island.",
+   "t6": "Today there are more than 3,000 kilometres of them, along cliffs and through tunnels.",
+   "t7": "Beside each one runs the path of the levadeiro, who walked it every day to keep the water flowing.",
+   "t8": "Storms still leave fallen trees across these paths.",
+   "t9": "Then, at a water house, the path meets an official trail: PR 10, the Levada do Furado.",
+   "t10": "Stop. It was closed: tape across the bridge, and the official sign.",
+   "t11": "We walked three kilometres to find that out. Madeira Ativa already listed PR 10 as closed. Check before you go.",
+   "h1": "Madeira's levadas were begun in the 1460s.",
+   "h2": "Rain falls in the north, but the fields were in the south. So the islanders carried the water across the mountains.",
+   "h3": "More than 3,000 kilometres of channels were cut by hand, along cliffs and through tunnels.",
+   "h4": "Where the rock was sheer, the builders, the rocheiros, worked hanging in wicker baskets on ropes.",
+   "h5": "Beside every channel runs the path of the levadeiro, who walked it every day to keep the water flowing.",
+   "h6": "That path is the trail people walk today, like this one, in the east of Madeira.",
+   "h7": "Madeira Ativa: every official trail, its status, and the story behind it."
+  },
+  "pt": {
+   "t1": "Em 1419, a Madeira era uma só floresta de loureiros. O nome vem da madeira.",
+   "t2": "Os povoadores talharam as encostas em milhares de pequenos socalcos de pedra.",
+   "t3": "Mas a chuva cai no norte, e os campos ficavam no sul.",
+   "t4": "Por isso, desde a década de 1460, abriram-se canais à mão para levar a água: as levadas.",
+   "t5": "A água movia os engenhos que moíam a cana, quando a Madeira era a primeira grande ilha do açúcar da Europa.",
+   "t6": "Hoje são mais de 3000 quilómetros, em falésias e túneis.",
+   "t7": "Ao lado de cada uma corre a vereda do levadeiro, que a percorria todos os dias para manter a água a correr.",
+   "t8": "As tempestades ainda deixam árvores caídas nestas veredas.",
+   "t9": "Depois, numa casa da água, a vereda encontra um percurso oficial: o PR 10, a Levada do Furado.",
+   "t10": "Pare. Estava fechado: fita na ponte e o aviso oficial.",
+   "t11": "Andámos três quilómetros para o descobrir. A Madeira Ativa já indicava o PR 10 como fechado. Vê antes de ir.",
+   "h1": "As levadas da Madeira começaram na década de 1460.",
+   "h2": "A chuva cai no norte, mas os campos ficavam no sul. Por isso, levou-se a água através das montanhas.",
+   "h3": "Mais de 3000 quilómetros de canais foram abertos à mão, em falésias e túneis.",
+   "h4": "Onde a rocha era a pique, os rocheiros trabalhavam pendurados em cestos de vime, presos por cordas.",
+   "h5": "Ao lado de cada canal corre a vereda do levadeiro, que a percorria todos os dias para manter a água a correr.",
+   "h6": "Essa vereda é o trilho que hoje se percorre, como este, no leste da Madeira.",
+   "h7": "Madeira Ativa: todos os percursos oficiais, o seu estado e a sua história."
+  },
+  "de": {
+   "t1": "1419 war Madeira ein einziger dichter Lorbeerwald. Der Name bedeutet Holz.",
+   "t2": "Die Siedler formten die steilen Hänge zu Tausenden kleiner Steinterrassen.",
+   "t3": "Aber der Regen fällt im Norden, und die Felder lagen im Süden.",
+   "t4": "Also schlug man ab den 1460er-Jahren von Hand Kanäle, um das Wasser hinüberzuleiten: die Levadas.",
+   "t5": "Das Wasser trieb die Mühlen an, die Zuckerrohr pressten, als Madeira Europas erste große Zuckerinsel war.",
+   "t6": "Heute sind es mehr als 3000 Kilometer, an Klippen entlang und durch Tunnel.",
+   "t7": "Neben jeder läuft der Pfad des Levadeiro, der ihn täglich ging, damit das Wasser floss.",
+   "t8": "Stürme hinterlassen noch immer umgestürzte Bäume auf diesen Pfaden.",
+   "t9": "Dann, an einem Wasserhaus, trifft der Pfad auf einen offiziellen Weg: PR 10, die Levada do Furado.",
+   "t10": "Stopp. Er war gesperrt: Absperrband an der Brücke und das offizielle Schild.",
+   "t11": "Drei Kilometer sind wir gegangen, um das herauszufinden. Madeira Ativa führte PR 10 schon als gesperrt. Prüfe es vorher.",
+   "h1": "Madeiras Levadas wurden ab den 1460er-Jahren gebaut.",
+   "h2": "Der Regen fällt im Norden, die Felder lagen im Süden. Also leitete man das Wasser über die Berge.",
+   "h3": "Mehr als 3000 Kilometer Kanäle wurden von Hand geschlagen, an Klippen entlang und durch Tunnel.",
+   "h4": "Wo der Fels senkrecht war, arbeiteten die Rocheiros in Weidenkörben an Seilen.",
+   "h5": "Neben jedem Kanal läuft der Pfad des Levadeiro, der ihn täglich ging, damit das Wasser floss.",
+   "h6": "Dieser Pfad ist der Wanderweg von heute, wie dieser hier, im Osten Madeiras.",
+   "h7": "Madeira Ativa: alle offiziellen Wege, ihr Status und ihre Geschichte."
+  },
+  "ru": {
+   "t1": "В 1419 году Мадейра была сплошным лавровым лесом. Её название значит «дерево».",
+   "t2": "Поселенцы превратили крутые склоны в тысячи маленьких каменных террас.",
+   "t3": "Но дожди идут на севере, а поля были на юге.",
+   "t4": "Поэтому с 1460-х годов островитяне вручную рубили каналы, чтобы провести воду: левады.",
+   "t5": "Вода крутила мельницы, которые давили сахарный тростник, когда Мадейра была первым большим сахарным островом Европы.",
+   "t6": "Сегодня их больше 3000 километров, по скалам и через тоннели.",
+   "t7": "Вдоль каждой идёт тропа левадейру, который проходил её каждый день, чтобы вода текла.",
+   "t8": "Штормы до сих пор валят деревья на эти тропы.",
+   "t9": "А у водного домика тропа выходит к официальному маршруту: PR 10, Левада-ду-Фураду.",
+   "t10": "Стоп. Она закрыта: лента на мостике и официальная табличка.",
+   "t11": "Мы прошли три километра, чтобы это узнать. Madeira Ativa уже показывала PR 10 закрытой. Проверяй до выхода.",
+   "h1": "Левады Мадейры начали строить в 1460-х годах.",
+   "h2": "Дожди идут на севере, а поля были на юге. Поэтому воду провели через горы.",
+   "h3": "Больше 3000 километров каналов вырубили вручную, по скалам и через тоннели.",
+   "h4": "Там, где скала отвесная, строители, рошейру, работали в плетёных корзинах на верёвках.",
+   "h5": "Вдоль каждого канала идёт тропа левадейру, который проходил её каждый день, чтобы вода текла.",
+   "h6": "Эта тропа и есть маршрут, по которому ходят сегодня, как этот, на востоке Мадейры.",
+   "h7": "Madeira Ativa: все официальные тропы, их статус и история."
+  }
+ },
+ "say": {
+  "en": {
+   "Levada da Serra do Faial": "Levahda da Serra doo Fy-al",
+   "Fajã da Nogueira": "Fa-zhang da Noo-gay-ra",
+   "levadeiro": "levvah-day-roo",
+   "rocheiros": "roh-SHAY-rohs",
+   "levadas": "levahdas",
+   "levada": "levahda",
+   "Madeira": "Madeera",
+   "29th": "twenty-ninth",
+   "850": "eight hundred and fifty",
+   "1460s": "fourteen sixties",
+   "3,000": "three thousand",
+   "PR": "P R",
+   "Madeira Ativa": "Madeera Ateeva",
+   "PR 10": "P R ten",
+   "Levada do Furado": "Levahda doo Foo-rah-doo",
+   "44": "forty-four",
+   "1419": "fourteen nineteen"
+  },
+  "pt": {
+   "29 de novembro": "vinte e nove de novembro",
+   "850": "oitocentos e cinquenta",
+   "1460": "mil quatrocentos e sessenta",
+   "3000": "três mil",
+   "PR": "pê érre",
+   "Madeira Ativa": "Madeira Ativa",
+   "PR 10": "pê érre dez",
+   "44": "quarenta e quatro",
+   "número PR": "número pê érre",
+   "1419": "mil quatrocentos e dezanove",
+   "década de 1460": "década de mil quatrocentos e sessenta"
+  },
+  "de": {
+   "29. November": "neunundzwanzigsten November",
+   "850": "achthundertfünfzig",
+   "1460er-Jahren": "vierzehnhundertsechziger Jahren",
+   "3000": "dreitausend",
+   "PR-Weg": "P R Weg",
+   "Levadeiro": "Levadeiru",
+   "Rocheiros": "Roscheirus",
+   "Levada": "Levada",
+   "Madeira Ativa": "Madeira Ativa",
+   "Fajã": "Faschang",
+   "Caminho do Meio": "Kaminju du Meju",
+   "Funchal": "Funschal",
+   "Ribeiro Frio": "Ribeiru Friu",
+   "Santo da Serra": "Santu da Serra",
+   "Serra do Faial": "Serra du Faial",
+   "Tornos": "Tornusch",
+   "Nogueira": "Nugeira",
+   "PR 10": "P R zehn",
+   "44": "vierundvierzig",
+   "PR-Nummer": "P R Nummer",
+   "Furado": "Furadu",
+   "1419": "Vierzehnhundertneunzehn"
+  },
+  "ru": {
+   "29 ноября": "двадцать девятого ноября",
+   "850 метров": "восьмисот пятидесяти метров",
+   "1460-х годах": "тысяча четыреста шестидесятых годах",
+   "3000 километров": "трёх тысяч километров",
+   "Больше трёх тысяч километров": "Больше трёх тысяч километров",
+   "PR": "пэ эр",
+   "Madeira Ativa": "Мадейра Атива",
+   "Caminho do Meio": "Каминью-ду-Мейю",
+   "ГЭС": "гидроэлектростанцию",
+   "PR 10": "пэ эр десять",
+   "44 официальные тропы": "сорок четыре официальные тропы",
+   "номера PR": "номера пэ эр",
+   "Мы сняли её двадцать девятого ноября": "Мы сняли её двадцать девятого ноября",
+   "В 1419 году": "В тысяча четыреста девятнадцатом году",
+   "с 1460-х годов": "с тысяча четыреста шестидесятых годов",
+   "больше 3000 километров": "больше трёх тысяч километров"
+  }
+ }
+}

@@ -1,0 +1,167 @@
+[
+ {
+  "icon": "droplet",
+  "en": {
+   "k": "Madeira · levadas",
+   "h": "What is a levada?",
+   "b": "A narrow channel that carries water along the mountainside."
+  },
+  "pt": {
+   "k": "Madeira · levadas",
+   "h": "O que é uma levada?",
+   "b": "Um canal estreito que leva a água ao longo da encosta."
+  },
+  "de": {
+   "k": "Madeira · levadas",
+   "h": "Was ist eine Levada?",
+   "b": "Ein schmaler Kanal, der Wasser am Berghang entlangführt."
+  },
+  "ru": {
+   "k": "Мадейра · левады",
+   "h": "Что такое левада?",
+   "b": "Узкий канал, который несёт воду вдоль горного склона."
+  }
+ },
+ {
+  "icon": "pickaxe",
+  "en": {
+   "k": "How they were built",
+   "h": "By hand, since the 1460s",
+   "b": "The builders, the rocheiros, hung in wicker baskets on ropes."
+  },
+  "pt": {
+   "k": "Como foram feitas",
+   "h": "À mão, desde a década de 1460",
+   "b": "Os rocheiros trabalhavam pendurados em cestos de vime."
+  },
+  "de": {
+   "k": "Wie sie gebaut wurden",
+   "h": "Von Hand, seit den 1460ern",
+   "b": "Die Rocheiros hingen in Weidenkörben an Seilen."
+  },
+  "ru": {
+   "k": "Как их строили",
+   "h": "Вручную, с 1460-х годов",
+   "b": "Строители, рошейру, висели в плетёных корзинах на верёвках."
+  }
+ },
+ {
+  "icon": "wheat",
+  "en": {
+   "k": "What they were for",
+   "h": "Rain in the north, fields in the south",
+   "b": "More than 3,000 km of channels carry the water across the mountains."
+  },
+  "pt": {
+   "k": "Para que serviam",
+   "h": "Chuva no norte, campos no sul",
+   "b": "Mais de 3000 km de canais levam a água através das montanhas."
+  },
+  "de": {
+   "k": "Wozu sie dienten",
+   "h": "Regen im Norden, Felder im Süden",
+   "b": "Mehr als 3000 km Kanäle leiten das Wasser über die Berge."
+  },
+  "ru": {
+   "k": "Зачем они нужны",
+   "h": "Дожди на севере, поля на юге",
+   "b": "Больше 3000 км каналов несут воду через горы."
+  }
+ },
+ {
+  "icon": "footprints",
+  "en": {
+   "k": "The path beside it",
+   "h": "Made for the levadeiro",
+   "b": "The keeper walked it every day to keep the water flowing. Today it is your trail."
+  },
+  "pt": {
+   "k": "A vereda ao lado",
+   "h": "Feita para o levadeiro",
+   "b": "Percorria-a todos os dias para manter a água a correr. Hoje é o teu trilho."
+  },
+  "de": {
+   "k": "Der Pfad daneben",
+   "h": "Gebaut für den Levadeiro",
+   "b": "Er ging ihn täglich, damit das Wasser floss. Heute ist er dein Wanderweg."
+  },
+  "ru": {
+   "k": "Тропа рядом",
+   "h": "Сделана для левадейру",
+   "b": "Он проходил её каждый день, чтобы вода текла. Сегодня это твой маршрут."
+  }
+ },
+ {
+  "icon": "triangle-alert",
+  "en": {
+   "pill": "CLOSED",
+   "k": "Water house · 29 Nov 2026",
+   "h": "PR 10 starts here. It was closed.",
+   "b": "Tape and the official sign. Three kilometres walked to find that out."
+  },
+  "pt": {
+   "pill": "FECHADO",
+   "k": "Casa da água · 29 nov 2026",
+   "h": "Aqui começa o PR 10. Estava fechado.",
+   "b": "Fita e o aviso oficial. Três quilómetros para o descobrir."
+  },
+  "de": {
+   "pill": "GESPERRT",
+   "k": "Wasserhaus · 29.11.2026",
+   "h": "Hier beginnt PR 10. Er war gesperrt.",
+   "b": "Absperrband und das offizielle Schild. Drei Kilometer, um das herauszufinden."
+  },
+  "ru": {
+   "pill": "ЗАКРЫТО",
+   "k": "Водный домик · 29.11.2026",
+   "h": "Здесь начинается PR 10. Она закрыта.",
+   "b": "Лента и официальная табличка. Три километра пройдены, чтобы это узнать."
+  }
+ },
+ {
+  "icon": "cloud-lightning",
+  "en": {
+   "k": "Why trails close",
+   "h": "Storms and landslides",
+   "b": "Closures change without much warning. Fallen trees block the path."
+  },
+  "pt": {
+   "k": "Porque fecham os trilhos",
+   "h": "Tempestades e derrocadas",
+   "b": "O estado muda sem aviso. Árvores caídas cortam o caminho."
+  },
+  "de": {
+   "k": "Warum Wege schließen",
+   "h": "Stürme und Erdrutsche",
+   "b": "Oft ohne Vorwarnung. Umgestürzte Bäume versperren den Pfad."
+  },
+  "ru": {
+   "k": "Почему тропы закрывают",
+   "h": "Штормы и оползни",
+   "b": "Статус меняется без предупреждения. Упавшие деревья перекрывают путь."
+  }
+ },
+ {
+  "icon": "smartphone",
+  "en": {
+   "k": "Before you go",
+   "h": "Know before you go",
+   "b": "Madeira Ativa already listed PR 10 as closed. All 44 official trails, with today's status. Free app."
+  },
+  "pt": {
+   "k": "Antes de ir",
+   "h": "Sabe antes de ir",
+   "b": "A Madeira Ativa já indicava o PR 10 como fechado. Os 44 percursos oficiais, com o estado de hoje. Gratuita."
+  },
+  "de": {
+   "k": "Bevor du gehst",
+   "h": "Wisse es vorher",
+   "b": "Madeira Ativa führte PR 10 schon als gesperrt. Alle 44 offiziellen Wege mit heutigem Status. Kostenlos."
+  },
+  "ru": {
+   "k": "Перед выходом",
+   "h": "Узнай до выхода",
+   "b": "Madeira Ativa уже показывала PR 10 закрытой. Все 44 официальные тропы со статусом на сегодня. Бесплатно."
+  }
+ }
+]

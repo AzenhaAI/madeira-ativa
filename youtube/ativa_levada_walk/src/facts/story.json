@@ -1,0 +1,222 @@
+[
+ {
+  "t": 2,
+  "d": 11,
+  "icon": "footprints",
+  "viz": null,
+  "node": null,
+  "k": "Slow walk · Madeira",
+  "h": "A walk beside the water",
+  "b": "East Madeira · 29 Nov 2026.<br>No talking. Six hundred years of island story along the way.",
+  "srt": {
+   "en": "A slow walk beside a levada in the east of Madeira, 29 Nov 2026. No talking: six hundred years of island story along the way.",
+   "pt": "Um passeio lento junto a uma levada no leste da Madeira, 29 nov 2026. Sem conversa: seiscentos anos de história pelo caminho.",
+   "de": "Ein langsamer Gang an einer Levada im Osten Madeiras, 29.11.2026. Kein Kommentar: sechshundert Jahre Inselgeschichte unterwegs.",
+   "ru": "Медленная прогулка вдоль левады на востоке Мадейры, 29.11.2026. Без слов: шестьсот лет истории острова по пути."
+  }
+ },
+ {
+  "t": 16,
+  "d": 16,
+  "icon": "trees",
+  "viz": "forest",
+  "node": 1419,
+  "ch": "1419: an island of forest",
+  "k": "1419 · Nature",
+  "h": "An island of forest",
+  "b": "When Zarco's caravels arrived, Madeira was one dense laurel forest. The name means wood.",
+  "srt": {
+   "en": "1419. When Zarco's caravels arrived, Madeira was one dense laurel forest. The name means wood.",
+   "pt": "1419. Quando as caravelas de Zarco chegaram, a Madeira era uma só floresta de loureiros. Daí o nome.",
+   "de": "1419. Als Zarcos Karavellen ankamen, war Madeira ein einziger dichter Lorbeerwald. Der Name bedeutet Holz.",
+   "ru": "1419 год. Когда пришли каравеллы Зарку, Мадейра была сплошным лавровым лесом. Её название значит «дерево»."
+  }
+ },
+ {
+  "t": 36,
+  "d": 16,
+  "icon": "layers",
+  "viz": "terraces",
+  "node": 1419,
+  "ch": "Terraces: farming a vertical island",
+  "k": "Farming",
+  "h": "Fields carved into the slopes",
+  "b": "Slopes too steep to plough became thousands of tiny stone-walled terraces, the poios.",
+  "srt": {
+   "en": "Slopes too steep to plough became thousands of tiny stone-walled terraces, the poios.",
+   "pt": "Encostas íngremes demais para arar tornaram-se milhares de pequenos socalcos murados, os poios.",
+   "de": "Hänge, zu steil zum Pflügen, wurden zu Tausenden winziger Steinterrassen, den Poios.",
+   "ru": "Склоны, слишком крутые для плуга, превратили в тысячи крошечных террас с каменными стенками, poios."
+  }
+ },
+ {
+  "t": 56,
+  "d": 16,
+  "icon": "cog",
+  "viz": "sugar",
+  "node": 1452,
+  "ch": "White gold: sugar",
+  "k": "1452 · White gold",
+  "h": "Europe's first sugar island",
+  "b": "Cane loved the warm south coast. Water-driven mills crushed it, and Funchal sugar reached Flanders and Venice.",
+  "srt": {
+   "en": "Europe's first great sugar island. Cane loved the warm south coast, water-driven mills crushed it, and Funchal sugar reached Flanders and Venice.",
+   "pt": "A primeira grande ilha do açúcar da Europa. A cana deu-se bem na costa sul, os engenhos de água moíam-na, e o açúcar do Funchal chegava à Flandres e a Veneza.",
+   "de": "Europas erste große Zuckerinsel. Das Rohr gedieh an der warmen Südküste, Wassermühlen pressten es, und Zucker aus Funchal erreichte Flandern und Venedig.",
+   "ru": "Первый большой сахарный остров Европы. Тростник прижился на тёплом юге, водяные мельницы давили его, и сахар из Фуншала доходил до Фландрии и Венеции."
+  }
+ },
+ {
+  "t": 76,
+  "d": 16,
+  "icon": "cloud-rain",
+  "viz": "rain",
+  "node": 1461,
+  "ch": "Rain in the north, farms in the south",
+  "k": "The problem",
+  "h": "Rain in the north, farms in the south",
+  "b": "Rain falls on the north side of Madeira. The sun and the farms are on the south.",
+  "srt": {
+   "en": "The problem: rain falls on the north side of Madeira. The sun and the farms are on the south.",
+   "pt": "O problema: a chuva cai no norte da Madeira. O sol e as fazendas estão no sul.",
+   "de": "Das Problem: Der Regen fällt auf Madeiras Nordseite. Sonne und Felder liegen im Süden.",
+   "ru": "Задача: дожди идут на севере Мадейры. Солнце и хозяйства находятся на юге."
+  }
+ },
+ {
+  "t": 96,
+  "d": 16,
+  "icon": "pickaxe",
+  "viz": "levadas",
+  "node": 1461,
+  "ch": "The levadas: 3,000 km cut by hand",
+  "k": "1461 · The answer",
+  "h": "The levadas",
+  "b": "Over 3,000 km of hand-cut channels, through cliffs and tunnels. The builders, the rocheiros, hung in wicker baskets on ropes.",
+  "srt": {
+   "en": "The answer: the levadas. Over 3,000 km of hand-cut channels, through cliffs and tunnels. The builders, the rocheiros, hung in wicker baskets on ropes.",
+   "pt": "A resposta: as levadas. Mais de 3000 km de canais talhados à mão, em arribas e túneis. Os rocheiros trabalhavam pendurados em cestos de vime.",
+   "de": "Die Antwort: die Levadas. Über 3000 km von Hand gehauene Kanäle, durch Klippen und Tunnel. Die Rocheiros hingen in Weidenkörben an Seilen.",
+   "ru": "Ответ: левады. Больше 3000 км каналов, вырубленных вручную, по скалам и через тоннели. Строители, рошейру, висели в плетёных корзинах на верёвках."
+  }
+ },
+ {
+  "t": 116,
+  "d": 16,
+  "icon": "grape",
+  "viz": "wine",
+  "node": 1600,
+  "ch": "After sugar came the vine",
+  "k": "1600 · Wine",
+  "h": "After sugar came the vine",
+  "b": "Madeira wine crossed every ocean. Heated and rocked in ships' holds, it only got better. In 1776 it was raised in toasts to American independence.",
+  "srt": {
+   "en": "After sugar came the vine. Madeira wine crossed every ocean: heated and rocked in ships' holds, it only got better. In 1776 it was raised in toasts to American independence.",
+   "pt": "Depois do açúcar veio a vinha. O vinho da Madeira cruzou todos os oceanos: aquecido e embalado nos porões, só melhorava. Em 1776 brindou-se com ele à independência americana.",
+   "de": "Nach dem Zucker kam die Rebe. Madeirawein überquerte alle Ozeane: erhitzt und geschaukelt im Schiffsbauch wurde er nur besser. 1776 stieß man damit auf Amerikas Unabhängigkeit an.",
+   "ru": "После сахара пришла лоза. Вино Мадейры пересекло все океаны: от жары и качки в трюмах оно только улучшалось. В 1776 году им поднимали тосты за независимость Америки."
+  }
+ },
+ {
+  "t": 136,
+  "d": 16,
+  "icon": "flower-2",
+  "viz": "flowers",
+  "node": 1900,
+  "ch": "Gardens: flowers off the ships",
+  "k": "Gardens",
+  "h": "Flowers off the ships",
+  "b": "Every ship that watered at Funchal left something growing. Bananas took the warm coastal terraces below 300 m.",
+  "srt": {
+   "en": "Every ship that watered at Funchal left something growing: strelitzias from South Africa, jacarandas from Brazil, camellias from Japan. Bananas took the warm coastal terraces below 300 m.",
+   "pt": "Cada navio que fazia aguada no Funchal deixava algo a crescer: estrelícias da África do Sul, jacarandás do Brasil, camélias do Japão. A banana tomou os socalcos quentes abaixo dos 300 m.",
+   "de": "Jedes Schiff, das in Funchal Wasser nahm, ließ etwas Wachsendes zurück: Strelitzien aus Südafrika, Jacarandas aus Brasilien, Kamelien aus Japan. Bananen eroberten die warmen Terrassen unter 300 m.",
+   "ru": "Каждый корабль, набиравший воду в Фуншале, оставлял что-то растущее: стрелиции из Южной Африки, жакаранды из Бразилии, камелии из Японии. Бананы заняли тёплые террасы ниже 300 м."
+  }
+ },
+ {
+  "t": 156,
+  "d": 16,
+  "icon": "footprints",
+  "viz": "path",
+  "node": 2026,
+  "ch": "The levadeiro's path",
+  "k": "Today",
+  "h": "A 550-year-old workplace",
+  "b": "Beside every channel runs the path the levadeiro walked daily to keep the water flowing. Those paths are what you hike today.",
+  "srt": {
+   "en": "Beside every channel runs the path the levadeiro walked daily to keep the water flowing. Those paths are what you hike today: a 550-year-old workplace.",
+   "pt": "Ao lado de cada canal corre a vereda que o levadeiro percorria todos os dias. São essas veredas que hoje se caminham: um local de trabalho com 550 anos.",
+   "de": "Neben jedem Kanal läuft der Pfad, den der Levadeiro täglich ging. Genau diese Pfade wanderst du heute: ein 550 Jahre alter Arbeitsplatz.",
+   "ru": "Вдоль каждого канала идёт тропа, по которой левадейру ходил каждый день. По этим тропам сегодня и ходят: рабочее место возрастом 550 лет."
+  }
+ },
+ {
+  "rel": 3.6,
+  "d": 11,
+  "pill": "CLOSED",
+  "viz": "status",
+  "node": 2026,
+  "ch": "Stop: PR 10 Levada do Furado is closed",
+  "k": "Water house · 29 Nov 2026",
+  "h": "PR 10 starts here. It was closed.",
+  "b": "Tape on the bridge and the official sign. Three kilometres walked to find that out.",
+  "srt": {
+   "en": "Stop. The official trail PR 10, Levada do Furado, starts here, and it was closed. Three kilometres walked to find that out.",
+   "pt": "Stop. Aqui começa o percurso oficial PR 10, Levada do Furado, e estava fechado. Três quilómetros para o descobrir.",
+   "de": "Stopp. Hier beginnt der offizielle Weg PR 10, Levada do Furado, und er war gesperrt. Drei Kilometer, um das herauszufinden.",
+   "ru": "Стоп. Здесь начинается официальная тропа PR 10, Levada do Furado, и она закрыта. Три километра пройдены, чтобы это узнать."
+  }
+ },
+ {
+  "rel": 17,
+  "d": 13,
+  "icon": "cloud-lightning",
+  "viz": "why",
+  "node": 2026,
+  "ch": "Why trails close",
+  "k": "Why trails close",
+  "h": "Storms and landslides",
+  "b": "Closures follow storms and landslides and change without much warning.",
+  "srt": {
+   "en": "Why trails close: closures follow storms and landslides and change without much warning.",
+   "pt": "Porque fecham os trilhos: os fechos seguem-se a tempestades e derrocadas, e o estado muda sem aviso.",
+   "de": "Warum Wege schließen: Sperrungen folgen auf Stürme und Erdrutsche und ändern sich ohne Vorwarnung.",
+   "ru": "Почему тропы закрывают: после штормов и оползней, и статус меняется без предупреждения."
+  }
+ },
+ {
+  "rel": 33,
+  "d": 14,
+  "icon": "smartphone",
+  "viz": "qr",
+  "node": 2026,
+  "ch": "Know before you go",
+  "k": "Before you go",
+  "h": "Know before you go",
+  "b": "Madeira Ativa already listed PR 10 as closed. It shows today's status of all 44 official trails, with IPMA warnings.",
+  "srt": {
+   "en": "Know before you go. Madeira Ativa already listed PR 10 as closed. It shows today's status of all 44 official trails, with IPMA warnings.",
+   "pt": "Sabe antes de ir. A Madeira Ativa já indicava o PR 10 como fechado. Mostra o estado de hoje dos 44 percursos oficiais e os avisos do IPMA.",
+   "de": "Wisse es vorher. Madeira Ativa führte PR 10 schon als gesperrt. Die App zeigt den heutigen Status aller 44 offiziellen Wege und IPMA-Warnungen.",
+   "ru": "Узнай до выхода. Madeira Ativa уже показывала PR 10 закрытой. Приложение показывает сегодняшний статус всех 44 официальных троп и предупреждения IPMA."
+  }
+ },
+ {
+  "rel": 50,
+  "d": 15,
+  "icon": "map-pin",
+  "viz": "profile",
+  "node": 2026,
+  "ch": "PR 10 Levada do Furado in numbers",
+  "k": "The closed trail",
+  "h": "PR 10 Levada do Furado",
+  "b": "From Ribeiro Frio to Portela: 11 km, about 5 hours, rated moderate. Seven tunnels. An entry fee applies.",
+  "srt": {
+   "en": "The closed trail: PR 10 Levada do Furado, from Ribeiro Frio to Portela. 11 km, about 5 hours, moderate, seven tunnels. An entry fee applies.",
+   "pt": "O percurso fechado: PR 10 Levada do Furado, do Ribeiro Frio à Portela. 11 km, cerca de 5 horas, moderado, sete túneis. Tem taxa de entrada.",
+   "de": "Der gesperrte Weg: PR 10 Levada do Furado, von Ribeiro Frio nach Portela. 11 km, etwa 5 Stunden, mittelschwer, sieben Tunnel. Eintritt kostenpflichtig.",
+   "ru": "Закрытая тропа: PR 10 Levada do Furado, из Рибейру-Фриу в Портелу. 11 км, около 5 часов, средняя сложность, семь тоннелей. Вход платный."
+  }
+ }
+]
