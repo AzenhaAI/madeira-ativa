@@ -26,7 +26,7 @@ PR 23 is an **official trail**: the board with the PR code and the tile "Vereda 
 - **Panel "Ponte das Capitanias", in the footage:** the Ribeira do Caniço drew the dividing line between the captaincies of Funchal and Machico.
 - **Madeira Ativa, PR 23 record:** status open; no entry fee; bus lines 110, 113 and 155 near the start; parking 69 m away. The app lists 0.9 km of mapped path, so the videos use the board's 1.3 km.
 - **Madeira Ativa, history page:** levadas (1460s, over 3,000 km, by hand), terraces, rain and farms, sugar, wine and 1776, flowers, the levadeiro.
-- **The studio's mills research** (see `../video_madeira_docs/`): azenha is a water mill with a large vertical wheel; the Elucidário Madeirense records the claim that Madeira's first water mill stood at Caniço.
+- **The studio's mills research** (see `../video_madeira_docs/`): an azenha is a water mill; on Madeira, mills traditionally turned on a horizontal wheel (rodízio). The Elucidário Madeirense records the claim that Madeira's first water mill stood at Caniço.
 - **The owner's own statement:** the mill ruins on the trail are the azenha itself, the mill the levada is named after. The mill's name on the board is not legible in the footage, and the web search did not confirm one, so the videos give no name for it.
 - **The studio name:** Azenha.AI is named after this levada. "An azenha takes a flow and turns it into something useful. We do the same with data."
 
