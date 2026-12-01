@@ -53,7 +53,7 @@ def viz(kind):
         b += T_(48, 176, "water", 24, "#d9decf", anchor="middle") + T_(238, 176, "mill", 24, "#d9decf", anchor="middle") + T_(442, 176, "sugar", 24, "#d9decf", anchor="middle")
         b += f'<line x1="0" y1="214" x2="484" y2="214" stroke="rgba(245,242,234,.25)" stroke-width="2"/>'
         b += icon_g("ship", 0, 244, 72, YE) + T_(96, 276, "Funchal", 32, CR, 700) + T_(96, 318, "→ Flanders  ·  → Venice", 28, "#d9decf")
-        b += T_(0, 392, "For a while: most of the sugar sold in W. Europe", 22, "#d9decf")
+        b += T_(0, 392, "once most of the sugar sold in Western Europe", 21, "#d9decf")
     elif kind == "rain":
         b = f'<path d="M20,330 C110,300 170,120 242,96 C314,120 374,300 464,330 Z" fill="rgba(143,211,166,.18)" stroke="{CR}" stroke-width="4"/>'
         b += icon_g("cloud-rain", 40, 40, 110, BL) + icon_g("sun", 344, 40, 100, YE)
@@ -91,10 +91,10 @@ def viz(kind):
         b += T_(26, 84, "PR 10", 40, YE, 900, fam="D") + T_(26, 128, "Levada do Furado", 34, CR, 700) + T_(26, 160, "Ribeiro Frio → Portela", 23, "#d9decf")
         b += f'<rect x="318" y="52" width="142" height="48" rx="24" fill="{RD}"/>' + T_(389, 85, "CLOSED", 24, "#fff", 700, anchor="middle", ls=2)
         b += T_(0, 244, "Official trail status", 24, YE, 700, ls=2) + T_(0, 292, "as listed in Madeira Ativa", 30, CR, 700)
-        b += T_(0, 344, "Official sign on site, in four languages:", 24, "#d9decf") + T_(0, 382, "Percurso encerrado · Trail closed", 23, CR) + T_(0, 416, "Wanderweg geschlossen · Circuit pédestre fermé", 21, CR)
+        b += T_(0, 344, "Official sign on site, in four languages:", 24, "#d9decf") + T_(0, 382, "Percurso encerrado · Trail closed", 23, CR) + T_(0, 416, "Wanderweg geschlossen · Circuit pédestre fermé", 19, CR)
     elif kind == "why":
         b = ""
-        for i, (ic, a, c) in enumerate([("cloud-lightning", "Storms", "closures follow them"), ("mountain", "Landslides", "change without much warning"), ("trees", "Fallen trees", "block the path, as here")]):
+        for i, (ic, a, c) in enumerate([("cloud-lightning", "Storms", "closures follow them"), ("mountain", "Landslides", "change without warning"), ("trees", "Fallen trees", "block the path, as here")]):
             y = 30 + i * 130; b += f'<circle cx="52" cy="{y + 52}" r="50" fill="none" stroke="{YE}" stroke-width="3"/>' + icon_g(ic, 22, y + 22, 60, YE) + T_(130, y + 48, a, 38, CR, 900, fam="D") + T_(130, y + 84, c, 25, "#d9decf")
     elif kind == "profile":
         lo, hi = 600, 900; n = len(PROF); X = lambda i: 60 + i * 414 / (n - 1); Y = lambda v: 290 - (v - lo) * 230 / (hi - lo)
