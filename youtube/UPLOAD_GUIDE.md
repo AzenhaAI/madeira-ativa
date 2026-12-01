@@ -70,7 +70,7 @@
 | Чт 17.12 | Short | `alfacat_guess_stock_1080x1920.mp4` | нет | **Перед выходом пересобрать**: данные NVDA на 23 ноября |
 | Пт 18.12, 19:00 | Длинный | `video_madeira_docs/azenha_water_mills_of_madeira_1920x1080.mp4` | нет | Лицензия CC BY-SA 4.0 из-за фото rodízio, автора указать в описании |
 | Сб 19.12 | Short | `ativa_pr23_levada_da_azenha/pr23_what_is_this_stone_en_1080x1920.mp4` | нет | Квиз про жёрнов. Тексты в `ativa_pr23_levada_da_azenha/UPLOAD.md` |
-| Вс 20.12 | Short | `ativa_guess_PR9_1080x1920.mp4` (перенесён с 9.12) | **да** | Проверить, что PR 9 открыт |
+| Вс 20.12 | Short | `ativa_guess_PR9_1080x1920.mp4` (перенесён с 9.12) | **да** | **1.12 PR 9 закрыт** (статус в Madeira Ativa). Если 20.12 он всё ещё закрыт, не публиковать: заменить на `quizzes/quiz_trail_highest_en_1080x1920.mp4` |
 | Пн 21.12 | Short | `ativa_pr23_levada_da_azenha/pr23_levada_da_azenha_story_en_1080x1920.mp4` (TikTok/Reels: `pr23_levada_da_azenha_facts_walk_en`) | нет | Левада, в честь которой названа студия |
 | Вт 22.12, 19:00 | Длинный | `video_madeira_docs/ativa_sport_and_outdoors_1920x1080.mp4` | нет | |
 | Ср 23.12 | Short | `ativa_pr23_levada_da_azenha/micro/fact_what_azenha_means_en_1080x1920.mp4` | нет | Микро-факт 10 с: что значит azenha |
@@ -110,6 +110,46 @@
 | Вт 2.2 | Short | `quizzes/quiz_word_afenafe_en_1080x1920.mp4` | нет | Квиз: What does “Afe-nafe” mean in Madeira? |
 | Ср 3.2 | Short | `quizzes/quiz_trail_longer_11_5_en_1080x1920.mp4` | нет | Квиз: Which official trail is longer? |
 | Чт 4.2 | Short | `quizzes/quiz_word_chiqoemane_en_1080x1920.mp4` | нет | Квиз: What does “Chiqoemane” mean in Madeira? |
+| Пт 5.2 | Short | `quizzes/quiz_bulldozer_hl_bigmac_en_1080x1920.mp4` | нет | Квиз: Big Mac price: which country is higher? |
+| Сб 6.2 | Short | `quizzes/quiz_papagaio_word_levada_en_1080x1920.mp4` | нет | Слово дня: Levada |
+| Вс 7.2 | Short | `quizzes/quiz_alfacat_jargon_pe_en_1080x1920.mp4` | нет | Квиз: What does “P/E” mean? · «Not investment advice» в подписи |
+| Пн 8.2 | Short | `quizzes/quiz_lunario_clock_lisbon_1993_en_1080x1920.mp4` | нет | Квиз: Born in Lisbon in July 1993. What were the clocks set to? |
+| Вт 9.2 | Short | `quizzes/quiz_bulldozer_hl_download_en_1080x1920.mp4` | нет | Квиз: Internet download speed: which country is higher? |
+| Ср 10.2 | Short | `quizzes/quiz_papagaio_word_furado_en_1080x1920.mp4` | нет | Слово дня: Furado |
+| Чт 11.2 | Short | `quizzes/quiz_alfacat_jargon_rsi_en_1080x1920.mp4` | нет | Квиз: What does “RSI” mean? · «Not investment advice» в подписи |
+| Пт 12.2 | Short | `quizzes/quiz_lunario_clock_funchal_1993_en_1080x1920.mp4` | нет | Квиз: Same month, July 1993, but in Funchal. The clocks? |
+| Сб 13.2 | Short | `quizzes/quiz_bulldozer_hl_renewables_en_1080x1920.mp4` | нет | Квиз: Share of electricity from renewables: which country is higher? |
+| Вс 14.2 | Short | `quizzes/quiz_papagaio_word_poio_en_1080x1920.mp4` | нет | Слово дня: Poio |
+| Пн 15.2 | Short | `quizzes/quiz_alfacat_jargon_beta_en_1080x1920.mp4` | нет | Квиз: What does “Beta” mean? · «Not investment advice» в подписи |
+| Вт 16.2 | Short | `quizzes/quiz_lunario_clock_lisbon_1900_en_1080x1920.mp4` | нет | Квиз: Lisbon, 1900. What time zone were the clocks on? |
+| Ср 17.2 | Short | `quizzes/quiz_bulldozer_hl_renewables_br_en_1080x1920.mp4` | нет | Квиз: Share of electricity from renewables: which country is higher? |
+| Чт 18.2 | Short | `quizzes/quiz_papagaio_word_faja_en_1080x1920.mp4` | нет | Слово дня: Fajã |
+| Пт 19.2 | Short | `quizzes/quiz_alfacat_jargon_drawdown_en_1080x1920.mp4` | нет | Квиз: What does “Drawdown” mean? · «Not investment advice» в подписи |
+| Сб 20.2 | Short | `quizzes/quiz_lunario_two_zodiacs_en_1080x1920.mp4` | нет | Квиз: How far apart have the Western and the Indian zodiac drifted? |
+| Вс 21.2 | Short | `quizzes/quiz_bulldozer_hl_life_en_1080x1920.mp4` | нет | Квиз: Life expectancy: which country is higher? |
+| Пн 22.2 | Short | `quizzes/quiz_papagaio_word_achada_en_1080x1920.mp4` | нет | Слово дня: Achada |
+| Вт 23.2 | Short | `quizzes/quiz_alfacat_jargon_marketcap_en_1080x1920.mp4` | нет | Квиз: What does “Market cap” mean? · «Not investment advice» в подписи |
+| Ср 24.2 | Short | `quizzes/quiz_lunario_four_minutes_en_1080x1920.mp4` | нет | Квиз: A birth time is 4 minutes off. How far does the ascendant move? |
+| Чт 25.2 | Short | `quizzes/quiz_bulldozer_hl_gdp_en_1080x1920.mp4` | нет | Квиз: GDP per person: which country is higher? |
+| Пт 26.2 | Short | `quizzes/quiz_papagaio_word_lombo_en_1080x1920.mp4` | нет | Слово дня: Lombo |
+| Сб 27.2 | Short | `quizzes/quiz_alfacat_jargon_etf_en_1080x1920.mp4` | нет | Квиз: What does “ETF” mean? · «Not investment advice» в подписи |
+| Вс 28.2 | Short | `quizzes/quiz_lunario_almanac_en_1080x1920.mp4` | нет | Квиз: The Lunário Perpétuo told Portuguese households when to sow. For how long? |
+| Пн 1.3 | Short | `quizzes/quiz_bulldozer_hl_broadband_en_1080x1920.mp4` | нет | Квиз: Home broadband lines per 100 people: which country is higher? |
+| Вт 2.3 | Short | `quizzes/quiz_papagaio_word_adufa_en_1080x1920.mp4` | нет | Слово дня: Adufa |
+| Ср 3.3 | Short | `quizzes/quiz_alfacat_jargon_bear_en_1080x1920.mp4` | нет | Квиз: What does “Bear market” mean? · «Not investment advice» в подписи |
+| Чт 4.3 | Short | `quizzes/quiz_lunario_stars_en_1080x1920.mp4` | нет | Слово дня: 15,598 |
+| Пт 5.3 | Short | `quizzes/quiz_bulldozer_hl_military_en_1080x1920.mp4` | нет | Квиз: Military spending, % of GDP: which country is higher? |
+| Сб 6.3 | Short | `quizzes/quiz_papagaio_word_leste_en_1080x1920.mp4` | нет | Слово дня: Leste |
+| Вс 7.3 | Short | `quizzes/quiz_alfacat_jargon_dividendyield_en_1080x1920.mp4` | нет | Квиз: What does “Dividend yield” mean? · «Not investment advice» в подписи |
+| Пн 8.3 | Short | `quizzes/quiz_lunario_polaris_en_1080x1920.mp4` | нет | Слово дня: Polaris |
+| Вт 9.3 | Short | `quizzes/quiz_bulldozer_company_spacex_en_1080x1920.mp4` | нет | Квиз: Which company is this? |
+| Ср 10.3 | Short | `quizzes/quiz_papagaio_word_bisbis_en_1080x1920.mp4` | нет | Слово дня: Bisbis |
+| Чт 11.3 | Short | `quizzes/quiz_bulldozer_company_nvidia_en_1080x1920.mp4` | нет | Квиз: Which company is this? |
+| Пт 12.3 | Short | `quizzes/quiz_papagaio_word_espetada_en_1080x1920.mp4` | нет | Слово дня: Espetada |
+| Сб 13.3 | Short | `quizzes/quiz_bulldozer_company_saudiaramco_en_1080x1920.mp4` | нет | Квиз: Which company is this? |
+| Вс 14.3 | Short | `quizzes/quiz_papagaio_word_semilha_en_1080x1920.mp4` | нет | Слово дня: Semilha |
+| Пн 15.3 | Short | `quizzes/quiz_bulldozer_company_tsmc_en_1080x1920.mp4` | нет | Квиз: Which company is this? |
+| Вт 16.3 | Short | `quizzes/quiz_papagaio_word_amece_en_1080x1920.mp4` | нет | Слово дня: Amecê |
 | после похода | Длинный | Ativa PR 6 (ролика пока нет) | нет, если только своя съёмка | Через ~2 недели после Cultural Map или когда будет материал |
 
 Полные версии туров (`*_tour_1080x1920.mp4`, `*_tour_cafe/balcony/library/hiker_*.mp4`, 45–65 с) лучше не публиковать как Shorts рядом с короткими версиями, иначе одно и то же видео выйдет дважды. Их место на сайте, в Instagram и в YouTube-плейлисте «App tours».

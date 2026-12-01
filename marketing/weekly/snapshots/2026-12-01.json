@@ -1,0 +1,387 @@
+{
+ "fetched": "2026-12-01T03:17:17",
+ "source_updated": "2026-11-28",
+ "source_stale_days": 3,
+ "source": "https://ifcn.madeira.gov.pt/pt/atividades-de-natureza/percursos-pedestres-recomendados/percursos-pedestres-recomendados.html",
+ "notice": "https://ifcn.madeira.gov.pt/pt/atividades-de-natureza/percursos-pedestres-recomendados/percursos-pedestres-recomendados.html",
+ "announcement": {
+  "title": "Solicita-se a atenção para o novo modelo de taxas e reservas no acesso aos Percursos pedestres classificados, em vigor desde o dia 01 de janeiro de 2026, podendo ser consultado as FAQ's para esclarecimento do mesmo",
+  "text": ""
+ },
+ "counts": {
+  "open": 24,
+  "partial": 1,
+  "closed": 19
+ },
+ "total": 44,
+ "alerts": [
+  {
+   "code": "PR 1.3",
+   "name": "Vereda da Encumeada",
+   "status": "closed",
+   "island": "Madeira"
+  },
+  {
+   "code": "PR 10",
+   "name": "Levada do Furado",
+   "status": "closed",
+   "island": "Madeira"
+  },
+  {
+   "code": "PR 12",
+   "name": "Caminho Real da Encumeada",
+   "status": "closed",
+   "island": "Madeira"
+  },
+  {
+   "code": "PR 14",
+   "name": "Levada dos Cedros",
+   "status": "closed",
+   "island": "Madeira"
+  },
+  {
+   "code": "PR 16",
+   "name": "Levada Fajã do Rodrigues",
+   "status": "closed",
+   "island": "Madeira"
+  },
+  {
+   "code": "PR 17",
+   "name": "Caminho do Pináculo e Folhadal",
+   "status": "closed",
+   "island": "Madeira"
+  },
+  {
+   "code": "PR 19",
+   "name": "Caminho Real do Paul do Mar",
+   "status": "closed",
+   "island": "Madeira"
+  },
+  {
+   "code": "PR 2",
+   "name": "Vereda do Urzal",
+   "status": "closed",
+   "island": "Madeira"
+  },
+  {
+   "code": "PR 20",
+   "name": "Vereda do Jardim do Mar",
+   "status": "closed",
+   "island": "Madeira"
+  },
+  {
+   "code": "PR 21",
+   "name": "Caminho do Norte",
+   "status": "closed",
+   "island": "Madeira"
+  },
+  {
+   "code": "PR 27",
+   "name": "Glaciar de Planalto",
+   "status": "closed",
+   "island": "Madeira"
+  },
+  {
+   "code": "PR 28",
+   "name": "Levada da Rocha Vermelha",
+   "status": "closed",
+   "island": "Madeira"
+  },
+  {
+   "code": "PR 3",
+   "name": "Vereda do Burro",
+   "status": "closed",
+   "island": "Madeira"
+  },
+  {
+   "code": "PR 3.1",
+   "name": "Caminho Real do Monte",
+   "status": "closed",
+   "island": "Madeira"
+  },
+  {
+   "code": "PR 4",
+   "name": "Levada do Barreiro",
+   "status": "closed",
+   "island": "Madeira"
+  },
+  {
+   "code": "PR 7",
+   "name": "Levada do Moinho",
+   "status": "closed",
+   "island": "Madeira"
+  },
+  {
+   "code": "PR 9",
+   "name": "Levada do Caldeirão Verde",
+   "status": "closed",
+   "island": "Madeira"
+  },
+  {
+   "code": "PR 3",
+   "name": "Levada do Pico Castelo",
+   "status": "closed",
+   "island": "Porto Santo"
+  },
+  {
+   "code": "PR 1",
+   "name": "Vereda do Areeiro — Pico do Areeiro – Pico Ruivo * Vereda oeste (pelos túneis) * Vereda este (pelo Pico das Torres) - Encerrado",
+   "status": "partial",
+   "island": "Madeira"
+  }
+ ],
+ "trails": [
+  {
+   "code": "PR 1.3",
+   "name": "Vereda da Encumeada",
+   "status": "closed",
+   "island": "Madeira"
+  },
+  {
+   "code": "PR 10",
+   "name": "Levada do Furado",
+   "status": "closed",
+   "island": "Madeira"
+  },
+  {
+   "code": "PR 12",
+   "name": "Caminho Real da Encumeada",
+   "status": "closed",
+   "island": "Madeira"
+  },
+  {
+   "code": "PR 14",
+   "name": "Levada dos Cedros",
+   "status": "closed",
+   "island": "Madeira"
+  },
+  {
+   "code": "PR 16",
+   "name": "Levada Fajã do Rodrigues",
+   "status": "closed",
+   "island": "Madeira"
+  },
+  {
+   "code": "PR 17",
+   "name": "Caminho do Pináculo e Folhadal",
+   "status": "closed",
+   "island": "Madeira"
+  },
+  {
+   "code": "PR 19",
+   "name": "Caminho Real do Paul do Mar",
+   "status": "closed",
+   "island": "Madeira"
+  },
+  {
+   "code": "PR 2",
+   "name": "Vereda do Urzal",
+   "status": "closed",
+   "island": "Madeira"
+  },
+  {
+   "code": "PR 20",
+   "name": "Vereda do Jardim do Mar",
+   "status": "closed",
+   "island": "Madeira"
+  },
+  {
+   "code": "PR 21",
+   "name": "Caminho do Norte",
+   "status": "closed",
+   "island": "Madeira"
+  },
+  {
+   "code": "PR 27",
+   "name": "Glaciar de Planalto",
+   "status": "closed",
+   "island": "Madeira"
+  },
+  {
+   "code": "PR 28",
+   "name": "Levada da Rocha Vermelha",
+   "status": "closed",
+   "island": "Madeira"
+  },
+  {
+   "code": "PR 3",
+   "name": "Vereda do Burro",
+   "status": "closed",
+   "island": "Madeira"
+  },
+  {
+   "code": "PR 3.1",
+   "name": "Caminho Real do Monte",
+   "status": "closed",
+   "island": "Madeira"
+  },
+  {
+   "code": "PR 4",
+   "name": "Levada do Barreiro",
+   "status": "closed",
+   "island": "Madeira"
+  },
+  {
+   "code": "PR 7",
+   "name": "Levada do Moinho",
+   "status": "closed",
+   "island": "Madeira"
+  },
+  {
+   "code": "PR 9",
+   "name": "Levada do Caldeirão Verde",
+   "status": "closed",
+   "island": "Madeira"
+  },
+  {
+   "code": "PR 3",
+   "name": "Levada do Pico Castelo",
+   "status": "closed",
+   "island": "Porto Santo"
+  },
+  {
+   "code": "PR 1",
+   "name": "Vereda do Areeiro — Pico do Areeiro – Pico Ruivo * Vereda oeste (pelos túneis) * Vereda este (pelo Pico das Torres) - Encerrado",
+   "status": "partial",
+   "island": "Madeira"
+  },
+  {
+   "code": "PR 1.1",
+   "name": "Vereda da Ilha",
+   "status": "open",
+   "island": "Madeira"
+  },
+  {
+   "code": "PR 1.2",
+   "name": "Vereda do Pico Ruivo",
+   "status": "open",
+   "island": "Madeira"
+  },
+  {
+   "code": "PR 11",
+   "name": "Vereda dos Balcões",
+   "status": "open",
+   "island": "Madeira"
+  },
+  {
+   "code": "PR 13",
+   "name": "Vereda do Fanal",
+   "status": "open",
+   "island": "Madeira"
+  },
+  {
+   "code": "PR 13.1",
+   "name": "Vereda da Palha Carga",
+   "status": "open",
+   "island": "Madeira"
+  },
+  {
+   "code": "PR 15",
+   "name": "Vereda da Ribeira da Janela",
+   "status": "open",
+   "island": "Madeira"
+  },
+  {
+   "code": "PR 18",
+   "name": "Levada do Rei",
+   "status": "open",
+   "island": "Madeira"
+  },
+  {
+   "code": "PR 22",
+   "name": "Vereda do Chão dos Louros",
+   "status": "open",
+   "island": "Madeira"
+  },
+  {
+   "code": "PR 23",
+   "name": "Levada da Azenha",
+   "status": "open",
+   "island": "Madeira"
+  },
+  {
+   "code": "PR 5",
+   "name": "Vereda das Funduras",
+   "status": "open",
+   "island": "Madeira"
+  },
+  {
+   "code": "PR 6",
+   "name": "Levada das 25 Fontes",
+   "status": "open",
+   "island": "Madeira"
+  },
+  {
+   "code": "PR 6.1",
+   "name": "Levada do Risco",
+   "status": "open",
+   "island": "Madeira"
+  },
+  {
+   "code": "PR 6.2",
+   "name": "Levada do Alecrim",
+   "status": "open",
+   "island": "Madeira"
+  },
+  {
+   "code": "PR 6.3",
+   "name": "Vereda da Lagoa do Vento",
+   "status": "open",
+   "island": "Madeira"
+  },
+  {
+   "code": "PR 6.4",
+   "name": "Levada Velha do Rabaçal",
+   "status": "open",
+   "island": "Madeira"
+  },
+  {
+   "code": "PR 6.5",
+   "name": "Vereda do Pico Fernandes",
+   "status": "open",
+   "island": "Madeira"
+  },
+  {
+   "code": "PR 6.6",
+   "name": "Vereda do Túnel do Cavalo",
+   "status": "open",
+   "island": "Madeira"
+  },
+  {
+   "code": "PR 6.7",
+   "name": "Vereda da Câmara de Carga do Rabaçal",
+   "status": "open",
+   "island": "Madeira"
+  },
+  {
+   "code": "PR 6.8",
+   "name": "Levada do Paul II – Um Caminho para todos",
+   "status": "open",
+   "island": "Madeira"
+  },
+  {
+   "code": "PR 8",
+   "name": "Vereda da Ponta de S. Lourenço",
+   "status": "open",
+   "island": "Madeira"
+  },
+  {
+   "code": "PR 9.1",
+   "name": "Levada do Caldeirão Verde - Um Caminho para todos",
+   "status": "open",
+   "island": "Madeira"
+  },
+  {
+   "code": "PR 1",
+   "name": "Vereda do Pico Branco e Terra Chã",
+   "status": "open",
+   "island": "Porto Santo"
+  },
+  {
+   "code": "PR 2",
+   "name": "Vereda do Pico do Castelo",
+   "status": "open",
+   "island": "Porto Santo"
+  }
+ ]
+}
