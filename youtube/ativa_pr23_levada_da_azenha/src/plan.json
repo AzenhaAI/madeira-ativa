@@ -1,0 +1,122 @@
+[
+ {
+  "key": "start",
+  "t0": 16.2,
+  "dur": 9,
+  "score": 0.63
+ },
+ {
+  "key": "wash",
+  "t0": 37.5,
+  "dur": 8,
+  "score": 0.58
+ },
+ {
+  "key": "hills1",
+  "t0": 45,
+  "dur": 9,
+  "score": 0.69
+ },
+ {
+  "key": "wall",
+  "t0": 66.5,
+  "dur": 9,
+  "score": 0.34
+ },
+ {
+  "key": "monstera",
+  "t0": 111.2,
+  "dur": 9,
+  "score": 0.66
+ },
+ {
+  "key": "terraces",
+  "t0": 135.5,
+  "dur": 9,
+  "score": 0.14
+ },
+ {
+  "key": "hills2",
+  "t0": 161.5,
+  "dur": 9,
+  "score": -0.25
+ },
+ {
+  "key": "gardens",
+  "t0": 179.0,
+  "dur": 9,
+  "score": -0.46
+ },
+ {
+  "key": "houses",
+  "t0": 223.5,
+  "dur": 9,
+  "score": -0.06
+ },
+ {
+  "key": "rock",
+  "t0": 267.0,
+  "dur": 9,
+  "score": -0.62
+ },
+ {
+  "key": "overhang",
+  "t0": 295.5,
+  "dur": 9,
+  "score": -0.57
+ },
+ {
+  "key": "fall",
+  "t0": 349.0,
+  "dur": 7,
+  "score": -0.9
+ },
+ {
+  "key": "mill",
+  "t0": 355.5,
+  "dur": 6.5,
+  "score": -2.43
+ },
+ {
+  "key": "stones",
+  "t0": 366.3,
+  "dur": 6.2,
+  "score": -0.57
+ },
+ {
+  "key": "rail",
+  "t0": 398.0,
+  "dur": 9,
+  "score": -0.11
+ },
+ {
+  "key": "water",
+  "t0": 417.8,
+  "dur": 9,
+  "score": -0.51
+ },
+ {
+  "key": "green",
+  "t0": 445.5,
+  "dur": 9,
+  "score": -1.18
+ },
+ {
+  "key": "walls",
+  "t0": 503.5,
+  "dur": 9,
+  "score": 0.09
+ },
+ {
+  "key": "curve",
+  "t0": 560.0,
+  "dur": 9,
+  "score": 0.36
+ },
+ {
+  "key": "bridge",
+  "t0": 599.0,
+  "dur": 9,
+  "score": -1.42
+ }
+]

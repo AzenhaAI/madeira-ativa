@@ -34,3 +34,13 @@
 - **Подпись:** `600 years of Madeira's water story in one walk. Then: PR 10 Levada do Furado, closed. Check trail status before you go: azenha.ai/ativa`
 - **Ativa PR 9** перенесён с 9.12 на вс 20.12.
 - **Участок левады не называть:** это не официальная тропа.
+
+## PR 23 Levada da Azenha (официальная тропа, называть можно)
+| Дата | Файл | ИИ |
+|---|---|---|
+| Сб 19.12 | `ativa_pr23_levada_da_azenha/pr23_what_is_this_stone_en_1080x1920.mp4` | нет |
+| Пн 21.12 | `ativa_pr23_levada_da_azenha/pr23_levada_da_azenha_facts_walk_en_1080x1920.mp4` | нет |
+| Вс 27.12 | `ativa_pr23_levada_da_azenha/azenha_studio_why_the_name_en_1080x1920.mp4` | нет |
+| Сб 2.1 | `ativa_pr23_levada_da_azenha/pr23_guess_the_trail_en_1080x1920.mp4` | нет |
+
+Подпись: `PR 23 Levada da Azenha, Caniço, Madeira. Check today's trail status: azenha.ai/ativa`. Версии PT, DE и RU лежат в той же папке.

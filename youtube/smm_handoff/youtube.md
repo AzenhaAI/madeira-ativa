@@ -34,3 +34,5 @@
 
 
 **Shorts по леваде.** Ср 9.12: `ativa_levada_walk/levada_story_en_1080x1920.mp4`. Ativa PR 9 перенесён на вс 20.12. Тексты лежат в `ativa_levada_walk/UPLOAD.md`.
+
+**PR 23 Levada da Azenha.** Длинное слоу-ТВ во вт 29.12. Shorts: 19.12 (квиз про жёрнов), 21.12 (история), 27.12 (ролик студии), 2.1 (квиз «Угадай тропу»). Файлы и тексты лежат в `ativa_pr23_levada_da_azenha/UPLOAD.md`.

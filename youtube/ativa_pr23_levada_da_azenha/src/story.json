@@ -1,0 +1,319 @@
+[
+ {
+  "scene": "intro",
+  "icon": "milestone",
+  "viz": null,
+  "ch": "PR 23 Levada da Azenha, Caniço",
+  "k": "PR 23 · Caniço, Madeira",
+  "h": "Levada da Azenha",
+  "b": "The levada our studio is named after.<br>30 Nov 2026 · no talking.",
+  "srt": {
+   "en": "PR 23 Levada da Azenha, in Caniço, Madeira: the levada our studio is named after. Filmed 30 Nov 2026. No talking.",
+   "pt": "PR 23 Levada da Azenha, no Caniço, Madeira: a levada que deu o nome ao nosso estúdio. Filmado a 30 nov 2026. Sem conversa.",
+   "de": "PR 23 Levada da Azenha in Caniço, Madeira: die Levada, nach der unser Studio benannt ist. Gefilmt am 30.11.2026. Ohne Kommentar.",
+   "ru": "PR 23 Levada da Azenha, Канису, Мадейра: левада, в честь которой названа наша студия. Снято 30.11.2026. Без слов."
+  }
+ },
+ {
+  "scene": "start",
+  "icon": "info",
+  "viz": "stats",
+  "ch": "The official board: 1.3 km, 20 minutes",
+  "k": "The official board",
+  "h": "1.3 km, 20 minutes",
+  "b": "An official PR trail, from the ER 204 road at Azenha to the Caminho Velho do Castelo.",
+  "srt": {
+   "en": "An official PR trail: 1.3 km, about 20 minutes, from the ER 204 road at Azenha to the Caminho Velho do Castelo. Lowest point 271 m, highest 304 m.",
+   "pt": "Um percurso PR oficial: 1,3 km, cerca de 20 minutos, da ER 204 na Azenha ao Caminho Velho do Castelo. Altitude mínima 271 m, máxima 304 m.",
+   "de": "Ein offizieller PR-Weg: 1,3 km, etwa 20 Minuten, von der ER 204 in Azenha zum Caminho Velho do Castelo. Tiefster Punkt 271 m, höchster 304 m.",
+   "ru": "Официальная тропа PR: 1,3 км, около 20 минут, от дороги ER 204 в Азенье до Caminho Velho do Castelo. Нижняя точка 271 м, верхняя 304 м."
+  }
+ },
+ {
+  "scene": "wash",
+  "icon": "waves",
+  "viz": "poi1",
+  "ch": "Point 1: the stone washhouse",
+  "k": "Point 1 of 6",
+  "h": "The stone washhouse",
+  "b": "Lavadouro de pedra: stone washing tanks beside the channel, the first point of interest on the board.",
+  "srt": {
+   "en": "Point 1 of 6: the stone washhouse. Lavadouro de pedra: stone washing tanks beside the channel.",
+   "pt": "Ponto 1 de 6: o lavadouro de pedra, com os seus tanques junto ao canal.",
+   "de": "Punkt 1 von 6: das steinerne Waschhaus. Lavadouro de pedra: steinerne Waschbecken neben dem Kanal.",
+   "ru": "Точка 1 из 6: каменная прачечная. Lavadouro de pedra: каменные чаны для стирки рядом с каналом."
+  }
+ },
+ {
+  "scene": "hills1",
+  "icon": "droplet",
+  "viz": "levadas",
+  "ch": "What is a levada?",
+  "k": "What is a levada?",
+  "h": "A channel for water",
+  "b": "A narrow channel that carries water along the slope. Madeira has over 3,000 km of them, begun in the 1460s and cut by hand.",
+  "srt": {
+   "en": "What is a levada? A narrow channel that carries water along the slope. Madeira has over 3,000 km of them, begun in the 1460s and cut by hand.",
+   "pt": "O que é uma levada? Um canal estreito que leva a água ao longo da encosta. A Madeira tem mais de 3000 km, começados na década de 1460 e talhados à mão.",
+   "de": "Was ist eine Levada? Ein schmaler Kanal, der Wasser am Hang entlangführt. Madeira hat über 3000 km davon, begonnen in den 1460ern, von Hand gehauen.",
+   "ru": "Что такое левада? Узкий канал, который несёт воду вдоль склона. На Мадейре их больше 3000 км: начали в 1460-х и вырубали вручную."
+  }
+ },
+ {
+  "scene": "wall",
+  "icon": "cog",
+  "viz": "wheel",
+  "ch": "Azenha means water mill",
+  "k": "The name",
+  "h": "Azenha means water mill",
+  "b": "Portuguese has two words for a water mill. An azenha has a large vertical wheel, turned by a stream.",
+  "srt": {
+   "en": "The name: azenha means water mill. Portuguese has two words for it. An azenha has a large vertical wheel, turned by a stream.",
+   "pt": "O nome: azenha é um moinho de água. O português tem duas palavras. A azenha tem uma grande roda vertical, movida por um curso de água.",
+   "de": "Der Name: Azenha heißt Wassermühle. Das Portugiesische hat zwei Wörter dafür. Eine Azenha hat ein großes senkrechtes Rad, das ein Bach antreibt.",
+   "ru": "Название: azenha значит «водяная мельница». В португальском для неё два слова. У азеньи большое вертикальное колесо, которое крутит поток."
+  }
+ },
+ {
+  "scene": "monstera",
+  "icon": "book-open",
+  "viz": "source",
+  "ch": "Caniço and the first mill",
+  "k": "Caniço",
+  "h": "The first mill on the island?",
+  "b": "The Elucidário Madeirense records the claim that Madeira's first water mill stood at Caniço. This place is still called Azenha.",
+  "srt": {
+   "en": "The Elucidário Madeirense records the claim that Madeira's first water mill stood at Caniço. This place is still called Azenha.",
+   "pt": "O Elucidário Madeirense regista a afirmação de que o primeiro moinho de água da Madeira ficava no Caniço. Este sítio ainda se chama Azenha.",
+   "de": "Das Elucidário Madeirense überliefert die Angabe, Madeiras erste Wassermühle habe in Caniço gestanden. Der Ort heißt bis heute Azenha.",
+   "ru": "Elucidário Madeirense приводит утверждение, что первая водяная мельница Мадейры стояла в Канису. Это место до сих пор называется Азенья."
+  }
+ },
+ {
+  "scene": "terraces",
+  "icon": "layers",
+  "viz": "terraces",
+  "ch": "Terraces: farming a vertical island",
+  "k": "Farming",
+  "h": "Fields carved into the slopes",
+  "b": "Slopes too steep to plough became thousands of tiny stone-walled terraces, the poios.",
+  "srt": {
+   "en": "Slopes too steep to plough became thousands of tiny stone-walled terraces, the poios.",
+   "pt": "Encostas íngremes demais para arar tornaram-se milhares de pequenos socalcos murados, os poios.",
+   "de": "Hänge, zu steil zum Pflügen, wurden zu Tausenden winziger Steinterrassen, den Poios.",
+   "ru": "Склоны, слишком крутые для плуга, превратили в тысячи крошечных террас с каменными стенками, poios."
+  }
+ },
+ {
+  "scene": "hills2",
+  "icon": "cloud-rain",
+  "viz": "rain",
+  "ch": "Rain in the north, farms in the south",
+  "k": "Why levadas",
+  "h": "Rain in the north, farms in the south",
+  "b": "Rain falls on the north side of Madeira. The sun and the farms are on the south.",
+  "srt": {
+   "en": "Why levadas: rain falls on the north side of Madeira. The sun and the farms are on the south.",
+   "pt": "Porquê as levadas: a chuva cai no norte da Madeira. O sol e as fazendas estão no sul.",
+   "de": "Warum Levadas: Der Regen fällt auf Madeiras Nordseite. Sonne und Felder liegen im Süden.",
+   "ru": "Зачем левады: дожди идут на севере Мадейры. Солнце и хозяйства находятся на юге."
+  }
+ },
+ {
+  "scene": "gardens",
+  "icon": "flower-2",
+  "viz": "flowers",
+  "ch": "Gardens: flowers off the ships",
+  "k": "Gardens",
+  "h": "Flowers off the ships",
+  "b": "Every ship that watered at Funchal left something growing. Bananas took the warm coastal terraces below 300 m.",
+  "srt": {
+   "en": "Every ship that watered at Funchal left something growing: strelitzias from South Africa, jacarandas from Brazil, camellias from Japan. Bananas took the warm terraces below 300 m.",
+   "pt": "Cada navio que fazia aguada no Funchal deixava algo a crescer: estrelícias da África do Sul, jacarandás do Brasil, camélias do Japão. A banana tomou os socalcos abaixo dos 300 m.",
+   "de": "Jedes Schiff, das in Funchal Wasser nahm, ließ etwas Wachsendes zurück: Strelitzien aus Südafrika, Jacarandas aus Brasilien, Kamelien aus Japan. Bananen eroberten die Terrassen unter 300 m.",
+   "ru": "Каждый корабль, набиравший воду в Фуншале, оставлял что-то растущее: стрелиции из Южной Африки, жакаранды из Бразилии, камелии из Японии. Бананы заняли тёплые террасы ниже 300 м."
+  }
+ },
+ {
+  "scene": "houses",
+  "icon": "landmark",
+  "viz": "plaque",
+  "ch": "Rota da Azenha: a cultural route",
+  "k": "A cultural route",
+  "h": "Rota da Azenha",
+  "b": "The path is also a cultural route of the parish of Caniço, part of its Veredas do Caniço.",
+  "srt": {
+   "en": "The path is also a cultural route of the parish of Caniço: the Rota da Azenha, part of its Veredas do Caniço.",
+   "pt": "A vereda é também um percurso cultural da freguesia do Caniço: a Rota da Azenha, das Veredas do Caniço.",
+   "de": "Der Pfad ist auch eine Kulturroute der Gemeinde Caniço: die Rota da Azenha, Teil der Veredas do Caniço.",
+   "ru": "Эта тропа ещё и культурный маршрут прихода Канису: Rota da Azenha, часть программы Veredas do Caniço."
+  }
+ },
+ {
+  "scene": "rock",
+  "icon": "pickaxe",
+  "viz": "poi2",
+  "ch": "Point 2: dug into volcanic slag",
+  "k": "Point 2 of 6",
+  "h": "Dug into volcanic rock",
+  "b": "Poço escavado na escória vulcânica: a well dug into volcanic slag. Here the channel itself runs through the rock.",
+  "srt": {
+   "en": "Point 2 of 6: a well dug into volcanic slag. Here the channel itself runs through the rock.",
+   "pt": "Ponto 2 de 6: um poço escavado na escória vulcânica. Aqui o próprio canal corre pela rocha.",
+   "de": "Punkt 2 von 6: ein in Vulkanschlacke gegrabener Brunnen. Hier läuft der Kanal selbst durch den Fels.",
+   "ru": "Точка 2 из 6: колодец, выдолбленный в вулканическом шлаке. Здесь и сам канал идёт в скале."
+  }
+ },
+ {
+  "scene": "overhang",
+  "icon": "footprints",
+  "viz": "path",
+  "ch": "The levadeiro's path",
+  "k": "The path",
+  "h": "A 550-year-old workplace",
+  "b": "Beside every channel runs the path the levadeiro walked daily to keep the water flowing. Those paths are what you hike today.",
+  "srt": {
+   "en": "Beside every channel runs the path the levadeiro walked daily to keep the water flowing. Those paths are what you hike today: a 550-year-old workplace.",
+   "pt": "Ao lado de cada canal corre a vereda que o levadeiro percorria todos os dias. São essas veredas que hoje se caminham: um local de trabalho com 550 anos.",
+   "de": "Neben jedem Kanal läuft der Pfad, den der Levadeiro täglich ging. Genau diese Pfade wanderst du heute: ein 550 Jahre alter Arbeitsplatz.",
+   "ru": "Вдоль каждого канала идёт тропа, по которой левадейру ходил каждый день. По этим тропам сегодня и ходят: рабочее место возрастом 550 лет."
+  }
+ },
+ {
+  "scene": "fall",
+  "span": 2,
+  "icon": "cog",
+  "viz": "mill",
+  "ch": "Point 4: the azenha, the mill behind the name",
+  "k": "Point 4 of 6",
+  "h": "The azenha itself",
+  "b": "The ruins of the mill this levada is named after, beside the falling water. Its millstones still lie on the path.",
+  "srt": {
+   "en": "Point 4 of 6: the azenha itself, the mill this levada is named after. Its ruins stand beside the falling water, and its millstones still lie on the path.",
+   "pt": "Ponto 4 de 6: a própria azenha, o moinho que deu o nome à levada. As ruínas estão junto à queda de água e as mós ainda estão na vereda.",
+   "de": "Punkt 4 von 6: die Azenha selbst, die Mühle, nach der die Levada benannt ist. Ihre Ruine steht am fallenden Wasser, die Mühlsteine liegen noch am Weg.",
+   "ru": "Точка 4 из 6: сама азенья, мельница, в честь которой названа левада. Её руины стоят у падающей воды, а жернова до сих пор лежат на тропе."
+  }
+ },
+ {
+  "scene": "stones",
+  "icon": "cog",
+  "viz": "studio",
+  "ch": "Why the studio is called Azenha",
+  "studio": 1,
+  "k": "Azenha.AI",
+  "h": "Why we carry this name",
+  "b": "An azenha takes a flow and turns it into something useful. We do the same with data.",
+  "srt": {
+   "en": "Why our studio is called Azenha: an azenha takes a flow and turns it into something useful. We do the same with data.",
+   "pt": "Porque o nosso estúdio se chama Azenha: a azenha pega num caudal e transforma-o em algo útil. Fazemos o mesmo com os dados.",
+   "de": "Warum unser Studio Azenha heißt: Eine Azenha nimmt einen Strom und macht daraus etwas Nützliches. Das tun wir mit Daten.",
+   "ru": "Почему студия называется Azenha: азенья берёт поток и превращает его во что-то полезное. Мы делаем то же самое с данными."
+  }
+ },
+ {
+  "scene": "rail",
+  "icon": "wheat",
+  "viz": "sugar",
+  "ch": "White gold: sugar and water mills",
+  "k": "White gold",
+  "h": "Europe's first sugar island",
+  "b": "Cane loved the warm south coast. Water-driven mills crushed it, and Funchal sugar reached Flanders and Venice.",
+  "srt": {
+   "en": "Europe's first great sugar island. Cane loved the warm south coast, water-driven mills crushed it, and Funchal sugar reached Flanders and Venice.",
+   "pt": "A primeira grande ilha do açúcar da Europa. A cana deu-se bem na costa sul, os engenhos de água moíam-na, e o açúcar do Funchal chegava à Flandres e a Veneza.",
+   "de": "Europas erste große Zuckerinsel. Das Rohr gedieh an der warmen Südküste, Wassermühlen pressten es, und Zucker aus Funchal erreichte Flandern und Venedig.",
+   "ru": "Первый большой сахарный остров Европы. Тростник прижился на тёплом юге, водяные мельницы давили его, и сахар из Фуншала доходил до Фландрии и Венеции."
+  }
+ },
+ {
+  "scene": "water",
+  "icon": "smartphone",
+  "viz": "qr",
+  "ch": "Check the status before you go",
+  "k": "Before you go",
+  "h": "PR 23 is open",
+  "b": "As listed in Madeira Ativa. It shows today's status of all 44 official trails, with IPMA warnings.",
+  "srt": {
+   "en": "Before you go: PR 23 is open, as listed in Madeira Ativa. The app shows today's status of all 44 official trails, with IPMA warnings.",
+   "pt": "Antes de ir: o PR 23 está aberto, segundo a Madeira Ativa. A app mostra o estado de hoje dos 44 percursos oficiais e os avisos do IPMA.",
+   "de": "Bevor du gehst: PR 23 ist offen, laut Madeira Ativa. Die App zeigt den heutigen Status aller 44 offiziellen Wege und IPMA-Warnungen.",
+   "ru": "Перед выходом: PR 23 открыта, по данным Madeira Ativa. Приложение показывает сегодняшний статус всех 44 официальных троп и предупреждения IPMA."
+  }
+ },
+ {
+  "scene": "green",
+  "icon": "bus",
+  "viz": "access",
+  "ch": "Getting to PR 23",
+  "k": "Getting here",
+  "h": "By bus to the start",
+  "b": "Bus lines 110, 113 and 155 stop near the start at Azenha. There is no entry fee on this trail.",
+  "srt": {
+   "en": "Getting here: bus lines 110, 113 and 155 stop near the start at Azenha. There is no entry fee on this trail.",
+   "pt": "Como chegar: os autocarros 110, 113 e 155 param perto do início, na Azenha. Este percurso não tem taxa de entrada.",
+   "de": "Anreise: Die Buslinien 110, 113 und 155 halten nahe dem Start in Azenha. Dieser Weg kostet keinen Eintritt.",
+   "ru": "Как добраться: автобусы 110, 113 и 155 останавливаются рядом со стартом в Азенье. Вход на эту тропу бесплатный."
+  }
+ },
+ {
+  "scene": "walls",
+  "icon": "layers",
+  "viz": "poi5",
+  "ch": "Point 5: the terrace walls",
+  "k": "Point 5 of 6",
+  "h": "The terrace walls",
+  "b": "Muros de socalcos: terrace walls in rough stone and in dressed stone.",
+  "srt": {
+   "en": "Point 5 of 6: the terrace walls, built in rough stone and in dressed stone.",
+   "pt": "Ponto 5 de 6: os muros de socalcos, em pedra ordinária e em pedra aparelhada.",
+   "de": "Punkt 5 von 6: die Terrassenmauern, aus Bruchstein und aus behauenem Stein.",
+   "ru": "Точка 5 из 6: стены террас, из грубого и из тёсаного камня."
+  }
+ },
+ {
+  "scene": "curve",
+  "icon": "grape",
+  "viz": "wine",
+  "ch": "After sugar came the vine",
+  "k": "Wine",
+  "h": "After sugar came the vine",
+  "b": "Madeira wine crossed every ocean. Heated and rocked in ships' holds, it only got better.",
+  "srt": {
+   "en": "After sugar came the vine. Madeira wine crossed every ocean: heated and rocked in ships' holds, it only got better. In 1776 it was raised in toasts to American independence.",
+   "pt": "Depois do açúcar veio a vinha. O vinho da Madeira cruzou todos os oceanos: aquecido e embalado nos porões, só melhorava. Em 1776 brindou-se com ele à independência americana.",
+   "de": "Nach dem Zucker kam die Rebe. Madeirawein überquerte alle Ozeane: erhitzt und geschaukelt im Schiffsbauch wurde er nur besser. 1776 stieß man damit auf Amerikas Unabhängigkeit an.",
+   "ru": "После сахара пришла лоза. Вино Мадейры пересекло все океаны: от жары и качки в трюмах оно только улучшалось. В 1776 году им поднимали тосты за независимость Америки."
+  }
+ },
+ {
+  "scene": "capit",
+  "icon": "split",
+  "viz": "capit",
+  "ch": "Ponte das Capitanias: a border on the stream",
+  "k": "Ponte das Capitanias",
+  "h": "A border between two captaincies",
+  "b": "The Caniço stream drew the line between the captaincies of Funchal and Machico, the island's first divisions.",
+  "srt": {
+   "en": "Ponte das Capitanias: the Caniço stream drew the line between the captaincies of Funchal and Machico, the island's first divisions.",
+   "pt": "Ponte das Capitanias: a Ribeira do Caniço traçava a linha divisória entre as capitanias do Funchal e de Machico.",
+   "de": "Ponte das Capitanias: Der Bach von Caniço bildete die Grenze zwischen den Kapitanien Funchal und Machico, den ersten Teilungen der Insel.",
+   "ru": "Ponte das Capitanias: ручей Канису был границей между капитаниями Фуншал и Машику, первыми округами острова."
+  }
+ },
+ {
+  "scene": "bridge",
+  "icon": "milestone",
+  "viz": "poi6",
+  "ch": "Point 6: the wooden bridge",
+  "k": "Point 6 of 6",
+  "h": "The wooden bridge",
+  "b": "Ponte de tabuleiro em madeira: the last point on the board, before the Caminho Velho do Castelo.",
+  "srt": {
+   "en": "Point 6 of 6: the wooden bridge, the last point on the board before the Caminho Velho do Castelo.",
+   "pt": "Ponto 6 de 6: a ponte de tabuleiro em madeira, o último ponto antes do Caminho Velho do Castelo.",
+   "de": "Punkt 6 von 6: die Holzbrücke, der letzte Punkt auf der Tafel vor dem Caminho Velho do Castelo.",
+   "ru": "Точка 6 из 6: деревянный мост, последняя точка на щите перед Caminho Velho do Castelo."
+  }
+ }
+]

@@ -72,6 +72,11 @@
 | Вс 20.12 | Short | `ativa_guess_PR9_1080x1920.mp4` (перенесён с 9.12) | **да** | Проверить, что PR 9 открыт |
 | Вт 22.12, 19:00 | Длинный | `video_madeira_docs/ativa_sport_and_outdoors_1920x1080.mp4` | нет | |
 | **Пт 25.12, 19:00** | Длинный | `ativa_levada_walk/ativa_madeira_levada_slow_walk_stories_1920x1080.mp4` | нет | Слоу-ТВ с историями. Всё для загрузки: `ativa_levada_walk/UPLOAD.md`. Утром проверить статус PR 10 |
+| Сб 19.12 | Short | `ativa_pr23_levada_da_azenha/pr23_what_is_this_stone_en_1080x1920.mp4` | нет | Квиз про жёрнов. Тексты в `ativa_pr23_levada_da_azenha/UPLOAD.md` |
+| Пн 21.12 | Short | `ativa_pr23_levada_da_azenha/pr23_levada_da_azenha_story_en_1080x1920.mp4` (TikTok/Reels: `pr23_levada_da_azenha_facts_walk_en`) | нет | Левада, в честь которой названа студия |
+| Вс 27.12 | Short | `ativa_pr23_levada_da_azenha/azenha_studio_why_the_name_en_1080x1920.mp4` | нет | Ролик студии, подходит для закрепа в профиле |
+| **Вт 29.12, 19:00** | Длинный | `ativa_pr23_levada_da_azenha/ativa_pr23_levada_da_azenha_slow_walk_1920x1080.mp4` | нет | Слоу-ТВ по PR 23. Всё для загрузки: `ativa_pr23_levada_da_azenha/UPLOAD.md`. Утром проверить статус PR 23 |
+| Сб 2.1 | Short | `ativa_pr23_levada_da_azenha/pr23_guess_the_trail_en_1080x1920.mp4` | нет | Квиз «Угадай тропу» |
 | после похода | Длинный | Ativa PR 6 (ролика пока нет) | нет, если только своя съёмка | Через ~2 недели после Cultural Map или когда будет материал |
 
 Полные версии туров (`*_tour_1080x1920.mp4`, `*_tour_cafe/balcony/library/hiker_*.mp4`, 45–65 с) лучше не публиковать как Shorts рядом с короткими версиями, иначе одно и то же видео выйдет дважды. Их место на сайте, в Instagram и в YouTube-плейлисте «App tours».

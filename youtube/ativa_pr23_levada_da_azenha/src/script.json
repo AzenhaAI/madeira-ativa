@@ -1,0 +1,202 @@
+{
+ "videos": {
+  "story": {
+   "scenes": [
+    {
+     "src": "photo:board",
+     "line": "a1"
+    },
+    {
+     "src": "start",
+     "line": "a2"
+    },
+    {
+     "src": "wash",
+     "line": "a3"
+    },
+    {
+     "src": "wall",
+     "line": "a4"
+    },
+    {
+     "src": "terr",
+     "line": "a5"
+    },
+    {
+     "src": "gardens",
+     "line": "a6"
+    },
+    {
+     "src": "rock",
+     "line": "a7"
+    },
+    {
+     "src": "fall",
+     "line": "a8"
+    },
+    {
+     "src": "stones",
+     "line": "a9"
+    },
+    {
+     "src": "water",
+     "line": "a10"
+    },
+    {
+     "src": "end",
+     "line": "a11"
+    }
+   ]
+  },
+  "studio": {
+   "scenes": [
+    {
+     "src": "stones",
+     "line": "s1"
+    },
+    {
+     "src": "mill",
+     "line": "s2"
+    },
+    {
+     "src": "fall",
+     "line": "s3"
+    },
+    {
+     "src": "photo:board",
+     "line": "s4"
+    },
+    {
+     "src": "water",
+     "line": "s5"
+    },
+    {
+     "src": "endstudio",
+     "line": "s6"
+    }
+   ]
+  }
+ },
+ "lines": {
+  "en": {
+   "a1": "This is PR 23, the Levada da Azenha, in Caniço, Madeira.",
+   "a2": "It is an official trail: 1.3 kilometres, about 20 minutes.",
+   "a3": "First, a stone washhouse beside the channel.",
+   "a4": "Azenha means water mill: a mill with a large vertical wheel, turned by a stream.",
+   "a5": "One old record says the island's first water mill stood here, at Caniço.",
+   "a6": "The path runs past gardens and stone terraces,",
+   "a7": "then along a channel cut into volcanic rock.",
+   "a8": "And here it is: the azenha itself, the mill this levada is named after.",
+   "a9": "Its millstones still lie on the path.",
+   "a10": "An azenha takes a flow and turns it into something useful. Our studio does the same with data. That is why we are called Azenha.",
+   "a11": "PR 23 is open. Check today's status in Madeira Ativa.",
+   "s1": "This is a millstone, on a levada path in Madeira.",
+   "s2": "It belonged to the azenha, the water mill this levada is named after.",
+   "s3": "Water falls, a wheel turns, and grain becomes flour.",
+   "s4": "The trail is called Levada da Azenha. We named our studio after it.",
+   "s5": "An azenha takes a flow and turns it into something useful. We do the same with data.",
+   "s6": "Azenha.AI. Apps and AI analytics, from Funchal."
+  },
+  "pt": {
+   "a1": "Este é o PR 23, a Levada da Azenha, no Caniço, Madeira.",
+   "a2": "É um percurso oficial: 1,3 quilómetros, cerca de 20 minutos.",
+   "a3": "Primeiro, um lavadouro de pedra junto ao canal.",
+   "a4": "Azenha é um moinho de água: um moinho com uma grande roda vertical, movida por um curso de água.",
+   "a5": "Um registo antigo diz que o primeiro moinho de água da ilha ficava aqui, no Caniço.",
+   "a6": "A vereda passa por jardins e socalcos de pedra,",
+   "a7": "depois segue um canal aberto na rocha vulcânica.",
+   "a8": "E aqui está: a própria azenha, o moinho que deu o nome à levada.",
+   "a9": "As mós ainda estão na vereda.",
+   "a10": "A azenha pega num caudal e transforma-o em algo útil. O nosso estúdio faz o mesmo com os dados. Por isso nos chamamos Azenha.",
+   "a11": "O PR 23 está aberto. Vê o estado de hoje na Madeira Ativa.",
+   "s1": "Isto é uma mó, numa vereda de levada na Madeira.",
+   "s2": "Pertencia à azenha, o moinho de água que deu o nome à levada.",
+   "s3": "A água cai, a roda gira, e o grão torna-se farinha.",
+   "s4": "O percurso chama-se Levada da Azenha. Demos ao nosso estúdio o seu nome.",
+   "s5": "A azenha pega num caudal e transforma-o em algo útil. Fazemos o mesmo com os dados.",
+   "s6": "Azenha.AI. Aplicações e análise com IA, do Funchal."
+  },
+  "de": {
+   "a1": "Das ist PR 23, die Levada da Azenha, in Caniço auf Madeira.",
+   "a2": "Ein offizieller Weg: 1,3 Kilometer, etwa 20 Minuten.",
+   "a3": "Zuerst ein steinernes Waschhaus neben dem Kanal.",
+   "a4": "Azenha heißt Wassermühle: eine Mühle mit einem großen senkrechten Rad, das ein Bach antreibt.",
+   "a5": "Eine alte Quelle sagt, die erste Wassermühle der Insel habe hier gestanden, in Caniço.",
+   "a6": "Der Pfad führt an Gärten und Steinterrassen vorbei,",
+   "a7": "dann an einem Kanal entlang, der in Vulkangestein gehauen ist.",
+   "a8": "Und hier ist sie: die Azenha selbst, die Mühle, nach der die Levada benannt ist.",
+   "a9": "Ihre Mühlsteine liegen noch am Weg.",
+   "a10": "Eine Azenha nimmt einen Strom und macht daraus etwas Nützliches. Unser Studio tut das mit Daten. Darum heißen wir Azenha.",
+   "a11": "PR 23 ist offen. Prüfe den heutigen Status in Madeira Ativa.",
+   "s1": "Das ist ein Mühlstein, an einem Levada-Pfad auf Madeira.",
+   "s2": "Er gehörte zur Azenha, der Wassermühle, nach der die Levada benannt ist.",
+   "s3": "Wasser fällt, ein Rad dreht sich, und aus Korn wird Mehl.",
+   "s4": "Der Weg heißt Levada da Azenha. Nach ihm haben wir unser Studio benannt.",
+   "s5": "Eine Azenha nimmt einen Strom und macht daraus etwas Nützliches. Das tun wir mit Daten.",
+   "s6": "Azenha.AI. Apps und KI-Analysen, aus Funchal."
+  },
+  "ru": {
+   "a1": "Это PR 23, Левада-да-Азенья, в Канису на Мадейре.",
+   "a2": "Официальная тропа: 1,3 километра, около 20 минут.",
+   "a3": "Сначала каменная прачечная рядом с каналом.",
+   "a4": "Азенья значит «водяная мельница»: мельница с большим вертикальным колесом, которое крутит поток.",
+   "a5": "По старой записи, первая водяная мельница острова стояла здесь, в Канису.",
+   "a6": "Тропа идёт мимо садов и каменных террас,",
+   "a7": "потом вдоль канала, прорубленного в вулканической породе.",
+   "a8": "А вот и она: сама азенья, мельница, в честь которой названа левада.",
+   "a9": "Её жернова до сих пор лежат на тропе.",
+   "a10": "Азенья берёт поток и превращает его во что-то полезное. Наша студия делает то же самое с данными. Поэтому мы называемся Azenha.",
+   "a11": "PR 23 открыта. Проверь статус на сегодня в Madeira Ativa.",
+   "s1": "Это жёрнов. Он лежит на тропе вдоль левады на Мадейре.",
+   "s2": "Он от азеньи, водяной мельницы, в честь которой названа левада.",
+   "s3": "Вода падает, колесо крутится, зерно становится мукой.",
+   "s4": "Тропа называется Левада-да-Азенья. В её честь мы назвали студию.",
+   "s5": "Азенья берёт поток и превращает его во что-то полезное. Мы делаем то же самое с данными.",
+   "s6": "Azenha.AI. Приложения и ИИ-аналитика из Фуншала."
+  }
+ },
+ "say": {
+  "en": {
+   "PR 23": "P R twenty-three",
+   "Levada da Azenha": "Levada da a-zenya",
+   "Caniço": "Ka-nee-soo",
+   "Azenha.AI": "a-zenya dot A I",
+   "Azenha": "a-zenya",
+   "azenha": "a-zenya",
+   "Madeira Ativa": "Madeera Ateeva",
+   "Madeira": "Madeera",
+   "1.3 kilometres": "one point three kilometres",
+   "20 minutes": "twenty minutes",
+   "AI analytics": "A I analytics"
+  },
+  "pt": {
+   "PR 23": "pê érre vinte e três",
+   "1,3 quilómetros": "um vírgula três quilómetros",
+   "20 minutos": "vinte minutos",
+   "Azenha.AI": "Azenha ponto a i",
+   "com IA": "com inteligência artificial"
+  },
+  "de": {
+   "PR 23": "P R dreiundzwanzig",
+   "1,3 Kilometer": "eins Komma drei Kilometer",
+   "20 Minuten": "zwanzig Minuten",
+   "Azenha.AI": "Asenja Punkt A I",
+   "Azenha": "Asenja",
+   "Caniço": "Kanissu",
+   "KI-Analysen": "K I Analysen",
+   "Levada": "Levada",
+   "Funchal": "Funschal",
+   "Levada da Azenha": "Lewada da Asenja",
+   "Azenha.AI.": "Asenja Punkt A I, "
+  },
+  "ru": {
+   "PR 23": "пэ эр двадцать три",
+   "1,3 километра": "одна целая три десятых километра",
+   "20 минут": "двадцати минут",
+   "Azenha.AI": "Азенья эй ай",
+   "Azenha": "Азенья",
+   "Madeira Ativa": "Мадейра Атива",
+   "ИИ-аналитика": "аналитика на основе искусственного интеллекта"
+  }
+ }
+}

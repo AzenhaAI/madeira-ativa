@@ -1,0 +1,195 @@
+[
+ {
+  "scene": "start",
+  "icon": "milestone",
+  "en": {
+   "k": "PR 23 · Caniço, Madeira",
+   "h": "Levada da Azenha",
+   "b": "An official trail: 1.3 km, about 20 minutes."
+  },
+  "pt": {
+   "k": "PR 23 · Caniço, Madeira",
+   "h": "Levada da Azenha",
+   "b": "Um percurso oficial: 1,3 km, cerca de 20 minutos."
+  },
+  "de": {
+   "k": "PR 23 · Caniço, Madeira",
+   "h": "Levada da Azenha",
+   "b": "Ein offizieller Weg: 1,3 km, etwa 20 Minuten."
+  },
+  "ru": {
+   "k": "PR 23 · Канису, Мадейра",
+   "h": "Levada da Azenha",
+   "b": "Официальная тропа: 1,3 км, около 20 минут."
+  }
+ },
+ {
+  "scene": "wash",
+  "icon": "waves",
+  "en": {
+   "k": "Point 1 of 6",
+   "h": "The stone washhouse",
+   "b": "Stone washing tanks beside the channel."
+  },
+  "pt": {
+   "k": "Ponto 1 de 6",
+   "h": "O lavadouro de pedra",
+   "b": "Tanques de pedra junto ao canal."
+  },
+  "de": {
+   "k": "Punkt 1 von 6",
+   "h": "Das steinerne Waschhaus",
+   "b": "Steinerne Waschbecken neben dem Kanal."
+  },
+  "ru": {
+   "k": "Точка 1 из 6",
+   "h": "Каменная прачечная",
+   "b": "Каменные чаны для стирки рядом с каналом."
+  }
+ },
+ {
+  "scene": "wall",
+  "icon": "cog",
+  "en": {
+   "k": "The name",
+   "h": "Azenha means water mill",
+   "b": "A mill with a large vertical wheel, turned by a stream."
+  },
+  "pt": {
+   "k": "O nome",
+   "h": "Azenha é um moinho de água",
+   "b": "Um moinho com uma grande roda vertical, movida por um curso de água."
+  },
+  "de": {
+   "k": "Der Name",
+   "h": "Azenha heißt Wassermühle",
+   "b": "Eine Mühle mit großem senkrechtem Rad, das ein Bach antreibt."
+  },
+  "ru": {
+   "k": "Название",
+   "h": "Azenha значит «водяная мельница»",
+   "b": "Мельница с большим вертикальным колесом, которое крутит поток."
+  }
+ },
+ {
+  "scene": "terraces",
+  "icon": "book-open",
+  "en": {
+   "k": "Caniço",
+   "h": "The island's first mill?",
+   "b": "The Elucidário Madeirense records the claim that Madeira's first water mill stood here."
+  },
+  "pt": {
+   "k": "Caniço",
+   "h": "O primeiro moinho da ilha?",
+   "b": "O Elucidário Madeirense regista a afirmação de que o primeiro moinho de água da Madeira ficava aqui."
+  },
+  "de": {
+   "k": "Caniço",
+   "h": "Die erste Mühle der Insel?",
+   "b": "Das Elucidário Madeirense überliefert, Madeiras erste Wassermühle habe hier gestanden."
+  },
+  "ru": {
+   "k": "Канису",
+   "h": "Первая мельница острова?",
+   "b": "Elucidário Madeirense приводит утверждение, что первая водяная мельница Мадейры стояла здесь."
+  }
+ },
+ {
+  "scene": "rock",
+  "icon": "pickaxe",
+  "en": {
+   "k": "Point 2 of 6",
+   "h": "Cut into volcanic rock",
+   "b": "Here the channel runs through the rock itself."
+  },
+  "pt": {
+   "k": "Ponto 2 de 6",
+   "h": "Aberto na rocha vulcânica",
+   "b": "Aqui o canal corre pela própria rocha."
+  },
+  "de": {
+   "k": "Punkt 2 von 6",
+   "h": "In Vulkangestein gehauen",
+   "b": "Hier läuft der Kanal durch den Fels selbst."
+  },
+  "ru": {
+   "k": "Точка 2 из 6",
+   "h": "Прорублено в вулканической породе",
+   "b": "Здесь канал идёт прямо в скале."
+  }
+ },
+ {
+  "scene": "fall",
+  "icon": "droplet",
+  "en": {
+   "k": "Point 4 of 6",
+   "h": "The azenha itself",
+   "b": "The ruins of the mill this levada is named after."
+  },
+  "pt": {
+   "k": "Ponto 4 de 6",
+   "h": "A própria azenha",
+   "b": "As ruínas do moinho que deu o nome à levada."
+  },
+  "de": {
+   "k": "Punkt 4 von 6",
+   "h": "Die Azenha selbst",
+   "b": "Die Ruine der Mühle, nach der die Levada benannt ist."
+  },
+  "ru": {
+   "k": "Точка 4 из 6",
+   "h": "Сама азенья",
+   "b": "Руины мельницы, в честь которой названа левада."
+  }
+ },
+ {
+  "scene": "stones",
+  "icon": "cog",
+  "studio": 1,
+  "en": {
+   "k": "Azenha.AI",
+   "h": "Why we carry this name",
+   "b": "An azenha turns a flow into something useful. We do the same with data."
+  },
+  "pt": {
+   "k": "Azenha.AI",
+   "h": "Porque temos este nome",
+   "b": "A azenha transforma um caudal em algo útil. Fazemos o mesmo com os dados."
+  },
+  "de": {
+   "k": "Azenha.AI",
+   "h": "Warum wir so heißen",
+   "b": "Eine Azenha macht aus einem Strom etwas Nützliches. Das tun wir mit Daten."
+  },
+  "ru": {
+   "k": "Azenha.AI",
+   "h": "Почему у нас это имя",
+   "b": "Азенья превращает поток во что-то полезное. Мы делаем то же самое с данными."
+  }
+ },
+ {
+  "scene": "bridge",
+  "icon": "smartphone",
+  "en": {
+   "k": "Before you go",
+   "h": "PR 23 is open",
+   "b": "Check today's status of all 44 official trails in Madeira Ativa. Free app."
+  },
+  "pt": {
+   "k": "Antes de ir",
+   "h": "O PR 23 está aberto",
+   "b": "Vê o estado de hoje dos 44 percursos oficiais na Madeira Ativa. Gratuita."
+  },
+  "de": {
+   "k": "Bevor du gehst",
+   "h": "PR 23 ist offen",
+   "b": "Prüfe den heutigen Status aller 44 offiziellen Wege in Madeira Ativa. Kostenlos."
+  },
+  "ru": {
+   "k": "Перед выходом",
+   "h": "PR 23 открыта",
+   "b": "Проверь статус всех 44 официальных троп на сегодня в Madeira Ativa. Бесплатно."
+  }
+ }
+]
