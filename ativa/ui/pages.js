@@ -163,24 +163,24 @@
     // (lib/home_face.dart, _heroPools). Wide, so pictures rarely repeat.
     var HERO = {
       morning: {
-        clear: ['morning_umbrella', 'morning_rays', 'day_rocks', 'ps_ferry', 'day_cloudfall_village', 'ps_ferry_wake', 'day_levada'],
-        cloud: ['morning_funchal_sea', 'cloud_ridge', 'morning_rays', 'cloud_sea', 'day_cloudfall_ridge', 'day_cloudfall_village', 'ps_beach_clouds'],
-        fog: ['fog_valley', 'fog_heath', 'cloud_sea', 'cloud_eucalyptus', 'day_levada'],
-        rain: ['morning_funchal_sea', 'grey_sea', 'rain_yachts', 'fog_valley', 'day_levada']
+        clear: ['morning_umbrella', 'morning_rays', 'day_rocks', 'ps_ferry', 'day_cloudfall_village', 'ps_ferry_wake', 'day_levada', 'day_cloudsea_turbines', 'day_blossom', 'day_poppies', 'day_pine_fence', 'day_pico_path', 'day_rock_window', 'day_harbour_light', 'morning_desertas_sunrise', 'day_regatta', 'day_sea_boat', 'day_breakwater_liner', 'sunrise_cloudsea', 'day_north_cliff'],
+        cloud: ['morning_funchal_sea', 'cloud_ridge', 'morning_rays', 'cloud_sea', 'day_cloudfall_ridge', 'day_cloudfall_village', 'ps_beach_clouds', 'day_cloudsea_turbines', 'day_rainbow', 'day_nuns_valley', 'rain_cruise_port', 'cloud_aloe_valley', 'day_harbour_light', 'morning_desertas_sunrise', 'day_regatta', 'grey_pebble_shore', 'sunrise_cloudsea', 'ps_harbour_dusk', 'cloud_cliff_town', 'fog_laurel_pool', 'rain_spray_rainbow', 'cloud_rays_ridge', 'cloud_tallship_port', 'day_levada_pipe', 'day_north_cliff', 'fog_levada_rockwall'],
+        fog: ['fog_valley', 'fog_heath', 'cloud_sea', 'cloud_eucalyptus', 'day_levada', 'cloud_aloe_valley', 'fog_sun_rail', 'fog_laurel_pool', 'cloud_rays_ridge', 'day_levada_pipe', 'fog_levada_rockwall'],
+        rain: ['morning_funchal_sea', 'grey_sea', 'rain_yachts', 'fog_valley', 'day_levada', 'day_rainbow', 'rain_cruise_port', 'grey_pebble_shore', 'cloud_cliff_town', 'fog_laurel_pool', 'rain_spray_rainbow', 'day_levada_pipe', 'fog_levada_rockwall']
       },
       afternoon: {
-        clear: ['day_terraces', 'day_tallship', 'day_plane', 'day_valley', 'day_rocks', 'cloud_sea', 'ps_ferry', 'ps_ferry_wake', 'ps_beach_clouds', 'day_cloudfall_village', 'day_cloudfall_ridge', 'day_levada'],
-        cloud: ['cloud_sea', 'cloud_ridge', 'day_valley', 'day_terraces', 'day_cloudfall_village', 'day_cloudfall_ridge', 'ps_beach_clouds', 'cloud_eucalyptus', 'day_levada', 'rain_yachts'],
-        fog: ['fog_valley', 'fog_heath', 'cloud_eucalyptus', 'cloud_sea', 'day_levada'],
-        rain: ['rain_yachts', 'grey_sea', 'fog_valley', 'fog_heath', 'day_levada']
+        clear: ['day_terraces', 'day_tallship', 'day_plane', 'day_valley', 'day_rocks', 'cloud_sea', 'ps_ferry', 'ps_ferry_wake', 'ps_beach_clouds', 'day_cloudfall_village', 'day_cloudfall_ridge', 'day_levada', 'day_cloudsea_turbines', 'day_poppies', 'day_peak', 'day_nuns_valley', 'day_pico_path', 'day_rock_window', 'day_cats', 'day_harbour_light', 'day_regatta', 'day_sea_boat', 'day_breakwater_liner', 'day_saolourenco_air', 'ps_vila_peak', 'day_portomoniz_pools', 'day_north_cliff', 'cloud_flower_festival'],
+        cloud: ['cloud_sea', 'cloud_ridge', 'day_valley', 'day_terraces', 'day_cloudfall_village', 'day_cloudfall_ridge', 'ps_beach_clouds', 'cloud_eucalyptus', 'day_levada', 'rain_yachts', 'day_cloudsea_turbines', 'day_blossom', 'day_rainbow', 'day_peak', 'day_nuns_valley', 'rain_cruise_port', 'cloud_aloe_valley', 'day_harbour_light', 'day_regatta', 'grey_pebble_shore', 'day_saolourenco_air', 'ps_vila_peak', 'cloud_cliff_town', 'fog_laurel_pool', 'rain_spray_rainbow', 'cloud_rays_ridge', 'cloud_tallship_port', 'cloud_tallship_stern', 'day_portomoniz_pools', 'day_levada_pipe', 'day_north_cliff', 'day_waterfall', 'rain_fern_pool', 'day_kiwi_levada', 'fog_levada_rockwall', 'cloud_flower_festival'],
+        fog: ['fog_valley', 'fog_heath', 'cloud_eucalyptus', 'cloud_sea', 'day_levada', 'cloud_aloe_valley', 'fog_laurel_pool', 'cloud_rays_ridge', 'day_levada_pipe', 'day_waterfall', 'rain_fern_pool', 'day_kiwi_levada', 'fog_levada_rockwall'],
+        rain: ['rain_yachts', 'grey_sea', 'fog_valley', 'fog_heath', 'day_levada', 'day_rainbow', 'rain_cruise_port', 'grey_pebble_shore', 'cloud_cliff_town', 'fog_laurel_pool', 'rain_spray_rainbow', 'day_levada_pipe', 'day_waterfall', 'rain_fern_pool', 'fog_levada_rockwall']
       },
       evening: {
-        clear: ['evening_banana', 'evening_redsun', 'dusk_islets'], cloud: ['dusk_islets', 'evening_banana', 'evening_redsun'],
-        fog: ['dusk_islets', 'evening_banana'], rain: ['dusk_islets', 'evening_banana']
+        clear: ['evening_banana', 'evening_redsun', 'dusk_islets', 'evening_firebelt', 'evening_goldsun', 'day_pine_fence', 'sunrise_cloudsea', 'evening_gull_haze', 'evening_three_liners', 'dusk_palm_desertas', 'evening_fire_clouds'], cloud: ['dusk_islets', 'evening_banana', 'evening_redsun', 'evening_firebelt', 'evening_goldsun', 'dusk_pink_clouds', 'evening_pebble_beach', 'grey_pebble_shore', 'evening_gull_haze', 'ps_harbour_dusk', 'evening_three_liners', 'cloud_tallship_port', 'dusk_palm_desertas', 'evening_fire_clouds'],
+        fog: ['dusk_islets', 'evening_banana', 'dusk_pink_clouds', 'evening_pebble_beach', 'evening_gull_haze', 'fog_sun_rail'], rain: ['dusk_islets', 'evening_banana', 'dusk_pink_clouds', 'evening_pebble_beach']
       },
       night: {
-        clear: ['night_sea', 'evening_redsun', 'dusk_islets'], cloud: ['night_sea', 'dusk_islets'],
-        fog: ['night_sea', 'dusk_islets'], rain: ['night_sea', 'dusk_islets']
+        clear: ['night_sea', 'evening_redsun', 'dusk_islets', 'evening_firebelt', 'night_runway', 'night_moonpath'], cloud: ['night_sea', 'dusk_islets', 'night_runway', 'night_moonpath', 'night_moon_clouds'],
+        fog: ['night_sea', 'dusk_islets', 'night_runway', 'night_moonpath'], rain: ['night_sea', 'dusk_islets', 'night_runway', 'night_moonpath', 'night_moon_clouds']
       }
     };
     function paintHero() {

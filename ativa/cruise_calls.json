@@ -1,8 +1,8 @@
 {
   "note": "Ship calls at the port of Funchal from APRAM. Times are Madeira local time, as the port publishes them. Accumulates; a call no longer listed before its arrival is marked superseded.",
   "source": "https://apram.pt/movimento-navios?port=ptfnc",
-  "fetched": "2026-11-23T19:50:40",
-  "count": 142,
+  "fetched": "2026-12-01T03:17:14",
+  "count": 170,
   "calls": [
     {
       "ship": "SANTA MARIA MANUELA",
@@ -1175,6 +1175,26 @@
       "superseded": false
     },
     {
+      "ship": "LES CINQ",
+      "berth": "Funchal - Terminal Sul",
+      "agent": "Transinsular (Madeira)-Transp. Marit. Insulares, Lda.",
+      "arrival": "2026-11-23T18:00",
+      "from": "Gibraltar",
+      "departure": "2026-11-25T11:00",
+      "to": "West Palm Beach",
+      "superseded": false
+    },
+    {
+      "ship": "AIDAprima",
+      "berth": "Funchal - Terminal Sul",
+      "agent": "Blatas, Lda.",
+      "arrival": "2026-11-24T06:30",
+      "from": "Puerto Del Rosario-Fuerteventura",
+      "departure": "2026-11-24T23:00",
+      "to": "Santa Cruz De Tenerife",
+      "superseded": false
+    },
+    {
       "ship": "SILVER SPIRIT",
       "berth": "Funchal - Terminal Sul",
       "agent": "Agência Ferraz - J. M. Ferraz Simões, Lda.",
@@ -1192,6 +1212,36 @@
       "from": "Puerto Del Rosario-Fuerteventura",
       "departure": "2026-11-24T23:00",
       "to": "Santa Cruz De Tenerife",
+      "superseded": false
+    },
+    {
+      "ship": "SILVER SPIRIT",
+      "berth": "Funchal - Terminal Sul",
+      "agent": "Agência Ferraz - J. M. Ferraz Simões, Lda.",
+      "arrival": "2026-11-24T07:15",
+      "from": "Lisboa",
+      "departure": "2026-11-24T23:00",
+      "to": "Santa Cruz De La Palma",
+      "superseded": false
+    },
+    {
+      "ship": "AIDAblu",
+      "berth": "Funchal - Terminal Norte",
+      "agent": "Blatas, Lda.",
+      "arrival": "2026-11-24T08:25",
+      "from": "Santa Cruz De La Palma",
+      "departure": "2026-11-25T18:00",
+      "to": "Puerto Del Rosario-Fuerteventura",
+      "superseded": false
+    },
+    {
+      "ship": "CEMCLIPPER",
+      "berth": "Funchal - Terminal Cimenteiro",
+      "agent": "Transinsular (Madeira)-Transp. Marit. Insulares, Lda.",
+      "arrival": "2026-11-24T09:25",
+      "from": "Setúbal",
+      "departure": "2026-11-25T23:00",
+      "to": "Setúbal",
       "superseded": false
     },
     {
@@ -1218,10 +1268,30 @@
       "ship": "IONA",
       "berth": "Funchal - Terminal Sul",
       "agent": "Blatas, Lda.",
+      "arrival": "2026-11-25T06:45",
+      "from": "Southampton",
+      "departure": "2026-11-25T16:30",
+      "to": "Santa Cruz De Tenerife",
+      "superseded": false
+    },
+    {
+      "ship": "IONA",
+      "berth": "Funchal - Terminal Sul",
+      "agent": "Blatas, Lda.",
       "arrival": "2026-11-25T07:00",
       "from": "Southampton",
       "departure": "2026-11-25T16:30",
       "to": "Santa Cruz De Tenerife",
+      "superseded": false
+    },
+    {
+      "ship": "SPIRIT OF DISCOVERY",
+      "berth": "Funchal - Terminal Sul",
+      "agent": "Wilhelmsen Port Services Portugal, S.A.",
+      "arrival": "2026-11-26T06:30",
+      "from": "Portsmouth",
+      "departure": "2026-11-26T17:00",
+      "to": "Santa Cruz De La Palma",
       "superseded": false
     },
     {
@@ -1245,6 +1315,16 @@
       "superseded": false
     },
     {
+      "ship": "AMERA",
+      "berth": "Funchal - Terminal Norte",
+      "agent": "Blatas, Lda.",
+      "arrival": "2026-11-26T07:15",
+      "from": "La Estaca",
+      "departure": "2026-11-27T18:00",
+      "to": "Vigo",
+      "superseded": false
+    },
+    {
       "ship": "SEVEN SEAS NAVIGATOR",
       "berth": "Funchal - Terminal Sul",
       "agent": "JFM Shipping, Lda.",
@@ -1255,6 +1335,46 @@
       "superseded": false
     },
     {
+      "ship": "SEVEN SEAS NAVIGATOR",
+      "berth": "Funchal - Terminal Sul",
+      "agent": "JFM Shipping, Lda.",
+      "arrival": "2026-11-27T08:15",
+      "from": "Las Palmas",
+      "departure": "2026-11-27T18:00",
+      "to": "La Palma",
+      "superseded": false
+    },
+    {
+      "ship": "COSTA SMERALDA",
+      "berth": "Funchal - Terminal Sul",
+      "agent": "Blatas, Lda.",
+      "arrival": "2026-11-27T12:50",
+      "from": "Las Palmas (Gran Canaria)",
+      "departure": "2026-11-27T22:00",
+      "to": "Santa Cruz De Tenerife",
+      "superseded": false
+    },
+    {
+      "ship": "COSTA SMERALDA",
+      "berth": "Funchal - Terminal Sul",
+      "agent": "Blatas, Lda.",
+      "arrival": "2026-11-27T13:00",
+      "from": "Las Palmas (Gran Canaria)",
+      "departure": "2026-11-27T22:00",
+      "to": "Santa Cruz De Tenerife",
+      "superseded": false
+    },
+    {
+      "ship": "LE CHAMPLAIN",
+      "berth": "Funchal - Terminal Norte",
+      "agent": "Blatas, Lda.",
+      "arrival": "2026-11-29T12:00",
+      "from": "Casablanca",
+      "departure": "2026-11-30T07:00",
+      "to": "Santa Cruz De La Palma",
+      "superseded": false
+    },
+    {
       "ship": "MARINA",
       "berth": "Funchal - Terminal Sul",
       "agent": "JFM Shipping, Lda.",
@@ -1262,6 +1382,26 @@
       "from": "Malaga",
       "departure": "2026-11-30T16:00",
       "to": "San Juan",
+      "superseded": false
+    },
+    {
+      "ship": "MARELLA DISCOVERY 2",
+      "berth": "Funchal - Terminal Sul",
+      "agent": "Agência Ferraz - J. M. Ferraz Simões, Lda.",
+      "arrival": "2026-11-30T18:00",
+      "from": "Arrecifes",
+      "departure": "2026-12-02T16:00",
+      "to": "Santa Cruz De La Palma",
+      "superseded": false
+    },
+    {
+      "ship": "AURORA",
+      "berth": "Funchal - Terminal Sul",
+      "agent": "Blatas, Lda.",
+      "arrival": "2026-12-01T06:45",
+      "from": "Southampton",
+      "departure": "2026-12-01T18:00",
+      "to": "Agadir",
       "superseded": false
     },
     {
@@ -1295,6 +1435,16 @@
       "superseded": false
     },
     {
+      "ship": "MARELLA EXPLORER",
+      "berth": "Funchal - Terminal Sul",
+      "agent": "Agência Ferraz - J. M. Ferraz Simões, Lda.",
+      "arrival": "2026-12-03T08:00",
+      "from": "Santa Cruz De La Palma",
+      "departure": "2026-12-04T18:00",
+      "to": "Lanzarote",
+      "superseded": false
+    },
+    {
       "ship": "BALMORAL",
       "berth": "Funchal - Terminal Norte",
       "agent": "JFM Shipping, Lda.",
@@ -1305,6 +1455,16 @@
       "superseded": false
     },
     {
+      "ship": "COSTA SMERALDA",
+      "berth": "Funchal - Terminal Sul",
+      "agent": "Blatas, Lda.",
+      "arrival": "2026-12-05T07:00",
+      "from": "Las Palmas (Gran Canaria)",
+      "departure": "2026-12-05T15:00",
+      "to": "Santa Cruz De Tenerife",
+      "superseded": false
+    },
+    {
       "ship": "AZURA",
       "berth": "Funchal - Terminal Sul",
       "agent": "Blatas, Lda.",
@@ -1312,6 +1472,26 @@
       "from": "Santa Cruz De Tenerife",
       "departure": "2026-12-07T22:00",
       "to": "Las Palmas (Gran Canaria)",
+      "superseded": false
+    },
+    {
+      "ship": "VENTURA",
+      "berth": "Funchal - Terminal Sul",
+      "agent": "Blatas, Lda.",
+      "arrival": "2026-12-07T07:00",
+      "from": "Southampton",
+      "departure": "2026-12-07T16:00",
+      "to": "Praia",
+      "superseded": false
+    },
+    {
+      "ship": "QUEEN VICTORIA",
+      "berth": "Funchal - Terminal Sul",
+      "agent": "Blatas, Lda.",
+      "arrival": "2026-12-08T07:00",
+      "from": "Southampton",
+      "departure": "2026-12-08T16:30",
+      "to": "Santa Cruz De La Palma",
       "superseded": false
     },
     {
@@ -1345,6 +1525,26 @@
       "superseded": false
     },
     {
+      "ship": "AZURA",
+      "berth": "Funchal - Terminal Sul",
+      "agent": "Blatas, Lda.",
+      "arrival": "2026-12-14T07:00",
+      "from": "Santa Cruz De Tenerife",
+      "departure": "2026-12-14T22:00",
+      "to": "Puerto Del Rosario-Fuerteventura",
+      "superseded": false
+    },
+    {
+      "ship": "MSC FANTASIA",
+      "berth": "Funchal - Terminal Sul",
+      "agent": "JFM Shipping, Lda.",
+      "arrival": "2026-12-15T09:00",
+      "from": "Puerto Del Rosario-Fuerteventura",
+      "departure": "2026-12-15T20:00",
+      "to": "Lanzarote",
+      "superseded": false
+    },
+    {
       "ship": "MEIN SCHIFF RELAX",
       "berth": "Funchal - Terminal Sul",
       "agent": "JFM Shipping, Lda.",
@@ -1365,6 +1565,16 @@
       "superseded": false
     },
     {
+      "ship": "COSTA SMERALDA",
+      "berth": "Funchal - Terminal Sul",
+      "agent": "Blatas, Lda.",
+      "arrival": "2026-12-18T14:00",
+      "from": "Las Palmas (Gran Canaria)",
+      "departure": "2026-12-18T22:00",
+      "to": "Santa Cruz De Tenerife",
+      "superseded": false
+    },
+    {
       "ship": "SIRENA",
       "berth": "Funchal - Terminal Sul",
       "agent": "JFM Shipping, Lda.",
@@ -1382,6 +1592,66 @@
       "from": "Santa Cruz De Tenerife",
       "departure": "2026-12-20T23:00",
       "to": "Lisboa",
+      "superseded": false
+    },
+    {
+      "ship": "QUEEN VICTORIA",
+      "berth": "Funchal - Terminal Sul",
+      "agent": "Blatas, Lda.",
+      "arrival": "2026-12-21T08:00",
+      "from": "Lisboa",
+      "departure": "2026-12-21T16:30",
+      "to": "Santa Cruz De Tenerife",
+      "superseded": false
+    },
+    {
+      "ship": "AZURA",
+      "berth": "Funchal - Terminal Sul",
+      "agent": "Blatas, Lda.",
+      "arrival": "2026-12-22T07:00",
+      "from": "Puerto Del Rosario-Fuerteventura",
+      "departure": "2026-12-22T22:00",
+      "to": "Lisboa",
+      "superseded": false
+    },
+    {
+      "ship": "MSC FANTASIA",
+      "berth": "Funchal - Terminal Sul",
+      "agent": "JFM Shipping, Lda.",
+      "arrival": "2026-12-22T09:00",
+      "from": "Puerto Rosario",
+      "departure": "2026-12-22T20:00",
+      "to": "Lanzarote",
+      "superseded": false
+    },
+    {
+      "ship": "QUEEN ANNE",
+      "berth": "Funchal - Terminal Sul",
+      "agent": "Blatas, Lda.",
+      "arrival": "2026-12-24T07:00",
+      "from": "Southampton",
+      "departure": "2026-12-24T18:00",
+      "to": "Lanzarote",
+      "superseded": false
+    },
+    {
+      "ship": "CELEBRITY INFINITY",
+      "berth": "Funchal - Terminal Norte",
+      "agent": "JFM Shipping, Lda.",
+      "arrival": "2026-12-26T07:00",
+      "from": "Santa Cruz De Tenerife",
+      "departure": "2026-12-27T20:00",
+      "to": "Casablanca",
+      "superseded": false
+    },
+    {
+      "ship": "MSC FANTASIA",
+      "berth": "Funchal - Terminal Sul",
+      "agent": "JFM Shipping, Lda.",
+      "arrival": "2026-12-28T21:30",
+      "from": "Santa Cruz De Tenerife",
+      "departure": "2026-12-29T18:00",
+      "to": "Lanzarote",
       "superseded": false
     },
     {
@@ -1412,6 +1682,16 @@
       "from": "Lisboa",
       "departure": "2027-01-01T01:00",
       "to": "Santa Cruz De Tenerife",
+      "superseded": false
+    },
+    {
+      "ship": "VENTURA",
+      "berth": "Funchal - Terminal Sul",
+      "agent": "Blatas, Lda.",
+      "arrival": "2026-12-31T08:00",
+      "from": "Lanzarote",
+      "departure": "2027-01-01T02:00",
+      "to": "Southampton",
       "superseded": false
     },
     {

@@ -1,8 +1,8 @@
 {
   "note": "Cultural agenda of the Regional Directorate for Culture. Accumulates: the site lists only what is current. Dates carry no year on the page and are derived from the printed weekday, which identifies the year uniquely.",
   "source": "https://cultura.madeira.gov.pt/index.php/agenda-cultural",
-  "fetched": "2026-11-23T08:09:35",
-  "count": 203,
+  "fetched": "2026-12-01T03:07:01",
+  "count": 221,
   "items": [
     {
       "id": "114",
@@ -1655,6 +1655,16 @@
       "category": "Other"
     },
     {
+      "id": "446",
+      "title": "“A Tua Fazenda Também Dá Chocolates?”",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/exposicoes/a-tua-fazenda-tambem-da-chocolates",
+      "start": "2026-11-13",
+      "end": "2027-01-22",
+      "time": "",
+      "place": "Capela da Boa Viagem – Núcleo Difusor de Arte e Cultura Contemporânea",
+      "category": "Exhibition"
+    },
+    {
       "id": "390",
       "title": "\"Outra Vez Alice Que Chatice\"",
       "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/teatro/outra-vez-alice-que-chatice",
@@ -1885,6 +1895,16 @@
       "category": "Music"
     },
     {
+      "id": "472",
+      "title": "SCALARIFORM (em forma de escada)",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/exposicoes/scalariform-em-forma-de-escada",
+      "start": "2026-11-24",
+      "end": "2027-03-31",
+      "time": "16:30",
+      "place": "MUDAS.Museu de Arte Contemporânea da Madeira",
+      "category": "Exhibition"
+    },
+    {
       "id": "466",
       "title": "Essência do Vinho - Madeira 2026",
       "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/outros-eventos/essencia-do-vinho-madeira-2026",
@@ -1903,6 +1923,26 @@
       "time": "20:00",
       "place": "Teatro Municipal Baltazar Dias",
       "category": "Theatre"
+    },
+    {
+      "id": "468",
+      "title": "6.º Seminário DRABL/CEHA-AV | História da Madeira dos Séculos XIX E XX: Personalidades e Pensamento Político",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/conferencias/6-o-seminario-drabl-ceha-av-historia-da-madeira-dos-seculos-xix-e-xx-personalidades-e-pensamento-politico",
+      "start": "2026-11-27",
+      "end": "2026-11-27",
+      "time": "14:00",
+      "place": "Centro De Estudos Historia do Atlântico",
+      "category": "Conference"
+    },
+    {
+      "id": "474",
+      "title": "Sarau de Fados",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/sarau-de-fados",
+      "start": "2026-11-27",
+      "end": "2026-12-18",
+      "time": "21:00",
+      "place": "Colégio dos Jesuítas do Funchal",
+      "category": "Music"
     },
     {
       "id": "452",
@@ -1925,6 +1965,56 @@
       "category": "Activity"
     },
     {
+      "id": "477",
+      "title": "\"A Festa\" em Câmara de Lobos",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/outros-eventos/a-festa-em-camara-de-lobos",
+      "start": "2026-11-28",
+      "end": "2027-01-17",
+      "time": "",
+      "place": "",
+      "category": "Other"
+    },
+    {
+      "id": "485",
+      "title": "Natal na Ribeira Brava",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/outros-eventos/natal-na-ribeira-brava",
+      "start": "2026-11-30",
+      "end": "2027-01-09",
+      "time": "",
+      "place": "Marginal da Ribeira Brava",
+      "category": "Other"
+    },
+    {
+      "id": "473",
+      "title": "Natal no Museu de História Natural do Funchal",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/natal-no-museu-de-historia-natural-do-funchal",
+      "start": "2026-12-01",
+      "end": "2026-12-01",
+      "time": "18:00",
+      "place": "Museu de História Natural do Funchal",
+      "category": "Music"
+    },
+    {
+      "id": "482",
+      "title": "Festas de Natal 2026",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/outros-eventos/festas-de-natal-e-fim-de-ano-2026-2027",
+      "start": "2026-12-01",
+      "end": "2027-01-10",
+      "time": "19:00",
+      "place": "",
+      "category": "Other"
+    },
+    {
+      "id": "475",
+      "title": "Encontro de Coros Escolares 2026",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/encontro-de-coros-escolares-2026",
+      "start": "2026-12-03",
+      "end": "2026-12-03",
+      "time": "16:00",
+      "place": "Igreja Matriz de Machico",
+      "category": "Music"
+    },
+    {
       "id": "411",
       "title": "Espetáculo “A Lâmpada Mágica – Uma História de Natal”",
       "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/teatro/espetaculo-a-lampada-magica-uma-historia-de-natal",
@@ -1932,6 +2022,36 @@
       "end": "2026-12-06",
       "time": "21:00",
       "place": "Auditório do Centro de Congressos da Madeira",
+      "category": "Theatre"
+    },
+    {
+      "id": "471",
+      "title": "A Orquestra de Bandolins da Casa do Povo da Camacha apresenta \"Noite do Baile\"",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/noite-do-baile",
+      "start": "2026-12-04",
+      "end": "2026-12-04",
+      "time": "20:30",
+      "place": "Casa do Povo da Camacha",
+      "category": "Music"
+    },
+    {
+      "id": "478",
+      "title": "Vila Natal da Ponta do Sol",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/outros-eventos/vila-natal-da-ponta-do-sol",
+      "start": "2026-12-04",
+      "end": "2027-01-05",
+      "time": "",
+      "place": "Centro da Ponta do Sol",
+      "category": "Other"
+    },
+    {
+      "id": "486",
+      "title": "\"Bond Girls\"",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/teatro/bond-girls",
+      "start": "2026-12-04",
+      "end": "2026-12-05",
+      "time": "20:00",
+      "place": "Centro Cívico do Estreito de Câmara de Lobos",
       "category": "Theatre"
     },
     {
@@ -1955,6 +2075,26 @@
       "category": "Music"
     },
     {
+      "id": "470",
+      "title": "Concerto de Natal na Sé do Funchal",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/concerto-de-natal-na-se-do-funchal",
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "time": "12:00",
+      "place": "Sé do Funchal",
+      "category": "Music"
+    },
+    {
+      "id": "476",
+      "title": "Concerto de Natal na Igreja da Ribeira Brava",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/concerto-de-natal-na-igreja-da-ribeira-brava",
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "time": "20:00",
+      "place": "",
+      "category": "Music"
+    },
+    {
       "id": "465",
       "title": "Concerto \"A História do Natal Coral\"",
       "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/concerto-a-historia-do-natal-coral",
@@ -1963,6 +2103,36 @@
       "time": "18:00",
       "place": "Museu de Arte Sacra do Funchal",
       "category": "Music"
+    },
+    {
+      "id": "479",
+      "title": "Festividades de Natal em Santana",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/outros-eventos/festividades-de-natal-em-santana",
+      "start": "2026-12-06",
+      "end": "2027-01-05",
+      "time": "",
+      "place": "Santana Centro",
+      "category": "Other"
+    },
+    {
+      "id": "469",
+      "title": "Mercadinho de Natal de Machico 2026",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/outros-eventos/mercadinho-de-natal-de-machico-2026",
+      "start": "2026-12-07",
+      "end": "2027-01-10",
+      "time": "",
+      "place": "Praça do Fórum Machico",
+      "category": "Other"
+    },
+    {
+      "id": "480",
+      "title": "Aldeia de Natal nos Jardins das Grutas - São Vicente",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/outros-eventos/aldeia-de-natal-das-grutas-de-sao-vicente",
+      "start": "2026-12-11",
+      "end": "2026-12-12",
+      "time": "09:30",
+      "place": "Jardins das Grutas de São Vicente",
+      "category": "Other"
     },
     {
       "id": "413",
@@ -2002,6 +2172,16 @@
       "end": "2026-12-22",
       "time": "10:00",
       "place": "Galeria Tratuário",
+      "category": "Activity"
+    },
+    {
+      "id": "481",
+      "title": "Rota dos Presépios 2026",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/atividades/rota-dos-presepios-2026",
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "time": "14:00",
+      "place": "",
       "category": "Activity"
     },
     {

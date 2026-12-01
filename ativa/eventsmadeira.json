@@ -1,8 +1,8 @@
 {
  "note": "eventsmadeira.com events with dates read off each page, from scripts/fetch_eventsmadeira.py. Past editions accumulate.",
  "source": "https://eventsmadeira.com/wp-json/wp/v2/event",
- "fetched": "2026-11-23T08:10:20+00:00",
- "count": 236,
+ "fetched": "2026-12-01T03:07:53+00:00",
+ "count": 239,
  "items": [
   {
    "id": 2732,
@@ -4244,8 +4244,8 @@
    ],
    "about": "O arranque oficial das Festas de Natal e Fim de Ano ocorre a 1 de dezembro e é marcado pelo momento em que se acendem as maravilhosas luzes de Natal na baixa da capital. Madeira entra num ambiente de festa,.",
    "free": false,
-   "modified": "2026-10-12T14:30:17",
-   "fetched": "2026-11-15"
+   "modified": "2026-11-25T17:14:24",
+   "fetched": "2026-11-25"
   },
   {
    "id": 5296,
@@ -4266,10 +4266,10 @@
     "gastronomia",
     "natal"
    ],
-   "about": "O Mercadinho de Natal permitirá aos turistas o contacto com os produtos regionais, como o artesanato, a gastronomia regional caraterística da época natalícia, as plantas, as frutas, o mel de cana e seus derivados em regime de take-away.",
+   "about": "No coração do Funchal, o Mercadinho de Natal reúne alguns dos sabores e produtos mais emblemáticos da Madeira. Frutas frescas, plantas, bolo do caco, poncha, Vinho Madeira, mel de cana e seus derivados, bem como iguarias da gastronomia…",
    "free": false,
-   "modified": "2026-01-12T10:44:01",
-   "fetched": "2026-11-15"
+   "modified": "2026-11-23T11:10:14",
+   "fetched": "2026-11-24"
   },
   {
    "id": 5302,
@@ -4291,10 +4291,10 @@
     "gastronomia",
     "natal"
    ],
-   "about": "A Aldeia Etnográfica representa ao vivo várias tradições, artesanato, gastronomia, folclore e dois presépios tradicionais, promovendo a cultura e costumes madeirenses. São montados dois tipos de presépios tradicionais: o presépio…",
+   "about": "No Largo da Restauração, a Aldeia Etnográfica recria uma aldeia tradicional madeirense, dando a conhecer costumes e tradições das, através da gastronomia, do artesanato e do folclore. Entre antiguidades e réplicas de objetos ligados às…",
    "free": false,
-   "modified": "2026-11-11T16:55:38",
-   "fetched": "2026-11-15"
+   "modified": "2026-11-23T11:13:01",
+   "fetched": "2026-11-24"
   },
   {
    "id": 30289,
@@ -4391,6 +4391,31 @@
    "fetched": "2026-11-19"
   },
   {
+   "id": 17489,
+   "lang": "pt",
+   "title": "Natal nos Museus",
+   "title_en": "Christmas at the Museums",
+   "url": "https://eventsmadeira.com/evento/natal-nos-museus/",
+   "url_en": "https://eventsmadeira.com/en/event/christmas-at-the-museums/",
+   "start": "2026-12-07",
+   "start_time": "09:00",
+   "end": "2027-01-30",
+   "end_time": "17:00",
+   "venue": "",
+   "municipalities": [
+    "Funchal",
+    "Ribeira Brava"
+   ],
+   "categories": [
+    "cultura",
+    "natal"
+   ],
+   "about": "Nesta quadra, os museus tutelados pela Direção Regional da Cultura assinalam o Natal com exposições e atividades que dão a conhecer tradições, memórias e expressões artísticas associadas à época. Dos presépios tradicionais madeirenses à…",
+   "free": false,
+   "modified": "2026-11-23T13:39:17",
+   "fetched": "2026-11-24"
+  },
+  {
    "id": 5959,
    "lang": "pt",
    "title": "Noites do Mercado",
@@ -4419,6 +4444,30 @@
    "free": false,
    "modified": "2026-09-30T10:52:41",
    "fetched": "2026-11-15"
+  },
+  {
+   "id": 5015,
+   "lang": "pt",
+   "title": "Exposição “Mesas de Natal com Bordado Madeira”",
+   "title_en": "Exhibition “Christmas Tables with Madeira Embroidery”",
+   "url": "https://eventsmadeira.com/evento/exposicao-mesas-de-natal-com-bordado-madeira-na-fabrica-de-bordados-bordal/",
+   "url_en": "https://eventsmadeira.com/en/event/exhibition-christmas-dinning-table-with-madeira-embroidery-at-bordal-embroidery-factory/",
+   "start": "2026-12-11",
+   "start_time": "10:00",
+   "end": "2027-01-06",
+   "end_time": "20:00",
+   "venue": "Salão Nobre Teatro Municipal Baltazar Dias",
+   "municipalities": [
+    "Funchal"
+   ],
+   "categories": [
+    "cultura",
+    "natal"
+   ],
+   "about": "A 11.ª edição desta exposição, promovida pela Bordal, volta a inspirar residentes e visitantes para a decoração da mesa de Natal, tendo como elemento central o genuíno Bordado Madeira. No Salão Nobre do Teatro Municipal Baltazar Dias…",
+   "free": false,
+   "modified": "2026-11-23T13:51:07",
+   "fetched": "2026-11-24"
   },
   {
    "id": 15879,
@@ -4476,9 +4525,9 @@
    "url": "https://eventsmadeira.com/evento/missas-do-parto/",
    "url_en": "https://eventsmadeira.com/en/event/childbirth-masses-missas-do-parto/",
    "start": "2026-12-15",
-   "start_time": "06:00",
+   "start_time": "07:30",
    "end": "2026-12-23",
-   "end_time": "07:30",
+   "end_time": "09:00",
    "venue": "Sé Catedral",
    "municipalities": [
     "Câmara de Lobos",
@@ -4492,10 +4541,10 @@
     "natal",
     "religiosos"
    ],
-   "about": "A partir da primeira quinzena de dezembro até à véspera de Natal, os madeirenses levantam-se de madrugada e tomam o “pequeno-almoço” entre os cânticos tradicionais de Natal.Após as chamadas “Missas do Parto”, e ao raiar do dia, no átrio das.",
+   "about": "Entre os dias 15 e 23 de dezembro, ainda de madrugada, as igrejas da Madeira acolhem as tradicionais Missas do Parto, um novenário que marca o início das celebrações religiosas de Natal. Considerada uma das tradições mais genuínas da…",
    "free": false,
-   "modified": "2026-01-12T14:35:31",
-   "fetched": "2026-11-15"
+   "modified": "2026-11-23T11:26:04",
+   "fetched": "2026-11-24"
   },
   {
    "id": 20865,
@@ -4692,14 +4741,14 @@
    "id": 7601,
    "lang": "pt",
    "title": "Espetáculo de Fim de Ano",
-   "title_en": "New Year’s Eve Show",
+   "title_en": "New Year’s Eve Firework Show",
    "url": "https://eventsmadeira.com/evento/espetaculo-de-fim-de-ano/",
-   "url_en": "https://eventsmadeira.com/en/event/new-years-eve-show/",
+   "url_en": "https://eventsmadeira.com/en/event/new-years-eve-firework-show/",
    "start": "2026-12-31",
-   "start_time": "23:59",
+   "start_time": "",
    "end": "2027-01-01",
-   "end_time": "00:15",
-   "venue": "",
+   "end_time": "00:08",
+   "venue": "Funchal | Porto Santo",
    "municipalities": [
     "Funchal",
     "Porto Santo"
@@ -4707,10 +4756,10 @@
    "categories": [
     "outros"
    ],
-   "about": "O espetáculo de fogo-de-artifício para a passagem do ano, com a duração de cerca de oito minutos, está distribuído por 58 postos de queima de fogo localizados no anfiteatro do Funchal (26 postos), entre o Cais 8 e a Praia.",
+   "about": "Oito minutos de fogo de artifício assinalam a chegada de 2027, iluminando o céu do Funchal e do Porto Santo. Este ano, o espetáculo inspira-se no tema «Sonho de um Menino Madeirense – Uma Viagem Mística e Cósmica», traduzindo em.",
    "free": false,
-   "modified": "2026-01-12T10:53:54",
-   "fetched": "2026-11-15"
+   "modified": "2026-11-23T12:21:30",
+   "fetched": "2026-11-24"
   },
   {
    "id": 30357,
@@ -4784,6 +4833,29 @@
    "fetched": "2026-11-15"
   },
   {
+   "id": 30559,
+   "lang": "pt",
+   "title": "Madeira Plunge",
+   "title_en": "Madeira Plunge",
+   "url": "https://eventsmadeira.com/evento/madeira-plunge/",
+   "url_en": "https://eventsmadeira.com/en/event/madeira-plunge/",
+   "start": "2027-01-01",
+   "start_time": "10:00",
+   "end": "2027-01-01",
+   "end_time": "14:00",
+   "venue": "Complexo Balnear do Lido",
+   "municipalities": [
+    "Funchal"
+   ],
+   "categories": [
+    "desporto"
+   ],
+   "about": "O Madeira Plunge regressa para a sua 11.ª edição, convidando madeirenses e visitantes a começar o novo ano com um mergulho solidário no mar, no Complexo Balnear do Lido, no Funchal. Inspirado na tradição neerlandesa do Nieuwjaarsduik, este…",
+   "free": false,
+   "modified": "2026-11-26T09:58:57",
+   "fetched": "2026-11-26"
+  },
+  {
    "id": 17228,
    "lang": "pt",
    "title": "Cantar dos Reis",
@@ -4791,20 +4863,20 @@
    "url": "https://eventsmadeira.com/evento/cantar-dos-reis/",
    "url_en": "https://eventsmadeira.com/en/event/chants-of-the-epiphany/",
    "start": "2027-01-05",
-   "start_time": "19:00",
-   "end": "2027-01-05",
-   "end_time": "20:00",
-   "venue": "Praça do Povo",
+   "start_time": "18:00",
+   "end": "2027-01-06",
+   "end_time": "02:00",
+   "venue": "Auditório do Jardim Municipal",
    "municipalities": [
     "Funchal"
    ],
    "categories": [
     "natal"
    ],
-   "about": "No dia 5 de janeiro, pelas 19 horas, cantam-se os Reis, na Praça do Povo, num concerto aberto ao público que reaviva esta tradição madeirense. A Chegada dos Reis Magos comemora-se no dia 6 de janeiro, e manda a tradição.",
+   "about": "Na noite de 5 de janeiro, o Jardim Municipal recebe o concerto de Cantar dos Reis, aberto ao público, que reúne vários grupos da Região para celebrar uma das tradições mais genuínas do Natal madeirense. A iniciativa evoca o costume.",
    "free": false,
-   "modified": "2026-01-12T10:38:47",
-   "fetched": "2026-11-15"
+   "modified": "2026-11-23T12:28:03",
+   "fetched": "2026-11-24"
   },
   {
    "id": 12299,

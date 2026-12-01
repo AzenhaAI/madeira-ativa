@@ -1,7 +1,7 @@
 {
  "note": "Orquestra Clássica da Madeira season, from scripts/fetch_ocm.py. Accumulates.",
  "source": "https://www.ocmadeira.pt/concertos/temporada-atual.html",
- "fetched": "2026-11-23T08:09:37+00:00",
+ "fetched": "2026-12-01T03:07:03+00:00",
  "count": 17,
  "items": [
   {
@@ -152,7 +152,7 @@
    "price": "35.00€",
    "series": "Concerto de Ano Novo",
    "url": "https://www.ocmadeira.pt/concertos/proximos-eventos/orquestra-cla-ssica-da-madeira/287-concerto-de-ano-novo.html",
-   "tickets": "https://www.ticketline.pt/evento/concerto-ano-novo-2027-106749"
+   "tickets": ""
   },
   {
    "title": "Concerto de Carnaval",
