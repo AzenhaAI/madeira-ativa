@@ -44,3 +44,6 @@
 | Сб 2.1 | `ativa_pr23_levada_da_azenha/pr23_guess_the_trail_en_1080x1920.mp4` | нет |
 
 Подпись: `PR 23 Levada da Azenha, Caniço, Madeira. Check today's trail status: azenha.ai/ativa`. Версии PT, DE и RU лежат в той же папке.
+
+## Квизы (папка `quizzes/`)
+76 роликов по 13–14 с: 19 выпусков × EN/PT/DE/RU. В календаре EN-версии стоят с 17.1 по 4.2, по одной в день. В TikTok их можно ставить и раньше, вторым постом дня, но не раньше выхода связанного длинного ролика. Подпись: «Answer in the comments before the reveal 👇» и ссылка на приложение. ИИ-метка: нет. Список вопросов и ответов: `quizzes/README.md`.

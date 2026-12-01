@@ -91,6 +91,25 @@
 | Ср 13.1 | Short | `ativa_pr23_levada_da_azenha/micro/fact_stone_washhouse_en_1080x1920.mp4` | нет | Микро-факт: каменная прачечная |
 | Пт 15.1 | Short | `ativa_pr23_levada_da_azenha/micro/fact_why_studio_is_azenha_en_1080x1920.mp4` | нет | Микро-факт студии: почему Azenha |
 | Сб 16.1 | Short | `ativa_pr23_levada_da_azenha/micro/quest_tf_twenty_minutes_en_1080x1920.mp4` | нет | Квест: официальная тропа за 20 минут. Проверить статус PR 23 |
+| Вс 17.1 | Short | `quizzes/quiz_word_olreite_en_1080x1920.mp4` | нет | Квиз: What does “Olreite” mean in Madeira? |
+| Пн 18.1 | Short | `quizzes/quiz_trail_longer_2_13_en_1080x1920.mp4` | нет | Квиз: Which official trail is longer? |
+| Вт 19.1 | Short | `quizzes/quiz_madeira_vs_portugal_gdp_en_1080x1920.mp4` | нет | Квиз: GDP per person (PPS): is Madeira higher or lower than Portugal? |
+| Ср 20.1 | Short | `quizzes/quiz_word_gengebia_en_1080x1920.mp4` | нет | Квиз: What does “Gengebia” mean in Madeira? |
+| Чт 21.1 | Short | `quizzes/quiz_trail_highest_en_1080x1920.mp4` | нет | Квиз: Which official trail climbs highest? |
+| Пт 22.1 | Short | `quizzes/quiz_miut_first_finishers_en_1080x1920.mp4` | нет | Квиз: How many runners finished the very first MIUT, in 2008? |
+| Сб 23.1 | Short | `quizzes/quiz_word_bsenes_en_1080x1920.mp4` | нет | Квиз: What does “Bísenes” mean in Madeira? |
+| Вс 24.1 | Short | `quizzes/quiz_madeira_vs_portugal_unemployment_en_1080x1920.mp4` | нет | Квиз: Unemployment rate: is Madeira higher or lower than Portugal? |
+| Пн 25.1 | Short | `quizzes/quiz_trail_45_minutes_en_1080x1920.mp4` | нет | Квиз: Which official walk takes about 45 minutes? |
+| Вт 26.1 | Short | `quizzes/quiz_word_chassepana_en_1080x1920.mp4` | нет | Квиз: What does “Chassepana” mean in Madeira? |
+| Ср 27.1 | Short | `quizzes/quiz_trail_how_many_en_1080x1920.mp4` | нет | Квиз: How many official walking trails (PR) do Madeira and Porto Santo have? |
+| Чт 28.1 | Short | `quizzes/quiz_madeira_vs_portugal_internet_en_1080x1920.mp4` | нет | Квиз: Homes with internet: is Madeira higher or lower than Portugal? |
+| Пт 29.1 | Short | `quizzes/quiz_word_bicueites_en_1080x1920.mp4` | нет | Квиз: What does “Bicueites” mean in Madeira? |
+| Сб 30.1 | Short | `quizzes/quiz_trail_longer_17_12_en_1080x1920.mp4` | нет | Квиз: Which official trail is longer? |
+| Вс 31.1 | Short | `quizzes/quiz_word_maneja_en_1080x1920.mp4` | нет | Квиз: What does “Maneja” mean in Madeira? |
+| Пн 1.2 | Short | `quizzes/quiz_madeira_vs_portugal_life_en_1080x1920.mp4` | нет | Квиз: Life expectancy: is Madeira higher or lower than Portugal? |
+| Вт 2.2 | Short | `quizzes/quiz_word_afenafe_en_1080x1920.mp4` | нет | Квиз: What does “Afe-nafe” mean in Madeira? |
+| Ср 3.2 | Short | `quizzes/quiz_trail_longer_11_5_en_1080x1920.mp4` | нет | Квиз: Which official trail is longer? |
+| Чт 4.2 | Short | `quizzes/quiz_word_chiqoemane_en_1080x1920.mp4` | нет | Квиз: What does “Chiqoemane” mean in Madeira? |
 | после похода | Длинный | Ativa PR 6 (ролика пока нет) | нет, если только своя съёмка | Через ~2 недели после Cultural Map или когда будет материал |
 
 Полные версии туров (`*_tour_1080x1920.mp4`, `*_tour_cafe/balcony/library/hiker_*.mp4`, 45–65 с) лучше не публиковать как Shorts рядом с короткими версиями, иначе одно и то же видео выйдет дважды. Их место на сайте, в Instagram и в YouTube-плейлисте «App tours».

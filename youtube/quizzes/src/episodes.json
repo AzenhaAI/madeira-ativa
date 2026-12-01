@@ -1,0 +1,981 @@
+[
+ {
+  "id": "word_olreite",
+  "brand": "papagaio",
+  "bg": null,
+  "en": {
+   "kick": "MADEIRAN WORD QUIZ",
+   "q": "What does “Olreite” mean in Madeira?",
+   "opts": [
+    "Very well; approved, OK",
+    "Saucepan",
+    "Money"
+   ],
+   "ok": 0,
+   "why": "From English “all right”",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  },
+  "pt": {
+   "kick": "QUIZ DE PALAVRAS MADEIRENSES",
+   "q": "O que significa «Olreite» na Madeira?",
+   "opts": [
+    "muito bem; aprovado",
+    "caçarola",
+    "dinheiro"
+   ],
+   "ok": 0,
+   "why": "Do inglês «all right»",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  },
+  "de": {
+   "kick": "MADEIRA-WÖRTER-QUIZ",
+   "q": "Was bedeutet „Olreite“ auf Madeira?",
+   "opts": [
+    "Sehr gut; einverstanden, okay",
+    "Kochtopf",
+    "Geld"
+   ],
+   "ok": 0,
+   "why": "Vom englischen „all right“",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  },
+  "ru": {
+   "kick": "КВИЗ: МАДЕЙРСКИЕ СЛОВА",
+   "q": "Что значит «Olreite» на Мадейре?",
+   "opts": [
+    "Очень хорошо; ладно",
+    "Кастрюля",
+    "Деньги"
+   ],
+   "ok": 0,
+   "why": "От английского «all right»",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  }
+ },
+ {
+  "id": "word_gengebia",
+  "brand": "papagaio",
+  "bg": null,
+  "en": {
+   "kick": "MADEIRAN WORD QUIZ",
+   "q": "What does “Gengebia” mean in Madeira?",
+   "opts": [
+    "Manager, overseer",
+    "Soft drink; ginger beer",
+    "Half drunk, tipsy"
+   ],
+   "ok": 1,
+   "why": "From English “ginger beer”",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  },
+  "pt": {
+   "kick": "QUIZ DE PALAVRAS MADEIRENSES",
+   "q": "O que significa «Gengebia» na Madeira?",
+   "opts": [
+    "quem superintende um serviço",
+    "bebida refrigerante",
+    "meio embriagado"
+   ],
+   "ok": 1,
+   "why": "Do inglês «ginger beer»",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  },
+  "de": {
+   "kick": "MADEIRA-WÖRTER-QUIZ",
+   "q": "Was bedeutet „Gengebia“ auf Madeira?",
+   "opts": [
+    "Verwalter, Aufseher",
+    "Erfrischungsgetränk; Ingwerbier",
+    "Angeheitert, beschwipst"
+   ],
+   "ok": 1,
+   "why": "Vom englischen „ginger beer“",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  },
+  "ru": {
+   "kick": "КВИЗ: МАДЕЙРСКИЕ СЛОВА",
+   "q": "Что значит «Gengebia» на Мадейре?",
+   "opts": [
+    "Управляющий, надсмотрщик",
+    "Прохладительный напиток; имбирное пиво",
+    "Подвыпивший"
+   ],
+   "ok": 1,
+   "why": "От английского «ginger beer»",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  }
+ },
+ {
+  "id": "word_bsenes",
+  "brand": "papagaio",
+  "bg": null,
+  "en": {
+   "kick": "MADEIRAN WORD QUIZ",
+   "q": "What does “Bísenes” mean in Madeira?",
+   "opts": [
+    "Very well; approved, OK",
+    "Well-dressed man",
+    "Money"
+   ],
+   "ok": 2,
+   "why": "From English “business”",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  },
+  "pt": {
+   "kick": "QUIZ DE PALAVRAS MADEIRENSES",
+   "q": "O que significa «Bísenes» na Madeira?",
+   "opts": [
+    "muito bem; aprovado",
+    "homem bem apresentado",
+    "dinheiro"
+   ],
+   "ok": 2,
+   "why": "Do inglês «business»",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  },
+  "de": {
+   "kick": "MADEIRA-WÖRTER-QUIZ",
+   "q": "Was bedeutet „Bísenes“ auf Madeira?",
+   "opts": [
+    "Sehr gut; einverstanden, okay",
+    "Gut gekleideter Mann",
+    "Geld"
+   ],
+   "ok": 2,
+   "why": "Vom englischen „business“",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  },
+  "ru": {
+   "kick": "КВИЗ: МАДЕЙРСКИЕ СЛОВА",
+   "q": "Что значит «Bísenes» на Мадейре?",
+   "opts": [
+    "Очень хорошо; ладно",
+    "Хорошо одетый мужчина",
+    "Деньги"
+   ],
+   "ok": 2,
+   "why": "От английского «business»",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  }
+ },
+ {
+  "id": "word_chassepana",
+  "brand": "papagaio",
+  "bg": null,
+  "en": {
+   "kick": "MADEIRAN WORD QUIZ",
+   "q": "What does “Chassepana” mean in Madeira?",
+   "opts": [
+    "Short, unpretentious speech",
+    "Soft drink; ginger beer",
+    "Saucepan"
+   ],
+   "ok": 2,
+   "why": "From English “saucepan”",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  },
+  "pt": {
+   "kick": "QUIZ DE PALAVRAS MADEIRENSES",
+   "q": "O que significa «Chassepana» na Madeira?",
+   "opts": [
+    "um pequeno discurso",
+    "bebida refrigerante",
+    "caçarola"
+   ],
+   "ok": 2,
+   "why": "Do inglês «saucepan»",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  },
+  "de": {
+   "kick": "MADEIRA-WÖRTER-QUIZ",
+   "q": "Was bedeutet „Chassepana“ auf Madeira?",
+   "opts": [
+    "Kurze, schlichte Rede",
+    "Erfrischungsgetränk; Ingwerbier",
+    "Kochtopf"
+   ],
+   "ok": 2,
+   "why": "Vom englischen „saucepan“",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  },
+  "ru": {
+   "kick": "КВИЗ: МАДЕЙРСКИЕ СЛОВА",
+   "q": "Что значит «Chassepana» на Мадейре?",
+   "opts": [
+    "Короткая непритязательная речь",
+    "Прохладительный напиток; имбирное пиво",
+    "Кастрюля"
+   ],
+   "ok": 2,
+   "why": "От английского «saucepan»",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  }
+ },
+ {
+  "id": "word_bicueites",
+  "brand": "papagaio",
+  "bg": null,
+  "en": {
+   "kick": "MADEIRAN WORD QUIZ",
+   "q": "What does “Bicueites” mean in Madeira?",
+   "opts": [
+    "Quiet! Keep it secret!",
+    "Manager, overseer",
+    "Saucepan"
+   ],
+   "ok": 0,
+   "why": "From English “be quiet”",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  },
+  "pt": {
+   "kick": "QUIZ DE PALAVRAS MADEIRENSES",
+   "q": "O que significa «Bicueites» na Madeira?",
+   "opts": [
+    "silêncio! segredo!",
+    "quem superintende um serviço",
+    "caçarola"
+   ],
+   "ok": 0,
+   "why": "Do inglês «be quiet»",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  },
+  "de": {
+   "kick": "MADEIRA-WÖRTER-QUIZ",
+   "q": "Was bedeutet „Bicueites“ auf Madeira?",
+   "opts": [
+    "Still! Behalt es für dich!",
+    "Verwalter, Aufseher",
+    "Kochtopf"
+   ],
+   "ok": 0,
+   "why": "Vom englischen „be quiet“",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  },
+  "ru": {
+   "kick": "КВИЗ: МАДЕЙРСКИЕ СЛОВА",
+   "q": "Что значит «Bicueites» на Мадейре?",
+   "opts": [
+    "Тихо! Молчок!",
+    "Управляющий, надсмотрщик",
+    "Кастрюля"
+   ],
+   "ok": 0,
+   "why": "От английского «be quiet»",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  }
+ },
+ {
+  "id": "word_maneja",
+  "brand": "papagaio",
+  "bg": null,
+  "en": {
+   "kick": "MADEIRAN WORD QUIZ",
+   "q": "What does “Maneja” mean in Madeira?",
+   "opts": [
+    "Money",
+    "Manager, overseer",
+    "Quiet! Keep it secret!"
+   ],
+   "ok": 1,
+   "why": "From English “manager”",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  },
+  "pt": {
+   "kick": "QUIZ DE PALAVRAS MADEIRENSES",
+   "q": "O que significa «Maneja» na Madeira?",
+   "opts": [
+    "dinheiro",
+    "quem superintende um serviço",
+    "silêncio! segredo!"
+   ],
+   "ok": 1,
+   "why": "Do inglês «manager»",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  },
+  "de": {
+   "kick": "MADEIRA-WÖRTER-QUIZ",
+   "q": "Was bedeutet „Maneja“ auf Madeira?",
+   "opts": [
+    "Geld",
+    "Verwalter, Aufseher",
+    "Still! Behalt es für dich!"
+   ],
+   "ok": 1,
+   "why": "Vom englischen „manager“",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  },
+  "ru": {
+   "kick": "КВИЗ: МАДЕЙРСКИЕ СЛОВА",
+   "q": "Что значит «Maneja» на Мадейре?",
+   "opts": [
+    "Деньги",
+    "Управляющий, надсмотрщик",
+    "Тихо! Молчок!"
+   ],
+   "ok": 1,
+   "why": "От английского «manager»",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  }
+ },
+ {
+  "id": "word_afenafe",
+  "brand": "papagaio",
+  "bg": null,
+  "en": {
+   "kick": "MADEIRAN WORD QUIZ",
+   "q": "What does “Afe-nafe” mean in Madeira?",
+   "opts": [
+    "Short, unpretentious speech",
+    "Soft drink; ginger beer",
+    "Half drunk, tipsy"
+   ],
+   "ok": 2,
+   "why": "From English “half and half”",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  },
+  "pt": {
+   "kick": "QUIZ DE PALAVRAS MADEIRENSES",
+   "q": "O que significa «Afe-nafe» na Madeira?",
+   "opts": [
+    "um pequeno discurso",
+    "bebida refrigerante",
+    "meio embriagado"
+   ],
+   "ok": 2,
+   "why": "Do inglês «half and half»",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  },
+  "de": {
+   "kick": "MADEIRA-WÖRTER-QUIZ",
+   "q": "Was bedeutet „Afe-nafe“ auf Madeira?",
+   "opts": [
+    "Kurze, schlichte Rede",
+    "Erfrischungsgetränk; Ingwerbier",
+    "Angeheitert, beschwipst"
+   ],
+   "ok": 2,
+   "why": "Vom englischen „half and half“",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  },
+  "ru": {
+   "kick": "КВИЗ: МАДЕЙРСКИЕ СЛОВА",
+   "q": "Что значит «Afe-nafe» на Мадейре?",
+   "opts": [
+    "Короткая непритязательная речь",
+    "Прохладительный напиток; имбирное пиво",
+    "Подвыпивший"
+   ],
+   "ok": 2,
+   "why": "От английского «half and half»",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  }
+ },
+ {
+  "id": "word_chiqoemane",
+  "brand": "papagaio",
+  "bg": null,
+  "en": {
+   "kick": "MADEIRAN WORD QUIZ",
+   "q": "What does “Chiqoemane” mean in Madeira?",
+   "opts": [
+    "Half drunk, tipsy",
+    "Very well; approved, OK",
+    "Well-dressed man"
+   ],
+   "ok": 2,
+   "why": "From English “chic man”",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  },
+  "pt": {
+   "kick": "QUIZ DE PALAVRAS MADEIRENSES",
+   "q": "O que significa «Chiqoemane» na Madeira?",
+   "opts": [
+    "meio embriagado",
+    "muito bem; aprovado",
+    "homem bem apresentado"
+   ],
+   "ok": 2,
+   "why": "Do inglês «chic man»",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  },
+  "de": {
+   "kick": "MADEIRA-WÖRTER-QUIZ",
+   "q": "Was bedeutet „Chiqoemane“ auf Madeira?",
+   "opts": [
+    "Angeheitert, beschwipst",
+    "Sehr gut; einverstanden, okay",
+    "Gut gekleideter Mann"
+   ],
+   "ok": 2,
+   "why": "Vom englischen „chic man“",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  },
+  "ru": {
+   "kick": "КВИЗ: МАДЕЙРСКИЕ СЛОВА",
+   "q": "Что значит «Chiqoemane» на Мадейре?",
+   "opts": [
+    "Подвыпивший",
+    "Очень хорошо; ладно",
+    "Хорошо одетый мужчина"
+   ],
+   "ok": 2,
+   "why": "От английского «chic man»",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  }
+ },
+ {
+  "id": "trail_longer_2_13",
+  "brand": "ativa",
+  "bg": "/tmp/claude-0/-home-user-madeira-ativa/0b37284d-3138-54e5-9d8f-2bc5464a548a/scratchpad/azenha/tall/start.mp4",
+  "en": {
+   "kick": "MADEIRA TRAIL QUIZ",
+   "q": "Which official trail is longer?",
+   "opts": [
+    "PR 2 Vereda do Urzal",
+    "PR 13 Vereda do Fanal"
+   ],
+   "ok": 1,
+   "why": "PR 2: 10.6 km · PR 13: 10.8 km (one way)",
+   "src": "Official trail data (Visit Madeira) · Madeira Ativa"
+  },
+  "pt": {
+   "kick": "QUIZ DE PERCURSOS",
+   "q": "Qual percurso oficial é mais longo?",
+   "opts": [
+    "PR 2 Vereda do Urzal",
+    "PR 13 Vereda do Fanal"
+   ],
+   "ok": 1,
+   "why": "PR 2: 10,6 km · PR 13: 10,8 km (só ida)",
+   "src": "Dados oficiais dos percursos (Visit Madeira) · Madeira Ativa"
+  },
+  "de": {
+   "kick": "MADEIRA-WANDERQUIZ",
+   "q": "Welcher offizielle Weg ist länger?",
+   "opts": [
+    "PR 2 Vereda do Urzal",
+    "PR 13 Vereda do Fanal"
+   ],
+   "ok": 1,
+   "why": "PR 2: 10,6 km · PR 13: 10,8 km (einfach)",
+   "src": "Offizielle Wegdaten (Visit Madeira) · Madeira Ativa"
+  },
+  "ru": {
+   "kick": "КВИЗ: ТРОПЫ МАДЕЙРЫ",
+   "q": "Какая официальная тропа длиннее?",
+   "opts": [
+    "PR 2 Vereda do Urzal",
+    "PR 13 Vereda do Fanal"
+   ],
+   "ok": 1,
+   "why": "PR 2: 10,6 km · PR 13: 10,8 km (в одну сторону)",
+   "src": "Официальные данные троп (Visit Madeira) · Madeira Ativa"
+  }
+ },
+ {
+  "id": "trail_longer_17_12",
+  "brand": "ativa",
+  "bg": "/tmp/claude-0/-home-user-madeira-ativa/0b37284d-3138-54e5-9d8f-2bc5464a548a/scratchpad/azenha/tall/rock.mp4",
+  "en": {
+   "kick": "MADEIRA TRAIL QUIZ",
+   "q": "Which official trail is longer?",
+   "opts": [
+    "PR 17 Caminho do Pináculo e Folhadal",
+    "PR 12 Caminho Real da Encumeada"
+   ],
+   "ok": 0,
+   "why": "PR 17: 15.0 km · PR 12: 12.5 km (one way)",
+   "src": "Official trail data (Visit Madeira) · Madeira Ativa"
+  },
+  "pt": {
+   "kick": "QUIZ DE PERCURSOS",
+   "q": "Qual percurso oficial é mais longo?",
+   "opts": [
+    "PR 17 Caminho do Pináculo e Folhadal",
+    "PR 12 Caminho Real da Encumeada"
+   ],
+   "ok": 0,
+   "why": "PR 17: 15,0 km · PR 12: 12,5 km (só ida)",
+   "src": "Dados oficiais dos percursos (Visit Madeira) · Madeira Ativa"
+  },
+  "de": {
+   "kick": "MADEIRA-WANDERQUIZ",
+   "q": "Welcher offizielle Weg ist länger?",
+   "opts": [
+    "PR 17 Caminho do Pináculo e Folhadal",
+    "PR 12 Caminho Real da Encumeada"
+   ],
+   "ok": 0,
+   "why": "PR 17: 15,0 km · PR 12: 12,5 km (einfach)",
+   "src": "Offizielle Wegdaten (Visit Madeira) · Madeira Ativa"
+  },
+  "ru": {
+   "kick": "КВИЗ: ТРОПЫ МАДЕЙРЫ",
+   "q": "Какая официальная тропа длиннее?",
+   "opts": [
+    "PR 17 Caminho do Pináculo e Folhadal",
+    "PR 12 Caminho Real da Encumeada"
+   ],
+   "ok": 0,
+   "why": "PR 17: 15,0 km · PR 12: 12,5 km (в одну сторону)",
+   "src": "Официальные данные троп (Visit Madeira) · Madeira Ativa"
+  }
+ },
+ {
+  "id": "trail_longer_11_5",
+  "brand": "ativa",
+  "bg": "/tmp/claude-0/-home-user-madeira-ativa/0b37284d-3138-54e5-9d8f-2bc5464a548a/scratchpad/azenha/tall/terraces.mp4",
+  "en": {
+   "kick": "MADEIRA TRAIL QUIZ",
+   "q": "Which official trail is longer?",
+   "opts": [
+    "PR 1.1 Vereda da Ilha",
+    "PR 5 Vereda das Funduras"
+   ],
+   "ok": 1,
+   "why": "PR 1.1: 8.2 km · PR 5: 8.7 km (one way)",
+   "src": "Official trail data (Visit Madeira) · Madeira Ativa"
+  },
+  "pt": {
+   "kick": "QUIZ DE PERCURSOS",
+   "q": "Qual percurso oficial é mais longo?",
+   "opts": [
+    "PR 1.1 Vereda da Ilha",
+    "PR 5 Vereda das Funduras"
+   ],
+   "ok": 1,
+   "why": "PR 1.1: 8,2 km · PR 5: 8,7 km (só ida)",
+   "src": "Dados oficiais dos percursos (Visit Madeira) · Madeira Ativa"
+  },
+  "de": {
+   "kick": "MADEIRA-WANDERQUIZ",
+   "q": "Welcher offizielle Weg ist länger?",
+   "opts": [
+    "PR 1.1 Vereda da Ilha",
+    "PR 5 Vereda das Funduras"
+   ],
+   "ok": 1,
+   "why": "PR 1.1: 8,2 km · PR 5: 8,7 km (einfach)",
+   "src": "Offizielle Wegdaten (Visit Madeira) · Madeira Ativa"
+  },
+  "ru": {
+   "kick": "КВИЗ: ТРОПЫ МАДЕЙРЫ",
+   "q": "Какая официальная тропа длиннее?",
+   "opts": [
+    "PR 1.1 Vereda da Ilha",
+    "PR 5 Vereda das Funduras"
+   ],
+   "ok": 1,
+   "why": "PR 1.1: 8,2 km · PR 5: 8,7 km (в одну сторону)",
+   "src": "Официальные данные троп (Visit Madeira) · Madeira Ativa"
+  }
+ },
+ {
+  "id": "trail_highest",
+  "brand": "ativa",
+  "bg": "/tmp/claude-0/-home-user-madeira-ativa/0b37284d-3138-54e5-9d8f-2bc5464a548a/scratchpad/azenha/tall/terraces.mp4",
+  "en": {
+   "kick": "MADEIRA TRAIL QUIZ",
+   "q": "Which official trail climbs highest?",
+   "opts": [
+    "PR 4 Levada do Barreiro",
+    "PR 3 Vereda do Burro",
+    "PR 1 Vereda do Areeiro"
+   ],
+   "ok": 2,
+   "why": "PR 4: 1,650 m · PR 3: 1,805 m · PR 1: 1,857 m",
+   "src": "Official trail data (Visit Madeira) · Madeira Ativa"
+  },
+  "pt": {
+   "kick": "QUIZ DE PERCURSOS",
+   "q": "Qual percurso oficial sobe mais alto?",
+   "opts": [
+    "PR 4 Levada do Barreiro",
+    "PR 3 Vereda do Burro",
+    "PR 1 Vereda do Areeiro"
+   ],
+   "ok": 2,
+   "why": "PR 4: 1 650 m · PR 3: 1 805 m · PR 1: 1 857 m",
+   "src": "Dados oficiais dos percursos (Visit Madeira) · Madeira Ativa"
+  },
+  "de": {
+   "kick": "MADEIRA-WANDERQUIZ",
+   "q": "Welcher offizielle Weg führt am höchsten hinauf?",
+   "opts": [
+    "PR 4 Levada do Barreiro",
+    "PR 3 Vereda do Burro",
+    "PR 1 Vereda do Areeiro"
+   ],
+   "ok": 2,
+   "why": "PR 4: 1.650 m · PR 3: 1.805 m · PR 1: 1.857 m",
+   "src": "Offizielle Wegdaten (Visit Madeira) · Madeira Ativa"
+  },
+  "ru": {
+   "kick": "КВИЗ: ТРОПЫ МАДЕЙРЫ",
+   "q": "Какая официальная тропа забирается выше всех?",
+   "opts": [
+    "PR 4 Levada do Barreiro",
+    "PR 3 Vereda do Burro",
+    "PR 1 Vereda do Areeiro"
+   ],
+   "ok": 2,
+   "why": "PR 4: 1 650 m · PR 3: 1 805 m · PR 1: 1 857 m",
+   "src": "Официальные данные троп (Visit Madeira) · Madeira Ativa"
+  }
+ },
+ {
+  "id": "trail_45_minutes",
+  "brand": "ativa",
+  "bg": "/tmp/claude-0/-home-user-madeira-ativa/0b37284d-3138-54e5-9d8f-2bc5464a548a/scratchpad/azenha/tall/bridge.mp4",
+  "en": {
+   "kick": "MADEIRA TRAIL QUIZ",
+   "q": "Which official walk takes about 45 minutes?",
+   "opts": [
+    "PR 20 Vereda do Jardim do Mar",
+    "PR 22 Vereda do Chão dos Louros",
+    "PR 15 Vereda da Ribeira da Janela"
+   ],
+   "ok": 1,
+   "why": "PR 20: 90 min · PR 22: 45 min · PR 15: 90 min",
+   "src": "Official trail data (Visit Madeira) · Madeira Ativa"
+  },
+  "pt": {
+   "kick": "QUIZ DE PERCURSOS",
+   "q": "Qual percurso oficial se faz em cerca de 45 minutos?",
+   "opts": [
+    "PR 20 Vereda do Jardim do Mar",
+    "PR 22 Vereda do Chão dos Louros",
+    "PR 15 Vereda da Ribeira da Janela"
+   ],
+   "ok": 1,
+   "why": "PR 20: 90 min · PR 22: 45 min · PR 15: 90 min",
+   "src": "Dados oficiais dos percursos (Visit Madeira) · Madeira Ativa"
+  },
+  "de": {
+   "kick": "MADEIRA-WANDERQUIZ",
+   "q": "Welcher offizielle Weg dauert etwa 45 Minuten?",
+   "opts": [
+    "PR 20 Vereda do Jardim do Mar",
+    "PR 22 Vereda do Chão dos Louros",
+    "PR 15 Vereda da Ribeira da Janela"
+   ],
+   "ok": 1,
+   "why": "PR 20: 90 min · PR 22: 45 min · PR 15: 90 min",
+   "src": "Offizielle Wegdaten (Visit Madeira) · Madeira Ativa"
+  },
+  "ru": {
+   "kick": "КВИЗ: ТРОПЫ МАДЕЙРЫ",
+   "q": "Какой официальный маршрут проходится примерно за 45 минут?",
+   "opts": [
+    "PR 20 Vereda do Jardim do Mar",
+    "PR 22 Vereda do Chão dos Louros",
+    "PR 15 Vereda da Ribeira da Janela"
+   ],
+   "ok": 1,
+   "why": "PR 20: 90 min · PR 22: 45 min · PR 15: 90 min",
+   "src": "Официальные данные троп (Visit Madeira) · Madeira Ativa"
+  }
+ },
+ {
+  "id": "trail_how_many",
+  "brand": "ativa",
+  "bg": "/tmp/claude-0/-home-user-madeira-ativa/0b37284d-3138-54e5-9d8f-2bc5464a548a/scratchpad/azenha/tall/start.mp4",
+  "en": {
+   "kick": "MADEIRA TRAIL QUIZ",
+   "q": "How many official walking trails (PR) do Madeira and Porto Santo have?",
+   "opts": [
+    "14",
+    "44",
+    "144"
+   ],
+   "ok": 1,
+   "why": "44 official PR trails, each with its status in Madeira Ativa",
+   "src": "Official trail data (Visit Madeira) · Madeira Ativa"
+  },
+  "pt": {
+   "kick": "QUIZ DE PERCURSOS",
+   "q": "Quantos percursos pedestres oficiais (PR) têm a Madeira e o Porto Santo?",
+   "opts": [
+    "14",
+    "44",
+    "144"
+   ],
+   "ok": 1,
+   "why": "44 percursos PR oficiais, cada um com o seu estado na Madeira Ativa",
+   "src": "Dados oficiais dos percursos (Visit Madeira) · Madeira Ativa"
+  },
+  "de": {
+   "kick": "MADEIRA-WANDERQUIZ",
+   "q": "Wie viele offizielle Wanderwege (PR) haben Madeira und Porto Santo?",
+   "opts": [
+    "14",
+    "44",
+    "144"
+   ],
+   "ok": 1,
+   "why": "44 offizielle PR-Wege, jeder mit Status in Madeira Ativa",
+   "src": "Offizielle Wegdaten (Visit Madeira) · Madeira Ativa"
+  },
+  "ru": {
+   "kick": "КВИЗ: ТРОПЫ МАДЕЙРЫ",
+   "q": "Сколько официальных пеших троп (PR) на Мадейре и Порту-Санту?",
+   "opts": [
+    "14",
+    "44",
+    "144"
+   ],
+   "ok": 1,
+   "why": "44 официальных троп PR, у каждой статус в Madeira Ativa",
+   "src": "Официальные данные троп (Visit Madeira) · Madeira Ativa"
+  }
+ },
+ {
+  "id": "madeira_vs_portugal_gdp",
+  "brand": "ativa",
+  "bg": "/tmp/claude-0/-home-user-madeira-ativa/0b37284d-3138-54e5-9d8f-2bc5464a548a/scratchpad/azenha/tall/terraces.mp4",
+  "en": {
+   "kick": "MADEIRA VS PORTUGAL",
+   "q": "GDP per person (PPS): is Madeira higher or lower than Portugal?",
+   "opts": [
+    "Higher",
+    "Lower"
+   ],
+   "ok": 0,
+   "why": "Madeira 35,300 € PPS · Portugal 32,900 € PPS · 2024",
+   "src": "Eurostat · Madeira Ativa"
+  },
+  "pt": {
+   "kick": "MADEIRA OU PORTUGAL",
+   "q": "PIB por habitante (PPC): a Madeira está acima ou abaixo de Portugal?",
+   "opts": [
+    "Acima",
+    "Abaixo"
+   ],
+   "ok": 0,
+   "why": "Madeira 35 300 € PPS · Portugal 32 900 € PPS · 2024",
+   "src": "Eurostat · Madeira Ativa"
+  },
+  "de": {
+   "kick": "MADEIRA ODER PORTUGAL",
+   "q": "BIP pro Kopf (KKS): liegt Madeira höher oder niedriger als Portugal?",
+   "opts": [
+    "Höher",
+    "Niedriger"
+   ],
+   "ok": 0,
+   "why": "Madeira 35.300 € PPS · Portugal 32.900 € PPS · 2024",
+   "src": "Eurostat · Madeira Ativa"
+  },
+  "ru": {
+   "kick": "МАДЕЙРА ИЛИ ПОРТУГАЛИЯ",
+   "q": "ВВП на человека (ППС): у Мадейры выше или ниже, чем в Португалии?",
+   "opts": [
+    "Выше",
+    "Ниже"
+   ],
+   "ok": 0,
+   "why": "Мадейра 35 300 € PPS · Португалия 32 900 € PPS · 2024",
+   "src": "Eurostat · Madeira Ativa"
+  }
+ },
+ {
+  "id": "madeira_vs_portugal_unemployment",
+  "brand": "ativa",
+  "bg": "/tmp/claude-0/-home-user-madeira-ativa/0b37284d-3138-54e5-9d8f-2bc5464a548a/scratchpad/levserra/clips/house.mp4",
+  "en": {
+   "kick": "MADEIRA VS PORTUGAL",
+   "q": "Unemployment rate: is Madeira higher or lower than Portugal?",
+   "opts": [
+    "Higher",
+    "Lower"
+   ],
+   "ok": 1,
+   "why": "Madeira 5.4% · Portugal 6.0% · 2025",
+   "src": "Eurostat · Madeira Ativa"
+  },
+  "pt": {
+   "kick": "MADEIRA OU PORTUGAL",
+   "q": "Taxa de desemprego: a Madeira está acima ou abaixo de Portugal?",
+   "opts": [
+    "Acima",
+    "Abaixo"
+   ],
+   "ok": 1,
+   "why": "Madeira 5,4% · Portugal 6,0% · 2025",
+   "src": "Eurostat · Madeira Ativa"
+  },
+  "de": {
+   "kick": "MADEIRA ODER PORTUGAL",
+   "q": "Arbeitslosenquote: liegt Madeira höher oder niedriger als Portugal?",
+   "opts": [
+    "Höher",
+    "Niedriger"
+   ],
+   "ok": 1,
+   "why": "Madeira 5,4% · Portugal 6,0% · 2025",
+   "src": "Eurostat · Madeira Ativa"
+  },
+  "ru": {
+   "kick": "МАДЕЙРА ИЛИ ПОРТУГАЛИЯ",
+   "q": "Уровень безработицы: у Мадейры выше или ниже, чем в Португалии?",
+   "opts": [
+    "Выше",
+    "Ниже"
+   ],
+   "ok": 1,
+   "why": "Мадейра 5,4% · Португалия 6,0% · 2025",
+   "src": "Eurostat · Madeira Ativa"
+  }
+ },
+ {
+  "id": "madeira_vs_portugal_internet",
+  "brand": "ativa",
+  "bg": "/tmp/claude-0/-home-user-madeira-ativa/0b37284d-3138-54e5-9d8f-2bc5464a548a/scratchpad/azenha/tall/wall.mp4",
+  "en": {
+   "kick": "MADEIRA VS PORTUGAL",
+   "q": "Homes with internet: is Madeira higher or lower than Portugal?",
+   "opts": [
+    "Higher",
+    "Lower"
+   ],
+   "ok": 0,
+   "why": "Madeira 93.4% · Portugal 91.1% · 2025",
+   "src": "Eurostat · Madeira Ativa"
+  },
+  "pt": {
+   "kick": "MADEIRA OU PORTUGAL",
+   "q": "Casas com internet: a Madeira está acima ou abaixo de Portugal?",
+   "opts": [
+    "Acima",
+    "Abaixo"
+   ],
+   "ok": 0,
+   "why": "Madeira 93,4% · Portugal 91,1% · 2025",
+   "src": "Eurostat · Madeira Ativa"
+  },
+  "de": {
+   "kick": "MADEIRA ODER PORTUGAL",
+   "q": "Haushalte mit Internet: liegt Madeira höher oder niedriger als Portugal?",
+   "opts": [
+    "Höher",
+    "Niedriger"
+   ],
+   "ok": 0,
+   "why": "Madeira 93,4% · Portugal 91,1% · 2025",
+   "src": "Eurostat · Madeira Ativa"
+  },
+  "ru": {
+   "kick": "МАДЕЙРА ИЛИ ПОРТУГАЛИЯ",
+   "q": "Дома с интернетом: у Мадейры выше или ниже, чем в Португалии?",
+   "opts": [
+    "Выше",
+    "Ниже"
+   ],
+   "ok": 0,
+   "why": "Мадейра 93,4% · Португалия 91,1% · 2025",
+   "src": "Eurostat · Madeira Ativa"
+  }
+ },
+ {
+  "id": "madeira_vs_portugal_life",
+  "brand": "ativa",
+  "bg": "/tmp/claude-0/-home-user-madeira-ativa/0b37284d-3138-54e5-9d8f-2bc5464a548a/scratchpad/levserra/clips/curve.mp4",
+  "en": {
+   "kick": "MADEIRA VS PORTUGAL",
+   "q": "Life expectancy: is Madeira higher or lower than Portugal?",
+   "opts": [
+    "Higher",
+    "Lower"
+   ],
+   "ok": 1,
+   "why": "Madeira 81.4 years · Portugal 82.5 years · 2024",
+   "src": "Eurostat · Madeira Ativa"
+  },
+  "pt": {
+   "kick": "MADEIRA OU PORTUGAL",
+   "q": "Esperança de vida: a Madeira está acima ou abaixo de Portugal?",
+   "opts": [
+    "Acima",
+    "Abaixo"
+   ],
+   "ok": 1,
+   "why": "Madeira 81,4 anos · Portugal 82,5 anos · 2024",
+   "src": "Eurostat · Madeira Ativa"
+  },
+  "de": {
+   "kick": "MADEIRA ODER PORTUGAL",
+   "q": "Lebenserwartung: liegt Madeira höher oder niedriger als Portugal?",
+   "opts": [
+    "Höher",
+    "Niedriger"
+   ],
+   "ok": 1,
+   "why": "Madeira 81,4 Jahre · Portugal 82,5 Jahre · 2024",
+   "src": "Eurostat · Madeira Ativa"
+  },
+  "ru": {
+   "kick": "МАДЕЙРА ИЛИ ПОРТУГАЛИЯ",
+   "q": "Продолжительность жизни: у Мадейры выше или ниже, чем в Португалии?",
+   "opts": [
+    "Выше",
+    "Ниже"
+   ],
+   "ok": 1,
+   "why": "Мадейра 81,4 года · Португалия 82,5 года · 2024",
+   "src": "Eurostat · Madeira Ativa"
+  }
+ },
+ {
+  "id": "miut_first_finishers",
+  "brand": "ativa",
+  "bg": "/tmp/claude-0/-home-user-madeira-ativa/0b37284d-3138-54e5-9d8f-2bc5464a548a/scratchpad/azenha/tall/rock.mp4",
+  "en": {
+   "kick": "MIUT QUIZ",
+   "q": "How many runners finished the very first MIUT, in 2008?",
+   "opts": [
+    "95",
+    "950",
+    "2,638"
+   ],
+   "ok": 0,
+   "why": "95 finishers from 9 countries. In 2026: 2,638 from 49.",
+   "src": "Race results · Madeira Ativa"
+  },
+  "pt": {
+   "kick": "QUIZ MIUT",
+   "q": "Quantos atletas terminaram o primeiro MIUT, em 2008?",
+   "opts": [
+    "95",
+    "950",
+    "2 638"
+   ],
+   "ok": 0,
+   "why": "95 atletas de 9 países. Em 2026: 2 638 de 49.",
+   "src": "Resultados das provas · Madeira Ativa"
+  },
+  "de": {
+   "kick": "MIUT-QUIZ",
+   "q": "Wie viele Läufer kamen beim ersten MIUT 2008 ins Ziel?",
+   "opts": [
+    "95",
+    "950",
+    "2.638"
+   ],
+   "ok": 0,
+   "why": "95 Finisher aus 9 Ländern. 2026: 2.638 aus 49.",
+   "src": "Rennergebnisse · Madeira Ativa"
+  },
+  "ru": {
+   "kick": "КВИЗ MIUT",
+   "q": "Сколько бегунов финишировало на первом MIUT в 2008 году?",
+   "opts": [
+    "95",
+    "950",
+    "2 638"
+   ],
+   "ok": 0,
+   "why": "95 финишёров из 9 стран. В 2026: 2 638 из 49.",
+   "src": "Результаты забегов · Madeira Ativa"
+  }
+ }
+]
