@@ -66,12 +66,12 @@
   "ch": "Azenha means water mill",
   "k": "The name",
   "h": "Azenha means water mill",
-  "b": "Portuguese has two words for a water mill. An azenha has a large vertical wheel, turned by a stream.",
+  "b": "An old Portuguese word, from the Arabic as-sāniya. On this levada the water turned a horizontal wheel under the millstones.",
   "srt": {
-   "en": "The name: azenha means water mill. Portuguese has two words for it. An azenha has a large vertical wheel, turned by a stream.",
-   "pt": "O nome: azenha é um moinho de água. O português tem duas palavras. A azenha tem uma grande roda vertical, movida por um curso de água.",
-   "de": "Der Name: Azenha heißt Wassermühle. Das Portugiesische hat zwei Wörter dafür. Eine Azenha hat ein großes senkrechtes Rad, das ein Bach antreibt.",
-   "ru": "Название: azenha значит «водяная мельница». В португальском для неё два слова. У азеньи большое вертикальное колесо, которое крутит поток."
+   "en": "The name: azenha means water mill, an old Portuguese word from the Arabic as-sāniya. On this levada the water turned a horizontal wheel under the millstones.",
+   "pt": "O nome: azenha é um moinho movido a água, palavra antiga vinda do árabe as-sāniya. Nesta levada a água movia uma roda horizontal, o rodízio, sob as mós.",
+   "de": "Der Name: Azenha heißt Wassermühle, ein altes portugiesisches Wort aus dem arabischen as-sāniya. An dieser Levada trieb das Wasser ein waagerechtes Rad unter den Mühlsteinen an.",
+   "ru": "Название: azenha значит «водяная мельница», старое португальское слово от арабского as-sāniya. На этой леваде вода крутила горизонтальное колесо под жерновами."
   }
  },
  {
@@ -228,17 +228,17 @@
  },
  {
   "scene": "rail",
-  "icon": "wheat",
-  "viz": "sugar",
-  "ch": null,
-  "k": "White gold",
-  "h": "Europe's first sugar island",
-  "b": "Cane loved the warm south coast. Water-driven mills crushed it, and Funchal sugar reached Flanders and Venice.",
+  "icon": "cog",
+  "viz": "tradition",
+  "ch": "The Madeiran mill tradition: the rodízio",
+  "k": "The Madeiran tradition",
+  "h": "The rodízio",
+  "b": "Madeira's mills use a horizontal wheel in a chamber under the mill house. A jet of water from a steep chute spins it.",
   "srt": {
-   "en": "Europe's first great sugar island. Cane loved the warm south coast, water-driven mills crushed it, and Funchal sugar reached Flanders and Venice.",
-   "pt": "A primeira grande ilha do açúcar da Europa. A cana deu-se bem na costa sul, os engenhos de água moíam-na, e o açúcar do Funchal chegava à Flandres e a Veneza.",
-   "de": "Europas erste große Zuckerinsel. Das Rohr gedieh an der warmen Südküste, Wassermühlen pressten es, und Zucker aus Funchal erreichte Flandern und Venedig.",
-   "ru": "Первый большой сахарный остров Европы. Тростник прижился на тёплом юге, водяные мельницы давили его, и сахар из Фуншала доходил до Фландрии и Венеции."
+   "en": "The Madeiran tradition: the rodízio. Madeira's mills use a horizontal wheel in a chamber under the mill house, spun by a jet of water that fell 4 to 35 metres. A 2021 study calls these wheels precursors of the Pelton turbine.",
+   "pt": "A tradição madeirense: o rodízio. Os moinhos da Madeira usam uma roda horizontal numa câmara sob a casa do moinho, movida por um jato de água que caía de 4 a 35 metros. Um estudo de 2021 chama-lhes precursores da turbina Pelton.",
+   "de": "Die madeirische Tradition: das Rodízio. Madeiras Mühlen nutzen ein waagerechtes Rad in einer Kammer unter dem Mühlhaus, angetrieben von einem Wasserstrahl aus 4 bis 35 Metern Fallhöhe. Eine Studie von 2021 nennt sie Vorläufer der Pelton-Turbine.",
+   "ru": "Мадейрская традиция: родизиу. Мельницы Мадейры используют горизонтальное колесо в камере под домом мельника; его крутит струя воды, падавшая с 4–35 метров. Исследование 2021 года называет такие колёса предшественниками турбины Пелтона."
   }
  },
  {

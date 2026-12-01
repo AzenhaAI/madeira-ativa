@@ -15,7 +15,7 @@
 | Сб 5.12 | `papagaio_comboio_1080x1920.mp4` | нет | |
 | Вс 6.12 | `alfacat_tour_short_1080x1920.mp4` | **да** | + «Not investment advice» |
 | Пн 7.12 | `bulldozer_guess_country_1080x1920.mp4` | нет | Финляндия |
-| Ср 9.12 | `ativa_guess_PR9_1080x1920.mp4` | **да** | проверить, что PR 9 открыт |
+| Вс 20.12 | `ativa_guess_PR9_1080x1920.mp4` | **да** | проверить, что PR 9 открыт (перенесён с 9.12) |
 | Чт 10.12 | `papagaio_quiz_1080x1920.mp4` | нет | «Portugal or Brazil?», просить счёт в комментариях |
 | Сб 12.12 | `bulldozer_tour_short_1080x1920.mp4` | **да** | |
 | Вс 13.12 | `azenha_studio_reel_1080x1920.mp4` | нет | закрепить в профилях |

@@ -45,6 +45,7 @@ Chapters
 2:37 Point 3: Ponte da Azenha, the stone arch bridge
 2:45 Point 4: the azenha, the mill behind the name
 3:05 Why the studio is called Azenha
+3:14 The Madeiran mill tradition: the rodízio
 3:28 Check the status before you go
 3:41 Getting to PR 23
 3:55 Point 5: the terrace walls

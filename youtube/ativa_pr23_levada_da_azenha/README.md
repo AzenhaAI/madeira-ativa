@@ -7,7 +7,7 @@ PR 23 is an **official trail**: the board with the PR code and the tile "Vereda 
 ## Files
 | File | Format | Length | What it is |
 |---|---|---|---|
-| `ativa_pr23_levada_da_azenha_slow_walk_1920x1080.mp4` | 16:9 | 5:04 | Slow walk with 22 story cards and infographics, music only. Subtitles `.en/.pt/.de/.ru.srt`, chapters `*_chapters.txt`, thumbnail `thumb_pr23_slow_walk_1280x720.jpg`. Full YouTube kit in `UPLOAD.md` |
+| `ativa_pr23_levada_da_azenha_slow_walk_1920x1080.mp4` | 16:9 | 5:04 | Slow walk with 22 story cards (incl. the Madeiran rodízio tradition) and infographics, music only. Subtitles `.en/.pt/.de/.ru.srt`, chapters `*_chapters.txt`, thumbnail `thumb_pr23_slow_walk_1280x720.jpg`. Full YouTube kit in `UPLOAD.md` |
 | `pr23_levada_da_azenha_story_{en,pt,de,ru}_1080x1920.mp4` + `.srt` | 9:16 | 0:52 | Voiced story "The levada we are named after" |
 | `azenha_studio_why_the_name_{en,pt,de,ru}_1080x1920.mp4` + `.srt` | 9:16 | 0:29 | Studio short "Why we are called Azenha", with a studio-branded end card |
 | `pr23_guess_the_trail_{en,pt,de,ru}_1080x1920.mp4` | 9:16 | 0:24 | Quiz: 4 clues, then the tile as the answer. Music only |
@@ -55,3 +55,15 @@ PR 23 is an **official trail**: the board with the PR code and the tile "Vereda 
 4. `src/az_tall.py build <lang>` builds the vertical facts walk (cards in `src/vcards.json`).
 
 The scripts reuse helpers from `../ativa_levada_walk/src/`. The original video is in the owner's iCloud album.
+
+## Micro-shorts and statics
+- **`micro/`:** 48 clips of 10–12 s, music only, in EN/PT/DE/RU.
+  - 8 quick facts (`fact_*`): what azenha means; how Madeira's mills worked; the first mill; what a levada is; why the studio is Azenha; the border stream; the washhouse; the 20-minute trail.
+  - 4 true-or-false quests (`quest_tf_*`), with a countdown bar before the answer.
+  - Calendar dates for the EN versions: 23.12–16.1 in `../UPLOAD_GUIDE.md`.
+- **`static/`:**
+  - 20 Pinterest pins (1000×1500);
+  - a 10-slide carousel for Instagram and Facebook (1080×1350, `car_*.png`);
+  - the same carousel as a PDF for LinkedIn.
+- **Mill wheel:** every text says horizontal wheel (rodízio), as is the Madeiran tradition (Arquivo Histórico da Madeira, 2021). The dictionary sense of "azenha" with a vertical wheel is not used.
+- **Rebuild:** `src/cuts.py` (texts in `src/cuts.json`); `src/pins.py`.

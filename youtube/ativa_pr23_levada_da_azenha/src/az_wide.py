@@ -47,18 +47,23 @@ def viz(kind):
         b += f'<rect x="352" y="318" width="110" height="44" rx="22" fill="#2f9e5c"/>' + T_(407, 348, "OPEN", 23, "#fff", 700, anchor="middle", ls=2)
         return svg(b)
     if kind == "wheel":
-        cx, cy, r = 150, 200, 118; b = T_(0, 26, "azenha", 26, YE, 700, ls=2)
-        b += f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="{CR}" stroke-width="6"/><circle cx="{cx}" cy="{cy}" r="16" fill="{CR}"/>'
-        for k in range(12):
-            a = k * math.pi / 6; x1, y1 = cx + 16 * math.cos(a), cy + 16 * math.sin(a); x2, y2 = cx + r * math.cos(a), cy + r * math.sin(a)
-            b += f'<line x1="{x1:.0f}" y1="{y1:.0f}" x2="{x2:.0f}" y2="{y2:.0f}" stroke="{CR}" stroke-width="3"/>'
-            px, py = cx + (r + 14) * math.cos(a), cy + (r + 14) * math.sin(a)
-            b += f'<rect x="{px - 13:.0f}" y="{py - 6:.0f}" width="26" height="12" fill="{YE}" transform="rotate({math.degrees(a) + 90:.0f} {px:.0f} {py:.0f})"/>'
-        b += f'<path d="M0,60 H{cx + 20} v22" fill="none" stroke="{BL}" stroke-width="12" stroke-linecap="round"/>'
-        b += f'<path d="M20,{cy + r + 26} H300" fill="none" stroke="{BL}" stroke-width="10" stroke-linecap="round" stroke-dasharray="3 16"/>'
-        b += f'<path d="M{cx + 150},{cy - 50} a70,70 0 0 1 0,100" fill="none" stroke="{YE}" stroke-width="5"/><path d="M{cx + 138},{cy + 44} l12,8 l4,-15" fill="none" stroke="{YE}" stroke-width="5" stroke-linecap="round"/>'
-        b += T_(330, 150, "vertical", 30, CR, 700) + T_(330, 186, "wheel", 30, CR, 700) + T_(330, 250, "turned by", 24, "#d9decf") + T_(330, 280, "a stream", 24, "#d9decf")
-        b += T_(0, 410, "azenha = water mill", 30, CR, 700)
+        b = T_(0, 26, "the mill on this levada", 22, YE, 700, ls=2)
+        b += f'<path d="M10,70 L176,318" fill="none" stroke="{BL}" stroke-width="12" stroke-linecap="round"/><path d="M0,58 L22,84" stroke="{CR}" stroke-width="4"/>'
+        b += f'<rect x="150" y="120" width="180" height="26" rx="8" fill="{CR}"/><rect x="150" y="152" width="180" height="26" rx="8" fill="none" stroke="{CR}" stroke-width="4"/>'
+        b += f'<line x1="240" y1="178" x2="240" y2="330" stroke="{CR}" stroke-width="7"/>'
+        b += f'<ellipse cx="240" cy="330" rx="112" ry="26" fill="rgba(255,210,41,.15)" stroke="{YE}" stroke-width="5"/>'
+        for k in range(8):
+            a = k * math.pi / 4; b += f'<line x1="240" y1="330" x2="{240 + 112 * math.cos(a):.0f}" y2="{330 + 26 * math.sin(a):.0f}" stroke="{YE}" stroke-width="3"/>'
+        b += f'<path d="M196,236 a46,12 0 0 0 88,0" fill="none" stroke="{YE}" stroke-width="4"/><path d="M276,228 l9,9 l-13,5" fill="none" stroke="{YE}" stroke-width="4" stroke-linecap="round"/>'
+        b += T_(346, 140, "millstones", 24, CR, 700) + T_(346, 250, "shaft", 24, "#d9decf") + T_(40, 400, "horizontal wheel (rodízio)", 26, YE, 700) + T_(0, 210, "water", 24, BL, 700) + T_(0, 238, "jet", 24, BL, 700)
+        return svg(b)
+    if kind == "tradition":
+        b = T_(0, 26, "Madeira's water mills", 22, YE, 700, ls=2)
+        b += T_(0, 112, "4–35 m", 84, CR, 900, fam="D") + T_(0, 148, "the water's fall before the wheel", 24, "#d9decf")
+        b += f'<line x1="0" y1="178" x2="484" y2="178" stroke="rgba(245,242,234,.25)" stroke-width="2"/>'
+        b += icon_g("cog", 0, 200, 64, YE) + T_(82, 228, "Free-jet horizontal wheel", 28, CR, 700) + T_(82, 260, "a precursor of the Pelton turbine", 23, "#d9decf")
+        b += T_(0, 340, "21", 64, CR, 900, fam="D") + T_(86, 326, "mills documented", 26, CR, 700) + T_(86, 356, "with the levadas that fed them", 22, "#d9decf")
+        b += T_(0, 410, "Source: Arquivo Histórico da Madeira, 2021", 20, "#9aa397")
         return svg(b)
     if kind == "source":
         b = icon_g("book-open", 0, 10, 84, YE) + T_(110, 50, "Elucidário", 38, CR, 900, fam="D") + T_(110, 92, "Madeirense", 38, CR, 900, fam="D")
@@ -74,7 +79,7 @@ def viz(kind):
         return svg(b)
     if kind == "mill":
         b = T_(0, 26, "How a water mill works", 22, YE, 700, ls=2)
-        steps = [("droplet", BL, "water", "falls from the levada"), ("cog", CR, "wheel", "turns the shaft"), ("circle-check", YE, "millstones", "grind the grain"), ("wheat", GR, "flour", "")]
+        steps = [("droplet", BL, "water", "shoots down the chute"), ("cog", CR, "horizontal wheel", "the rodízio spins"), ("circle-check", YE, "millstones", "turn on its shaft"), ("wheat", GR, "flour", "")]
         for i, (ic, c, a, d) in enumerate(steps):
             y = 60 + i * 92; b += f'<circle cx="46" cy="{y + 36}" r="40" fill="none" stroke="{c}" stroke-width="3"/>' + icon_g(ic, 22, y + 12, 48, c) + T_(112, y + 34, a, 36, CR, 900, fam="D") + T_(112, y + 64, d, 23, "#d9decf")
             if i < 3: b += f'<path d="M46,{y + 80} v10" stroke="{YE}" stroke-width="4" stroke-linecap="round"/>'
