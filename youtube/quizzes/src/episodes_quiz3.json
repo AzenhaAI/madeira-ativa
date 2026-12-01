@@ -1,0 +1,1534 @@
+[
+ {
+  "id": "bulldozer_hl_bigmac",
+  "brand": "bulldozer",
+  "bg": null,
+  "en": {
+   "kick": "HIGHER OR LOWER",
+   "q": "Big Mac price: which country is higher?",
+   "opts": [
+    "Japan",
+    "USA"
+   ],
+   "ok": 1,
+   "why": "Japan $3.08 · USA $6.22 · 2026",
+   "src": "The Economist — Big Mac Index · BullDozer"
+  },
+  "pt": {
+   "kick": "MAIS ALTO OU MAIS BAIXO",
+   "q": "Preço do Big Mac: qual país está mais alto?",
+   "opts": [
+    "Japão",
+    "EUA"
+   ],
+   "ok": 1,
+   "why": "Japão $3,08 · EUA $6,22 · 2026",
+   "src": "The Economist — Big Mac Index · BullDozer"
+  },
+  "de": {
+   "kick": "HÖHER ODER NIEDRIGER",
+   "q": "Big-Mac-Preis: welches Land liegt höher?",
+   "opts": [
+    "Japan",
+    "USA"
+   ],
+   "ok": 1,
+   "why": "Japan $3,08 · USA $6,22 · 2026",
+   "src": "The Economist — Big Mac Index · BullDozer"
+  },
+  "ru": {
+   "kick": "БОЛЬШЕ ИЛИ МЕНЬШЕ",
+   "q": "Цена Биг-Мака: у какой страны больше?",
+   "opts": [
+    "Япония",
+    "США"
+   ],
+   "ok": 1,
+   "why": "Япония $3,08 · США $6,22 · 2026",
+   "src": "The Economist — Big Mac Index · BullDozer"
+  }
+ },
+ {
+  "id": "bulldozer_hl_download",
+  "brand": "bulldozer",
+  "bg": null,
+  "en": {
+   "kick": "HIGHER OR LOWER",
+   "q": "Internet download speed: which country is higher?",
+   "opts": [
+    "Germany",
+    "Romania"
+   ],
+   "ok": 1,
+   "why": "Germany 31.8 Mbps · Romania 55.4 Mbps · 2023",
+   "src": "M-Lab (Measurement Lab) NDT data set · BullDozer"
+  },
+  "pt": {
+   "kick": "MAIS ALTO OU MAIS BAIXO",
+   "q": "Velocidade de download: qual país está mais alto?",
+   "opts": [
+    "Alemanha",
+    "Roménia"
+   ],
+   "ok": 1,
+   "why": "Alemanha 31,8 Mbps · Roménia 55,4 Mbps · 2023",
+   "src": "M-Lab (Measurement Lab) NDT data set · BullDozer"
+  },
+  "de": {
+   "kick": "HÖHER ODER NIEDRIGER",
+   "q": "Download-Geschwindigkeit: welches Land liegt höher?",
+   "opts": [
+    "Deutschland",
+    "Rumänien"
+   ],
+   "ok": 1,
+   "why": "Deutschland 31,8 Mbps · Rumänien 55,4 Mbps · 2023",
+   "src": "M-Lab (Measurement Lab) NDT data set · BullDozer"
+  },
+  "ru": {
+   "kick": "БОЛЬШЕ ИЛИ МЕНЬШЕ",
+   "q": "Скорость интернета: у какой страны больше?",
+   "opts": [
+    "Германия",
+    "Румыния"
+   ],
+   "ok": 1,
+   "why": "Германия 31,8 Mbps · Румыния 55,4 Mbps · 2023",
+   "src": "M-Lab (Measurement Lab) NDT data set · BullDozer"
+  }
+ },
+ {
+  "id": "bulldozer_hl_renewables",
+  "brand": "bulldozer",
+  "bg": null,
+  "en": {
+   "kick": "HIGHER OR LOWER",
+   "q": "Share of electricity from renewables: which country is higher?",
+   "opts": [
+    "Portugal",
+    "Germany"
+   ],
+   "ok": 0,
+   "why": "Portugal 85.2% · Germany 58.6% · 2024",
+   "src": "Our World in Data · BullDozer"
+  },
+  "pt": {
+   "kick": "MAIS ALTO OU MAIS BAIXO",
+   "q": "Eletricidade de fontes renováveis: qual país está mais alto?",
+   "opts": [
+    "Portugal",
+    "Alemanha"
+   ],
+   "ok": 0,
+   "why": "Portugal 85,2% · Alemanha 58,6% · 2024",
+   "src": "Our World in Data · BullDozer"
+  },
+  "de": {
+   "kick": "HÖHER ODER NIEDRIGER",
+   "q": "Strom aus erneuerbaren Quellen: welches Land liegt höher?",
+   "opts": [
+    "Portugal",
+    "Deutschland"
+   ],
+   "ok": 0,
+   "why": "Portugal 85,2% · Deutschland 58,6% · 2024",
+   "src": "Our World in Data · BullDozer"
+  },
+  "ru": {
+   "kick": "БОЛЬШЕ ИЛИ МЕНЬШЕ",
+   "q": "Доля электричества из ВИЭ: у какой страны больше?",
+   "opts": [
+    "Португалия",
+    "Германия"
+   ],
+   "ok": 0,
+   "why": "Португалия 85,2% · Германия 58,6% · 2024",
+   "src": "Our World in Data · BullDozer"
+  }
+ },
+ {
+  "id": "bulldozer_hl_renewables_br",
+  "brand": "bulldozer",
+  "bg": null,
+  "en": {
+   "kick": "HIGHER OR LOWER",
+   "q": "Share of electricity from renewables: which country is higher?",
+   "opts": [
+    "France",
+    "Brazil"
+   ],
+   "ok": 1,
+   "why": "France 27.2% · Brazil 87.3% · 2024",
+   "src": "Our World in Data · BullDozer"
+  },
+  "pt": {
+   "kick": "MAIS ALTO OU MAIS BAIXO",
+   "q": "Eletricidade de fontes renováveis: qual país está mais alto?",
+   "opts": [
+    "França",
+    "Brasil"
+   ],
+   "ok": 1,
+   "why": "França 27,2% · Brasil 87,3% · 2024",
+   "src": "Our World in Data · BullDozer"
+  },
+  "de": {
+   "kick": "HÖHER ODER NIEDRIGER",
+   "q": "Strom aus erneuerbaren Quellen: welches Land liegt höher?",
+   "opts": [
+    "Frankreich",
+    "Brasilien"
+   ],
+   "ok": 1,
+   "why": "Frankreich 27,2% · Brasilien 87,3% · 2024",
+   "src": "Our World in Data · BullDozer"
+  },
+  "ru": {
+   "kick": "БОЛЬШЕ ИЛИ МЕНЬШЕ",
+   "q": "Доля электричества из ВИЭ: у какой страны больше?",
+   "opts": [
+    "Франция",
+    "Бразилия"
+   ],
+   "ok": 1,
+   "why": "Франция 27,2% · Бразилия 87,3% · 2024",
+   "src": "Our World in Data · BullDozer"
+  }
+ },
+ {
+  "id": "bulldozer_hl_life",
+  "brand": "bulldozer",
+  "bg": null,
+  "en": {
+   "kick": "HIGHER OR LOWER",
+   "q": "Life expectancy: which country is higher?",
+   "opts": [
+    "South Korea",
+    "Germany"
+   ],
+   "ok": 0,
+   "why": "South Korea 83.6 years · Germany 80.8 years · 2024",
+   "src": "World Bank Open Data · BullDozer"
+  },
+  "pt": {
+   "kick": "MAIS ALTO OU MAIS BAIXO",
+   "q": "Esperança de vida: qual país está mais alto?",
+   "opts": [
+    "Coreia do Sul",
+    "Alemanha"
+   ],
+   "ok": 0,
+   "why": "Coreia do Sul 83,6 anos · Alemanha 80,8 anos · 2024",
+   "src": "World Bank Open Data · BullDozer"
+  },
+  "de": {
+   "kick": "HÖHER ODER NIEDRIGER",
+   "q": "Lebenserwartung: welches Land liegt höher?",
+   "opts": [
+    "Südkorea",
+    "Deutschland"
+   ],
+   "ok": 0,
+   "why": "Südkorea 83,6 Jahre · Deutschland 80,8 Jahre · 2024",
+   "src": "World Bank Open Data · BullDozer"
+  },
+  "ru": {
+   "kick": "БОЛЬШЕ ИЛИ МЕНЬШЕ",
+   "q": "Продолжительность жизни: у какой страны больше?",
+   "opts": [
+    "Южная Корея",
+    "Германия"
+   ],
+   "ok": 0,
+   "why": "Южная Корея 83,6 года · Германия 80,8 года · 2024",
+   "src": "World Bank Open Data · BullDozer"
+  }
+ },
+ {
+  "id": "bulldozer_hl_gdp",
+  "brand": "bulldozer",
+  "bg": null,
+  "en": {
+   "kick": "HIGHER OR LOWER",
+   "q": "GDP per person: which country is higher?",
+   "opts": [
+    "USA",
+    "Ireland"
+   ],
+   "ok": 1,
+   "why": "USA $95,212 · Ireland $127,837 · 2026",
+   "src": "IMF World Economic Outlook (Oct 2026) · BullDozer"
+  },
+  "pt": {
+   "kick": "MAIS ALTO OU MAIS BAIXO",
+   "q": "PIB por pessoa: qual país está mais alto?",
+   "opts": [
+    "EUA",
+    "Irlanda"
+   ],
+   "ok": 1,
+   "why": "EUA $95 212 · Irlanda $127 837 · 2026",
+   "src": "IMF World Economic Outlook (Oct 2026) · BullDozer"
+  },
+  "de": {
+   "kick": "HÖHER ODER NIEDRIGER",
+   "q": "BIP pro Kopf: welches Land liegt höher?",
+   "opts": [
+    "USA",
+    "Irland"
+   ],
+   "ok": 1,
+   "why": "USA $95.212 · Irland $127.837 · 2026",
+   "src": "IMF World Economic Outlook (Oct 2026) · BullDozer"
+  },
+  "ru": {
+   "kick": "БОЛЬШЕ ИЛИ МЕНЬШЕ",
+   "q": "ВВП на человека: у какой страны больше?",
+   "opts": [
+    "США",
+    "Ирландия"
+   ],
+   "ok": 1,
+   "why": "США $95 212 · Ирландия $127 837 · 2026",
+   "src": "IMF World Economic Outlook (Oct 2026) · BullDozer"
+  }
+ },
+ {
+  "id": "bulldozer_hl_broadband",
+  "brand": "bulldozer",
+  "bg": null,
+  "en": {
+   "kick": "HIGHER OR LOWER",
+   "q": "Home broadband lines per 100 people: which country is higher?",
+   "opts": [
+    "USA",
+    "China"
+   ],
+   "ok": 1,
+   "why": "USA 38.9 · China 47.2 · 2024",
+   "src": "World Bank Open Data (World Development Indicators) · BullDozer"
+  },
+  "pt": {
+   "kick": "MAIS ALTO OU MAIS BAIXO",
+   "q": "Banda larga fixa por 100 pessoas: qual país está mais alto?",
+   "opts": [
+    "EUA",
+    "China"
+   ],
+   "ok": 1,
+   "why": "EUA 38,9 · China 47,2 · 2024",
+   "src": "World Bank Open Data (World Development Indicators) · BullDozer"
+  },
+  "de": {
+   "kick": "HÖHER ODER NIEDRIGER",
+   "q": "Festnetz-Breitband je 100 Einwohner: welches Land liegt höher?",
+   "opts": [
+    "USA",
+    "China"
+   ],
+   "ok": 1,
+   "why": "USA 38,9 · China 47,2 · 2024",
+   "src": "World Bank Open Data (World Development Indicators) · BullDozer"
+  },
+  "ru": {
+   "kick": "БОЛЬШЕ ИЛИ МЕНЬШЕ",
+   "q": "Домашний интернет на 100 человек: у какой страны больше?",
+   "opts": [
+    "США",
+    "Китай"
+   ],
+   "ok": 1,
+   "why": "США 38,9 · Китай 47,2 · 2024",
+   "src": "World Bank Open Data (World Development Indicators) · BullDozer"
+  }
+ },
+ {
+  "id": "bulldozer_hl_military",
+  "brand": "bulldozer",
+  "bg": null,
+  "en": {
+   "kick": "HIGHER OR LOWER",
+   "q": "Military spending, % of GDP: which country is higher?",
+   "opts": [
+    "USA",
+    "Poland"
+   ],
+   "ok": 1,
+   "why": "USA 3.12% · Poland 4.50% · 2025",
+   "src": "Our World in Data · BullDozer"
+  },
+  "pt": {
+   "kick": "MAIS ALTO OU MAIS BAIXO",
+   "q": "Despesa militar, % do PIB: qual país está mais alto?",
+   "opts": [
+    "EUA",
+    "Polónia"
+   ],
+   "ok": 1,
+   "why": "EUA 3,12% · Polónia 4,50% · 2025",
+   "src": "Our World in Data · BullDozer"
+  },
+  "de": {
+   "kick": "HÖHER ODER NIEDRIGER",
+   "q": "Militärausgaben, % des BIP: welches Land liegt höher?",
+   "opts": [
+    "USA",
+    "Polen"
+   ],
+   "ok": 1,
+   "why": "USA 3,12% · Polen 4,50% · 2025",
+   "src": "Our World in Data · BullDozer"
+  },
+  "ru": {
+   "kick": "БОЛЬШЕ ИЛИ МЕНЬШЕ",
+   "q": "Военные расходы, % ВВП: у какой страны больше?",
+   "opts": [
+    "США",
+    "Польша"
+   ],
+   "ok": 1,
+   "why": "США 3,12% · Польша 4,50% · 2025",
+   "src": "Our World in Data · BullDozer"
+  }
+ },
+ {
+  "id": "bulldozer_company_spacex",
+  "brand": "bulldozer",
+  "bg": null,
+  "en": {
+   "kick": "GUESS THE COMPANY",
+   "q": "Which company is this?<br><small>Valued at $1.77 trillion (2026) · revenue $19 bn (2025) · USA</small>",
+   "opts": [
+    "Tesla",
+    "SpaceX",
+    "Broadcom"
+   ],
+   "ok": 1,
+   "why": "SpaceX · Valued at $1.77 trillion (2026) · revenue $19 bn (2025)",
+   "src": "Wikidata · BullDozer"
+  },
+  "pt": {
+   "kick": "ADIVINHA A EMPRESA",
+   "q": "Que empresa é esta?<br><small>Avaliada em 1,77 biliões de dólares (2026) · receita 19 mil milhões (2025) · EUA</small>",
+   "opts": [
+    "Tesla",
+    "SpaceX",
+    "Broadcom"
+   ],
+   "ok": 1,
+   "why": "SpaceX · Avaliada em 1,77 biliões de dólares (2026) · receita 19 mil milhões (2025)",
+   "src": "Wikidata · BullDozer"
+  },
+  "de": {
+   "kick": "ERRATE DIE FIRMA",
+   "q": "Welche Firma ist das?<br><small>Bewertet mit 1,77 Bio. $ (2026) · Umsatz 19 Mrd. $ (2025) · USA</small>",
+   "opts": [
+    "Tesla",
+    "SpaceX",
+    "Broadcom"
+   ],
+   "ok": 1,
+   "why": "SpaceX · Bewertet mit 1,77 Bio. $ (2026) · Umsatz 19 Mrd. $ (2025)",
+   "src": "Wikidata · BullDozer"
+  },
+  "ru": {
+   "kick": "УГАДАЙ КОМПАНИЮ",
+   "q": "Что это за компания?<br><small>Оценка $1,77 трлн (2026) · выручка $19 млрд (2025) · США</small>",
+   "opts": [
+    "Tesla",
+    "SpaceX",
+    "Broadcom"
+   ],
+   "ok": 1,
+   "why": "SpaceX · Оценка $1,77 трлн (2026) · выручка $19 млрд (2025)",
+   "src": "Wikidata · BullDozer"
+  }
+ },
+ {
+  "id": "bulldozer_company_nvidia",
+  "brand": "bulldozer",
+  "bg": null,
+  "en": {
+   "kick": "GUESS THE COMPANY",
+   "q": "Which company is this?<br><small>Valued at $4.24 trillion (2026) · revenue $216 bn (2025) · USA</small>",
+   "opts": [
+    "Apple",
+    "Microsoft",
+    "Nvidia"
+   ],
+   "ok": 2,
+   "why": "Nvidia · Valued at $4.24 trillion (2026) · revenue $216 bn (2025)",
+   "src": "Wikidata · BullDozer"
+  },
+  "pt": {
+   "kick": "ADIVINHA A EMPRESA",
+   "q": "Que empresa é esta?<br><small>Avaliada em 4,24 biliões de dólares (2026) · receita 216 mil milhões (2025) · EUA</small>",
+   "opts": [
+    "Apple",
+    "Microsoft",
+    "Nvidia"
+   ],
+   "ok": 2,
+   "why": "Nvidia · Avaliada em 4,24 biliões de dólares (2026) · receita 216 mil milhões (2025)",
+   "src": "Wikidata · BullDozer"
+  },
+  "de": {
+   "kick": "ERRATE DIE FIRMA",
+   "q": "Welche Firma ist das?<br><small>Bewertet mit 4,24 Bio. $ (2026) · Umsatz 216 Mrd. $ (2025) · USA</small>",
+   "opts": [
+    "Apple",
+    "Microsoft",
+    "Nvidia"
+   ],
+   "ok": 2,
+   "why": "Nvidia · Bewertet mit 4,24 Bio. $ (2026) · Umsatz 216 Mrd. $ (2025)",
+   "src": "Wikidata · BullDozer"
+  },
+  "ru": {
+   "kick": "УГАДАЙ КОМПАНИЮ",
+   "q": "Что это за компания?<br><small>Оценка $4,24 трлн (2026) · выручка $216 млрд (2025) · США</small>",
+   "opts": [
+    "Apple",
+    "Microsoft",
+    "Nvidia"
+   ],
+   "ok": 2,
+   "why": "Nvidia · Оценка $4,24 трлн (2026) · выручка $216 млрд (2025)",
+   "src": "Wikidata · BullDozer"
+  }
+ },
+ {
+  "id": "bulldozer_company_saudiaramco",
+  "brand": "bulldozer",
+  "bg": null,
+  "en": {
+   "kick": "GUESS THE COMPANY",
+   "q": "Which company is this?<br><small>Valued at $1.60 trillion (2026) · revenue $480 bn (2024)</small>",
+   "opts": [
+    "Saudi Aramco",
+    "Meta",
+    "Tesla"
+   ],
+   "ok": 0,
+   "why": "Saudi Aramco · Valued at $1.60 trillion (2026) · revenue $480 bn (2024)",
+   "src": "Wikidata · BullDozer"
+  },
+  "pt": {
+   "kick": "ADIVINHA A EMPRESA",
+   "q": "Que empresa é esta?<br><small>Avaliada em 1,60 biliões de dólares (2026) · receita 480 mil milhões (2024)</small>",
+   "opts": [
+    "Saudi Aramco",
+    "Meta",
+    "Tesla"
+   ],
+   "ok": 0,
+   "why": "Saudi Aramco · Avaliada em 1,60 biliões de dólares (2026) · receita 480 mil milhões (2024)",
+   "src": "Wikidata · BullDozer"
+  },
+  "de": {
+   "kick": "ERRATE DIE FIRMA",
+   "q": "Welche Firma ist das?<br><small>Bewertet mit 1,60 Bio. $ (2026) · Umsatz 480 Mrd. $ (2024)</small>",
+   "opts": [
+    "Saudi Aramco",
+    "Meta",
+    "Tesla"
+   ],
+   "ok": 0,
+   "why": "Saudi Aramco · Bewertet mit 1,60 Bio. $ (2026) · Umsatz 480 Mrd. $ (2024)",
+   "src": "Wikidata · BullDozer"
+  },
+  "ru": {
+   "kick": "УГАДАЙ КОМПАНИЮ",
+   "q": "Что это за компания?<br><small>Оценка $1,60 трлн (2026) · выручка $480 млрд (2024)</small>",
+   "opts": [
+    "Saudi Aramco",
+    "Meta",
+    "Tesla"
+   ],
+   "ok": 0,
+   "why": "Saudi Aramco · Оценка $1,60 трлн (2026) · выручка $480 млрд (2024)",
+   "src": "Wikidata · BullDozer"
+  }
+ },
+ {
+  "id": "bulldozer_company_tsmc",
+  "brand": "bulldozer",
+  "bg": null,
+  "en": {
+   "kick": "GUESS THE COMPANY",
+   "q": "Which company is this?<br><small>Valued at $1.75 trillion (2026) · revenue $90 bn (2024)</small>",
+   "opts": [
+    "Broadcom",
+    "TSMC",
+    "Apple"
+   ],
+   "ok": 1,
+   "why": "TSMC · Valued at $1.75 trillion (2026) · revenue $90 bn (2024)",
+   "src": "Wikidata · BullDozer"
+  },
+  "pt": {
+   "kick": "ADIVINHA A EMPRESA",
+   "q": "Que empresa é esta?<br><small>Avaliada em 1,75 biliões de dólares (2026) · receita 90 mil milhões (2024)</small>",
+   "opts": [
+    "Broadcom",
+    "TSMC",
+    "Apple"
+   ],
+   "ok": 1,
+   "why": "TSMC · Avaliada em 1,75 biliões de dólares (2026) · receita 90 mil milhões (2024)",
+   "src": "Wikidata · BullDozer"
+  },
+  "de": {
+   "kick": "ERRATE DIE FIRMA",
+   "q": "Welche Firma ist das?<br><small>Bewertet mit 1,75 Bio. $ (2026) · Umsatz 90 Mrd. $ (2024)</small>",
+   "opts": [
+    "Broadcom",
+    "TSMC",
+    "Apple"
+   ],
+   "ok": 1,
+   "why": "TSMC · Bewertet mit 1,75 Bio. $ (2026) · Umsatz 90 Mrd. $ (2024)",
+   "src": "Wikidata · BullDozer"
+  },
+  "ru": {
+   "kick": "УГАДАЙ КОМПАНИЮ",
+   "q": "Что это за компания?<br><small>Оценка $1,75 трлн (2026) · выручка $90 млрд (2024)</small>",
+   "opts": [
+    "Broadcom",
+    "TSMC",
+    "Apple"
+   ],
+   "ok": 1,
+   "why": "TSMC · Оценка $1,75 трлн (2026) · выручка $90 млрд (2024)",
+   "src": "Wikidata · BullDozer"
+  }
+ },
+ {
+  "id": "alfacat_jargon_pe",
+  "brand": "alfacat",
+  "bg": null,
+  "en": {
+   "kick": "JARGON IN 10 SECONDS",
+   "q": "What does “P/E” mean?",
+   "opts": [
+    "Years of current profit you pay for one share",
+    "The drop from a peak to the lowest point",
+    "A basket of assets that trades like one stock"
+   ],
+   "ok": 0,
+   "why": "Share price ÷ earnings per share. Lower can mean cheaper — or a struggling business.",
+   "src": "AlfaCat glossary · Not investment advice"
+  },
+  "pt": {
+   "kick": "JARGÃO EM 10 SEGUNDOS",
+   "q": "O que significa «P/E»?",
+   "opts": [
+    "Anos de lucro atual que se paga por uma ação",
+    "A queda do pico até ao ponto mais baixo",
+    "Um cabaz de ativos negociado como uma ação"
+   ],
+   "ok": 0,
+   "why": "Preço da ação ÷ lucro por ação. Mais baixo pode ser mais barato — ou um negócio em dificuldades.",
+   "src": "AlfaCat glossary · Não é aconselhamento de investimento"
+  },
+  "de": {
+   "kick": "FACHBEGRIFF IN 10 SEKUNDEN",
+   "q": "Was bedeutet „P/E“?",
+   "opts": [
+    "Jahre aktuellen Gewinns, die man für eine Aktie zahlt",
+    "Der Rückgang vom Hoch bis zum Tiefpunkt",
+    "Ein Korb von Werten, gehandelt wie eine Aktie"
+   ],
+   "ok": 0,
+   "why": "Aktienkurs ÷ Gewinn je Aktie. Niedriger kann billiger heißen — oder ein Geschäft in Schwierigkeiten.",
+   "src": "AlfaCat glossary · Keine Anlageberatung"
+  },
+  "ru": {
+   "kick": "ЖАРГОН ЗА 10 СЕКУНД",
+   "q": "Что значит «P/E»?",
+   "opts": [
+    "Сколько лет текущей прибыли стоит одна акция",
+    "Падение от пика до самой нижней точки",
+    "Корзина активов, которая торгуется как одна акция"
+   ],
+   "ok": 0,
+   "why": "Цена акции ÷ прибыль на акцию. Ниже — может быть дешевле, а может быть, у бизнеса проблемы.",
+   "src": "AlfaCat glossary · Не инвестиционная рекомендация"
+  }
+ },
+ {
+  "id": "alfacat_jargon_rsi",
+  "brand": "alfacat",
+  "bg": null,
+  "en": {
+   "kick": "JARGON IN 10 SECONDS",
+   "q": "What does “RSI” mean?",
+   "opts": [
+    "Share price × shares outstanding",
+    "A 0–100 momentum gauge",
+    "A sustained fall, usually 20%+ from the peak"
+   ],
+   "ok": 1,
+   "why": "Above 70 is often called overbought, below 30 oversold. A tendency, not a signal.",
+   "src": "AlfaCat glossary · Not investment advice"
+  },
+  "pt": {
+   "kick": "JARGÃO EM 10 SEGUNDOS",
+   "q": "O que significa «RSI»?",
+   "opts": [
+    "Preço da ação × número de ações",
+    "Um indicador de momento de 0 a 100",
+    "Uma queda prolongada, em regra 20%+ desde o pico"
+   ],
+   "ok": 1,
+   "why": "Acima de 70 costuma dizer-se sobrecomprado, abaixo de 30 sobrevendido. Uma tendência, não um sinal.",
+   "src": "AlfaCat glossary · Não é aconselhamento de investimento"
+  },
+  "de": {
+   "kick": "FACHBEGRIFF IN 10 SEKUNDEN",
+   "q": "Was bedeutet „RSI“?",
+   "opts": [
+    "Aktienkurs × Anzahl der Aktien",
+    "Ein Momentum-Maß von 0 bis 100",
+    "Ein anhaltender Fall, meist 20 %+ vom Hoch"
+   ],
+   "ok": 1,
+   "why": "Über 70 gilt oft als überkauft, unter 30 als überverkauft. Eine Tendenz, kein Signal.",
+   "src": "AlfaCat glossary · Keine Anlageberatung"
+  },
+  "ru": {
+   "kick": "ЖАРГОН ЗА 10 СЕКУНД",
+   "q": "Что значит «RSI»?",
+   "opts": [
+    "Цена акции × число акций",
+    "Индикатор импульса от 0 до 100",
+    "Затяжное падение, обычно на 20%+ от пика"
+   ],
+   "ok": 1,
+   "why": "Выше 70 часто называют перекупленностью, ниже 30 — перепроданностью. Тенденция, а не сигнал.",
+   "src": "AlfaCat glossary · Не инвестиционная рекомендация"
+  }
+ },
+ {
+  "id": "alfacat_jargon_beta",
+  "brand": "alfacat",
+  "bg": null,
+  "en": {
+   "kick": "JARGON IN 10 SECONDS",
+   "q": "What does “Beta” mean?",
+   "opts": [
+    "A basket of assets that trades like one stock",
+    "Yearly dividend ÷ share price, in %",
+    "How much a stock swings vs the market"
+   ],
+   "ok": 2,
+   "why": "Beta 1 moves with the market; above 1 swings more.",
+   "src": "AlfaCat glossary · Not investment advice"
+  },
+  "pt": {
+   "kick": "JARGÃO EM 10 SEGUNDOS",
+   "q": "O que significa «Beta»?",
+   "opts": [
+    "Um cabaz de ativos negociado como uma ação",
+    "Dividendo anual ÷ preço da ação, em %",
+    "Quanto uma ação oscila face ao mercado"
+   ],
+   "ok": 2,
+   "why": "Beta 1 acompanha o mercado; acima de 1 oscila mais.",
+   "src": "AlfaCat glossary · Não é aconselhamento de investimento"
+  },
+  "de": {
+   "kick": "FACHBEGRIFF IN 10 SEKUNDEN",
+   "q": "Was bedeutet „Beta“?",
+   "opts": [
+    "Ein Korb von Werten, gehandelt wie eine Aktie",
+    "Jährliche Dividende ÷ Aktienkurs, in %",
+    "Wie stark eine Aktie im Vergleich zum Markt schwankt"
+   ],
+   "ok": 2,
+   "why": "Beta 1 bewegt sich mit dem Markt; über 1 schwankt stärker.",
+   "src": "AlfaCat glossary · Keine Anlageberatung"
+  },
+  "ru": {
+   "kick": "ЖАРГОН ЗА 10 СЕКУНД",
+   "q": "Что значит «Beta»?",
+   "opts": [
+    "Корзина активов, которая торгуется как одна акция",
+    "Годовой дивиденд ÷ цена акции, в %",
+    "Насколько акция качается относительно рынка"
+   ],
+   "ok": 2,
+   "why": "Бета 1 — движется вместе с рынком; выше 1 — качается сильнее.",
+   "src": "AlfaCat glossary · Не инвестиционная рекомендация"
+  }
+ },
+ {
+  "id": "alfacat_jargon_drawdown",
+  "brand": "alfacat",
+  "bg": null,
+  "en": {
+   "kick": "JARGON IN 10 SECONDS",
+   "q": "What does “Drawdown” mean?",
+   "opts": [
+    "The drop from a peak to the lowest point",
+    "Yearly dividend ÷ share price, in %",
+    "A 0–100 momentum gauge"
+   ],
+   "ok": 0,
+   "why": "Max drawdown is the worst such fall over a period.",
+   "src": "AlfaCat glossary · Not investment advice"
+  },
+  "pt": {
+   "kick": "JARGÃO EM 10 SEGUNDOS",
+   "q": "O que significa «Drawdown»?",
+   "opts": [
+    "A queda do pico até ao ponto mais baixo",
+    "Dividendo anual ÷ preço da ação, em %",
+    "Um indicador de momento de 0 a 100"
+   ],
+   "ok": 0,
+   "why": "O drawdown máximo é a pior queda desse tipo num período.",
+   "src": "AlfaCat glossary · Não é aconselhamento de investimento"
+  },
+  "de": {
+   "kick": "FACHBEGRIFF IN 10 SEKUNDEN",
+   "q": "Was bedeutet „Drawdown“?",
+   "opts": [
+    "Der Rückgang vom Hoch bis zum Tiefpunkt",
+    "Jährliche Dividende ÷ Aktienkurs, in %",
+    "Ein Momentum-Maß von 0 bis 100"
+   ],
+   "ok": 0,
+   "why": "Der maximale Drawdown ist der schlimmste solche Rückgang in einem Zeitraum.",
+   "src": "AlfaCat glossary · Keine Anlageberatung"
+  },
+  "ru": {
+   "kick": "ЖАРГОН ЗА 10 СЕКУНД",
+   "q": "Что значит «Drawdown»?",
+   "opts": [
+    "Падение от пика до самой нижней точки",
+    "Годовой дивиденд ÷ цена акции, в %",
+    "Индикатор импульса от 0 до 100"
+   ],
+   "ok": 0,
+   "why": "Максимальная просадка — худшее такое падение за период.",
+   "src": "AlfaCat glossary · Не инвестиционная рекомендация"
+  }
+ },
+ {
+  "id": "alfacat_jargon_marketcap",
+  "brand": "alfacat",
+  "bg": null,
+  "en": {
+   "kick": "JARGON IN 10 SECONDS",
+   "q": "What does “Market cap” mean?",
+   "opts": [
+    "Yearly dividend ÷ share price, in %",
+    "Share price × shares outstanding",
+    "A 0–100 momentum gauge"
+   ],
+   "ok": 1,
+   "why": "The market’s price tag for the whole company.",
+   "src": "AlfaCat glossary · Not investment advice"
+  },
+  "pt": {
+   "kick": "JARGÃO EM 10 SEGUNDOS",
+   "q": "O que significa «Market cap»?",
+   "opts": [
+    "Dividendo anual ÷ preço da ação, em %",
+    "Preço da ação × número de ações",
+    "Um indicador de momento de 0 a 100"
+   ],
+   "ok": 1,
+   "why": "O preço que o mercado dá à empresa inteira.",
+   "src": "AlfaCat glossary · Não é aconselhamento de investimento"
+  },
+  "de": {
+   "kick": "FACHBEGRIFF IN 10 SEKUNDEN",
+   "q": "Was bedeutet „Market cap“?",
+   "opts": [
+    "Jährliche Dividende ÷ Aktienkurs, in %",
+    "Aktienkurs × Anzahl der Aktien",
+    "Ein Momentum-Maß von 0 bis 100"
+   ],
+   "ok": 1,
+   "why": "Das Preisschild des Marktes für die ganze Firma.",
+   "src": "AlfaCat glossary · Keine Anlageberatung"
+  },
+  "ru": {
+   "kick": "ЖАРГОН ЗА 10 СЕКУНД",
+   "q": "Что значит «Market cap»?",
+   "opts": [
+    "Годовой дивиденд ÷ цена акции, в %",
+    "Цена акции × число акций",
+    "Индикатор импульса от 0 до 100"
+   ],
+   "ok": 1,
+   "why": "Ценник, который рынок вешает на всю компанию.",
+   "src": "AlfaCat glossary · Не инвестиционная рекомендация"
+  }
+ },
+ {
+  "id": "alfacat_jargon_etf",
+  "brand": "alfacat",
+  "bg": null,
+  "en": {
+   "kick": "JARGON IN 10 SECONDS",
+   "q": "What does “ETF” mean?",
+   "opts": [
+    "Years of current profit you pay for one share",
+    "How much a stock swings vs the market",
+    "A basket of assets that trades like one stock"
+   ],
+   "ok": 2,
+   "why": "The cheap, one-click way to own a whole index or theme.",
+   "src": "AlfaCat glossary · Not investment advice"
+  },
+  "pt": {
+   "kick": "JARGÃO EM 10 SEGUNDOS",
+   "q": "O que significa «ETF»?",
+   "opts": [
+    "Anos de lucro atual que se paga por uma ação",
+    "Quanto uma ação oscila face ao mercado",
+    "Um cabaz de ativos negociado como uma ação"
+   ],
+   "ok": 2,
+   "why": "A forma barata de ter um índice ou tema inteiro com um clique.",
+   "src": "AlfaCat glossary · Não é aconselhamento de investimento"
+  },
+  "de": {
+   "kick": "FACHBEGRIFF IN 10 SEKUNDEN",
+   "q": "Was bedeutet „ETF“?",
+   "opts": [
+    "Jahre aktuellen Gewinns, die man für eine Aktie zahlt",
+    "Wie stark eine Aktie im Vergleich zum Markt schwankt",
+    "Ein Korb von Werten, gehandelt wie eine Aktie"
+   ],
+   "ok": 2,
+   "why": "Der günstige Weg, einen ganzen Index mit einem Klick zu besitzen.",
+   "src": "AlfaCat glossary · Keine Anlageberatung"
+  },
+  "ru": {
+   "kick": "ЖАРГОН ЗА 10 СЕКУНД",
+   "q": "Что значит «ETF»?",
+   "opts": [
+    "Сколько лет текущей прибыли стоит одна акция",
+    "Насколько акция качается относительно рынка",
+    "Корзина активов, которая торгуется как одна акция"
+   ],
+   "ok": 2,
+   "why": "Дешёвый способ владеть целым индексом или темой в один клик.",
+   "src": "AlfaCat glossary · Не инвестиционная рекомендация"
+  }
+ },
+ {
+  "id": "alfacat_jargon_bear",
+  "brand": "alfacat",
+  "bg": null,
+  "en": {
+   "kick": "JARGON IN 10 SECONDS",
+   "q": "What does “Bear market” mean?",
+   "opts": [
+    "A sustained fall, usually 20%+ from the peak",
+    "How much a stock swings vs the market",
+    "A basket of assets that trades like one stock"
+   ],
+   "ok": 0,
+   "why": "“Being bearish” means expecting things to go down.",
+   "src": "AlfaCat glossary · Not investment advice"
+  },
+  "pt": {
+   "kick": "JARGÃO EM 10 SEGUNDOS",
+   "q": "O que significa «Bear market»?",
+   "opts": [
+    "Uma queda prolongada, em regra 20%+ desde o pico",
+    "Quanto uma ação oscila face ao mercado",
+    "Um cabaz de ativos negociado como uma ação"
+   ],
+   "ok": 0,
+   "why": "Estar «bearish» é esperar que desça.",
+   "src": "AlfaCat glossary · Não é aconselhamento de investimento"
+  },
+  "de": {
+   "kick": "FACHBEGRIFF IN 10 SEKUNDEN",
+   "q": "Was bedeutet „Bear market“?",
+   "opts": [
+    "Ein anhaltender Fall, meist 20 %+ vom Hoch",
+    "Wie stark eine Aktie im Vergleich zum Markt schwankt",
+    "Ein Korb von Werten, gehandelt wie eine Aktie"
+   ],
+   "ok": 0,
+   "why": "„Bearish“ sein heißt, fallende Kurse zu erwarten.",
+   "src": "AlfaCat glossary · Keine Anlageberatung"
+  },
+  "ru": {
+   "kick": "ЖАРГОН ЗА 10 СЕКУНД",
+   "q": "Что значит «Bear market»?",
+   "opts": [
+    "Затяжное падение, обычно на 20%+ от пика",
+    "Насколько акция качается относительно рынка",
+    "Корзина активов, которая торгуется как одна акция"
+   ],
+   "ok": 0,
+   "why": "Быть «медведем» — значит ждать падения.",
+   "src": "AlfaCat glossary · Не инвестиционная рекомендация"
+  }
+ },
+ {
+  "id": "alfacat_jargon_dividendyield",
+  "brand": "alfacat",
+  "bg": null,
+  "en": {
+   "kick": "JARGON IN 10 SECONDS",
+   "q": "What does “Dividend yield” mean?",
+   "opts": [
+    "How much a stock swings vs the market",
+    "Yearly dividend ÷ share price, in %",
+    "Share price × shares outstanding"
+   ],
+   "ok": 1,
+   "why": "Income return before any price change.",
+   "src": "AlfaCat glossary · Not investment advice"
+  },
+  "pt": {
+   "kick": "JARGÃO EM 10 SEGUNDOS",
+   "q": "O que significa «Dividend yield»?",
+   "opts": [
+    "Quanto uma ação oscila face ao mercado",
+    "Dividendo anual ÷ preço da ação, em %",
+    "Preço da ação × número de ações"
+   ],
+   "ok": 1,
+   "why": "O rendimento antes de qualquer variação do preço.",
+   "src": "AlfaCat glossary · Não é aconselhamento de investimento"
+  },
+  "de": {
+   "kick": "FACHBEGRIFF IN 10 SEKUNDEN",
+   "q": "Was bedeutet „Dividend yield“?",
+   "opts": [
+    "Wie stark eine Aktie im Vergleich zum Markt schwankt",
+    "Jährliche Dividende ÷ Aktienkurs, in %",
+    "Aktienkurs × Anzahl der Aktien"
+   ],
+   "ok": 1,
+   "why": "Die Ertragsrendite vor jeder Kursänderung.",
+   "src": "AlfaCat glossary · Keine Anlageberatung"
+  },
+  "ru": {
+   "kick": "ЖАРГОН ЗА 10 СЕКУНД",
+   "q": "Что значит «Dividend yield»?",
+   "opts": [
+    "Насколько акция качается относительно рынка",
+    "Годовой дивиденд ÷ цена акции, в %",
+    "Цена акции × число акций"
+   ],
+   "ok": 1,
+   "why": "Доходность без учёта изменения цены.",
+   "src": "AlfaCat glossary · Не инвестиционная рекомендация"
+  }
+ },
+ {
+  "id": "papagaio_word_levada",
+  "brand": "papagaio",
+  "card": 1,
+  "bg": "/tmp/claude-0/-home-user-madeira-ativa/0b37284d-3138-54e5-9d8f-2bc5464a548a/scratchpad/levserra/clips/water1.mp4",
+  "en": {
+   "kick": "MADEIRAN WORD OF THE DAY · levadas",
+   "q": "Levada",
+   "opts": [],
+   "ok": 0,
+   "why": "Irrigation water channel",
+   "note": "",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  },
+  "pt": {
+   "kick": "PALAVRA MADEIRENSE DO DIA · levadas",
+   "q": "Levada",
+   "opts": [],
+   "ok": 0,
+   "why": "Aqueduto que leva a água para a rega",
+   "note": "",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  },
+  "de": {
+   "kick": "MADEIRA-WORT DES TAGES · Levadas",
+   "q": "Levada",
+   "opts": [],
+   "ok": 0,
+   "why": "Bewässerungskanal",
+   "note": "",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  },
+  "ru": {
+   "kick": "МАДЕЙРСКОЕ СЛОВО ДНЯ · левады",
+   "q": "Levada",
+   "opts": [],
+   "ok": 0,
+   "why": "Левада: оросительный канал",
+   "note": "",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  }
+ },
+ {
+  "id": "papagaio_word_furado",
+  "brand": "papagaio",
+  "card": 1,
+  "bg": "/tmp/claude-0/-home-user-madeira-ativa/0b37284d-3138-54e5-9d8f-2bc5464a548a/scratchpad/azenha/tall/rock.mp4",
+  "en": {
+   "kick": "MADEIRAN WORD OF THE DAY · landscape",
+   "q": "Furado",
+   "opts": [],
+   "ok": 0,
+   "why": "Tunnel",
+   "note": "As in PR 10, Levada do Furado: the levada of the tunnel",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  },
+  "pt": {
+   "kick": "PALAVRA MADEIRENSE DO DIA · paisagem",
+   "q": "Furado",
+   "opts": [],
+   "ok": 0,
+   "why": "Túnel",
+   "note": "Como no PR 10, Levada do Furado: a levada do túnel",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  },
+  "de": {
+   "kick": "MADEIRA-WORT DES TAGES · Landschaft",
+   "q": "Furado",
+   "opts": [],
+   "ok": 0,
+   "why": "Tunnel",
+   "note": "Wie im PR 10, Levada do Furado: die Levada des Tunnels",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  },
+  "ru": {
+   "kick": "МАДЕЙРСКОЕ СЛОВО ДНЯ · пейзаж",
+   "q": "Furado",
+   "opts": [],
+   "ok": 0,
+   "why": "Туннель",
+   "note": "Как в PR 10, Levada do Furado: левада тоннеля",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  }
+ },
+ {
+  "id": "papagaio_word_poio",
+  "brand": "papagaio",
+  "card": 1,
+  "bg": "/tmp/claude-0/-home-user-madeira-ativa/0b37284d-3138-54e5-9d8f-2bc5464a548a/scratchpad/azenha/tall/terraces.mp4",
+  "en": {
+   "kick": "MADEIRAN WORD OF THE DAY · landscape",
+   "q": "Poio",
+   "opts": [],
+   "ok": 0,
+   "why": "Small plot of land (terrace)",
+   "note": "The stone terraces of Madeira's hillsides",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  },
+  "pt": {
+   "kick": "PALAVRA MADEIRENSE DO DIA · paisagem",
+   "q": "Poio",
+   "opts": [],
+   "ok": 0,
+   "why": "Pequeno trato de terreno",
+   "note": "Os socalcos de pedra das encostas da Madeira",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  },
+  "de": {
+   "kick": "MADEIRA-WORT DES TAGES · Landschaft",
+   "q": "Poio",
+   "opts": [],
+   "ok": 0,
+   "why": "Kleines Stück Land (Terrasse)",
+   "note": "Die Steinterrassen an Madeiras Hängen",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  },
+  "ru": {
+   "kick": "МАДЕЙРСКОЕ СЛОВО ДНЯ · пейзаж",
+   "q": "Poio",
+   "opts": [],
+   "ok": 0,
+   "why": "Небольшой участок земли (терраса)",
+   "note": "Каменные террасы на склонах Мадейры",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  }
+ },
+ {
+  "id": "papagaio_word_faja",
+  "brand": "papagaio",
+  "card": 1,
+  "bg": "/tmp/claude-0/-home-user-madeira-ativa/0b37284d-3138-54e5-9d8f-2bc5464a548a/scratchpad/azenha/tall/terraces.mp4",
+  "en": {
+   "kick": "MADEIRAN WORD OF THE DAY · landscape",
+   "q": "Fajã",
+   "opts": [],
+   "ok": 0,
+   "why": "Fertile flat land formed by a landslide from above; common in place names",
+   "note": "On the map: Fajã da Nogueira, Fajã dos Padres",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  },
+  "pt": {
+   "kick": "PALAVRA MADEIRENSE DO DIA · paisagem",
+   "q": "Fajã",
+   "opts": [],
+   "ok": 0,
+   "why": "Terreno fértil formado pela queda de terras",
+   "note": "No mapa: Fajã da Nogueira, Fajã dos Padres",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  },
+  "de": {
+   "kick": "MADEIRA-WORT DES TAGES · Landschaft",
+   "q": "Fajã",
+   "opts": [],
+   "ok": 0,
+   "why": "Fruchtbare Ebene, entstanden durch einen Bergrutsch; häufig in Ortsnamen",
+   "note": "Auf der Karte: Fajã da Nogueira, Fajã dos Padres",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  },
+  "ru": {
+   "kick": "МАДЕЙРСКОЕ СЛОВО ДНЯ · пейзаж",
+   "q": "Fajã",
+   "opts": [],
+   "ok": 0,
+   "why": "Фажан: плодородный участок, образованный оползнем сверху; часто в топонимах",
+   "note": "На карте: Fajã da Nogueira, Fajã dos Padres",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  }
+ },
+ {
+  "id": "papagaio_word_achada",
+  "brand": "papagaio",
+  "card": 1,
+  "bg": "/tmp/claude-0/-home-user-madeira-ativa/0b37284d-3138-54e5-9d8f-2bc5464a548a/scratchpad/azenha/tall/start.mp4",
+  "en": {
+   "kick": "MADEIRAN WORD OF THE DAY · landscape",
+   "q": "Achada",
+   "opts": [],
+   "ok": 0,
+   "why": "Small plateau among rugged terrain; very common in place names (Achada de…)",
+   "note": "On the map: Achada do Teixeira, the start of PR 1.2",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  },
+  "pt": {
+   "kick": "PALAVRA MADEIRENSE DO DIA · paisagem",
+   "q": "Achada",
+   "opts": [],
+   "ok": 0,
+   "why": "Pequena planície entre terrenos acidentados",
+   "note": "No mapa: Achada do Teixeira, início do PR 1.2",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  },
+  "de": {
+   "kick": "MADEIRA-WORT DES TAGES · Landschaft",
+   "q": "Achada",
+   "opts": [],
+   "ok": 0,
+   "why": "Kleine Hochebene in zerklüftetem Gelände; sehr häufig in Ortsnamen (Achada de …)",
+   "note": "Auf der Karte: Achada do Teixeira, Start des PR 1.2",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  },
+  "ru": {
+   "kick": "МАДЕЙРСКОЕ СЛОВО ДНЯ · пейзаж",
+   "q": "Achada",
+   "opts": [],
+   "ok": 0,
+   "why": "Небольшая равнина среди пересечённой местности; часто в топонимах (Achada de…)",
+   "note": "На карте: Achada do Teixeira, старт PR 1.2",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  }
+ },
+ {
+  "id": "papagaio_word_lombo",
+  "brand": "papagaio",
+  "card": 1,
+  "bg": "/tmp/claude-0/-home-user-madeira-ativa/0b37284d-3138-54e5-9d8f-2bc5464a548a/scratchpad/azenha/tall/rock.mp4",
+  "en": {
+   "kick": "MADEIRAN WORD OF THE DAY · landscape",
+   "q": "Lombo",
+   "opts": [],
+   "ok": 0,
+   "why": "Hillside or ridge slope of high ground; common in place names ('Lombo de…')",
+   "note": "",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  },
+  "pt": {
+   "kick": "PALAVRA MADEIRENSE DO DIA · paisagem",
+   "q": "Lombo",
+   "opts": [],
+   "ok": 0,
+   "why": "Encosta de terrenos elevados",
+   "note": "",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  },
+  "de": {
+   "kick": "MADEIRA-WORT DES TAGES · Landschaft",
+   "q": "Lombo",
+   "opts": [],
+   "ok": 0,
+   "why": "Hang oder Bergrücken; häufig in Ortsnamen (‚Lombo de …‘)",
+   "note": "",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  },
+  "ru": {
+   "kick": "МАДЕЙРСКОЕ СЛОВО ДНЯ · пейзаж",
+   "q": "Lombo",
+   "opts": [],
+   "ok": 0,
+   "why": "Склон или гребень возвышенности; часто в топонимах ('Lombo de…')",
+   "note": "",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  }
+ },
+ {
+  "id": "papagaio_word_adufa",
+  "brand": "papagaio",
+  "card": 1,
+  "bg": "/tmp/claude-0/-home-user-madeira-ativa/0b37284d-3138-54e5-9d8f-2bc5464a548a/scratchpad/azenha/tall/wash.mp4",
+  "en": {
+   "kick": "MADEIRAN WORD OF THE DAY · levadas",
+   "q": "Adufa",
+   "opts": [],
+   "ok": 0,
+   "why": "Small sluice gate or opening in a levada wall to release water for irrigation",
+   "note": "",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  },
+  "pt": {
+   "kick": "PALAVRA MADEIRENSE DO DIA · levadas",
+   "q": "Adufa",
+   "opts": [],
+   "ok": 0,
+   "why": "Pequena comporta no muro da levada para soltar a água",
+   "note": "",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  },
+  "de": {
+   "kick": "MADEIRA-WORT DES TAGES · Levadas",
+   "q": "Adufa",
+   "opts": [],
+   "ok": 0,
+   "why": "Kleine Schleuse oder Öffnung in der Levada-Mauer, um Wasser zur Bewässerung abzulassen",
+   "note": "",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  },
+  "ru": {
+   "kick": "МАДЕЙРСКОЕ СЛОВО ДНЯ · левады",
+   "q": "Adufa",
+   "opts": [],
+   "ok": 0,
+   "why": "Небольшой шлюз или отверстие в стенке левады для выпуска воды на полив",
+   "note": "",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  }
+ },
+ {
+  "id": "papagaio_word_leste",
+  "brand": "papagaio",
+  "card": 1,
+  "bg": null,
+  "en": {
+   "kick": "MADEIRAN WORD OF THE DAY · weather",
+   "q": "Leste",
+   "opts": [],
+   "ok": 0,
+   "why": "Hot, dry, sometimes violent east wind from the African coast; sirocco",
+   "note": "",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  },
+  "pt": {
+   "kick": "PALAVRA MADEIRENSE DO DIA · clima",
+   "q": "Leste",
+   "opts": [],
+   "ok": 0,
+   "why": "Vento quente e seco que sopra da costa africana",
+   "note": "",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  },
+  "de": {
+   "kick": "MADEIRA-WORT DES TAGES · Wetter",
+   "q": "Leste",
+   "opts": [],
+   "ok": 0,
+   "why": "Heißer, trockener, manchmal heftiger Ostwind von der afrikanischen Küste; Schirokko",
+   "note": "",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  },
+  "ru": {
+   "kick": "МАДЕЙРСКОЕ СЛОВО ДНЯ · погода",
+   "q": "Leste",
+   "opts": [],
+   "ok": 0,
+   "why": "Горячий сухой, порой сильный ветер со стороны Африки; сирокко",
+   "note": "",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  }
+ },
+ {
+  "id": "papagaio_word_bisbis",
+  "brand": "papagaio",
+  "card": 1,
+  "bg": null,
+  "en": {
+   "kick": "MADEIRAN WORD OF THE DAY · nature",
+   "q": "Bisbis",
+   "opts": [],
+   "ok": 0,
+   "why": "Madeira firecrest, the small bird endemic to Madeira",
+   "note": "",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  },
+  "pt": {
+   "kick": "PALAVRA MADEIRENSE DO DIA · natureza",
+   "q": "Bisbis",
+   "opts": [],
+   "ok": 0,
+   "why": "O pequeno pássaro único da Madeira",
+   "note": "",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  },
+  "de": {
+   "kick": "MADEIRA-WORT DES TAGES · Natur",
+   "q": "Bisbis",
+   "opts": [],
+   "ok": 0,
+   "why": "Madeira-Goldhähnchen, der kleine endemische Vogel Madeiras",
+   "note": "",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  },
+  "ru": {
+   "kick": "МАДЕЙРСКОЕ СЛОВО ДНЯ · природа",
+   "q": "Bisbis",
+   "opts": [],
+   "ok": 0,
+   "why": "Мадейрский королёк, маленькая птица-эндемик Мадейры",
+   "note": "",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  }
+ },
+ {
+  "id": "papagaio_word_espetada",
+  "brand": "papagaio",
+  "card": 1,
+  "bg": null,
+  "en": {
+   "kick": "MADEIRAN WORD OF THE DAY · food",
+   "q": "Espetada",
+   "opts": [],
+   "ok": 0,
+   "why": "Chunks of meat on a skewer, roasted over a fire",
+   "note": "",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  },
+  "pt": {
+   "kick": "PALAVRA MADEIRENSE DO DIA · comida",
+   "q": "Espetada",
+   "opts": [],
+   "ok": 0,
+   "why": "Nacos de carne num espeto, assados ao lume",
+   "note": "",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  },
+  "de": {
+   "kick": "MADEIRA-WORT DES TAGES · Essen",
+   "q": "Espetada",
+   "opts": [],
+   "ok": 0,
+   "why": "Fleischstücke am Spieß, über dem Feuer gegrillt",
+   "note": "",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  },
+  "ru": {
+   "kick": "МАДЕЙРСКОЕ СЛОВО ДНЯ · еда",
+   "q": "Espetada",
+   "opts": [],
+   "ok": 0,
+   "why": "Эспетада: кусочки мяса на вертеле, жаренные на костре",
+   "note": "",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  }
+ },
+ {
+  "id": "papagaio_word_semilha",
+  "brand": "papagaio",
+  "card": 1,
+  "bg": null,
+  "en": {
+   "kick": "MADEIRAN WORD OF THE DAY · food",
+   "q": "Semilha",
+   "opts": [],
+   "ok": 0,
+   "why": "Potato (not sweet potato); slap on the torso",
+   "note": "",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  },
+  "pt": {
+   "kick": "PALAVRA MADEIRENSE DO DIA · comida",
+   "q": "Semilha",
+   "opts": [],
+   "ok": 0,
+   "why": "Batata (não a batata-doce)",
+   "note": "",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  },
+  "de": {
+   "kick": "MADEIRA-WORT DES TAGES · Essen",
+   "q": "Semilha",
+   "opts": [],
+   "ok": 0,
+   "why": "Kartoffel (keine Süßkartoffel); Schlag auf den Oberkörper",
+   "note": "",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  },
+  "ru": {
+   "kick": "МАДЕЙРСКОЕ СЛОВО ДНЯ · еда",
+   "q": "Semilha",
+   "opts": [],
+   "ok": 0,
+   "why": "Картофель (не батат); удар рукой по туловищу",
+   "note": "",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  }
+ },
+ {
+  "id": "papagaio_word_amece",
+  "brand": "papagaio",
+  "card": 1,
+  "bg": null,
+  "en": {
+   "kick": "MADEIRAN WORD OF THE DAY · speech",
+   "q": "Amecê",
+   "opts": [],
+   "ok": 0,
+   "why": "You (polite address, from old 'Vossa Mercê', 'your grace')",
+   "note": "",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  },
+  "pt": {
+   "kick": "PALAVRA MADEIRENSE DO DIA · linguagem",
+   "q": "Amecê",
+   "opts": [],
+   "ok": 0,
+   "why": "Você (do antigo «Vossa Mercê»)",
+   "note": "",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  },
+  "de": {
+   "kick": "MADEIRA-WORT DES TAGES · Sprache",
+   "q": "Amecê",
+   "opts": [],
+   "ok": 0,
+   "why": "Ihr, Euer Gnaden (höfliche Anrede, vom alten ‚Vossa Mercê‘)",
+   "note": "",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  },
+  "ru": {
+   "kick": "МАДЕЙРСКОЕ СЛОВО ДНЯ · речь",
+   "q": "Amecê",
+   "opts": [],
+   "ok": 0,
+   "why": "Вы, ваша милость (вежливое обращение, от старинного 'Vossa Mercê')",
+   "note": "",
+   "src": "Vocabulário Popular da Madeira (1950) · PapaGaio"
+  }
+ }
+]

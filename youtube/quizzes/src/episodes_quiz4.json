@@ -1,0 +1,404 @@
+[
+ {
+  "id": "lunario_clock_lisbon_1993",
+  "brand": "lunario",
+  "bg": null,
+  "en": {
+   "kick": "LUNÁRIO SKY QUIZ",
+   "q": "Born in Lisbon in July 1993. What were the clocks set to?",
+   "opts": [
+    "UTC+0",
+    "UTC+1",
+    "UTC+2"
+   ],
+   "ok": 2,
+   "why": "Portugal kept Central European time from 1992 to 1996.",
+   "src": "Lunário · azenha.ai/lunario"
+  },
+  "pt": {
+   "kick": "QUIZ DO CÉU · LUNÁRIO",
+   "q": "Nasceu em Lisboa em julho de 1993. Que hora marcavam os relógios?",
+   "opts": [
+    "UTC+0",
+    "UTC+1",
+    "UTC+2"
+   ],
+   "ok": 2,
+   "why": "Portugal seguiu a hora da Europa Central de 1992 a 1996.",
+   "src": "Lunário · azenha.ai/lunario"
+  },
+  "de": {
+   "kick": "HIMMELSQUIZ · LUNÁRIO",
+   "q": "Geboren in Lissabon im Juli 1993. Welche Zeit zeigten die Uhren?",
+   "opts": [
+    "UTC+0",
+    "UTC+1",
+    "UTC+2"
+   ],
+   "ok": 2,
+   "why": "Portugal hatte von 1992 bis 1996 mitteleuropäische Zeit.",
+   "src": "Lunário · azenha.ai/lunario"
+  },
+  "ru": {
+   "kick": "КВИЗ О НЕБЕ · LUNÁRIO",
+   "q": "Рождён в Лиссабоне в июле 1993-го. По какому времени шли часы?",
+   "opts": [
+    "UTC+0",
+    "UTC+1",
+    "UTC+2"
+   ],
+   "ok": 2,
+   "why": "С 1992 по 1996 год Португалия жила по центральноевропейскому времени.",
+   "src": "Lunário · azenha.ai/lunario"
+  }
+ },
+ {
+  "id": "lunario_clock_funchal_1993",
+  "brand": "lunario",
+  "bg": null,
+  "en": {
+   "kick": "LUNÁRIO SKY QUIZ",
+   "q": "Same month, July 1993, but in Funchal. The clocks?",
+   "opts": [
+    "UTC+1",
+    "UTC+2",
+    "UTC+3"
+   ],
+   "ok": 0,
+   "why": "UTC+1: Madeira did not follow the mainland. An hour wrong moves the ascendant by roughly a whole sign.",
+   "src": "Lunário · azenha.ai/lunario"
+  },
+  "pt": {
+   "kick": "QUIZ DO CÉU · LUNÁRIO",
+   "q": "O mesmo mês, julho de 1993, mas no Funchal. Os relógios?",
+   "opts": [
+    "UTC+1",
+    "UTC+2",
+    "UTC+3"
+   ],
+   "ok": 0,
+   "why": "UTC+1: a Madeira não acompanhou o continente. Uma hora de erro move o ascendente quase um signo inteiro.",
+   "src": "Lunário · azenha.ai/lunario"
+  },
+  "de": {
+   "kick": "HIMMELSQUIZ · LUNÁRIO",
+   "q": "Gleicher Monat, Juli 1993, aber in Funchal. Die Uhren?",
+   "opts": [
+    "UTC+1",
+    "UTC+2",
+    "UTC+3"
+   ],
+   "ok": 0,
+   "why": "UTC+1: Madeira folgte dem Festland nicht. Eine Stunde Fehler verschiebt den Aszendenten um fast ein Zeichen.",
+   "src": "Lunário · azenha.ai/lunario"
+  },
+  "ru": {
+   "kick": "КВИЗ О НЕБЕ · LUNÁRIO",
+   "q": "Тот же июль 1993-го, но в Фуншале. Часы?",
+   "opts": [
+    "UTC+1",
+    "UTC+2",
+    "UTC+3"
+   ],
+   "ok": 0,
+   "why": "UTC+1: Мадейра не перешла вслед за континентом. Ошибка на час сдвигает асцендент почти на целый знак.",
+   "src": "Lunário · azenha.ai/lunario"
+  }
+ },
+ {
+  "id": "lunario_clock_lisbon_1900",
+  "brand": "lunario",
+  "bg": null,
+  "en": {
+   "kick": "LUNÁRIO SKY QUIZ",
+   "q": "Lisbon, 1900. What time zone were the clocks on?",
+   "opts": [
+    "UTC+0",
+    "UTC−0:36:45",
+    "UTC+1"
+   ],
+   "ok": 1,
+   "why": "No standard time yet: clocks kept the town's own Sun.",
+   "src": "Lunário · azenha.ai/lunario"
+  },
+  "pt": {
+   "kick": "QUIZ DO CÉU · LUNÁRIO",
+   "q": "Lisboa, 1900. Em que fuso estavam os relógios?",
+   "opts": [
+    "UTC+0",
+    "UTC−0:36:45",
+    "UTC+1"
+   ],
+   "ok": 1,
+   "why": "Ainda não havia hora legal: os relógios seguiam o Sol da cidade.",
+   "src": "Lunário · azenha.ai/lunario"
+  },
+  "de": {
+   "kick": "HIMMELSQUIZ · LUNÁRIO",
+   "q": "Lissabon, 1900. Welche Zeitzone hatten die Uhren?",
+   "opts": [
+    "UTC+0",
+    "UTC−0:36:45",
+    "UTC+1"
+   ],
+   "ok": 1,
+   "why": "Noch keine Normalzeit: Die Uhren folgten der Sonne der Stadt.",
+   "src": "Lunário · azenha.ai/lunario"
+  },
+  "ru": {
+   "kick": "КВИЗ О НЕБЕ · LUNÁRIO",
+   "q": "Лиссабон, 1900 год. В каком часовом поясе шли часы?",
+   "opts": [
+    "UTC+0",
+    "UTC−0:36:45",
+    "UTC+1"
+   ],
+   "ok": 1,
+   "why": "Единого времени ещё не было: часы шли по солнцу своего города.",
+   "src": "Lunário · azenha.ai/lunario"
+  }
+ },
+ {
+  "id": "lunario_two_zodiacs",
+  "brand": "lunario",
+  "bg": null,
+  "en": {
+   "kick": "LUNÁRIO SKY QUIZ",
+   "q": "How far apart have the Western and the Indian zodiac drifted?",
+   "opts": [
+    "About 2°",
+    "About 24°",
+    "About 90°"
+   ],
+   "ok": 1,
+   "why": "Tropical and sidereal signs: about 24° apart. Lunário shows both side by side.",
+   "src": "Lunário · azenha.ai/lunario"
+  },
+  "pt": {
+   "kick": "QUIZ DO CÉU · LUNÁRIO",
+   "q": "Quanto se afastaram o zodíaco ocidental e o indiano?",
+   "opts": [
+    "Cerca de 2°",
+    "Cerca de 24°",
+    "Cerca de 90°"
+   ],
+   "ok": 1,
+   "why": "Signos tropicais e siderais: cerca de 24° de diferença. O Lunário mostra os dois lado a lado.",
+   "src": "Lunário · azenha.ai/lunario"
+  },
+  "de": {
+   "kick": "HIMMELSQUIZ · LUNÁRIO",
+   "q": "Wie weit sind westlicher und indischer Tierkreis auseinandergedriftet?",
+   "opts": [
+    "Etwa 2°",
+    "Etwa 24°",
+    "Etwa 90°"
+   ],
+   "ok": 1,
+   "why": "Tropische und siderische Zeichen: etwa 24° auseinander. Lunário zeigt beide nebeneinander.",
+   "src": "Lunário · azenha.ai/lunario"
+  },
+  "ru": {
+   "kick": "КВИЗ О НЕБЕ · LUNÁRIO",
+   "q": "Насколько разошлись западный и индийский зодиаки?",
+   "opts": [
+    "Около 2°",
+    "Около 24°",
+    "Около 90°"
+   ],
+   "ok": 1,
+   "why": "Тропические и сидерические знаки: около 24°. Lunário показывает оба рядом.",
+   "src": "Lunário · azenha.ai/lunario"
+  }
+ },
+ {
+  "id": "lunario_four_minutes",
+  "brand": "lunario",
+  "bg": null,
+  "en": {
+   "kick": "LUNÁRIO SKY QUIZ",
+   "q": "A birth time is 4 minutes off. How far does the ascendant move?",
+   "opts": [
+    "Not at all",
+    "About one degree",
+    "A whole sign"
+   ],
+   "ok": 1,
+   "why": "About a whole degree. Without a birth time, Lunário leaves the houses out rather than guess.",
+   "src": "Lunário · azenha.ai/lunario"
+  },
+  "pt": {
+   "kick": "QUIZ DO CÉU · LUNÁRIO",
+   "q": "A hora de nascimento tem 4 minutos de erro. Quanto se move o ascendente?",
+   "opts": [
+    "Nada",
+    "Cerca de um grau",
+    "Um signo inteiro"
+   ],
+   "ok": 1,
+   "why": "Cerca de um grau inteiro. Sem hora de nascimento, o Lunário não mostra as casas em vez de adivinhar.",
+   "src": "Lunário · azenha.ai/lunario"
+  },
+  "de": {
+   "kick": "HIMMELSQUIZ · LUNÁRIO",
+   "q": "Die Geburtszeit ist 4 Minuten falsch. Wie weit wandert der Aszendent?",
+   "opts": [
+    "Gar nicht",
+    "Etwa ein Grad",
+    "Ein ganzes Zeichen"
+   ],
+   "ok": 1,
+   "why": "Etwa ein ganzes Grad. Ohne Geburtszeit lässt Lunário die Häuser weg, statt zu raten.",
+   "src": "Lunário · azenha.ai/lunario"
+  },
+  "ru": {
+   "kick": "КВИЗ О НЕБЕ · LUNÁRIO",
+   "q": "Время рождения ошибочно на 4 минуты. Насколько сдвинется асцендент?",
+   "opts": [
+    "Никак",
+    "Примерно на градус",
+    "На целый знак"
+   ],
+   "ok": 1,
+   "why": "Примерно на градус. Без времени рождения Lunário не показывает дома, а не угадывает.",
+   "src": "Lunário · azenha.ai/lunario"
+  }
+ },
+ {
+  "id": "lunario_almanac",
+  "brand": "lunario",
+  "bg": null,
+  "en": {
+   "kick": "LUNÁRIO SKY QUIZ",
+   "q": "The Lunário Perpétuo told Portuguese households when to sow. For how long?",
+   "opts": [
+    "About ten years",
+    "About a century",
+    "Three centuries"
+   ],
+   "ok": 2,
+   "why": "For three centuries: when the Moon turned, when to sow, what the sky had in store. Lunário is named after it.",
+   "src": "Lunário · azenha.ai/lunario"
+  },
+  "pt": {
+   "kick": "QUIZ DO CÉU · LUNÁRIO",
+   "q": "O Lunário Perpétuo dizia às famílias portuguesas quando semear. Durante quanto tempo?",
+   "opts": [
+    "Cerca de dez anos",
+    "Cerca de um século",
+    "Três séculos"
+   ],
+   "ok": 2,
+   "why": "Durante três séculos: quando a Lua mudava, quando semear, o que o céu reservava. O Lunário tem o seu nome.",
+   "src": "Lunário · azenha.ai/lunario"
+  },
+  "de": {
+   "kick": "HIMMELSQUIZ · LUNÁRIO",
+   "q": "Das Lunário Perpétuo sagte portugiesischen Haushalten, wann man sät. Wie lange?",
+   "opts": [
+    "Etwa zehn Jahre",
+    "Etwa ein Jahrhundert",
+    "Drei Jahrhunderte"
+   ],
+   "ok": 2,
+   "why": "Drei Jahrhunderte lang: wann der Mond wechselte, wann man sät. Lunário ist danach benannt.",
+   "src": "Lunário · azenha.ai/lunario"
+  },
+  "ru": {
+   "kick": "КВИЗ О НЕБЕ · LUNÁRIO",
+   "q": "«Lunário Perpétuo» подсказывал португальским семьям, когда сеять. Сколько времени?",
+   "opts": [
+    "Около десяти лет",
+    "Около века",
+    "Три века"
+   ],
+   "ok": 2,
+   "why": "Три века: когда меняется Луна, когда сеять, что сулит небо. Lunário назван в его честь.",
+   "src": "Lunário · azenha.ai/lunario"
+  }
+ },
+ {
+  "id": "lunario_stars",
+  "brand": "lunario",
+  "bg": null,
+  "card": 1,
+  "en": {
+   "kick": "SKY FACT",
+   "q": "15,598",
+   "opts": [],
+   "ok": 0,
+   "why": "stars down to magnitude 7, with 89 constellations drawn star by star",
+   "note": "Hold the phone up and the screen matches the sky. Fully offline.",
+   "src": "Lunário · azenha.ai/lunario"
+  },
+  "pt": {
+   "kick": "FACTO DO CÉU",
+   "q": "15 598",
+   "opts": [],
+   "ok": 0,
+   "why": "estrelas até à magnitude 7, com 89 constelações desenhadas estrela a estrela",
+   "note": "Aponte o telemóvel ao céu e o ecrã acompanha-o. Sem internet.",
+   "src": "Lunário · azenha.ai/lunario"
+  },
+  "de": {
+   "kick": "HIMMELSFAKT",
+   "q": "15.598",
+   "opts": [],
+   "ok": 0,
+   "why": "Sterne bis Größenklasse 7, 89 Sternbilder Stern für Stern gezeichnet",
+   "note": "Halte das Handy hoch, und der Bildschirm zeigt den Himmel. Ganz offline.",
+   "src": "Lunário · azenha.ai/lunario"
+  },
+  "ru": {
+   "kick": "ФАКТ О НЕБЕ",
+   "q": "15 598",
+   "opts": [],
+   "ok": 0,
+   "why": "звёзд до 7-й величины и 89 созвездий, прорисованных звезда за звездой",
+   "note": "Подними телефон — и экран совпадёт с небом. Без интернета.",
+   "src": "Lunário · azenha.ai/lunario"
+  }
+ },
+ {
+  "id": "lunario_polaris",
+  "brand": "lunario",
+  "bg": null,
+  "card": 1,
+  "en": {
+   "kick": "SKY FACT",
+   "q": "Polaris",
+   "opts": [],
+   "ok": 0,
+   "why": "Find your latitude the way a pilot did in 1500",
+   "note": "Take the sight, and Lunário tells you how many nautical miles you missed by.",
+   "src": "Lunário · azenha.ai/lunario"
+  },
+  "pt": {
+   "kick": "FACTO DO CÉU",
+   "q": "Polaris",
+   "opts": [],
+   "ok": 0,
+   "why": "Encontre a sua latitude como um piloto em 1500",
+   "note": "Faça a medição, e o Lunário diz quantas milhas náuticas falhou.",
+   "src": "Lunário · azenha.ai/lunario"
+  },
+  "de": {
+   "kick": "HIMMELSFAKT",
+   "q": "Polaris",
+   "opts": [],
+   "ok": 0,
+   "why": "Finde deine Breite wie ein Lotse um 1500",
+   "note": "Mach die Messung, und Lunário sagt dir, um wie viele Seemeilen du daneben lagst.",
+   "src": "Lunário · azenha.ai/lunario"
+  },
+  "ru": {
+   "kick": "ФАКТ О НЕБЕ",
+   "q": "Polaris",
+   "opts": [],
+   "ok": 0,
+   "why": "Определи широту так, как это делал штурман в 1500 году",
+   "note": "Сделай замер — и Lunário скажет, на сколько морских миль ты ошибся.",
+   "src": "Lunário · azenha.ai/lunario"
+  }
+ }
+]
