@@ -3,7 +3,7 @@
 ## Files
 | What | File | Where in YouTube Studio |
 |---|---|---|
-| Video | `ativa_pr23_levada_da_azenha_slow_walk_1920x1080.mp4` (4:56) | Create → Upload |
+| Video | `ativa_pr23_levada_da_azenha_slow_walk_1920x1080.mp4` (5:04) | Create → Upload |
 | Thumbnail | `thumb_pr23_slow_walk_1280x720.jpg` | Details → Thumbnail |
 | Subtitles | `ativa_pr23_levada_da_azenha_slow_walk_1920x1080.en.srt`, plus `.pt.srt` (Portuguese (Portugal)), `.de.srt`, `.ru.srt` | Subtitles → Add language → Upload file → With timing |
 
@@ -19,7 +19,7 @@ Backup titles for "Test & compare":
 
 ## Description
 ```
-A slow, quiet walk along PR 23, the Levada da Azenha in Caniço, Madeira: 1.3 km, about 20 minutes, past a stone washhouse, a channel cut into volcanic rock, and the ruins of the azenha — the water mill this levada is named after. Our studio, Azenha.AI, carries its name.
+A slow, quiet walk along PR 23, the Levada da Azenha in Caniço, Madeira: 1.3 km, about 20 minutes, past a stone washhouse, a channel cut into volcanic rock, the stone arch of the Ponte da Azenha, and the ruins of the azenha — the water mill this levada is named after. Our studio, Azenha.AI, carries its name.
 
 No talking: the stories are on screen. Subtitles in English, Portuguese, German and Russian. Filmed on 30 November 2026.
 
@@ -42,14 +42,15 @@ Chapters
 1:55 Rota da Azenha: a cultural route
 2:09 Point 2: dug into volcanic slag
 2:23 The levadeiro's path
-2:37 Point 4: the azenha, the mill behind the name
-2:57 Why the studio is called Azenha
-3:20 Check the status before you go
-3:34 Getting to PR 23
-3:47 Point 5: the terrace walls
-4:01 After sugar came the vine
-4:15 Ponte das Capitanias: a border on the stream
-4:35 Madeira Ativa
+2:37 Point 3: Ponte da Azenha, the stone arch bridge
+2:45 Point 4: the azenha, the mill behind the name
+3:05 Why the studio is called Azenha
+3:28 Check the status before you go
+3:41 Getting to PR 23
+3:55 Point 5: the terrace walls
+4:09 After sugar came the vine
+4:23 Point 6: Ponte das Capitanias, the border bridge
+4:43 Madeira Ativa
 
 PR 23 at a glance (official trail board): 1.3 km · 20 min · 271–304 m · from the ER 204 road at Azenha to the Caminho Velho do Castelo. Buses 110, 113 and 155 stop near the start. No entry fee.
 
@@ -67,7 +68,7 @@ Music: "COTTAGECORE" by lindseysewell and "Calm Game Music 1" by Airwolf89 (CC0,
 - **Category:** Travel & Events. **Video language:** English.
 - **Altered or synthetic content:** No. Real footage with programmatic graphics and no voice.
 - **Playlist:** "Madeira Levadas & Trails, PR by PR (Madeira Ativa)".
-- **End screen:** the last 20 s, from 4:35, sits over the Madeira Ativa end card. Use "Subscribe" plus the water mills documentary (`azenha_water_mills_of_madeira`, 18.12) if it is out.
+- **End screen:** the last 20 s, from 4:43, sits over the Madeira Ativa end card. Use "Subscribe" plus the water mills documentary (`azenha_water_mills_of_madeira`, 18.12) if it is out.
 - **Cards:** at 0:46 ("Azenha means water mill"), a link to the water mills documentary.
 - **Visibility:** schedule for Tue 29.12, 19:00 (Lisbon). That is the proposed date in the calendar.
 

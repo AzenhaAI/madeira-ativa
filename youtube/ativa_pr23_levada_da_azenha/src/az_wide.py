@@ -10,9 +10,9 @@ SPEED, XF, END, FW, FH = 0.6, 1.2, 20.0, 1920, 1080
 URL = "https://azenha.ai/ativa/?utm_source=youtube&utm_medium=video&utm_campaign=azenhawalk"
 CR, YE, GR, BL, RD = "#f5f2ea", "#ffd229", "#8fd3a6", "#8ecff0", "#d64545"
 plan = {w["key"]: w for w in json.load(open(f"{H}/plan.json"))}
-ORDER = ["intro", "start", "wash", "hills1", "wall", "monstera", "terraces", "hills2", "gardens", "houses", "rock", "overhang", "fall", "mill", "stones",
+ORDER = ["intro", "start", "wash", "hills1", "wall", "monstera", "terraces", "hills2", "gardens", "houses", "rock", "overhang", "archsign", "fall", "mill", "stones",
          "rail", "water", "green", "walls", "curve", "capit", "bridge"]
-STILL = {"intro": (f"{SP}/alb2/fr/b/020.png", 7.0), "capit": (f"{SP}/alb2/fr/capit.png", 9.0)}
+STILL = {"intro": (f"{SP}/alb2/fr/b/020.png", 7.0), "capit": (f"{SP}/alb2/fr/capit.png", 9.0), "archsign": (f"{SP}/alb2/fr/ponte_azenha_full.png", 9.0)}
 dur = {k: (STILL[k][1] if k in STILL else plan[k]["dur"] / SPEED) for k in ORDER}
 offs, t = {}, 0.0
 for k in ORDER: offs[k] = t; t += dur[k] - XF
@@ -23,7 +23,7 @@ PROF = []; H_ = H; _H = H
 src = open(f"{LF}/facts2.py").read(); code = src[src.index("def icon("):src.index("FD = ")]
 H = LF; exec(code); H = _H
 base_viz = viz
-POI = ["Stone washhouse", "Well dug into volcanic slag", "Stone bridge with a round arch", "Ruins of a water mill", "Terrace walls in stone", "Wooden bridge"]
+POI = ["Stone washhouse", "Well dug into volcanic slag", "Ponte da Azenha, arch bridge", "Ruins of a water mill", "Terrace walls in stone", "Ponte das Capitanias"]
 POI_PT = ["Lavadouro de pedra", "Poço escavado na escória vulcânica", "Ponte de pedra em arco romano", "Ruínas do moinho", "Muros de socalcos em pedra", "Ponte de tabuleiro em madeira"]
 
 

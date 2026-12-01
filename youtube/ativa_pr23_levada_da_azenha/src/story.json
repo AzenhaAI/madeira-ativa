@@ -180,6 +180,21 @@
   }
  },
  {
+  "scene": "archsign",
+  "icon": "landmark",
+  "viz": "poi3",
+  "ch": "Point 3: Ponte da Azenha, the stone arch bridge",
+  "k": "Point 3 of 6",
+  "h": "Ponte da Azenha",
+  "b": "A stone bridge with a round arch carries the levada over the Vale Paraíso stream. Its water once drove several azenhas.",
+  "srt": {
+   "en": "Point 3 of 6: Ponte da Azenha. A stone bridge with a round arch carries the levada over the Vale Paraíso stream. Its water once drove several azenhas.",
+   "pt": "Ponto 3 de 6: a Ponte da Azenha. Uma ponte de pedra em arco leva a levada sobre o Córrego do Vale Paraíso. A sua água movia outrora várias azenhas.",
+   "de": "Punkt 3 von 6: Ponte da Azenha. Eine steinerne Bogenbrücke trägt die Levada über den Bach Vale Paraíso. Ihr Wasser trieb einst mehrere Azenhas an.",
+   "ru": "Точка 3 из 6: Ponte da Azenha. Каменный арочный мост несёт леваду над ручьём Вале-Параизу. Её вода когда-то крутила несколько азений."
+  }
+ },
+ {
   "scene": "fall",
   "span": 2,
   "icon": "cog",
@@ -215,7 +230,7 @@
   "scene": "rail",
   "icon": "wheat",
   "viz": "sugar",
-  "ch": "White gold: sugar and water mills",
+  "ch": null,
   "k": "White gold",
   "h": "Europe's first sugar island",
   "b": "Cane loved the warm south coast. Water-driven mills crushed it, and Funchal sugar reached Flanders and Venice.",
@@ -290,30 +305,30 @@
   "scene": "capit",
   "icon": "split",
   "viz": "capit",
-  "ch": "Ponte das Capitanias: a border on the stream",
-  "k": "Ponte das Capitanias",
-  "h": "A border between two captaincies",
-  "b": "The Caniço stream drew the line between the captaincies of Funchal and Machico, the island's first divisions.",
+  "ch": "Point 6: Ponte das Capitanias, the border bridge",
+  "k": "Point 6 of 6",
+  "h": "Ponte das Capitanias",
+  "b": "The bridge over the Caniço stream, which drew the line between the captaincies of Funchal and Machico, the island's first divisions.",
   "srt": {
-   "en": "Ponte das Capitanias: the Caniço stream drew the line between the captaincies of Funchal and Machico, the island's first divisions.",
-   "pt": "Ponte das Capitanias: a Ribeira do Caniço traçava a linha divisória entre as capitanias do Funchal e de Machico.",
-   "de": "Ponte das Capitanias: Der Bach von Caniço bildete die Grenze zwischen den Kapitanien Funchal und Machico, den ersten Teilungen der Insel.",
-   "ru": "Ponte das Capitanias: ручей Канису был границей между капитаниями Фуншал и Машику, первыми округами острова."
+   "en": "Point 6 of 6: Ponte das Capitanias. The bridge crosses the Caniço stream, which drew the line between the captaincies of Funchal and Machico.",
+   "pt": "Ponto 6 de 6: a Ponte das Capitanias. A ponte atravessa a Ribeira do Caniço, que traçava a linha divisória entre as capitanias do Funchal e de Machico.",
+   "de": "Punkt 6 von 6: Ponte das Capitanias. Die Brücke überquert den Bach von Caniço, der die Grenze zwischen den Kapitanien Funchal und Machico bildete.",
+   "ru": "Точка 6 из 6: Ponte das Capitanias. Мост пересекает ручей Канису, который был границей между капитаниями Фуншал и Машику."
   }
  },
  {
   "scene": "bridge",
   "icon": "milestone",
   "viz": "poi6",
-  "ch": "Point 6: the wooden bridge",
-  "k": "Point 6 of 6",
-  "h": "The wooden bridge",
-  "b": "Ponte de tabuleiro em madeira: the last point on the board, before the Caminho Velho do Castelo.",
+  "ch": null,
+  "k": "The crossing",
+  "h": "Over the wooden deck",
+  "b": "The board lists it as a wooden-deck bridge. Beyond it, the trail climbs to the Caminho Velho do Castelo.",
   "srt": {
-   "en": "Point 6 of 6: the wooden bridge, the last point on the board before the Caminho Velho do Castelo.",
-   "pt": "Ponto 6 de 6: a ponte de tabuleiro em madeira, o último ponto antes do Caminho Velho do Castelo.",
-   "de": "Punkt 6 von 6: die Holzbrücke, der letzte Punkt auf der Tafel vor dem Caminho Velho do Castelo.",
-   "ru": "Точка 6 из 6: деревянный мост, последняя точка на щите перед Caminho Velho do Castelo."
+   "en": "The crossing: the board lists it as a wooden-deck bridge. Beyond it, the trail climbs to the Caminho Velho do Castelo.",
+   "pt": "A travessia: o painel indica uma ponte de tabuleiro em madeira. Depois, o percurso sobe até ao Caminho Velho do Castelo.",
+   "de": "Die Überquerung: Die Tafel nennt sie eine Brücke mit Holzdeck. Dahinter steigt der Weg zum Caminho Velho do Castelo an.",
+   "ru": "Переправа: на щите это мост с деревянным настилом. За ним тропа поднимается к Caminho Velho do Castelo."
   }
  }
 ]

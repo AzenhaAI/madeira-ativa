@@ -7,7 +7,7 @@ PR 23 is an **official trail**: the board with the PR code and the tile "Vereda 
 ## Files
 | File | Format | Length | What it is |
 |---|---|---|---|
-| `ativa_pr23_levada_da_azenha_slow_walk_1920x1080.mp4` | 16:9 | 4:56 | Slow walk with 21 story cards and infographics, music only. Subtitles `.en/.pt/.de/.ru.srt`, chapters `*_chapters.txt`, thumbnail `thumb_pr23_slow_walk_1280x720.jpg`. Full YouTube kit in `UPLOAD.md` |
+| `ativa_pr23_levada_da_azenha_slow_walk_1920x1080.mp4` | 16:9 | 5:04 | Slow walk with 22 story cards and infographics, music only. Subtitles `.en/.pt/.de/.ru.srt`, chapters `*_chapters.txt`, thumbnail `thumb_pr23_slow_walk_1280x720.jpg`. Full YouTube kit in `UPLOAD.md` |
 | `pr23_levada_da_azenha_story_{en,pt,de,ru}_1080x1920.mp4` + `.srt` | 9:16 | 0:52 | Voiced story "The levada we are named after" |
 | `azenha_studio_why_the_name_{en,pt,de,ru}_1080x1920.mp4` + `.srt` | 9:16 | 0:29 | Studio short "Why we are called Azenha", with a studio-branded end card |
 | `pr23_guess_the_trail_{en,pt,de,ru}_1080x1920.mp4` | 9:16 | 0:24 | Quiz: 4 clues, then the tile as the answer. Music only |
@@ -22,6 +22,7 @@ PR 23 is an **official trail**: the board with the PR code and the tile "Vereda 
   - from the ER 204 road at Azenha to the Caminho Velho do Castelo;
   - six points of interest: stone washhouse; well dug into volcanic slag; stone bridge with a round arch; mill ruins; terrace walls in rough and dressed stone; wooden bridge.
 - **Plaque at the start, in the footage:** "Percurso Cultural · Rota da Azenha · Veredas do Caniço", an initiative of the parish of Caniço.
+- **Panel "Ponte da Azenha", in the footage:** the stone bridge carries the levada over the Córrego do Vale Paraíso; its water once drove several azenhas ("várias azenhas").
 - **Panel "Ponte das Capitanias", in the footage:** the Ribeira do Caniço drew the dividing line between the captaincies of Funchal and Machico.
 - **Madeira Ativa, PR 23 record:** status open; no entry fee; bus lines 110, 113 and 155 near the start; parking 69 m away. The app lists 0.9 km of mapped path, so the videos use the board's 1.3 km.
 - **Madeira Ativa, history page:** levadas (1460s, over 3,000 km, by hand), terraces, rain and farms, sugar, wine and 1776, flowers, the levadeiro.
@@ -45,7 +46,7 @@ PR 23 is an **official trail**: the board with the PR code and the tile "Vereda 
 
 ## Before posting
 - Check PR 23's status in Madeira Ativa on the day. The videos say "PR 23 is open".
-- The point "stone bridge with a round arch" is listed on the board, but the videos do not point at it: its place in the footage could not be identified.
+- Point 3 is the Ponte da Azenha at 5:44 of the original footage, and point 6 is the Ponte das Capitanias at 9:42; both are identified by their on-trail panels.
 
 ## Rebuild
 1. `src/pick.py` writes `plan.json`; `src/seg.py <key> wide|tall` renders the slow-motion segments (`PLAN=plan_tall.json` for the vertical ones).
