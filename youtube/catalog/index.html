@@ -1,0 +1,168 @@
+<meta charset="utf-8">
+<title>Видеотека Azenha.AI</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout: a review desk — sticky filter bar, then sections of thumbnail cards; links open GitHub's player */
+:root {
+  --bg: #eef0ea; --surface: #ffffff; --ink: #17251e; --muted: #5d6b63; --line: #d5dbd3;
+  --brand: #16382a; --gold: #8a6d12; --gold-bg: #f4ecd2; --red: #a4271b; --red-bg: #f8e3df; --amber: #8a5a00; --amber-bg: #fbefd6;
+  --chip: #e4e9e2;
+  --f-display: "Space Grotesk", "Helvetica Neue", Arial, sans-serif;
+  --f-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0e1b15; --surface: #15291f; --ink: #eae3d2; --muted: #a3ada5; --line: #2a4034;
+  --brand: #c9a227; --gold: #d9b543; --gold-bg: #3a3214; --red: #ff9b8e; --red-bg: #4a1f1a; --amber: #f3c46a; --amber-bg: #3d2f12; --chip: #20382b; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0e1b15; --surface: #15291f; --ink: #eae3d2; --muted: #a3ada5; --line: #2a4034;
+  --brand: #c9a227; --gold: #d9b543; --gold-bg: #3a3214; --red: #ff9b8e; --red-bg: #4a1f1a; --amber: #f3c46a; --amber-bg: #3d2f12; --chip: #20382b; color-scheme: dark }
+* { box-sizing: border-box }
+body { background: var(--bg); color: var(--ink); font-family: var(--f-body); font-size: 15px; line-height: 1.5;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 0 48px }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg) }
+.wrap { max-width: 1180px; margin: 0 auto }
+header.top { padding-block: 28px 8px; display: grid; gap: 10px }
+h1 { font-family: var(--f-display); font-weight: 700; font-size: clamp(28px, 5vw, 42px); line-height: 1.05; margin: 0; letter-spacing: -0.01em; color: var(--brand); text-wrap: balance }
+.lead { margin: 0; max-width: 68ch; color: var(--muted) }
+.lead b { color: var(--ink); font-weight: 600 }
+.bar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--bg); padding-block: 10px; border-bottom: 1px solid var(--line); display: grid; gap: 8px }
+.bar > * { min-width: 0 }
+.tabs { max-width: 100%; display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; padding-bottom: 2px }
+.tabs::-webkit-scrollbar { display: none }
+.tab { flex: none; border: 1px solid var(--line); background: var(--surface); color: var(--ink); font: 500 13px var(--f-body); padding: 6px 12px; border-radius: 999px; cursor: pointer; white-space: nowrap }
+.tab[aria-pressed="true"] { background: var(--brand); border-color: var(--brand); color: var(--bg) }
+.tab .c { opacity: .65; margin-left: 4px; font-variant-numeric: tabular-nums }
+.row2 { display: flex; gap: 8px; flex-wrap: wrap; align-items: center }
+#q { flex: 1 1 220px; min-width: 0; font: 15px var(--f-body); padding: 8px 12px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); color: var(--ink) }
+.tog { display: inline-flex; gap: 6px; align-items: center; font-size: 13px; color: var(--muted); cursor: pointer; user-select: none }
+.tog input { accent-color: var(--brand) }
+:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px }
+section.sec { padding-top: 26px }
+.sec h2 { font-family: var(--f-display); font-weight: 700; font-size: 22px; margin: 0 0 4px; color: var(--ink) }
+.sec .hint { margin: 0 0 14px; color: var(--muted); font-size: 14px; max-width: 75ch }
+.grid { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)) }
+.card { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 12px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 10px }
+.card.off { border-color: var(--red); background: linear-gradient(var(--red-bg), var(--red-bg)) padding-box }
+.card.off .th img { filter: grayscale(1) opacity(.55) }
+.th { display: block; align-self: start; border-radius: 8px; overflow: hidden; background: var(--chip); position: relative }
+.th img { display: block; width: 100%; height: 100%; object-fit: cover }
+.th.v { width: 84px; aspect-ratio: 9/16 }
+.th.h { width: 132px; aspect-ratio: 16/9 }
+.th .dur { position: absolute; right: 4px; bottom: 4px; background: rgba(0,0,0,.72); color: #fff; font: 600 11px var(--f-body); padding: 1px 5px; border-radius: 4px; font-variant-numeric: tabular-nums }
+.body { min-width: 0; display: grid; gap: 6px; align-content: start }
+.t { font-weight: 600; font-size: 15px; line-height: 1.3; margin: 0; overflow-wrap: anywhere }
+.d { margin: 0; font-size: 13.5px; color: var(--muted); overflow-wrap: anywhere }
+.meta { display: flex; gap: 5px; flex-wrap: wrap }
+.pill { font-size: 11.5px; font-weight: 600; padding: 2px 7px; border-radius: 999px; background: var(--chip); color: var(--ink); white-space: nowrap; font-variant-numeric: tabular-nums }
+.pill.date { background: var(--gold-bg); color: var(--gold) }
+.pill.ai { background: var(--amber-bg); color: var(--amber) }
+.pill.off { background: var(--red); color: var(--surface) }
+.pill.chk { background: var(--amber-bg); color: var(--amber) }
+.note { font-size: 12.5px; color: var(--muted); border-left: 2px solid var(--line); padding-left: 8px; margin: 0; overflow-wrap: anywhere }
+.links { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 2px }
+.lk { display: inline-flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; font-size: 13px; font-weight: 600 }
+.lk a { color: var(--ink); text-decoration: none; padding: 5px 9px; display: inline-flex; align-items: center; gap: 4px }
+.lk a:first-child { background: var(--chip) }
+.lk a:hover { background: var(--brand); color: var(--bg) }
+.lk a.dl { padding: 5px 7px; color: var(--muted); border-left: 1px solid var(--line) }
+.lk svg { width: 14px; height: 14px }
+.file { font: 11px ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--muted); overflow-wrap: anywhere; margin: 0 }
+.empty { color: var(--muted); padding: 24px 0 }
+#status { color: var(--muted); font-size: 13px; padding-top: 16px }
+@media (max-width: 420px) { .th.v { width: 72px } .th.h { width: 112px } }
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important } }
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <h1>Видеотека Azenha.AI</h1>
+    <p class="lead">Все ролики, которые лежат в репозитории, с описанием и датой по календарю. <b>Нажмите на язык или на кадр</b> — файл скачается с GitHub: на телефоне он откроется в плеере, на компьютере ляжет в «Загрузки». Ничего из этого ещё не опубликовано.</p>
+    <p class="lead" id="sum">Загружаю список…</p>
+  </header>
+  <div class="bar">
+    <div class="tabs" id="tabs" role="toolbar" aria-label="Разделы"></div>
+    <div class="row2">
+      <input id="q" type="search" placeholder="Поиск: PR 23, Lunario, MIUT, кофе…" aria-label="Поиск по роликам">
+      <label class="tog"><input type="checkbox" id="dated"> только с датой публикации</label>
+      <label class="tog"><input type="checkbox" id="hideoff" checked> скрыть снятые</label>
+    </div>
+  </div>
+  <main id="main"></main>
+  <p id="status"></p>
+</div>
+
+<script>
+const SECS = [
+  ['long', 'Длинные видео', 'YouTube 16:9. Документальные ролики, длинные видео приложений и медленные прогулки. Многодорожечные файлы — один файл с 4 звуковыми дорожками для YouTube.'],
+  ['shorts', 'Шортсы: левады и PR 23', 'Вертикальные 9:16, по 4 языка. Ваша съёмка, людей в кадре нет, AI-метка не нужна.'],
+  ['micro', 'Микро-шортсы PR 23', '10–12 секунд: факты и «правда или нет». По одному в день с 23.12 по 16.1.'],
+  ['quiz', 'Квизы', '13–14 секунд: вопрос, отсчёт, ответ. Все цифры из данных приложений. Даты — с 17.1 по 16.3.'],
+  ['ready', 'Готовые шортсы приложений', 'Туры, «угадай», PapaGaio. Красные карточки сняты: в них ИИ-человек в кадре.'],
+  ['intro', 'Заставки и анимации', 'Интро перед длинными видео и трейлеры канала.'],
+  ['clips', 'Клипы-главы для соцсетей', '16:9 со вшитыми субтитрами, 20–120 секунд — LinkedIn, X, Telegram, Threads, Bluesky, Facebook.'],
+  ['weekly', 'Тропы недели', 'Собирается сам каждый понедельник из живого статуса троп.'],
+];
+const MON = { 1: 2027, 2: 2027, 3: 2027, 11: 2026, 12: 2026 };
+function dkey(it) {
+  const m = (it.dates[0] || '').match(/(\d{1,2})\.(\d{1,2})/);
+  if (!m) return 9e9; const d = +m[1], mo = +m[2];
+  return (MON[mo] || 2026) * 10000 + mo * 100 + d;
+}
+const fmt = s => Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0');
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const DL = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg>';
+let DATA = [], cur = 'all';
+function store(k, v) { try { v === undefined ? 0 : localStorage.setItem('vt_' + k, JSON.stringify(v)); return JSON.parse(localStorage.getItem('vt_' + k)); } catch (e) { return null } }
+
+function card(it) {
+  const pills = [`<span class="pill">${it.fmt}</span>`]
+    .concat(it.dates.map(d => `<span class="pill date">${esc(d)}</span>`))
+    .concat(it.ai ? ['<span class="pill ai">AI-метка</span>'] : [])
+    .concat(it.st === 'withdrawn' ? ['<span class="pill off">Снят</span>'] : it.st === 'check' ? ['<span class="pill chk">Проверить перед выходом</span>'] : []);
+  const links = it.links.map(l => `<span class="lk"><a href="${esc(l.dl)}" target="_blank" rel="noopener" title="Скачать ${esc(l.lg)}">${DL} ${esc(l.lg)}</a></span>`).join('');
+  return `<article class="card${it.st === 'withdrawn' ? ' off' : ''}">
+    <a class="th ${it.fmt === '9:16' ? 'v' : 'h'}" href="${esc(it.links[0].dl)}" target="_blank" rel="noopener" aria-label="Скачать: ${esc(it.t)}"><img src="${it.img}" alt="" loading="lazy"><span class="dur">${fmt(it.dur)}</span></a>
+    <div class="body">
+      <p class="t">${esc(it.t)}</p>
+      ${it.d ? `<p class="d">${esc(it.d)}</p>` : ''}
+      <div class="meta">${pills.join('')}</div>
+      ${it.n && it.n !== it.d ? `<p class="note">${esc(it.n)}</p>` : ''}
+      <div class="links">${links}</div>
+      <p class="file">${esc(it.file)}</p>
+    </div></article>`;
+}
+function render() {
+  const q = document.getElementById('q').value.trim().toLowerCase();
+  const dated = document.getElementById('dated').checked, hideoff = document.getElementById('hideoff').checked;
+  const ok = it => (!q || (it.t + ' ' + it.d + ' ' + it.n + ' ' + it.file + ' ' + it.dates.join(' ')).toLowerCase().includes(q)) && (!dated || it.dates.length) && (!hideoff || it.st !== 'withdrawn');
+  let html = '', shown = 0;
+  for (const [id, name, hint] of SECS) {
+    if (cur !== 'all' && cur !== id) continue;
+    let list = DATA.filter(it => it.s === id && ok(it));
+    if (['quiz', 'micro', 'ready', 'shorts', 'long'].includes(id)) list = list.slice().sort((a, b) => dkey(a) - dkey(b));
+    if (!list.length) continue; shown += list.length;
+    html += `<section class="sec" id="s-${id}"><h2>${name} <span class="pill">${list.length}</span></h2><p class="hint">${hint}</p><div class="grid">${list.map(card).join('')}</div></section>`;
+  }
+  document.getElementById('main').innerHTML = html || '<p class="empty">Ничего не нашлось. Сбросьте поиск или фильтры.</p>';
+  document.getElementById('status').textContent = shown ? `Показано: ${shown}` : '';
+}
+function tabs() {
+  const counts = Object.fromEntries(SECS.map(([id]) => [id, DATA.filter(i => i.s === id).length]));
+  const all = [['all', 'Все', DATA.length]].concat(SECS.map(([id, n]) => [id, n, counts[id]]));
+  const el = document.getElementById('tabs');
+  el.innerHTML = all.map(([id, n, c]) => `<button class="tab" data-id="${id}" aria-pressed="${id === cur}">${n}<span class="c">${c}</span></button>`).join('');
+  el.onclick = e => { const b = e.target.closest('.tab'); if (!b) return; cur = b.dataset.id; store('tab', cur); tabs(); render(); window.scrollTo({ top: 0 }); };
+}
+(async () => {
+  try {
+    const r = await fetch('catalog.json'); DATA = await r.json();
+  } catch (e) { document.getElementById('sum').textContent = 'Не удалось загрузить список роликов. Обновите страницу.'; return; }
+  const files = DATA.reduce((s, i) => s + i.links.length, 0), off = DATA.filter(i => i.st === 'withdrawn').length, dated = DATA.filter(i => i.dates.length).length;
+  document.getElementById('sum').innerHTML = `<b>${DATA.length}</b> роликов в <b>${files}</b> файлах · <b>${dated}</b> уже стоят в календаре · <b>${off}</b> сняты (люди в кадре).`;
+  const t = store('tab'); if (t && (t === 'all' || SECS.some(s => s[0] === t))) cur = t;
+  tabs(); render();
+  for (const id of ['q', 'dated', 'hideoff']) document.getElementById(id).addEventListener('input', render);
+})();
+</script>
