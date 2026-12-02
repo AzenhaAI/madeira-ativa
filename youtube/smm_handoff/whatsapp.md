@@ -7,7 +7,7 @@
 - **подходят:** PapaGaio (слово недели), студия Azenha.AI;
 - **раз в неделю:** BullDozer — только квиз-опрос;
 - **не публикуем:** AlfaCat. Личный мессенджер плюс рыночные цифры читаются как рассылка «сигналов», дисклеймер это не лечит. Если владелец всё же решит — только ссылка на YouTube с «Not investment advice»;
-- **позже:** Lunário, после запуска; файлов в репозитории нет.
+- **позже:** Lunario Duo, после запуска; файлов в репозитории нет.
 
 Один канал на студию, два языка в одном посте: английский, ниже португальский. Отдельный канал Madeira Ativa на португальском — когда наберётся аудитория.
 
@@ -99,9 +99,9 @@ PT: `Palavra da semana: comboio 🚆 No Brasil diz-se trem. O PapaGaio só fala 
 Вопрос: `What is this stone doing on a Madeira trail?` Варианты: `A millstone` · `A boundary mark` · `A well cover`.
 Через сутки: `A millstone from the azenha, the water mill the Levada da Azenha is named after.`
 
-**7. Lunário — держать до запуска**
+**7. Lunario Duo — держать до запуска**
 ```
-New from the studio: Lunário, a star atlas and birth chart that works with no signal. Good for a night above the clouds.
+New from the studio: Lunario Duo, a star atlas and birth chart that works with no signal. Good for a night above the clouds.
 ```
 
 ## Правила

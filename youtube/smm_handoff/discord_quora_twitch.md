@@ -7,7 +7,7 @@
 | Площадка | Подходят | Не подходят |
 |---|---|---|
 | Discord | все четыре приложения и студия, по каналу на продукт | AlfaCat — только канал объявлений, без обсуждения «что купить» |
-| Quora | PapaGaio, Madeira Ativa, BullDozer | AlfaCat (ответ о рынке читается как совет); Lunário — до запуска |
+| Quora | PapaGaio, Madeira Ativa, BullDozer | AlfaCat (ответ о рынке читается как совет); Lunario Duo — до запуска |
 | Twitch | BullDozer (живой квиз), PapaGaio (живой урок), слоу-ТВ Ativa | AlfaCat — не стримим совсем |
 
 ## Discord

@@ -45,7 +45,7 @@ Multiple-choice quizzes: question and options, a countdown bar, then the right a
 | `quiz_bulldozer_company_*` | BullDozer | Guess the company from its valuation and revenue (Wikidata via BullDozer) |
 | `quiz_alfacat_jargon_*` | AlfaCat | Jargon in 10 seconds, from the AlfaCat glossary; «Not investment advice» on screen. Evergreen: no prices |
 | `quiz_papagaio_word_*` | PapaGaio | Madeiran word of the day (a card, no question), *Vocabulário Popular da Madeira* (1950) |
-| `quiz_lunario_*` | Lunário | Facts from the Lunário page: historical time zones (Lisbon UTC+2 and Funchal UTC+1 in July 1993; Lisbon UTC−0:36:45 in 1900), the two zodiacs ~24° apart, 4 minutes = 1° of ascendant, the Lunário Perpétuo, 15,598 stars, latitude from Polaris. Starry sky drawn programmatically. End card shows only the App Store (Google Play in testing) |
+| `quiz_lunario_*` | Lunario Duo | Facts from the Lunario Duo page: historical time zones (Lisbon UTC+2 and Funchal UTC+1 in July 1993; Lisbon UTC−0:36:45 in 1900), the two zodiacs ~24° apart, 4 minutes = 1° of ascendant, the Lunário Perpétuo, 15,598 stars, latitude from Polaris. Starry sky drawn programmatically. End card shows only the App Store (Google Play in testing) |
 
 Note on the broadband episode: the source counts homes and businesses together; the on-screen wording says "home broadband lines". Use the source wording in captions: "fixed broadband subscriptions per 100 people".
 

@@ -6,7 +6,7 @@ B = {"ativa": ((31, 77, 50), (255, 210, 41), (245, 242, 234), ("Madeira ", "Ativ
      "bulldozer": ((26, 19, 0), (255, 176, 0), (255, 246, 224), ("Bull", "Dozer"), {"en": "The world in numbers, sourced", "pt": "O mundo em números, com fontes"}),
      "alfacat": ((11, 31, 29), (45, 212, 191), (234, 250, 247), ("Alfa", "Cat"), {"en": "Markets without the noise", "pt": "Mercados sem ruído"}),
      "papagaio": ((14, 26, 20), (52, 209, 123), (242, 245, 240), ("Papa", "Gaio"), {"en": "European Portuguese as Portugal speaks it", "pt": "O português europeu como se fala em Portugal", "ru": "Европейский португальский, как говорят в Португалии"}),
-     "lunario": ((11, 20, 38), (201, 162, 74), (232, 228, 216), ("Lun", "ário"), {"en": "The sky above you and the sky you were born under", "pt": "O céu por cima de si e o céu em que nasceu"})}
+     "lunario": ((11, 20, 38), (201, 162, 74), (232, 228, 216), ("Lunario", " Duo"), {"en": "The sky above you and the sky you were born under", "pt": "O céu por cima de si e o céu em que nasceu"})}
 CAP = {"ativa": [{"en": "Madeira today, at a glance", "pt": "A Madeira hoje, num relance", "de": "Madeira heute auf einen Blick", "ru": "Мадейра сегодня — с одного взгляда"},
                  {"en": "Which trails are open right now", "pt": "Que percursos estão abertos agora", "de": "Welche Wege jetzt offen sind", "ru": "Какие тропы открыты прямо сейчас"},
                  {"en": "All 44 official trails, with today's status", "pt": "Os 44 percursos oficiais, com o estado de hoje", "de": "Alle 44 offiziellen Wege mit heutigem Status", "ru": "Все 44 официальные тропы со статусом на сегодня"},

@@ -8,9 +8,9 @@ A = "/home/user/madeira-ativa/ativa"; FD = "/usr/share/fonts/opentype/inter/"; L
 TALL = f"{SP}/azenha/tall"; LEV = f"{SP}/levserra/clips"; MUS = f"{SP}/levserra/music"
 TQ, TA, END = 6.4, 4.6, 2.6
 
-# Lunário: facts from its own landing page (azenha.ai/lunario, read 1.12.2026).
-LQ = {"k": ("LUNÁRIO SKY QUIZ", "QUIZ DO CÉU · LUNÁRIO", "HIMMELSQUIZ · LUNÁRIO", "КВИЗ О НЕБЕ · LUNÁRIO"), "f": ("SKY FACT", "FACTO DO CÉU", "HIMMELSFAKT", "ФАКТ О НЕБЕ")}
-SRC_L = "Lunário · azenha.ai/lunario"
+# Lunario Duo: facts from its own landing page (azenha.ai/lunario, read 1.12.2026).
+LQ = {"k": ("LUNARIO DUO SKY QUIZ", "QUIZ DO CÉU · LUNARIO DUO", "HIMMELSQUIZ · LUNARIO DUO", "КВИЗ О НЕБЕ · LUNARIO DUO"), "f": ("SKY FACT", "FACTO DO CÉU", "HIMMELSFAKT", "ФАКТ О НЕБЕ")}
+SRC_L = "Lunario Duo · azenha.ai/lunario"
 EP = [
  {"id": "lunario_clock_lisbon_1993", "brand": "lunario", "bg": None,
   **{lg: {"kick": LQ["k"][j], "q": ["Born in Lisbon in July 1993. What were the clocks set to?", "Nasceu em Lisboa em julho de 1993. Que hora marcavam os relógios?", "Geboren in Lissabon im Juli 1993. Welche Zeit zeigten die Uhren?", "Рождён в Лиссабоне в июле 1993-го. По какому времени шли часы?"][j],
@@ -24,15 +24,15 @@ EP = [
  {"id": "lunario_two_zodiacs", "brand": "lunario", "bg": None,
   **{lg: {"kick": LQ["k"][j], "q": ["How far apart have the Western and the Indian zodiac drifted?", "Quanto se afastaram o zodíaco ocidental e o indiano?", "Wie weit sind westlicher und indischer Tierkreis auseinandergedriftet?", "Насколько разошлись западный и индийский зодиаки?"][j],
           "opts": ["About 2°", "About 24°", "About 90°"] if lg == "en" else (["Cerca de 2°", "Cerca de 24°", "Cerca de 90°"] if lg == "pt" else (["Etwa 2°", "Etwa 24°", "Etwa 90°"] if lg == "de" else ["Около 2°", "Около 24°", "Около 90°"])),
-          "ok": 1, "why": ["Tropical and sidereal signs: about 24° apart. Lunário shows both side by side.", "Signos tropicais e siderais: cerca de 24° de diferença. O Lunário mostra os dois lado a lado.", "Tropische und siderische Zeichen: etwa 24° auseinander. Lunário zeigt beide nebeneinander.", "Тропические и сидерические знаки: около 24°. Lunário показывает оба рядом."][j], "src": SRC_L} for j, lg in enumerate(LANGS)}},
+          "ok": 1, "why": ["Tropical and sidereal signs: about 24° apart. Lunario Duo shows both side by side.", "Signos tropicais e siderais: cerca de 24° de diferença. O Lunario Duo mostra os dois lado a lado.", "Tropische und siderische Zeichen: etwa 24° auseinander. Lunario Duo zeigt beide nebeneinander.", "Тропические и сидерические знаки: около 24°. Lunario Duo показывает оба рядом."][j], "src": SRC_L} for j, lg in enumerate(LANGS)}},
  {"id": "lunario_four_minutes", "brand": "lunario", "bg": None,
   **{lg: {"kick": LQ["k"][j], "q": ["A birth time is 4 minutes off. How far does the ascendant move?", "A hora de nascimento tem 4 minutos de erro. Quanto se move o ascendente?", "Die Geburtszeit ist 4 Minuten falsch. Wie weit wandert der Aszendent?", "Время рождения ошибочно на 4 минуты. Насколько сдвинется асцендент?"][j],
           "opts": ["Not at all", "About one degree", "A whole sign"] if lg == "en" else (["Nada", "Cerca de um grau", "Um signo inteiro"] if lg == "pt" else (["Gar nicht", "Etwa ein Grad", "Ein ganzes Zeichen"] if lg == "de" else ["Никак", "Примерно на градус", "На целый знак"])),
-          "ok": 1, "why": ["About a whole degree. Without a birth time, Lunário leaves the houses out rather than guess.", "Cerca de um grau inteiro. Sem hora de nascimento, o Lunário não mostra as casas em vez de adivinhar.", "Etwa ein ganzes Grad. Ohne Geburtszeit lässt Lunário die Häuser weg, statt zu raten.", "Примерно на градус. Без времени рождения Lunário не показывает дома, а не угадывает."][j], "src": SRC_L} for j, lg in enumerate(LANGS)}},
+          "ok": 1, "why": ["About a whole degree. Without a birth time, Lunario Duo leaves the houses out rather than guess.", "Cerca de um grau inteiro. Sem hora de nascimento, o Lunario Duo não mostra as casas em vez de adivinhar.", "Etwa ein ganzes Grad. Ohne Geburtszeit lässt Lunario Duo die Häuser weg, statt zu raten.", "Примерно на градус. Без времени рождения Lunario Duo не показывает дома, а не угадывает."][j], "src": SRC_L} for j, lg in enumerate(LANGS)}},
  {"id": "lunario_almanac", "brand": "lunario", "bg": None,
   **{lg: {"kick": LQ["k"][j], "q": ["The Lunário Perpétuo told Portuguese households when to sow. For how long?", "O Lunário Perpétuo dizia às famílias portuguesas quando semear. Durante quanto tempo?", "Das Lunário Perpétuo sagte portugiesischen Haushalten, wann man sät. Wie lange?", "«Lunário Perpétuo» подсказывал португальским семьям, когда сеять. Сколько времени?"][j],
           "opts": ["About ten years", "About a century", "Three centuries"] if lg == "en" else (["Cerca de dez anos", "Cerca de um século", "Três séculos"] if lg == "pt" else (["Etwa zehn Jahre", "Etwa ein Jahrhundert", "Drei Jahrhunderte"] if lg == "de" else ["Около десяти лет", "Около века", "Три века"])),
-          "ok": 2, "why": ["For three centuries: when the Moon turned, when to sow, what the sky had in store. Lunário is named after it.", "Durante três séculos: quando a Lua mudava, quando semear, o que o céu reservava. O Lunário tem o seu nome.", "Drei Jahrhunderte lang: wann der Mond wechselte, wann man sät. Lunário ist danach benannt.", "Три века: когда меняется Луна, когда сеять, что сулит небо. Lunário назван в его честь."][j], "src": SRC_L} for j, lg in enumerate(LANGS)}},
+          "ok": 2, "why": ["For three centuries: when the Moon turned, when to sow, what the sky had in store. Lunario Duo is named after it.", "Durante três séculos: quando a Lua mudava, quando semear, o que o céu reservava. O Lunario Duo tem o seu nome.", "Drei Jahrhunderte lang: wann der Mond wechselte, wann man sät. Lunario Duo ist danach benannt.", "Три века: когда меняется Луна, когда сеять, что сулит небо. Lunario Duo назван в его честь."][j], "src": SRC_L} for j, lg in enumerate(LANGS)}},
  {"id": "lunario_stars", "brand": "lunario", "bg": None, "card": 1,
   **{lg: {"kick": LQ["f"][j], "q": "15,598" if lg == "en" else ("15.598" if lg == "de" else "15 598"), "opts": [], "ok": 0,
           "why": ["stars down to magnitude 7, with 89 constellations drawn star by star", "estrelas até à magnitude 7, com 89 constelações desenhadas estrela a estrela", "Sterne bis Größenklasse 7, 89 Sternbilder Stern für Stern gezeichnet", "звёзд до 7-й величины и 89 созвездий, прорисованных звезда за звездой"][j],
@@ -40,14 +40,14 @@ EP = [
  {"id": "lunario_polaris", "brand": "lunario", "bg": None, "card": 1,
   **{lg: {"kick": LQ["f"][j], "q": "Polaris", "opts": [], "ok": 0,
           "why": ["Find your latitude the way a pilot did in 1500", "Encontre a sua latitude como um piloto em 1500", "Finde deine Breite wie ein Lotse um 1500", "Определи широту так, как это делал штурман в 1500 году"][j],
-          "note": ["Take the sight, and Lunário tells you how many nautical miles you missed by.", "Faça a medição, e o Lunário diz quantas milhas náuticas falhou.", "Mach die Messung, und Lunário sagt dir, um wie viele Seemeilen du daneben lagst.", "Сделай замер — и Lunário скажет, на сколько морских миль ты ошибся."][j], "src": SRC_L} for j, lg in enumerate(LANGS)}},
+          "note": ["Take the sight, and Lunario Duo tells you how many nautical miles you missed by.", "Faça a medição, e o Lunario Duo diz quantas milhas náuticas falhou.", "Mach die Messung, und Lunario Duo sagt dir, um wie viele Seemeilen du daneben lagst.", "Сделай замер — и Lunario Duo скажет, на сколько морских миль ты ошибся."][j], "src": SRC_L} for j, lg in enumerate(LANGS)}},
 ]
 
 # ---------------------------------------------------------------- overlays
 BR = {"ativa": {"bg": "#1f4d32", "ac": "#ffd229", "tx": "#f5f2ea", "icon": "ativa", "name": ("Madeira ", "Ativa"), "url": "azenha.ai/ativa"},
       "papagaio": {"bg": "#0e1a14", "ac": "#34d17b", "tx": "#f2f5f0", "icon": "papagaio", "name": ("Papa", "Gaio"), "url": "azenha.ai/papagaio", "t1": "European Portuguese as Portugal speaks it", "t2": "1,782 Madeiran words · free, no ads", "rgb": (14, 26, 20)},
       "bulldozer": {"bg": "#1a1300", "ac": "#ffb000", "tx": "#fff6e0", "icon": "bulldozer", "name": ("Bull", "Dozer"), "url": "azenha.ai/bulldozer", "t1": "The world in numbers, sourced", "t2": "Every country ranked · free, no ads", "rgb": (26, 19, 0)},
-      "lunario": {"bg": "#0b1426", "ac": "#c9a24a", "tx": "#e8e4d8", "icon": "lunario", "name": ("Lun", "ário"), "url": "azenha.ai/lunario", "t1": "The sky above you, and the sky you were born under", "t2": "Star atlas & birth chart · fully offline", "rgb": (11, 20, 38)},
+      "lunario": {"bg": "#0b1426", "ac": "#c9a24a", "tx": "#e8e4d8", "icon": "lunario", "name": ("Lunario", " Duo"), "url": "azenha.ai/lunario", "t1": "The sky above you, and the sky you were born under", "t2": "Star atlas & birth chart · fully offline", "rgb": (11, 20, 38)},
       "alfacat": {"bg": "#0b1f1d", "ac": "#2dd4bf", "tx": "#eafaf7", "icon": "alfacat", "name": ("Alfa", "Cat"), "url": "azenha.ai/alfacat", "t1": "Market data with claws, not opinions", "t2": "Not investment advice · free, no ads", "rgb": (11, 31, 29)}}
 def b64(p): return base64.b64encode(open(p, "rb").read()).decode()
 def css(b):
@@ -83,7 +83,7 @@ def page(ep, lg, state):
             f'<div class="wrap"><div class="card"><div class="k">{e["kick"]}</div><div class="q">{e["q"]}</div></div>{opts}{why}</div><div class="src">{e["src"]}</div></body></html>')
 
 only = sys.argv[sys.argv.index("--only") + 1] if "--only" in sys.argv else None
-pages = {f"{ep['id']}_{lg}_{s}": page(ep, lg, s) for ep in EP for lg in LANGS for s in "qa" if not only or ep["id"] == only}
+pages = {f"{ep['id']}_{lg}_{s}": page(ep, lg, s) for ep in EP for lg in LANGS for s in "qa" if not only or ep["id"].startswith(only)}
 json.dump(pages, open(f"{OUT}/pages.json", "w")); json.dump(EP, open(f"{OUT}/episodes.json", "w"), ensure_ascii=False, indent=1)
 open(f"{OUT}/r.js", "w").write("""const { chromium } = require('playwright'); const fs = require('fs');
 (async () => { const pages = JSON.parse(fs.readFileSync(process.argv[2])); const out = process.argv[3]; const b = await chromium.launch(); const p = await b.newPage({ viewport: { width: 1080, height: 1920 } }); let bad = 0;
@@ -135,7 +135,7 @@ def papabg(brand="papagaio"):
 if "--preview" in sys.argv: sys.exit()
 
 for ep in EP:
-    if only and ep["id"] != only: continue
+    if only and not ep["id"].startswith(only): continue
     bg = ep["bg"] or (starbg() if ep["brand"] == "lunario" else papabg(ep["brand"])); T0 = TQ + TA; T = T0 + END; ec = endcard(ep["brand"])
     mus = f"{MUS}/cottagecore.mp3" if ep["brand"] in ("papagaio", "alfacat") else f"{MUS}/calm_game.mp3"; moff = {"papagaio": 20, "alfacat": 70, "bulldozer": 60}.get(ep["brand"], 30)
     for lg in LANGS:

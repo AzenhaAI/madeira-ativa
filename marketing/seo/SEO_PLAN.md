@@ -6,6 +6,12 @@
 
 ---
 
+
+> **Статус на 2.12.2026.**
+> - **Сделано на ветках, ждёт выкладки:** P0 №1, 2, 4, 7 (1,3 км), 8, 9; P1 №18, 21, 25 (PapaShopa); `llms.txt`. Ветки: `azenha:seo/p0-fixes`, `bulldozer:seo/breadcrumb-slash`, `alfacat:seo/nosnippet-headlines`.
+> - **Решено владельцем:** №3 — «Lunario Duo»; №6 — «300+»; №7 — 1,3 км; MIUT — «3 300+».
+> - **Тексты сторов (№26):** в `marketing/play_store/listings/`.
+
 ## 1. Сводка в 10 строк
 
 1. Техническая база у четырёх старых продуктов в порядке: у всех проверенных страниц есть title, description, canonical на себя и robots `index, follow`; редиректы (`www`, `.html`, слэш) и 404 работают правильно.

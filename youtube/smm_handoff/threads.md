@@ -5,7 +5,7 @@
 **Продукты:**
 - **подходят:** PapaGaio (слова Португалия/Бразилия), BullDozer (квизы «угадай страну», опросы), Madeira Ativa (статус троп, PR 23), студия Azenha.AI;
 - **ограниченно:** AlfaCat — не чаще одного поста в две недели, всегда с «Not investment advice», без опросов «купить/продать»;
-- **пока нет:** Lunário — в репозитории нет ни одного файла; пост-заготовка ниже держится до запуска.
+- **пока нет:** Lunario Duo — в репозитории нет ни одного файла; пост-заготовка ниже держится до запуска.
 
 ## Форматы и лимиты (проверено 1.12.2026)
 
@@ -96,9 +96,9 @@ I asked a cat if I should buy Nvidia. It refused to answer. AlfaCat shows end-of
 Not investment advice. Data as of 27 Nov 2026. azenha.ai/alfacat
 ```
 
-**8. Lunário — держать до запуска**
+**8. Lunario Duo — держать до запуска**
 ```
-Lunário: a star atlas and a birth chart in one almanac. It works with no signal, needs no account, and makes no network requests.
+Lunario Duo: a star atlas and a birth chart in one almanac. It works with no signal, needs no account, and makes no network requests.
 ```
 Цифр в посте нет намеренно: в README проекта их нет, брать только со страницы azenha.ai/lunario.
 

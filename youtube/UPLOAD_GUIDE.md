@@ -68,7 +68,7 @@
 | Вт 15.12, 19:00 | Длинный | `app_videos/papagaio/papagaio_day_in_madeira_1920x1080_multitrack.mp4` | нет | |
 | Ср 16.12 | Short | `ativa_guess_PR10_1080x1920.mp4` | **да** | В ролике PR 10 «закрыт» (15 из 44). Перед выходом проверить статус и число; если изменились, пересоберу. |
 | Чт 17.12 | Short | `alfacat_guess_stock_1080x1920.mp4` | нет | **Перед выходом пересобрать**: данные NVDA на 23 ноября |
-| Пт 18.12, 19:00 | Длинный | `video_madeira_docs/azenha_water_mills_of_madeira_1920x1080.mp4` | нет | Лицензия CC BY-SA 4.0 из-за фото rodízio, автора указать в описании |
+| Пт 18.12, 19:00 | Длинный | `video_madeira_docs/azenha_water_mills_of_madeira_1920x1080.mp4` | нет | Лицензия CC BY-SA 4.0 из-за фото rodízio, автора указать в описании. Сцена «Azenha or moinho?» переозвучена 2.12: только горизонтальное колесо |
 | Сб 19.12 | Short | `ativa_pr23_levada_da_azenha/pr23_what_is_this_stone_en_1080x1920.mp4` | нет | Квиз про жёрнов. Тексты в `ativa_pr23_levada_da_azenha/UPLOAD.md` |
 | Вс 20.12 | Short | `ativa_guess_PR9_1080x1920.mp4` (перенесён с 9.12) | **да** | **1.12 PR 9 закрыт** (статус в Madeira Ativa). Если 20.12 он всё ещё закрыт, не публиковать: заменить на `quizzes/quiz_trail_highest_en_1080x1920.mp4` |
 | Пн 21.12 | Short | `ativa_pr23_levada_da_azenha/pr23_levada_da_azenha_story_en_1080x1920.mp4` (TikTok/Reels: `pr23_levada_da_azenha_facts_walk_en`) | нет | Левада, в честь которой названа студия |

@@ -5,7 +5,7 @@
 **Продукты:**
 - **подходят:** Madeira Ativa (местные и туристические СМИ), BullDozer (дата-журналистика), PapaGaio (экспаты, изучение языка), студия Azenha.AI (история имени — готовый сюжет для мадейрской прессы);
 - **осторожно:** AlfaCat — только описание инструмента и каталоги, с «Not investment advice»; финансовым СМИ не питчим;
-- **позже:** Lunário — отдельный пресс-повод на запуск; материалов в репозитории нет.
+- **позже:** Lunario Duo — отдельный пресс-повод на запуск; материалов в репозитории нет.
 
 **Что есть сейчас (проверено на сайте 1.12.2026):** на azenha.ai нет блога, пресс-страницы и рассылки; в подвале только Instagram и Facebook. Есть готовые «длинные» страницы: data stories BullDozer (`/bulldozer/stories/…`), история Мадейры (`/ativa/madeira_history`), страница студии (`/studio/`). У Madeira Ativa есть Telegram-канал «Weekly digest».
 
@@ -55,7 +55,7 @@ Product Hunt ведёт ветка Reddit + Product Hunt.
 | Вт 22.12 | рассылка №1: итоги месяца, 5 ссылок | `ready/youtube_16x9/azenha_youtube_intro_cover_apps_1280x720.jpg` | — | только вышедшие ролики |
 | Вт 29.12 | статья «PR 23 Levada da Azenha: a 20-minute walk» EN + PT | `ativa_pr23_levada_da_azenha/thumb_pr23_slow_walk_1280x720.jpg` | 29.12 | после 19:00; статус PR 23 |
 
-Каталоги для Madeira Ativa и AlfaCat и питч про Lunário — в январе.
+Каталоги для Madeira Ativa и AlfaCat и питч про Lunario Duo — в январе.
 
 ## Готовые тексты
 
@@ -107,9 +107,9 @@ This narrow path beside a water channel was never meant for hikers. It is a work
 Тема: `Beat the chimp, read the map, check the trail`
 Опрос в письме: `Which should we cover next?` — `Another levada walk` · `Another data story` · `More Portuguese words`
 
-**8. Lunário — держать до запуска**
+**8. Lunario Duo — держать до запуска**
 ```
-Lunário is a star atlas and birth chart in one offline almanac: no account, no network requests.
+Lunario Duo is a star atlas and birth chart in one offline almanac: no account, no network requests.
 ```
 
 ## Правила

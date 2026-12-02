@@ -5,7 +5,7 @@
 **Продукты:**
 - **подходят:** BullDozer (Cultural Map, источники у каждой цифры), студия Azenha.AI, Madeira Ativa (данные о тропах, OpenStreetMap), PapaGaio (лингвистика);
 - **осторожно:** AlfaCat — редко, только с «Not investment advice»;
-- **хорошо подойдёт позже:** Lunário (офлайн, без аккаунта и сетевых запросов) — после запуска; файлов в репозитории пока нет.
+- **хорошо подойдёт позже:** Lunario Duo (офлайн, без аккаунта и сетевых запросов) — после запуска; файлов в репозитории пока нет.
 
 **Сразу сделать:** хэндл `@azenha.ai` через собственный домен (DNS-запись) — это и есть верификация.
 
@@ -96,9 +96,9 @@ azenha.ai
 ```
 PT: `Somos a Azenha.AI, um estúdio de analítica no Funchal. A azenha pega num caudal e transforma-o em algo útil. Fazemos o mesmo com os dados.`
 
-**7. Lunário — держать до запуска**
+**7. Lunario Duo — держать до запуска**
 ```
-Lunário: star atlas and birth chart in one offline almanac. No account, no signal needed, no network requests.
+Lunario Duo: star atlas and birth chart in one offline almanac. No account, no signal needed, no network requests.
 ```
 
 ## Правила
