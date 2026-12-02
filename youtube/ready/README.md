@@ -11,26 +11,26 @@ Nothing here has been published. Captions, hashtags and the posting calendar com
 | `papagaio_comboio_1080x1920.mp4` + cover | 13 s | no (cartoon) | comboio vs trem |
 | `papagaio_coffee_1080x1920.mp4` + cover | 15 s | no | bica / cimbalino / chinesa |
 | `papagaio_quiz_1080x1920.mp4` + cover | 19 s | no | "Portugal or Brazil?" — ask for scores in comments |
-| `papagaio_tour_short_1080x1920.mp4` | 21 s | **yes** | **short tour for Shorts/Reels/TikTok**: café intro, Translate, AI Coach, Cards |
-| `papagaio_tour_cafe_1080x1920.mp4` | 46 s | **yes** (realistic woman) | full app tour with café intro (YouTube / site) |
+| `papagaio_tour_short_1080x1920.mp4` | ⛔ **Не использовать: ИИ-человек в кадре (снято 2.12).** 21 s | **yes** | **short tour for Shorts/Reels/TikTok**: café intro, Translate, AI Coach, Cards |
+| `papagaio_tour_cafe_1080x1920.mp4` | ⛔ **Не использовать: ИИ-человек в кадре (снято 2.12).** 46 s | **yes** (realistic woman) | full app tour with café intro (YouTube / site) |
 | `papagaio_tour_1080x1920.mp4` | 45 s | no | same tour, title-card intro |
 | `alfacat_guess_stock_1080x1920.mp4` + cover | 16 s | no | **NVDA data as of 23 Nov 2026 — ask for a rebuild before posting** |
-| `alfacat_tour_short_1080x1920.mp4` | 21 s | **yes** | **short tour**: balcony intro, News, Screener, Ask AI |
-| `alfacat_tour_balcony_1080x1920.mp4` | 50 s | **yes** | full app tour, balcony intro |
+| `alfacat_tour_short_1080x1920.mp4` | ⛔ **Не использовать: ИИ-человек в кадре (снято 2.12).** 21 s | **yes** | **short tour**: balcony intro, News, Screener, Ask AI |
+| `alfacat_tour_balcony_1080x1920.mp4` | ⛔ **Не использовать: ИИ-человек в кадре (снято 2.12).** 50 s | **yes** | full app tour, balcony intro |
 | `alfacat_tour_1080x1920.mp4` | 49 s | no | title-card intro |
 | `bulldozer_guess_country_1080x1920.mp4` + cover | 20 s | no | Finland |
 | `bulldozer_guess_country_prt_1080x1920.mp4` + cover | 20 s | no | Portugal, clues where it ranks high: life expectancy #29/216, broadband #10/151, Global Peace Index #7/160, renewable electricity 85.2% (#29/195); reveal on the BullDozer peace ranking |
-| `bulldozer_tour_short_1080x1920.mp4` | 21 s | **yes** | **short tour**: library intro, Quiz, Stats, Stories |
-| `bulldozer_tour_library_1080x1920.mp4` | 48 s | **yes** | full app tour, library intro |
+| `bulldozer_tour_short_1080x1920.mp4` | ⛔ **Не использовать: ИИ-человек в кадре (снято 2.12).** 21 s | **yes** | **short tour**: library intro, Quiz, Stats, Stories |
+| `bulldozer_tour_library_1080x1920.mp4` | ⛔ **Не использовать: ИИ-человек в кадре (снято 2.12).** 48 s | **yes** | full app tour, library intro |
 | `bulldozer_tour_1080x1920.mp4` | 47 s | no | title-card intro |
 | `ativa_guess_PR9_1080x1920.mp4` + cover | 15 s | **yes** (animated real photo) | PR 9 open — check status on posting day |
 | `ativa_guess_PR10_1080x1920.mp4` + cover | 18 s | **yes** | PR 10 **closed** ("15 of 44", IFCN 18 Nov 2026) — check status and count on posting day |
-| `ativa_tour_short_1080x1920.mp4` | 21 s | **yes** | **short tour**: hiker intro, Levadas, Trail page, Ask AI |
-| `ativa_tour_hiker_1080x1920.mp4` | 65 s | **yes** | full app tour, hiker intro |
+| `ativa_tour_short_1080x1920.mp4` | ⛔ **Не использовать: ИИ-человек в кадре (снято 2.12).** 21 s | **yes** | **short tour**: hiker intro, Levadas, Trail page, Ask AI |
+| `ativa_tour_hiker_1080x1920.mp4` | ⛔ **Не использовать: ИИ-человек в кадре (снято 2.12).** 65 s | **yes** | full app tour, hiker intro |
 | `ativa_tour_1080x1920.mp4` | 64 s | no | title-card intro |
 | `azenha_studio_reel_1080x1920.mp4` + cover | 13 s | no | studio card; good as a pinned post |
 
-For Shorts/Reels/TikTok post the 21 s `*_tour_short_*` versions; keep the full tours for YouTube or the website.
+**2.12:** all versions with a person in frame (`*_tour_short_*`, café, balcony, library, hiker) are withdrawn by the owner's rule: no footage with people. Use the title-card tours `*_tour_1080x1920.mp4` (no AI, no people).
 
 Live data in the tours (weather, events, AI answers) is from 25–26 Nov 2026.
 

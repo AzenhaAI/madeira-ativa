@@ -43,7 +43,7 @@ Channel: 3–4 поста в неделю, 9:00 (до выхода на троп
 |---|---|---|---|---|
 | Ср 2.12 | текст-приветствие + `ready/youtube_16x9/azenha_youtube_intro_cover_apps_1280x720.jpg` | — | нет | открытие канала; ссылку и QR поставить в Instagram и на сайт |
 | Чт 3.12 | `ready/shorts_9x16/papagaio_coffee_1080x1920.mp4` | 2.12 | нет | слово недели |
-| Пт 4.12 | `ready/shorts_9x16/ativa_tour_short_1080x1920.mp4` | 3.12 | **да** | в тексте `AI-generated scene`; план на выходные |
+| Пт 4.12 | `ready/shorts_9x16/ativa_tour_1080x1920.mp4` | 3.12 | нет | план на выходные |
 | Вс 6.12 | `ready/shorts_9x16/papagaio_comboio_1080x1920.mp4` | 5.12 | нет | |
 | Вт 8.12 | `ready/shorts_9x16/bulldozer_guess_country_1080x1920.mp4` + опрос | 7.12 | нет | квиз недели (Финляндия) |
 | Чт 10.12 | `ativa_levada_walk/cover_facts_walk_en.jpg` + ссылка на Short | 9.12 | нет | статус PR 10 утром; участок не называть |

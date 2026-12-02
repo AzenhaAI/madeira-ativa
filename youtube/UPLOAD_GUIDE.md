@@ -53,18 +53,18 @@
 | **Пн 30.11, 19:00** | Short | `ready/shorts_9x16/bulldozer_guess_country_prt_1080x1920.mp4` | нет (мультяшный бульдозер) | **Португалия, старт канала.** В описании: «Guess the country from 5 real statistics: azenha.ai/bulldozer» |
 | **Вт 1.12, 19:00** | Длинный | `video_cultural_map/bulldozer_cultural_map_1920x1080.mp4` | нет (голос синтетический) | **Первый длинный ролик.** Главы в `chapters.txt`. В описании ссылка на квиз про Португалию, в квизе закреплённый комментарий со ссылкой сюда. |
 | Ср 2.12 | Short | `papagaio_coffee_1080x1920.mp4` | нет | |
-| Чт 3.12 | Short | `ativa_tour_short_1080x1920.mp4` | **да** | |
+| Чт 3.12 | Short | `ativa_tour_1080x1920.mp4` | нет | без людей; ИИ-версия с человеком в кадре снята 2.12 |
 | Пт 4.12, 19:00 | Длинный | `app_videos/alfacat/alfacat_nvidia_case_file_1920x1080_multitrack.mp4` | нет | Данные на 27 ноября. Если позже 5.12, сначала перезапишу. Дисклеймер «Not investment advice» добавить и в описание. |
 | Сб 5.12 | Short | `papagaio_comboio_1080x1920.mp4` | нет | |
-| Вс 6.12 | Short | `alfacat_tour_short_1080x1920.mp4` | **да** | |
+| Вс 6.12 | Short | `alfacat_tour_1080x1920.mp4` | нет | без людей; ИИ-версия с человеком в кадре снята 2.12 |
 | Пн 7.12 | Short | `bulldozer_guess_country_1080x1920.mp4` (Финляндия) | нет | |
 | Вт 8.12, 19:00 | Длинный | `app_videos/bulldozer/bulldozer_chimp_quiz_1920x1080_multitrack.mp4` | нет | В описании: «Post your score in the comments» |
 | Ср 9.12 | Short | `ativa_levada_walk/levada_story_en_1080x1920.mp4` (TikTok/Reels: `levada_facts_walk_en_1080x1920.mp4`) | нет | Левада и STOP у закрытой PR 10. Тексты в `ativa_levada_walk/UPLOAD.md`. Утром проверить статус PR 10 |
 | Чт 10.12 | Short | `papagaio_quiz_1080x1920.mp4` | нет | |
 | Пт 11.12, 19:00 | Длинный | `video_madeira_docs/ativa_how_levadas_were_built_1920x1080.mp4` | нет | |
-| Сб 12.12 | Short | `bulldozer_tour_short_1080x1920.mp4` | **да** | |
+| Сб 12.12 | Short | `bulldozer_tour_1080x1920.mp4` | нет | без людей; ИИ-версия с человеком в кадре снята 2.12 |
 | Вс 13.12 | Short | `azenha_studio_reel_1080x1920.mp4` | нет | Можно закрепить в профиле |
-| Пн 14.12 | Short | `papagaio_tour_short_1080x1920.mp4` | **да** | |
+| Пн 14.12 | Short | `papagaio_tour_1080x1920.mp4` | нет | без людей; ИИ-версия с человеком в кадре снята 2.12 |
 | Вт 15.12, 19:00 | Длинный | `app_videos/papagaio/papagaio_day_in_madeira_1920x1080_multitrack.mp4` | нет | |
 | Ср 16.12 | Short | `ativa_guess_PR10_1080x1920.mp4` | **да** | В ролике PR 10 «закрыт» (15 из 44). Перед выходом проверить статус и число; если изменились, пересоберу. |
 | Чт 17.12 | Short | `alfacat_guess_stock_1080x1920.mp4` | нет | **Перед выходом пересобрать**: данные NVDA на 23 ноября |

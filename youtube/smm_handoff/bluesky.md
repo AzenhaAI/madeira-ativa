@@ -50,7 +50,7 @@
 | Пн 28.12 | `ativa_pr23_levada_da_azenha/azenha_studio_why_the_name_en_1080x1920.mp4` | 27.12 | нет | новый закреп |
 | Вт 29.12, 19:30 | `ativa_pr23_levada_da_azenha/ativa_pr23_levada_da_azenha_slow_walk_1920x1080.mp4` | 29.12 | нет | 5:04; статус PR 23 |
 
-Ролики с ИИ-сценами (`*_tour_short`, `ativa_guess_PR9/PR10`) и оба ролика AlfaCat в этот месяц на Bluesky не ставим: аудитория плохо принимает генерацию и финансовый контент. После окна: 2.1 `pr23_guess_the_trail_en_1080x1920.mp4`.
+Ролики с ИИ-сценами (`ativa_guess_PR9/PR10`) и оба ролика AlfaCat в этот месяц на Bluesky не ставим: аудитория плохо принимает генерацию и финансовый контент. После окна: 2.1 `pr23_guess_the_trail_en_1080x1920.mp4`.
 
 ## Готовые посты (до 300 знаков)
 

@@ -4,7 +4,7 @@
 
 **Видео-пины** (9:16 подходит как есть):
 - `ready/shorts_9x16/ativa_guess_PR9_1080x1920.mp4` (ИИ);
-- `ready/shorts_9x16/ativa_tour_short_1080x1920.mp4` (ИИ);
+- `ready/shorts_9x16/ativa_tour_1080x1920.mp4` (без ИИ и без людей);
 - `ready/shorts_9x16/papagaio_coffee_1080x1920.mp4`;
 - `ready/shorts_9x16/papagaio_comboio_1080x1920.mp4`.
 

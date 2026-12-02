@@ -5,7 +5,7 @@ Cut from the long videos along their chapters. Each clip is 20–120 s, has burn
 **Rules.**
 - Post a clip only on or after the YouTube date of its long video (`../UPLOAD_GUIDE.md`), with a link to the full video.
 - AlfaCat clips always carry «Not investment advice. Data as of 27 Nov 2026».
-- From the water mills documentary the chapter "Azenha or moinho?" is left out on purpose: it says an azenha has a vertical wheel, which contradicts the PR 23 videos.
+- From the water mills documentary the chapter "Azenha or moinho?" has no clip. The scene was re-voiced on 2.12 to say horizontal wheel only; rebuild with `chapclips.py` if a clip is wanted.
 - X takes video up to 2:20; all clips fit. Threads takes up to 5:00.
 - Rebuild: `chapclips.py`.
 

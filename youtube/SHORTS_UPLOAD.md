@@ -7,6 +7,9 @@
 - **свою обложку с компьютера поставить нельзя.** Если нужна, при загрузке через приложение YouTube на телефоне выбери кадр. Не обязательно;
 - конечных заставок и подсказок у Shorts нет, шаг «Video elements» пропускается.
 
+
+> **2.12: ролики с ИИ-людьми сняты с использования.** Туры с героем в кадре (hiker, cafe, library, balcony) заменены версиями без людей: `*_tour_1080x1920.mp4`. Если что-то из старых версий уже загружено или запланировано в YouTube Studio, снимите с публикации или замените.
+
 ## Один раз перед всеми загрузками
 1. Открой закладку `https://studio.youtube.com/channel/UC2lvxPrwUX1Xwtv7Jyh1FCg`.
 2. Проверь, что слева вверху колесо и **AzenhaAI**.
@@ -53,7 +56,7 @@ Play the full quiz on BullDozer: azenha.ai/bulldozer
 - **Category:** Education
 
 ## 2. Madeira Ativa
-- **Файл:** `…2ativa_tour_hiker_1080x1920.mp4`
+- **Файл:** `…2ativa_tour_1080x1920.mp4`
 - **Когда:** пн 30 ноя, 18:00
 - **Title:**
 ```
@@ -68,12 +71,12 @@ Free: azenha.ai/ativa · App Store & Google Play: Madeira Ativa
 #madeira #levada #madeirahiking
 ```
 - **Playlist:** Madeira Levadas & Trails, PR by PR (Madeira Ativa)
-- **Altered content:** **Yes** (сгенерированный человек в кадре)
+- **Altered content:** No
 - **Tags:** `madeira levadas, levada walks madeira, madeira hiking app, madeira trails status, PR trails madeira`
 - **Category:** Travel & Events
 
 ## 3. PapaGaio
-- **Файл:** `…2papagaio_tour_cafe_1080x1920.mp4`
+- **Файл:** `…2papagaio_tour_1080x1920.mp4`
 - **Когда:** ср 2 дек, 18:00
 - **Title:**
 ```
@@ -88,12 +91,12 @@ azenha.ai/papagaio · App Store & Google Play: PapaGaio
 #europeanportuguese #learnportuguese #portugal
 ```
 - **Playlist:** European Portuguese vs Brazilian (PapaGaio)
-- **Altered content:** **Yes**
+- **Altered content:** No
 - **Tags:** `european portuguese, learn portuguese, portuguese from portugal, pt-pt, portuguese app`
 - **Category:** Education
 
 ## 4. BullDozer
-- **Файл:** `…2bulldozer_tour_library_1080x1920.mp4`
+- **Файл:** `…2bulldozer_tour_1080x1920.mp4`
 - **Когда:** пт 4 дек, 18:00
 - **Title:**
 ```
@@ -108,12 +111,12 @@ azenha.ai/bulldozer · App Store & Google Play: BullDozer
 #dataviz #worlddata #statistics
 ```
 - **Playlist:** Cultural Map & Hofstede Dimensions (BullDozer)
-- **Altered content:** **Yes**
+- **Altered content:** No
 - **Tags:** `world data, country statistics, data visualization, world happiness report, compare countries`
 - **Category:** Education
 
 ## 5. AlfaCat
-- **Файл:** `…2alfacat_tour_balcony_1080x1920.mp4`
+- **Файл:** `…2alfacat_tour_1080x1920.mp4`
 - **Когда:** вс 6 дек, 18:00
 - **Title:**
 ```
@@ -130,7 +133,7 @@ azenha.ai/alfacat · App Store & Google Play: AlfaCat
 #stocks #stockmarket #investing
 ```
 - **Playlist:** Stocks & Markets, Read the Data (AlfaCat)
-- **Altered content:** **Yes**
+- **Altered content:** No
 - **Tags:** `stock market app, stock charts, RSI MACD, market movers, stocks explained`
 - **Category:** Education
 
