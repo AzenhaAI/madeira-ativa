@@ -1,8 +1,8 @@
 {
  "note": "eventsmadeira.com events with dates read off each page, from scripts/fetch_eventsmadeira.py. Past editions accumulate.",
  "source": "https://eventsmadeira.com/wp-json/wp/v2/event",
- "fetched": "2026-12-01T03:07:53+00:00",
- "count": 239,
+ "fetched": "2026-12-06T11:59:53+00:00",
+ "count": 245,
  "items": [
   {
    "id": 2732,
@@ -4244,8 +4244,8 @@
    ],
    "about": "O arranque oficial das Festas de Natal e Fim de Ano ocorre a 1 de dezembro e é marcado pelo momento em que se acendem as maravilhosas luzes de Natal na baixa da capital. Madeira entra num ambiente de festa,.",
    "free": false,
-   "modified": "2026-11-25T17:14:24",
-   "fetched": "2026-11-25"
+   "modified": "2026-12-02T17:28:58",
+   "fetched": "2026-12-03"
   },
   {
    "id": 5296,
@@ -4320,6 +4320,54 @@
    "fetched": "2026-11-15"
   },
   {
+   "id": 5015,
+   "lang": "pt",
+   "title": "Exposição “Mesas de Natal com Bordado Madeira”",
+   "title_en": "Exhibition “Christmas Tables with Madeira Embroidery”",
+   "url": "https://eventsmadeira.com/evento/exposicao-mesas-de-natal-com-bordado-madeira-na-fabrica-de-bordados-bordal/",
+   "url_en": "https://eventsmadeira.com/en/event/exhibition-christmas-dinning-table-with-madeira-embroidery-at-bordal-embroidery-factory/",
+   "start": "2026-12-02",
+   "start_time": "15:00",
+   "end": "2027-01-04",
+   "end_time": "16:00",
+   "venue": "Salão Nobre Teatro Municipal Baltazar Dias",
+   "municipalities": [
+    "Funchal"
+   ],
+   "categories": [
+    "cultura",
+    "natal"
+   ],
+   "about": "A 11.ª edição desta exposição, promovida pela Bordal, volta a inspirar residentes e visitantes para a decoração da mesa de Natal, tendo como elemento central o genuíno Bordado Madeira. No Salão Nobre do Teatro Municipal Baltazar Dias…",
+   "free": false,
+   "modified": "2026-12-02T09:40:55",
+   "fetched": "2026-12-02"
+  },
+  {
+   "id": 14413,
+   "lang": "pt",
+   "title": "Concertos Semanais da Orquestra de Bandolins",
+   "title_en": "Mandolin Orchestra Weekly Concerts",
+   "url": "https://eventsmadeira.com/evento/concertos-semanais-da-orquestra-de-bandolins/",
+   "url_en": "https://eventsmadeira.com/en/event/mandolin-orchestra-weekly-concerts/",
+   "start": "2026-12-02",
+   "start_time": "21:00",
+   "end": "2027-01-27",
+   "end_time": "22:00",
+   "venue": "Assembleia Legislativa Regional - Igreja Inglesa",
+   "municipalities": [
+    "Funchal"
+   ],
+   "categories": [
+    "cultura",
+    "musica"
+   ],
+   "about": "Reconhecida como a Orquestra de Bandolins mais antiga e mais jovem da Europa, uma distinção de relevância numa região de excelência no seio da comunidade europeia, a Orquestra de Bandolins da Madeira® apresenta-se na Temporada Artística…",
+   "free": false,
+   "modified": "2026-12-02T11:19:57",
+   "fetched": "2026-12-02"
+  },
+  {
    "id": 17433,
    "lang": "pt",
    "title": "Oficinas de Natal",
@@ -4341,6 +4389,52 @@
    "free": true,
    "modified": "2026-09-01T13:58:53",
    "fetched": "2026-11-15"
+  },
+  {
+   "id": 30590,
+   "lang": "pt",
+   "title": "Espetáculo – Natal Rock Stars",
+   "title_en": "Show – Natal Rock Stars",
+   "url": "https://eventsmadeira.com/evento/natal-rock-stars/",
+   "url_en": "https://eventsmadeira.com/en/event/show-natal-rock-stars/",
+   "start": "2026-12-02",
+   "start_time": "19:00",
+   "end": "2026-12-02",
+   "end_time": "20:00",
+   "venue": "Mercado dos Lavradores",
+   "municipalities": [
+    "Funchal"
+   ],
+   "categories": [
+    "musica"
+   ],
+   "about": "A magia do Natal chega ao Mercado dos Lavradores com o espetáculo «Natal Rock Stars», integrado na iniciativa «Magia do Natal no Mercado», que assinala o arranque da programação natalícia da Câmara Municipal do Funchal e a inauguração da…",
+   "free": false,
+   "modified": "2026-12-02T15:21:20",
+   "fetched": "2026-12-03"
+  },
+  {
+   "id": 12050,
+   "lang": "pt",
+   "title": "Feiras temáticas – Antiguidades e Alfarrabista",
+   "title_en": "Thematic fairs – Antiques & Booksellers",
+   "url": "https://eventsmadeira.com/evento/feiras-tematicas-antiguidades-e-alfarrabista/",
+   "url_en": "https://eventsmadeira.com/en/event/thematic-fairs-antiques-booksellers/",
+   "start": "2026-12-03",
+   "start_time": "09:00",
+   "end": "2026-12-03",
+   "end_time": "17:00",
+   "venue": "Mercado dos Lavradores // Farmers Market",
+   "municipalities": [
+    "Funchal"
+   ],
+   "categories": [
+    "antiguidades"
+   ],
+   "about": "As Feiras Temáticas são realizadas semanalmente, às Quintas-feiras, sendo divididas em diferentes áreas: Antiguidades e Alfarrabista, Gastronomia, Artesanato e Moda, Bijuteria e Decoração. Estas potenciam aos artesãos regionais uma forma…",
+   "free": false,
+   "modified": "2026-12-02T15:28:02",
+   "fetched": "2026-12-03"
   },
   {
    "id": 7594,
@@ -4446,28 +4540,50 @@
    "fetched": "2026-11-15"
   },
   {
-   "id": 5015,
+   "id": 12080,
    "lang": "pt",
-   "title": "Exposição “Mesas de Natal com Bordado Madeira”",
-   "title_en": "Exhibition “Christmas Tables with Madeira Embroidery”",
-   "url": "https://eventsmadeira.com/evento/exposicao-mesas-de-natal-com-bordado-madeira-na-fabrica-de-bordados-bordal/",
-   "url_en": "https://eventsmadeira.com/en/event/exhibition-christmas-dinning-table-with-madeira-embroidery-at-bordal-embroidery-factory/",
-   "start": "2026-12-11",
-   "start_time": "10:00",
-   "end": "2027-01-06",
-   "end_time": "20:00",
-   "venue": "Salão Nobre Teatro Municipal Baltazar Dias",
+   "title": "Feiras temáticas – Artesanato",
+   "title_en": "Thematic fairs – Handcraft",
+   "url": "https://eventsmadeira.com/evento/feiras-tematicas-artesanato/",
+   "url_en": "https://eventsmadeira.com/en/event/thematic-fairs-handcraft/",
+   "start": "2026-12-10",
+   "start_time": "09:00",
+   "end": "2026-12-10",
+   "end_time": "17:00",
+   "venue": "Mercado dos Lavradores // Farmers Market",
    "municipalities": [
     "Funchal"
    ],
    "categories": [
-    "cultura",
+    "cultura"
+   ],
+   "about": "As Feiras Temáticas são realizadas semanalmente, às Quintas-feiras, sendo divididas em diferentes áreas: Antiguidades e Alfarrabista, Gastronomia, Artesanato e Moda, Bijuteria e Decoração. Estas potenciam aos artesãos regionais uma forma…",
+   "free": false,
+   "modified": "2026-12-02T15:38:50",
+   "fetched": "2026-12-03"
+  },
+  {
+   "id": 30579,
+   "lang": "pt",
+   "title": "MINUIT – Espetáculos de Artes Circenses",
+   "title_en": "MINUIT – Circus Arts Shows",
+   "url": "https://eventsmadeira.com/evento/minuit-espetaculos-de-artes-circenses/",
+   "url_en": "https://eventsmadeira.com/en/event/minuit-circus-arts-shows/",
+   "start": "2026-12-10",
+   "start_time": "21:30",
+   "end": "2026-12-12",
+   "end_time": "22:00",
+   "venue": "Jardim Municipal",
+   "municipalities": [
+    "Funchal"
+   ],
+   "categories": [
     "natal"
    ],
-   "about": "A 11.ª edição desta exposição, promovida pela Bordal, volta a inspirar residentes e visitantes para a decoração da mesa de Natal, tendo como elemento central o genuíno Bordado Madeira. No Salão Nobre do Teatro Municipal Baltazar Dias…",
+   "about": "Quando a noite chega, o Natal revela o seu lado mais inesperado. MINUIT convida o público a entrar num universo onde a fantasia ganha vida através da dança, da música, das artes circenses e de um ambiente visual envolvente. Entre.",
    "free": false,
-   "modified": "2026-11-23T13:51:07",
-   "fetched": "2026-11-24"
+   "modified": "2026-12-02T12:59:10",
+   "fetched": "2026-12-03"
   },
   {
    "id": 15879,
@@ -4593,6 +4709,29 @@
    "free": false,
    "modified": "2026-11-02T12:40:38",
    "fetched": "2026-11-15"
+  },
+  {
+   "id": 12067,
+   "lang": "pt",
+   "title": "Feiras temáticas – Gastronomia",
+   "title_en": "Thematic fairs – Gastronomy",
+   "url": "https://eventsmadeira.com/evento/feiras-tematicas-gastronomia/",
+   "url_en": "https://eventsmadeira.com/en/event/thematic-fairs-gastronomy/",
+   "start": "2026-12-17",
+   "start_time": "09:00",
+   "end": "2026-12-17",
+   "end_time": "17:00",
+   "venue": "Mercado dos Lavradores // Farmers Market",
+   "municipalities": [
+    "Funchal"
+   ],
+   "categories": [
+    "gastronomia"
+   ],
+   "about": "As Feiras Temáticas são realizadas semanalmente, às Quintas-feiras, sendo divididas em diferentes áreas: Antiguidades e Alfarrabista, Gastronomia, Artesanato e Moda, Bijuteria e Decoração. Estas potenciam aos artesãos regionais uma forma…",
+   "free": false,
+   "modified": "2026-12-02T15:45:29",
+   "fetched": "2026-12-03"
   },
   {
    "id": 30457,

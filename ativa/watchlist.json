@@ -1,17 +1,94 @@
 {
   "note": "Annual races not yet announced by their organisers. Rebuilt daily.",
-  "generated_at": "2026-12-01",
+  "generated_at": "2026-12-06",
   "items": [
     {
-      "name": "Funchal Vertical Kilometer",
+      "name": "SkySpeed da Ribeira dos Socorridos",
+      "mode": "trail",
+      "expected": "Expected in January 2027",
+      "watch_dates": [
+        "2027-01-01"
+      ],
+      "location": "Câmara de Lobos, Madeira",
+      "status": "watching for a confirmed 2027 date (known schedule)",
+      "url": "https://fcmportugal.com/modalidades/skyrunning/"
+    },
+    {
+      "name": "SkySpeed do Caminho do Lombinho",
+      "mode": "trail",
+      "expected": "Expected in February 2027",
+      "watch_dates": [
+        "2027-02-01"
+      ],
+      "location": "Funchal, Madeira",
+      "status": "watching for a confirmed 2027 date (known schedule)",
+      "url": "https://fcmportugal.com/modalidades/skyrunning/"
+    },
+    {
+      "name": "Km Vertical de Câmara de Lobos",
       "mode": "trail",
       "expected": "Expected in March 2027",
       "watch_dates": [
         "2027-03-01"
       ],
-      "location": "Funchal, Madeira",
+      "location": "Curral das Freiras, Madeira",
+      "status": "watching for a confirmed 2027 date (known schedule)",
+      "url": "https://fcmportugal.com/modalidades/skyrunning/"
+    },
+    {
+      "name": "Meio Km Vertical do Garachico",
+      "mode": "trail",
+      "expected": "Expected in April 2027",
+      "watch_dates": [
+        "2027-04-01"
+      ],
+      "location": "Garachico, Madeira",
+      "status": "watching for a confirmed 2027 date (known schedule)",
+      "url": "https://fcmportugal.com/modalidades/skyrunning/"
+    },
+    {
+      "name": "Meio Km Vertical da Calheta",
+      "mode": "trail",
+      "expected": "Expected in May 2027",
+      "watch_dates": [
+        "2027-05-01"
+      ],
+      "location": "Calheta, Madeira",
+      "status": "watching for a confirmed 2027 date (known schedule)",
+      "url": "https://fcmportugal.com/modalidades/skyrunning/"
+    },
+    {
+      "name": "Funchal Sky Race",
+      "mode": "trail",
+      "expected": "Expected in May 2027",
+      "watch_dates": [
+        "2027-05-01"
+      ],
+      "location": "Chão da Lagoa, Madeira",
+      "status": "watching for a confirmed 2027 date (known schedule)",
+      "url": "https://fcmportugal.com/modalidades/skyrunning/"
+    },
+    {
+      "name": "Km Vertical de São Vicente",
+      "mode": "trail",
+      "expected": "Expected in June 2027",
+      "watch_dates": [
+        "2027-06-01"
+      ],
+      "location": "São Vicente, Madeira",
+      "status": "watching for a confirmed 2027 date (known schedule)",
+      "url": "https://fcmportugal.com/modalidades/skyrunning/"
+    },
+    {
+      "name": "Ultra Skyrunning Madeira (Santana)",
+      "mode": "trail",
+      "expected": "Expected in June 2027",
+      "watch_dates": [
+        "2027-06-01"
+      ],
+      "location": "Santana, Madeira",
       "status": "watching for a confirmed 2027 date (race history)",
-      "url": "https://atletismodamadeira.pt/"
+      "url": "https://madeiraskyrunning.com/"
     }
   ]
 }

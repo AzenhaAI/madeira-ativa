@@ -1,8 +1,8 @@
 {
   "note": "Ship calls at the port of Funchal from APRAM. Times are Madeira local time, as the port publishes them. Accumulates; a call no longer listed before its arrival is marked superseded.",
   "source": "https://apram.pt/movimento-navios?port=ptfnc",
-  "fetched": "2026-12-01T03:17:14",
-  "count": 170,
+  "fetched": "2026-12-06T08:17:47",
+  "count": 180,
   "calls": [
     {
       "ship": "SANTA MARIA MANUELA",
@@ -1425,6 +1425,16 @@
       "superseded": false
     },
     {
+      "ship": "SPIRIT OF ADVENTURE",
+      "berth": "Funchal - Terminal Norte",
+      "agent": "Wilhelmsen Port Services Portugal, S.A.",
+      "arrival": "2026-12-02T10:00",
+      "from": "Santa Cruz De La Palma",
+      "departure": "2026-12-03T13:00",
+      "to": "Portsmouth",
+      "superseded": false
+    },
+    {
       "ship": "BOREALIS",
       "berth": "Funchal - Terminal Sul",
       "agent": "JFM Shipping, Lda.",
@@ -1458,6 +1468,16 @@
       "ship": "COSTA SMERALDA",
       "berth": "Funchal - Terminal Sul",
       "agent": "Blatas, Lda.",
+      "arrival": "2026-12-05T05:40",
+      "from": "Las Palmas (Gran Canaria)",
+      "departure": "2026-12-05T15:00",
+      "to": "Santa Cruz De Tenerife",
+      "superseded": false
+    },
+    {
+      "ship": "COSTA SMERALDA",
+      "berth": "Funchal - Terminal Sul",
+      "agent": "Blatas, Lda.",
       "arrival": "2026-12-05T07:00",
       "from": "Las Palmas (Gran Canaria)",
       "departure": "2026-12-05T15:00",
@@ -1485,12 +1505,92 @@
       "superseded": false
     },
     {
+      "ship": "WIND SURF",
+      "berth": "Funchal - Terminal Norte",
+      "agent": "Blatas, Lda.",
+      "arrival": "2026-12-07T16:00",
+      "from": "Lisboa",
+      "departure": "2026-12-08T18:00",
+      "to": "Antigua",
+      "superseded": false
+    },
+    {
       "ship": "QUEEN VICTORIA",
       "berth": "Funchal - Terminal Sul",
       "agent": "Blatas, Lda.",
       "arrival": "2026-12-08T07:00",
       "from": "Southampton",
       "departure": "2026-12-08T16:30",
+      "to": "Santa Cruz De La Palma",
+      "superseded": false
+    },
+    {
+      "ship": "AIDAblu",
+      "berth": "Funchal - Terminal Sul",
+      "agent": "Blatas, Lda.",
+      "arrival": "2026-12-08T09:00",
+      "from": "Santa Cruz De La Palma",
+      "departure": "2026-12-09T18:00",
+      "to": "Puerto Del Rosario-Fuerteventura",
+      "superseded": false
+    },
+    {
+      "ship": "QUEEN ANNE",
+      "berth": "Funchal - Terminal Sul",
+      "agent": "Blatas, Lda.",
+      "arrival": "2026-12-09T06:45",
+      "from": "Lanzarote",
+      "departure": "2026-12-09T18:00",
+      "to": "Southampton",
+      "superseded": false
+    },
+    {
+      "ship": "MARELLA DISCOVERY 2",
+      "berth": "Funchal - Terminal Sul",
+      "agent": "Agência Ferraz - J. M. Ferraz Simões, Lda.",
+      "arrival": "2026-12-09T18:00",
+      "from": "Arrecifes",
+      "departure": "2026-12-10T14:00",
+      "to": "Santa Cruz De Tenerife",
+      "superseded": false
+    },
+    {
+      "ship": "SPIRIT OF DISCOVERY",
+      "berth": "Funchal - Terminal Norte",
+      "agent": "Wilhelmsen Port Services Portugal, S.A.",
+      "arrival": "2026-12-10T07:00",
+      "from": "Portsmouth",
+      "departure": "2026-12-11T12:30",
+      "to": "Santa Cruz De La Palma",
+      "superseded": false
+    },
+    {
+      "ship": "MARELLA EXPLORER",
+      "berth": "Funchal - Terminal Sul",
+      "agent": "Agência Ferraz - J. M. Ferraz Simões, Lda.",
+      "arrival": "2026-12-10T08:30",
+      "from": "San Sebastian De La Gomera",
+      "departure": "2026-12-11T17:30",
+      "to": "Lanzarote",
+      "superseded": false
+    },
+    {
+      "ship": "SILVER DAWN",
+      "berth": "Funchal - Terminal Sul",
+      "agent": "Agência Ferraz - J. M. Ferraz Simões, Lda.",
+      "arrival": "2026-12-11T06:00",
+      "from": "Lisboa",
+      "departure": "2026-12-11T23:00",
+      "to": "Porto Santo Island",
+      "superseded": false
+    },
+    {
+      "ship": "SPIRIT OF ADVENTURE",
+      "berth": "Funchal - Terminal Norte",
+      "agent": "Wilhelmsen Port Services Portugal, S.A.",
+      "arrival": "2026-12-11T12:30",
+      "from": "Portsmouth",
+      "departure": "2026-12-12T13:00",
       "to": "Santa Cruz De La Palma",
       "superseded": false
     },

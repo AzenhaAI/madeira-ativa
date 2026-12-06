@@ -1,8 +1,8 @@
 {
   "note": "Cultural agenda of the Regional Directorate for Culture. Accumulates: the site lists only what is current. Dates carry no year on the page and are derived from the printed weekday, which identifies the year uniquely.",
   "source": "https://cultura.madeira.gov.pt/index.php/agenda-cultural",
-  "fetched": "2026-12-01T03:07:01",
-  "count": 221,
+  "fetched": "2026-12-06T11:59:00",
+  "count": 232,
   "items": [
     {
       "id": "114",
@@ -1915,6 +1915,16 @@
       "category": "Other"
     },
     {
+      "id": "449",
+      "title": "\"Traços de Silêncio\"",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/exposicoes/tracos-de-silencio",
+      "start": "2026-11-26",
+      "end": "2027-01-30",
+      "time": "",
+      "place": "Museu de Arte Sacra do Funchal",
+      "category": "Exhibition"
+    },
+    {
       "id": "462",
       "title": "Espetáculo \"Alice no País do... Teatro\"",
       "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/teatro/espetaculo-alice-no-pais-do-teatro",
@@ -2055,6 +2065,16 @@
       "category": "Theatre"
     },
     {
+      "id": "495",
+      "title": "Concerto de Advento pelo Coro de Sacerdotes da Diocese do Funchal",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/outros-eventos/concerto-de-advento-pelo-coro-de-sacerdotes-da-diocese-do-funchal",
+      "start": "2026-12-04",
+      "end": "2026-12-04",
+      "time": "20:30",
+      "place": "Igreja de São Gonçalo",
+      "category": "Other"
+    },
+    {
       "id": "467",
       "title": "Orquestra Clássica da Madeira | Concertos Dezembro",
       "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/orquestra-classica-da-madeira-concertos-dezembro",
@@ -2095,6 +2115,16 @@
       "category": "Music"
     },
     {
+      "id": "493",
+      "title": "Tradições nas Capelas - Concerto de Natal",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/tradicoes-nas-capelas-concerto-de-natal",
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "time": "19:00",
+      "place": "Igreja da Fajã do Penedo, Boaventura",
+      "category": "Music"
+    },
+    {
       "id": "465",
       "title": "Concerto \"A História do Natal Coral\"",
       "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/concerto-a-historia-do-natal-coral",
@@ -2115,6 +2145,36 @@
       "category": "Other"
     },
     {
+      "id": "494",
+      "title": "Casa da Cultura de Câmara de Lobos celebra 25 anos com concerto comemorativo",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/casa-da-cultura-de-camara-de-lobos-celebra-25-anos-com-concerto-comemorativo",
+      "start": "2026-12-06",
+      "end": "2026-12-06",
+      "time": "09:30",
+      "place": "Casa da Cultura de Câmara de Lobos",
+      "category": "Music"
+    },
+    {
+      "id": "492",
+      "title": "XXIII Encontro de Grupos Corais em Santana",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/xxiii-encontro-de-grupos-corais-em-santana",
+      "start": "2026-12-06",
+      "end": "2026-12-06",
+      "time": "16:00",
+      "place": "Igreja Matriz de São Roque do Faial",
+      "category": "Music"
+    },
+    {
+      "id": "496",
+      "title": "I Encontro de Grupos Corais \"Vozes da Festa\"",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/i-encontro-de-grupos-corais-vozes-da-festa",
+      "start": "2026-12-06",
+      "end": "2026-12-06",
+      "time": "16:00",
+      "place": "Igreja Matriz da Ponta do Sol",
+      "category": "Music"
+    },
+    {
       "id": "469",
       "title": "Mercadinho de Natal de Machico 2026",
       "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/outros-eventos/mercadinho-de-natal-de-machico-2026",
@@ -2123,6 +2183,36 @@
       "time": "",
       "place": "Praça do Fórum Machico",
       "category": "Other"
+    },
+    {
+      "id": "484",
+      "title": "Concerto de Natal com os alunos de Orgão, Canto e Trompete do Conservatório",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/concerto-de-natal-com-os-alunos-de-orgao-canto-e-trompete-do-conservatorio",
+      "start": "2026-12-08",
+      "end": "2026-12-08",
+      "time": "18:00",
+      "place": "Igreja de São João Evangelista",
+      "category": "Music"
+    },
+    {
+      "id": "498",
+      "title": "Natal no MASF",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/outros-eventos/natal-no-masf",
+      "start": "2026-12-09",
+      "end": "2027-01-06",
+      "time": "",
+      "place": "Museu de Arte Sacra do Funchal",
+      "category": "Other"
+    },
+    {
+      "id": "488",
+      "title": "Danças Históricas no Solar de São Cristóvão",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/dancas-historicas-no-solar-de-sao-cristovao-3",
+      "start": "2026-12-10",
+      "end": "2026-12-10",
+      "time": "11:30",
+      "place": "Solar de São Cristóvão",
+      "category": "Music"
     },
     {
       "id": "480",
@@ -2153,6 +2243,16 @@
       "time": "20:00",
       "place": "Igreja do Sagrado Coração de Jesus, Boa Nova",
       "category": "Music"
+    },
+    {
+      "id": "497",
+      "title": "Oficina criativa para adultos — \"O Arquinho do Menino\"",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/atividades/oficina-criativa-para-adultos-o-arquinho-do-menino",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "time": "10:00",
+      "place": "Museu de Arte Sacra do Funchal",
+      "category": "Activity"
     },
     {
       "id": "445",
@@ -2203,6 +2303,16 @@
       "time": "17:00",
       "place": "Teatro Municipal Baltazar Dias",
       "category": "Music"
+    },
+    {
+      "id": "491",
+      "title": "\"Vamos Cantar os Reis\"",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/festas-tradicionais/vamos-cantar-os-reis",
+      "start": "2027-01-05",
+      "end": "2027-01-05",
+      "time": "19:00",
+      "place": "Jardim Municipal do Funchal",
+      "category": "Traditional feast"
     },
     {
       "id": "444",

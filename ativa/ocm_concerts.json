@@ -1,8 +1,8 @@
 {
  "note": "Orquestra Clássica da Madeira season, from scripts/fetch_ocm.py. Accumulates.",
  "source": "https://www.ocmadeira.pt/concertos/temporada-atual.html",
- "fetched": "2026-12-01T03:07:03+00:00",
- "count": 17,
+ "fetched": "2026-12-06T11:59:03+00:00",
+ "count": 22,
  "items": [
   {
    "title": "Quinteto de Sopros \"Solistas OCM\" convida Anikó Harangi",
@@ -142,7 +142,7 @@
    "price": "30.00€",
    "series": "Orquestra Clássica da Madeira",
    "url": "https://www.ocmadeira.pt/concertos/proximos-eventos/orquestra-cla-ssica-da-madeira/278-concerto-fim-de-ano-2026.html",
-   "tickets": "https://www.ticketline.pt/evento/concerto-fim-de-ano-106607"
+   "tickets": ""
   },
   {
    "title": "Concerto de Ano Novo",
@@ -152,6 +152,56 @@
    "price": "35.00€",
    "series": "Concerto de Ano Novo",
    "url": "https://www.ocmadeira.pt/concertos/proximos-eventos/orquestra-cla-ssica-da-madeira/287-concerto-de-ano-novo.html",
+   "tickets": ""
+  },
+  {
+   "title": "Quinteto de Sopros \"Solistas OCM\"",
+   "date": "2027-01-07",
+   "time": "21:30",
+   "place": "Reid's Palace, a Belmond Hotel Madeira",
+   "price": "20.00€",
+   "series": "Música de Câmara",
+   "url": "https://www.ocmadeira.pt/concertos/proximos-eventos/musica-camara/290-quinteto-de-sopros-solistas-ocm.html",
+   "tickets": ""
+  },
+  {
+   "title": "Quinteto de Sopros \"Atlântida\"",
+   "date": "2027-01-09",
+   "time": "18:00",
+   "place": "Assembleia Legislativa da Madeira",
+   "price": "20.00€",
+   "series": "Música de Câmara",
+   "url": "https://www.ocmadeira.pt/concertos/proximos-eventos/musica-camara/291-quinteto-de-sopros-atlantida.html",
+   "tickets": ""
+  },
+  {
+   "title": "Concerto Lírico",
+   "date": "2027-01-16",
+   "time": "",
+   "place": "Auditório Sunrise VidaMar Hotel Resort",
+   "price": "25.00€",
+   "series": "Orquestra Clássica da Madeira Maestro: Gianluca Marcianò Solistas: Soprano: Maria Zapata Tenor: Gabriel Alonso BILHETES . 25€ Adquira o seu bilhete através da ticketline: https://www.ticketline.pt/pt/evento/orq-classica-da-madeira-concerto-lirico-110554 Estão disponíveis descontos para sócios, crianças dos 6 aos 12 anos de idade e jovens dos 13 aos 25 anos. Alunos do Conservatório terão entrada gratuita mediante a disponibilidade da Sala.",
+   "url": "https://www.ocmadeira.pt/concertos/proximos-eventos/orquestra-cla-ssica-da-madeira/294-concerto-lirico.html",
+   "tickets": "https://www.ticketline.pt/pt/evento/orq-classica-da-madeira-concerto-lirico-110554"
+  },
+  {
+   "title": "Ensemble XXI",
+   "date": "2027-01-20",
+   "time": "21:00",
+   "place": "Savoy Palace",
+   "price": "20.00€",
+   "series": "Orquestra de Cordas",
+   "url": "https://www.ocmadeira.pt/concertos/proximos-eventos/orquestra-de-cordas/292-ensemble-xxi.html",
+   "tickets": ""
+  },
+  {
+   "title": "Ensemble XXI",
+   "date": "2027-01-23",
+   "time": "18:00",
+   "place": "Capela da Fundação Princesa Dona Maria Amélia",
+   "price": "20.00€",
+   "series": "Orquestra de Cordas",
+   "url": "https://www.ocmadeira.pt/concertos/proximos-eventos/orquestra-de-cordas/293-ensemble-xxi.html",
    "tickets": ""
   },
   {

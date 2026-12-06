@@ -309,7 +309,11 @@
         var arr = (data.lev && data.lev.levadas) || data.st.trails || [], n = function (k) { return arr.filter(function (x) { return x.status === k; }).length; };
         var lk = function (f, num, en, pt, dot) { return '<a href="/ativa/levada?f=' + f + '"><i class="dot ' + dot + '"></i><b>' + num + '</b> ' + t(en, pt) + '</a>'; };
         h += '<div class="nc wide-cell"><span class="ni" aria-hidden="true">🥾</span><div class="nb"><div class="lbl">' + t('Levadas', 'Levadas') + '</div><div class="val st3">' + lk('open', n('open'), 'open', 'abertas', 'ok') +
-          ' · ' + lk('partial', n('partial'), 'partly', 'parciais', 'warn') + ' · ' + lk('closed', n('closed'), 'closed', 'encerradas', 'bad') + '</div></div></div>';
+          ' · ' + lk('partial', n('partial'), 'partly', 'parciais', 'warn') + ' · ' + lk('closed', n('closed'), 'closed', 'encerradas', 'bad') + '</div>' +
+          // IFCN's own warning, when the block above its status table is one
+          // (a storm closure): its heading, in its words, linked to the source.
+          (data.st.announcement && data.st.announcement.kind === 'warning' ? '<small class="sub2"><a href="' + esc(data.st.source || '') + '" target="_blank" rel="noopener">⚠ IFCN: ' + esc(String(data.st.announcement.title || '').slice(0, 140)) + '</a></small>' : '') +
+          '</div></div>';
       }
       h += '<div class="nc wide-cell"><span class="ni" aria-hidden="true">📷</span><div class="nb"><a class="cell-link" href="/ativa/webcams"><div class="lbl">' + t('Webcams', 'Webcams') + '</div><div class="val">' +
         t('Live views of the island', 'Vistas em direto da ilha') + ' <small>›</small></div></a></div><div class="camq">' +

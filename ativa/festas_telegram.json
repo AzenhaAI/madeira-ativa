@@ -1,8 +1,8 @@
 {
   "note": "Cultural events harvested from t.me/festas_madeira. Accumulates: the channel only exposes recent posts.",
   "source": "https://t.me/s/festas_madeira",
-  "fetched": "2026-12-01T03:07:59",
-  "count": 412,
+  "fetched": "2026-12-06T12:00:01",
+  "count": 429,
   "categories": {
     "concerto": "Concert",
     "arraial": "Arraial",
@@ -33,6 +33,21 @@
     "tradicao": "Tradition"
   },
   "items": [
+    {
+      "post": "https://t.me/festas_madeira/2840",
+      "dates": [
+        "2026-01-05"
+      ],
+      "categories": [
+        "concerto"
+      ],
+      "place": "Sé",
+      "poster": "https://cdn4.telesco.pe/file/g-La8nfgy0Xv2F1cVtGhlPTtjAzjtbItmvCAfQwbPdd9DEh7ss2a3aV7Go_WOkHuAk7fVNeC0EscJCa6krvyOK9_Mfqc2URSQMiJoqlO9NX6GLPLD0weguSijssk4PTWBPjzMGM63QcPH1inLlO2Bz91NMstid0ah0ZZIRY_luLuhhJ-nKROiLOTqJWVMti0Z94BK-HSyECxVk6iTswCYjca1Ata4XjntsQ27l8bgC1de0C6G2nr_v403DoLVXm0rBpa1QYu9p9sapfLSnLN0A_on8FfULAPGrUv52Wl4rYQpqIZPdjnDs7hV6d4Rz3NgdeKqQA8L-WAM9hKUG1SaQ.jpg",
+      "published": "2026-12-03T10:01:01+00:00",
+      "poster_text": "",
+      "name": "",
+      "title": "Concert · Sé"
+    },
     {
       "post": "https://t.me/festas_madeira/2787",
       "dates": [
@@ -6698,7 +6713,7 @@
         "família"
       ],
       "place": "Câmara De Lobos",
-      "poster": "https://cdn4.telesco.pe/file/rD8UlhGKKKlk302_nx1erlb_SmkuADfaMYS9CzdJYyp18mkcqJuvdaYjxwyZ3L82xZNaoQHMi8cVvQE_KsJs_UQrPdye9ql02FKxguDHq0SWiK6C5GTFO9oQ7j025vFGoyEiGk3tiZeOIDf6fk-K0hw9yZoVpBCx32tcbQP6m1dL89INj8t3ToOo-_hTRqhV1G4_Ne0RZ2Es-ucfLTVYPxHr095NSL44L_Tu8RZZEDKsoFpOP3xv6sOHntVBERNQs5x2uIQZ8NGbLDHMRRT8qkCLb0zJAauo4wVtR6i3Vo9K9Ywv8ULhCbYs-Swm8yfIHf0xCJzdRdstL1zJwjMPcw.jpg",
+      "poster": "https://cdn4.telesco.pe/file/ut2jubxf_vP2xVyVNMsM2LbndgL8y0Vu3llrVgWOgYqX9_7oUmYGB-WRii1DtVWeBmo07ugykU_KFZBTJS-QEjBjNpH58A9I7Vx7lceRwlY9JYPEmSkjEJ9jPQANcTCRHkTGuL0dHpzFaH1wygNHcLZuwxikNsb0DGeqAnK_EMbUI2pehE_oIeWGs1UzlDEBrD819FhHYtqtwOV7Ysscu1Nd1w-bXA3v8-Gw-gqveXYAIyh-8QCyx0D9xtvfYyEoHsbQq54StLBNXkVQqucmEcNiH_jMgXS13IcC20VKNWjhhCjmJBg9bRemZQz1x9B9aP8V_4ZWhxJE3sxs8M3GBw.jpg",
       "published": "2026-11-26T10:00:33+00:00",
       "poster_text": "",
       "name": "",
@@ -6829,6 +6844,21 @@
       "title": "ASSOCIAÇÃO INTERNACIONAL DE Cidades Educadoras"
     },
     {
+      "post": "https://t.me/festas_madeira/2834",
+      "dates": [
+        "2026-12-02"
+      ],
+      "categories": [
+        "família"
+      ],
+      "place": "Machico",
+      "poster": "https://cdn4.telesco.pe/file/r4A7tGv-3sKWGOxjq1PgGi5qb_1QSRKLVKG0f84jBkg2-9_QuUVGsxO6R5MemDtC_OwWYt3je5UyRBzSnusWIPk9wBnqD2YiU6580C7i_tX30wNi3zfi8eWG-WmsuXVHVEvYen7uUm7GIeJdsRlrRaD10wMY2Cr0d7KwLr73G4RuEMVaKnV-023phEZIbv6vab9QdJhT_9hnVIqJlHiWwlyq49cH2vzlmdSyfUIgxcS5QEeIC3CEzA4vMrrS3SjiWYvuXlWbsMbBvU4NkiypkD6PoHYF5tD1rSjYx6h6y0iZEvx71jRJgSxNrG9JxhqjFWo48ily0vEdV3APTNYPng.jpg",
+      "published": "2026-12-01T10:00:31+00:00",
+      "poster_text": "™ EM MACHICO\n\nWE embro 2026 a 10 janeiro 2027\n>\nRY\n\nE\n\nE\n\nSi\nIE\nE\nÊo\niat\nEs",
+      "name": "EM MACHICO",
+      "title": "EM MACHICO"
+    },
+    {
       "post": "https://t.me/festas_madeira/2820",
       "dates": [
         "2026-12-03"
@@ -6837,7 +6867,7 @@
         "espetáculo"
       ],
       "place": "Machico",
-      "poster": "https://cdn4.telesco.pe/file/kLdfzmgugijyzzm0H6eDD62hI9OUU5t-x2Tkypfr23Yax8ZyKjZHt9Ruy3rm3HPofaa3eVPss-r3G4nYnKNvQm1Zf08z5LpMAzn8bFg66Rjx-lukmx5lgsr7-CX9cG8ifv80h00Ue4ifxoG5MKvh4JqO-wPF6vDcE2whxYV8ZzjavHn9DHHDnmj7kqOd8-grT6ZgnrQ5lRhjMckZYGwZDJ8SBSwIfLbwdPAi8QGIOzv_yX6y5zsfEJfGLbGYJphzrYMfYC-3G1Z-kZSqcc_sdUcKINmnVW_kbT25Vczxl-27XppzlckVOHi2QlSHLca16dWggRUy3FsOUN3mB5aY7g.jpg",
+      "poster": "https://cdn4.telesco.pe/file/pw03gHMdsnuEPIZAH-c8_b4U4v_nsRY5eqWn4p-bU0dwZt-Ize58wmOsMNOTirtsc0QA6eiFyWaCs1aBwkZQkxAnSEwDiJ1WClU_YAdLx1AP3KUEPXXzKSPp1UdNqbXysSV8KjPUi0ZRPR3rI8RuLFZ7jS-l11b5IatAr5WIOjrw20YJMeHONwa6OqpQrrBYAwBsZRbb78Y5y0r_lC5uib3UDxhA2SXQ_rUtTOurhUh6YxeMYs2_z8O1OuASdkfEf-OjFSeC8K3_iY0O3Z0FLgSrEfQ7xzW4Ja84iXLCgrtAzIpGXvKRiE6f8WIqPZkqnkzE9tYgvuwKSrvgsWwaAw.jpg",
       "published": "2026-11-25T10:00:33+00:00",
       "poster_text": "",
       "name": "",
@@ -6860,6 +6890,52 @@
       "title": "SOEVO CAMARA DE LOBOS"
     },
     {
+      "post": "https://t.me/festas_madeira/2841",
+      "dates": [
+        "2026-12-04"
+      ],
+      "categories": [
+        "concerto",
+        "literatura"
+      ],
+      "place": "São Gonçalo",
+      "poster": "https://cdn4.telesco.pe/file/cNBNF14pprATCi11Nrj42NtzoXz0ZlBaxefO9CGwqMCv1WSmh2RU7tOXZMepf5Tl2T7Dgujz-pKk7MRRTRhocva8TMT2KAbbuB-NhyF_PHp45rsJUVJCmON1qKnywT5N3OvZdyJRLAMkPRIcf6K9C1fAvFg_Wo3Ww3E17Ti8GgfOlqDNRBO9rRrsu-gdfKABMrksyGu-7hHlAmlElOdZOE8GTP-5YB_qjLocY8-FOf4ADNFzVWYMKnKBDNkOPYUiD-oL0SKaE-2LWhF6egpoTvLrxrYwPjkIGyuAQKYoyVVKJzeiPmY6FfHFVSonVN0hEgBrhDele8LKbYINalLjGA.jpg",
+      "published": "2026-12-04T10:00:10+00:00",
+      "poster_text": "vento udp\n\npelo\n\nCoro de Sacerdotes\ndia Diocese do Funchal\n\n| É\n\n»\n\n| alt LITURGIA DAS HORAS - HINOS\nTempo do Advento\n\nhs\n\n+:\n\nIgreja Paroquial\n\n4 de dezembro | de São Gonçalo\n\n2) 20h30 |\n\nLITURGIA DAS HORAS\n\nHINOS\n\n‘Tempo do Advento\n\nre tendo E ROSAS",
+      "name": "vento udp pelo Coro de Sacerdotes dia Diocese do Funchal",
+      "title": "Concert · São Gonçalo"
+    },
+    {
+      "post": "https://t.me/festas_madeira/2842",
+      "dates": [
+        "2026-12-04"
+      ],
+      "categories": [
+        "exposição"
+      ],
+      "place": "Câmara De Lobos",
+      "poster": "https://cdn4.telesco.pe/file/lX4hpwI7Qiyc7wBzZcaGlZJ9wxbLl0PDqss-7b67nryJpG0ADlH9IrjRHioVH9mlP33ZnZseR70XZotBNDc6hI2UlEqYADFPfs4c-9CP5NCP0wCxJVroh7Byy6aNYvaaaqUd99UsJ23Cm_tFWtiBvHsMcERRfJ6-ZEXT-jtyp3DM9t94ujVoH3miNogC5HFvre45pxmrRR5d1DXWqmvTpqBOH0zGbkOApSNSq7pj0IQIzRx4svgSqFS09M6_AkuHKJMxG6S3OO55p36MbwLa0TCw_EMypSJUkRfAKyVXj3ksmIrMnJvsxoxIk1yC1MycVEMgE7i4F6-e4pk1N7Zhyg.jpg",
+      "published": "2026-12-04T10:00:37+00:00",
+      "poster_text": "do Gems di tabs\n\nRI 1‘\nNX : À >\nA = 4\n> AM Die Exposição de Natal\na! e Casa da Cultura de Câmara de Lobos\n14h00 º\n\nReceção dos Convidados\n\n@ 14h30\nr Momento Musical\n\n15h00\nAbertura da Exposição de Natal “NatalizaR”\n\n15h30\nEncerramento",
+      "name": "AM Die Exposição de Natal",
+      "title": "AM Die Exposição de Natal"
+    },
+    {
+      "post": "https://t.me/festas_madeira/2843",
+      "dates": [
+        "2026-12-04"
+      ],
+      "categories": [
+        "família"
+      ],
+      "place": "Câmara De Lobos",
+      "poster": "https://cdn4.telesco.pe/file/rWchdUQsquiGPTlhXH7QvPVN6aOittd0YJuzCi5Tup0_HjMnHDY-cRk7WFgLUSfjJYxGnzavbpxGZrchTUtoxtbn7iJr5uiXviEjXCI8khewKcOVaw1jOJ8vVDIYzJaFHgLgKt4pMC4w3AI0ktDp7e_ONWc0yLsKssewH6IagQ99ayWLmKk9vW--pdRipJxmAEvue1HaaVGZq7GISolS-9DatJsDSlHNYA65A0NjVXSSfmDOI2rbjOpo5O01bE8FuRPF_axA2PmmKPIR8jrRUZD8ARgFXAy75BxSwrV4XzB4qqatTSmE5H-h7GfC02gLLcW5EsGjLc6HpeNIeL-oHg.jpg",
+      "published": "2026-12-04T10:00:38+00:00",
+      "poster_text": "\\FestaSZeo\n\" INAUGURAÇÃO.\n\nDAS ILUMINACOES *\nDE NATAL NAS FREGUESIAS ~\n\nURRAL DAS FREIRAS\n\n~ QUINTA GRANDE 2\n\nTO DE CAMARA DE LOBOS - a\nJARDIM DA SERRA\n\nANIMAÇÃO DA BANDA\n\n& ‘ FILARMÓNICA ALIANÇA VELHA\n\nÉ\nFo\nSobe\n\nDP",
+      "name": "FestaSZeo INAUGURAÇÃO. DAS ILUMINACOES * DE NATAL NAS FREGUESIAS",
+      "title": "Family · Câmara De Lobos"
+    },
+    {
       "post": "https://t.me/festas_madeira/2807",
       "dates": [
         "2026-12-05"
@@ -6873,6 +6949,51 @@
       "poster_text": "21h00\n\nEntrada",
       "name": "Entrada",
       "title": "Entrada"
+    },
+    {
+      "post": "https://t.me/festas_madeira/2835",
+      "dates": [
+        "2026-12-05"
+      ],
+      "categories": [
+        "exposição"
+      ],
+      "place": "São Martinho",
+      "poster": "https://cdn4.telesco.pe/file/MXQXpFOFnb7bOV9Kn2fwMbpPMAkI8_8ZMm6-5hVHcwjF_DY1958Z7Qc2rMMX3Tj4nME-PkzjP9LP5ebV--9loH1IdKQita5WdFwxxXb_x18kXBY0xAKgNtvrmT2L3TalyaTfMKFeBLBn-0NricwjTIF91y9WLO4gBeynS4InnHJ0VlvpmDTsweMvc6Zn6TYdbu_Bn93KCBEyCCHNVXKISS6witf8SJZdlQ2Uty7u9OSJkp8e7JggdeYZiJhXJNgc0SoqCHF62v930yIbNHY6AvGjlJp1bS8quV7miDow6es-x_cY-om0U8KGq9Sm-JpguCYv7pKTQ9qSedP6mYlF-g.jpg",
+      "published": "2026-12-02T10:00:11+00:00",
+      "poster_text": "Bárbara Gil .\nMaísa Champalimaud\n\nConvite Vernissage\n5 de Dezembro 16 horas\nCentro Cultural Quinta Magnólia, Madeira",
+      "name": "Bárbara Gil . Maísa Champalimaud Convite Vernissage",
+      "title": "Bárbara Gil . Maísa Champalimaud Convite Vernissage"
+    },
+    {
+      "post": "https://t.me/festas_madeira/2837",
+      "dates": [
+        "2026-12-05"
+      ],
+      "categories": [
+        "concerto"
+      ],
+      "place": "Boaventura",
+      "poster": "https://cdn4.telesco.pe/file/Z8acDqn9rEFvJ6NfqK7ci-r0w-imiAGdNAKdLsQewA3ysJl5Ju2SkYYG2qsTlayj0f1C5pFlNqRSixLy_-jOoHHthaEMEAUFXzVqapummhWkkq8LUdNXJMan4MvFEb3NTjPk-94wcagafIGNefN2jqCPydNHJt9fukgb4CKI0v166GXlXb7XFM54JEmsKkiMO7sRiuajKEZwT4x_mqOvhXTlm8IxYdSp2yaRsi0LMEUEM1KmlwatcuPTL1OAC-EM2pypggLvFHH3iDJyfhm0xmKB7KoFptaZ3xohbkFwIU3D3YdMGs88BdPU_I0Io6SBY2JMhNo7bxXuSoYzGsyQcA.jpg",
+      "published": "2026-12-03T10:00:31+00:00",
+      "poster_text": "Tradições\n| | nas capelas\n\ni i Elmo tonvifledo: À at\nGrupo Instrumental |)\n\n-comTradição —\n\nDia 05/12/2026 às 1\n\nConcerto de Natal\nCapela da Fajã do Penedo, Boaventura",
+      "name": "Tradições i i Elmo tonvifledo: À at Grupo Instrumental |)",
+      "title": "Concert · Boaventura"
+    },
+    {
+      "post": "https://t.me/festas_madeira/2844",
+      "dates": [
+        "2026-12-05"
+      ],
+      "categories": [
+        "espetáculo"
+      ],
+      "place": "Ponta Do Sol",
+      "poster": "https://cdn4.telesco.pe/file/lOajaW9wK3Y3zhkxgBkNzL1zglt4qQ6bjjWWSIawj1diBhMtlVr16sP-g4Zgko3BoQrfJHPXWjHipJLJqUKs8RyVXsm9qE57mGXRNx6GBrmBBln10OAxKxoMBUk1nUc8aQqyD0nkVrGnm5mJMpyVHwQYarzdjQn3Bk0kajdxHgbzzvhZNGkzGqHahJHZ2iCbOq0JunOIjVT59NXVw1zZ1cdSJ-HkwNXWCoCJ0L06Mg-OadH0lllzb6vtwILMGIK6itO2wyu3JAHb2NHZRy1pInvnbMuSp6_f3k0Uliux0iYSEcadITwKjLq1v9YYvyr-zE5eDhC2MnN-FBnEPmOvLw.jpg",
+      "published": "2026-12-04T23:57:19+00:00",
+      "poster_text": "5 Dezembro | Sábado | 11h00\n\nOficina de enfeites\n\nparaa árvore de Natal\n\nSalão Nobre dos Paços.\ndo Concelho\n\n& | isa PontadoSol\n\nADEZOSIAN",
+      "name": "Oficina de enfeites",
+      "title": "Oficina de enfeites"
     },
     {
       "post": "https://t.me/festas_madeira/2809",
@@ -6905,6 +7026,68 @@
       "title": "PRAÇA DA CIDADE / PAÇOS DO CONCELHO"
     },
     {
+      "post": "https://t.me/festas_madeira/2838",
+      "dates": [
+        "2026-12-06"
+      ],
+      "categories": [
+        "concerto"
+      ],
+      "place": "Câmara De Lobos",
+      "poster": "https://cdn4.telesco.pe/file/s1QPhaueI7TaB4-WBPqf-yshkHIpemUMPXiJyGoXHv3v1xXaHbd6WNDYW553KssWPcXCO0tRH0hCI-VEUTpyiSoSripQR0sERWIqTNXVE1lJptLJRFY0RzGU-wFFmb2PPloqJaQVsT8YKRyFXYbWQ9VL4yLvcvI5MfLVBVB9ftM1HPmBa6AuRpbUg4Japj8zP9b2jfqUmSv_0mX1PT6M5ufpaAOLXfILYkmAAMzyJ2Uy19HUE30Yfx5YW5rQqbCNGPSSL_aqW8w5CCq-BRDSNTjDQI0MtFH1jljaoaiX1EMNDTNCIOX6tClotk2z3W367nzgEk4om_7fvPEtRnW2jA.jpg",
+      "published": "2026-12-03T10:00:39+00:00",
+      "poster_text": "",
+      "name": "",
+      "title": "Concert · Câmara De Lobos"
+    },
+    {
+      "post": "https://t.me/festas_madeira/2839",
+      "dates": [
+        "2026-12-06"
+      ],
+      "categories": [
+        "família",
+        "concerto"
+      ],
+      "place": "São Roque Do Faial",
+      "poster": "https://cdn4.telesco.pe/file/k7-VOckobAVQPgUTDEsK1VcbjkPP6jMBJkw7Qf11pwZkFicN9KRSH-9DiQCYuz4-6qYbClfwer6GsX8bsFO1sXqHx91du34iv55WX4cNi0j2AMgq-CkUKoDH1baAv2y69cudPs4lXN_0E1we52bfKuLibzVUA6aP6JGG8WsIB_Inyf00htDTbp6p-usMh68hLD80WOCPnR_ECpfuvtwE0ZM_IE6uEjqajxa7QhTQXuUBlp_RNUA-9Urb5vpUrl6nGLvDw7_tRddiCl0XsV3yVagDvDe_harEqEJ86ESGYFiRLV7B7oyuFARUdYzaMOfveU51GaTbq_ILrRrPZq-IYA.jpg",
+      "published": "2026-12-03T10:00:45+00:00",
+      "poster_text": "",
+      "name": "",
+      "title": "Family · São Roque Do Faial"
+    },
+    {
+      "post": "https://t.me/festas_madeira/2846",
+      "dates": [
+        "2026-12-06"
+      ],
+      "categories": [
+        "festival",
+        "concerto"
+      ],
+      "place": "Ponta Do Sol",
+      "poster": "https://cdn4.telesco.pe/file/TnWaGLKi12MdY2pTnMDalNyYonaGSd1tzj4w51aFBQps-CND3N-XuyYPyW0Ej5UO5f4AlXgDWYfIOlnk1oTflUDU6jfgcNEDTBZjSaXn1c3pECLpkkaY3EfcHlyTnQXEDW4bivycGzfsaUDedrGpngS2CeYIknJ7k4tEQ2plhDAPd1J0YrwRsNdNiTgyf4b3WrX6uEIxrsgGhaq0Jz4HkntKzEApsTPAOCOwfQI2XZm2L8N0KWi30lwRMB75_ovQL3MmMeNBU5-pqWrfmWoT22lF03maMqO8RZtd6dSb_1FxDZGeuI3zmfNSD_mQwY0UpAIdLYilRnSzfurwenNiTQ.jpg",
+      "published": "2026-12-05T10:00:20+00:00",
+      "poster_text": "6 Dezembro | Domingo | 16h00\nIEncontro\nde Grupos Corais Ae =\n\n“Vozes da Festa”\nIgreja Matriz\n\nSS) pomoosa Ponta do Sol\nADEZOSIAN",
+      "name": "SS) pomoosa Ponta do Sol",
+      "title": "Festival · Ponta Do Sol"
+    },
+    {
+      "post": "https://t.me/festas_madeira/2849",
+      "dates": [
+        "2026-12-06"
+      ],
+      "categories": [
+        "família"
+      ],
+      "place": "Curral Das Freiras",
+      "poster": "https://cdn4.telesco.pe/file/iohWzTwaAWtdUBAxEYmafQE8x0Y0oVBcK9iH4R4U6fOfSbAv6butg0R0wvsRMjwL8zyqtHnUF8xW5eRJHnWWHNlR6QyPhRrulBXfTfhCfqKU31MSOIRr4-xT-0Bb2_UIp2TqBhqHcAMPj9ZnXBTorT9E0IdZbIdwcpgrPCQ0IQJBHMBT7lM17l8yespFPn5Q0s33IvnXPLPfyg7bPubNDQSMj22Wvpt6hvTRVI-5-MgXWwfhmCFwlfhBFLps5xJ_FmG1I4c2dcRsiWRgkl4fMyBJBVSBFDPS3qG8EtAuD7I3KIBQh-yeMoGAA8vO7XDutDVt_u_qn0ng_Bx8Cx63xA.jpg",
+      "published": "2026-12-06T10:00:30+00:00",
+      "poster_text": "a |",
+      "name": "",
+      "title": "Family · Curral Das Freiras"
+    },
+    {
       "post": "https://t.me/festas_madeira/2796",
       "dates": [
         "2026-12-07"
@@ -6918,6 +7101,21 @@
       "poster_text": "MERCADINHO\n\nwe NATAL\nMACHICO\n\nChristmas MARKET\n\n7 DEZ 2026 A 10 JAN 2027\n\nSEGUNDA A QUINTA - 18H AS 23H | SEXTAS - 18H AS 24H\nSÁBADOS - IGH ÀS 24H | DOMINGOS - IGH > 23H\n\nPRAÇA DO FÓRUM\n\nProdutos típicos, artesanato e comes e bebes!\n\nwe\nMACHICO\n\nCAMARA MUNIOPAL,",
       "name": "MERCADINHO",
       "title": "MERCADINHO"
+    },
+    {
+      "post": "https://t.me/festas_madeira/2833",
+      "dates": [
+        "2026-12-07"
+      ],
+      "categories": [
+        "família"
+      ],
+      "place": "Machico",
+      "poster": "https://cdn4.telesco.pe/file/s3JPqqjULlnyNkRwVTSm62io1gVG7ku4pPtBGybOJgN8gc3-yQ7EclnienKKlMYNX8NSWpyQMDckVIiH9_3sqdmBWOlHzEsfOsVOi3Lm2QPSe_yncU8p1b9PQtbSr58VXE6S6W9AoCgVGqwKs66AxjAXqTBbY_ptcO4u2EMTXIIsdMG37rtH8waOlWiRyWfXIXUhrheA0ZAcDX3lP37TrJwUZhcMR-3BrCnsSEyVqNt3lYSD2gkhr1Vhf56Ha0e8mbBYrhP5VeZrOoV2GhmD6gxDmjoLW-TsSWlXUtqI4HxJQ6JDQDfKMVd6wfByvnVyslC_-dMhSLMoxHITfFdjXQ.jpg",
+      "published": "2026-12-01T10:00:31+00:00",
+      "poster_text": "ABERTURA\n\n16H30 | ATUAÇÃO DO GRUPO MUSICAL\nEma EA\nLARGO DA PRAÇA —\nsa\nMACHICO\n\ncima",
+      "name": "ABERTURA",
+      "title": "ABERTURA"
     },
     {
       "post": "https://t.me/festas_madeira/2824",
@@ -6935,6 +7133,52 @@
       "title": "ALUNOS DE ORGÃO CANTO E TROMPETE DO CONSERVATÓRIO"
     },
     {
+      "post": "https://t.me/festas_madeira/2845",
+      "dates": [
+        "2026-12-09"
+      ],
+      "categories": [
+        "festival",
+        "oficina"
+      ],
+      "place": "Sé",
+      "poster": "https://cdn4.telesco.pe/file/pbWtw2hN9Ze3-OzXhoFC1JgG8UZBwtAzyzyEcFq3WPV9dn_0LqwR2KM1sX0fHcu8GZWj6HHYJdfyYAEC2beqZZv6caSHw_xvEF_9H20RX49V_Nvtk74U8QPKY3yKyYPZUlH6iHFSL47UydkuGh_ztDy50g5IuT8wHbQbm4OFxJ1iQTfAXzf5vH5u9P4FXpRzSvHUvxSOArA1Kij4Danjam947CCHdHAVr8pgjY-ORR6sB0QZt5PXTnQiFzsvEbQaD0FbKRzqQXIfqYggF2YKIc6BM1PVvm0BbGiCN2H9mcoiFKC4o0SL66sfEZZo8Xn3pMwao8u47bnp2LHKmLqYHA.jpg",
+      "published": "2026-12-05T10:00:12+00:00",
+      "poster_text": "Sie\n| wy\nes\n\npara adultos\n0601 22 30e A\n\nOficina\n\npas\n\n>rianças\n\n17-18.12 26€\nx\n\nmase",
+      "name": "Sie para adultos Oficina pas",
+      "title": "Sie para adultos Oficina pas"
+    },
+    {
+      "post": "https://t.me/festas_madeira/2836",
+      "dates": [
+        "2026-12-10"
+      ],
+      "categories": [
+        "concerto"
+      ],
+      "place": "Mercadinho",
+      "poster": "https://cdn4.telesco.pe/file/ou40Yz1TOqzXFFmodKu6caQMn1ktCg7FykyKw0K3D_PV0m4oDhCrIC9z4MCpVRo96C_x9LvlGCWyMYl2BHG4GPUGMUQ5epxM8l2WNqKziRSwmIfUQMUy7LNNIkAvR-qw4xrIgxXxk4mVAHWmc-NR5weE5ekg0TCpLJ8BZaLuZJWRQoHpvkmVk5EsO1Li_IR-AMVoEmtFUEp-PgQPkxSJf3NfCtGUMPZy4FvDgMXgG4jiMzTNtumAf6DLIwaJvJDovaqxEx96yP6wnfd66XUROXYIbEq-vrM8ZuAvqCFQyDMiB3f7eeZqLMdhUBd2nqlBim1vqnruLrZY81vPEOYTmg.jpg",
+      "published": "2026-12-03T10:00:13+00:00",
+      "poster_text": "ASSOCIAÇÃO CULTURAL RECREATIVA E ARTÍSTICA\n\nBAILE HISTÓRICO\nDANÇAS HISTÓRICAS\n\nNO SOLAR DE SÃO CRISTÓVÃO.\n\nRR 10 de dezembro - 11h30 &\n\n| — Entrada livre",
+      "name": "ASSOCIAÇÃO CULTURAL RECREATIVA E ARTÍSTICA BAILE HISTÓRICO",
+      "title": "ASSOCIAÇÃO CULTURAL RECREATIVA E ARTÍSTICA BAILE HISTÓRICO"
+    },
+    {
+      "post": "https://t.me/festas_madeira/2848",
+      "dates": [
+        "2026-12-10"
+      ],
+      "categories": [
+        "concerto"
+      ],
+      "place": "Câmara De Lobos",
+      "poster": "https://cdn4.telesco.pe/file/wAZisVwdQzA25rtrdpZSxe-80U8_dv8nNfBJjKTXaUsU3hs_RVV2ZXiaDU21ymMovYr6d3LsS3xFECT0yVSXm02V_owlsfkWs1S0w8nWfkHAsVhq7ulSHpXwMWMJJdsU6TSPn1zZCxYQzbF7M7MQMQIgrluStfuz6UZjPcnBcMmv7EM-uHe8cPJ60NhAfKQjlwYh_7UUQeTDneHcHHJ2GuiJFRqG_AQEL2ckaYug5TzGaXDhQN4ietrAJ9HXdv8JB6ipCKIzQjWlxW4xYxFVc-MWUsm1Rn-hrq8eSEx6YRW-bxuk9bHvv36BvHGVtu_zRs_3I1G5M9aM6nP4Bb51qQ.jpg",
+      "published": "2026-12-05T10:00:37+00:00",
+      "poster_text": "_ Associação Eleutherius\n+ Chorus\n\nsogvo AML, ade a jres\n\n=] :",
+      "name": "Associação Eleutherius Chorus sogvo AML, ade a jres",
+      "title": "Concert · Câmara De Lobos"
+    },
+    {
       "post": "https://t.me/festas_madeira/2754",
       "dates": [
         "2026-12-12",
@@ -6949,6 +7193,22 @@
       "poster_text": "NI”\nCIAT\nIVAS\n\n72\n\n‘\n[onouesta\n\nCrássica pa\nMapeiral\n\nANSA\n\nORQUESTR MADEIRA\nCRISTINA ALBERTO\nBARBOSA SOUSA\n\n(Si |i FORUM Nes\n\nDERA",
       "name": "NI” CIAT IVAS",
       "title": "Concert · Sé"
+    },
+    {
+      "post": "https://t.me/festas_madeira/2847",
+      "dates": [
+        "2026-12-12"
+      ],
+      "categories": [
+        "festival",
+        "oficina"
+      ],
+      "place": "Sé",
+      "poster": "https://cdn4.telesco.pe/file/q-zPZR15C_df86-FLV8GfBimIYVPiwdaDzDBap7QIRbE5oiVSXAy3JqaANGda5KpCgr7XjqqpwBUZdKZLUUd-cmjXVzWOwQsY_UWRh9fJ05KmZR5xhXGL6yvfdAZLP3-TUCXAjfqtb8kS5HwGmu2xe9DVUFtIol0c7et7OVnS1rRass2hVDpZfqMcC2LcwIGGPusbTchRijVEgAJWgcRBoyUiuv1kpu429mKw4j5IFW9Uf_gcpYoq56ZznJcTHSPgxvk332wLLGcJUzhwvRSY8u-MNe1sE01IcTiVxcoLL9U4xaVeC8R7VAWJUP5ithOz4DvZFwrHCsaSmzO3jO2Xw.jpg",
+      "published": "2026-12-05T10:00:27+00:00",
+      "poster_text": "E\n\npara adultos\n\n12 de dezembro A\n* 40h00 — 13h00",
+      "name": "para adultos",
+      "title": "Festival · Sé"
     },
     {
       "post": "https://t.me/festas_madeira/2789",
@@ -6993,7 +7253,7 @@
         "família"
       ],
       "place": "Feiras",
-      "poster": "https://cdn4.telesco.pe/file/AeRoJ_n-jSrScB9JjP972CzLSzVmhcRAj11ZUFsMTI0uLTRXZxTtfURJFmBZIwpgKBpcUisn6kPl9ARWUEvOI_9CpXhfCdbRAIADN7SU1HpfVuIEnmm1npsyxkKVZzQcOxR8_2vAqEU2Wc9chhE6Rje0TfdMKuqEKKcqvSn4hvyyTjThCk2eaxIbm3EQ-n2G1ni31yf5t9Mr4RRGhO-iAo2rvwdKF_TB56_oPYLcGL3bKszTMdpXCiLYdWMlLVe9gROJgrwTbIFj1-SP7L1voV-gdDNpQkoO3Y3NUF70-uq1oVg1ryMrwl-pSK5SQ-qb1QC37WhHXT71tja0ozgX8A.jpg",
+      "poster": "https://cdn4.telesco.pe/file/tU5vM-utzQuwWJnVb_AYBlL3PXFfJbW3TS3jPu_OiE8gaLlIpx_BLScRWQ7FU0RRdP9VPDt1LCdz4Fw0Jai8LNiA-qtcbT3MNnzOehi6Ugcbk6afuCGRF6fs9Vb7GOat4DZSrIUjU7S5pOMa2gIrm9SeZij_Ho3CBFJknKWdUoy1iKl6n3MjGK7qKNkZyK5vBETJv2xrt9lqmVEqh-RNCudotgOwjnJKS5E6KVUuWBo97IlaVIjgprRh3xgOCE6xzrH8AI2N2VGH40yjLUKkCnW4sUf9iuUz-9XL0UgVGkIpzgD4pHTweYoA_K6yh5KMjSuMg6LmccsNSOGM8aUwNA.jpg",
       "published": "2026-12-01T00:32:11+00:00",
       "poster_text": "",
       "name": "",
