@@ -3,6 +3,17 @@
   "generated_at": "2026-12-06",
   "items": [
     {
+      "name": "Festival de Coros de Natal",
+      "mode": "festivals",
+      "expected": "Expected in December 2026",
+      "watch_dates": [
+        "2026-12-06"
+      ],
+      "location": "Churches of Funchal",
+      "status": "watching for a confirmed 2026 date (known schedule)",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural"
+    },
+    {
       "name": "SkySpeed da Ribeira dos Socorridos",
       "mode": "trail",
       "expected": "Expected in January 2027",

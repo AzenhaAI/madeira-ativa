@@ -1,9 +1,9 @@
 {
  "title": {
-  "en": "Madeira in old pictures",
-  "pt": "A Madeira em imagens antigas",
-  "de": "Madeira in alten Bildern",
-  "ru": "Мадейра в старых рисунках"
+  "en": "Engravings and paintings, 1821–1854",
+  "pt": "Gravuras e pinturas, 1821–1854",
+  "de": "Stiche und Gemälde, 1821–1854",
+  "ru": "Гравюры и картины, 1821–1854"
  },
  "galleries": [
   {
@@ -16,10 +16,10 @@
     "ru": "A History of Madeira"
    },
    "sub": {
-    "en": "27 hand-coloured engravings of island life, R. Ackermann, London, 1821",
-    "pt": "27 gravuras coloridas à mão da vida na ilha, R. Ackermann, Londres, 1821",
-    "de": "27 handkolorierte Stiche vom Inselleben, R. Ackermann, London, 1821",
-    "ru": "27 раскрашенных вручную гравюр о жизни острова, Р. Аккерман, Лондон, 1821"
+    "en": "26 of the 27 hand-coloured engravings of island life, R. Ackermann, London, 1821 — the scanned copy lacks one plate, “A Father of the Order of St Francis on a Journey”",
+    "pt": "26 das 27 gravuras coloridas à mão da vida na ilha, R. Ackermann, Londres, 1821 — ao exemplar digitalizado falta uma estampa, “Um padre de São Francisco em viagem”",
+    "de": "26 der 27 handkolorierten Stiche vom Inselleben, R. Ackermann, London, 1821 — dem gescannten Exemplar fehlt eine Tafel, „Ein Franziskanerpater auf Reisen“",
+    "ru": "26 из 27 раскрашенных вручную гравюр о жизни острова, Р. Аккерман, Лондон, 1821 — в отсканированном экземпляре нет одного листа, «Францисканский священник в пути»"
    },
    "source": "Wellcome Collection copy, Internet Archive",
    "url": "https://archive.org/details/b22009231",
@@ -430,15 +430,27 @@
     "ru": "Madeira Illustrated"
    },
    "sub": {
-    "en": "Hand-coloured lithographs by Andrew Picken, drawn on the island 1837–1839, London, 1840",
-    "pt": "Litografias coloridas à mão de Andrew Picken, desenhadas na ilha em 1837–1839, Londres, 1840",
-    "de": "Handkolorierte Lithografien von Andrew Picken, auf der Insel 1837–1839 gezeichnet, London, 1840",
-    "ru": "Раскрашенные литографии Эндрю Пикена, нарисованные на острове в 1837–1839, Лондон, 1840"
+    "en": "Hand-coloured lithographs by Andrew Picken, drawn on the island 1837–1839, London, 1840; the title page is from another copy (Cabral Moncada Leilões, via Wikimedia Commons)",
+    "pt": "Litografias coloridas à mão de Andrew Picken, desenhadas na ilha em 1837–1839, Londres, 1840; a folha de rosto é de outro exemplar (Cabral Moncada Leilões, via Wikimedia Commons)",
+    "de": "Handkolorierte Lithografien von Andrew Picken, auf der Insel 1837–1839 gezeichnet, London, 1840; das Titelblatt stammt aus einem anderen Exemplar (Cabral Moncada Leilões, via Wikimedia Commons)",
+    "ru": "Раскрашенные литографии Эндрю Пикена, нарисованные на острове в 1837–1839, Лондон, 1840; титульный лист — из другого экземпляра (Cabral Moncada Leilões, через Wikimedia Commons)"
    },
    "source": "Biblioteca Nacional de Portugal",
    "url": "https://bndigital.bnportugal.gov.pt/viewer/35516",
    "licence": "Public domain",
    "items": [
+    {
+     "img": "picken-1840/00.jpg",
+     "thumb": "picken-1840/t_00.jpg",
+     "w": 926,
+     "h": 1332,
+     "title": {
+      "en": "Title page — Ponta de São Lourenço from a veranda",
+      "pt": "Folha de rosto — a Ponta de São Lourenço vista de uma varanda",
+      "de": "Titelblatt — die Ponta de São Lourenço von einer Veranda",
+      "ru": "Титульный лист — мыс Сан-Лоренсу с веранды"
+     }
+    },
     {
      "img": "picken-1840/01.jpg",
      "thumb": "picken-1840/t_01.jpg",
@@ -578,18 +590,6 @@
       "pt": "Paisagem da ilha da Madeira, 1850",
       "de": "Landschaft auf Madeira, 1850",
       "ru": "Пейзаж на острове Мадейра, 1850"
-     }
-    },
-    {
-     "img": "bryullov-1850/02.jpg",
-     "thumb": "bryullov-1850/t_02.jpg",
-     "w": 591,
-     "h": 480,
-     "title": {
-      "en": "Landscape on the island of Madeira, second version",
-      "pt": "Paisagem da ilha da Madeira, segunda versão",
-      "de": "Landschaft auf Madeira, zweite Fassung",
-      "ru": "Пейзаж на острове Мадейра, второй вариант"
      }
     },
     {
