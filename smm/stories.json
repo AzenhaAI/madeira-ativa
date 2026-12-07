@@ -1,54 +1,6 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-07",
  "items": [
-  {
-   "date": "2026-11-30",
-   "time": "19:00",
-   "app": "PapaGaio",
-   "title": "AI coach: rehearse AIMA before AIMA",
-   "image": "stories/2026-11-30.png",
-   "link": "https://azenha.ai/papagaio/?utm_source=instagram&utm_medium=social&utm_campaign=coach",
-   "sticker": "Try the AI coach",
-   "highlight": "PapaGaio",
-   "highlight_cover": null,
-   "note": "Пост 04 выходит в 19:00, сторис после него"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "19:00",
-   "app": "Ativa",
-   "title": "Christmas has started",
-   "image": "stories/2026-12-01.png",
-   "link": "https://azenha.ai/ativa/events?utm_source=instagram&utm_medium=social&utm_campaign=xmas",
-   "sticker": "Christmas events",
-   "highlight": "Ativa",
-   "highlight_cover": null,
-   "note": "Сегодня же Reels «Кофе» (запланирован)"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "19:00",
-   "app": "Ativa",
-   "title": "Guess the levada",
-   "image": "stories/2026-12-02.png",
-   "link": "https://azenha.ai/ativa/levada-game?utm_source=instagram&utm_medium=social&utm_campaign=levada",
-   "sticker": "Play the game",
-   "highlight": "Ativa",
-   "highlight_cover": null,
-   "note": "Пост 05 (карусель) в 19:00"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "19:00",
-   "app": "Ativa",
-   "title": "Christmas on Madeira: what and when",
-   "image": "stories/2026-12-03.png",
-   "link": "https://azenha.ai/ativa/events?utm_source=instagram&utm_medium=social&utm_campaign=xmas",
-   "sticker": "What's on",
-   "highlight": "Ativa",
-   "highlight_cover": null,
-   "note": "Пост x1 в 19:00"
-  },
   {
    "date": "2026-12-04",
    "time": "19:00",
@@ -168,6 +120,102 @@
    "highlight": "Ativa",
    "highlight_cover": null,
    "note": ""
+  },
+  {
+   "date": "2026-12-14",
+   "time": "19:00",
+   "app": "PapaGaio",
+   "title": "PapaGaio on every device",
+   "image": "stories/2026-12-14.png",
+   "link": "https://azenha.ai/papagaio/?utm_source=instagram&utm_medium=social&utm_campaign=expats",
+   "sticker": "Try PapaGaio",
+   "highlight": "PapaGaio",
+   "highlight_cover": null,
+   "note": "Пост 10 в 19:00"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "19:00",
+   "app": "Ativa",
+   "title": "Missas do Parto, 15–23 Dec",
+   "image": "stories/2026-12-15.png",
+   "link": "https://azenha.ai/ativa/events?utm_source=instagram&utm_medium=social&utm_campaign=xmas",
+   "sticker": "Where and when",
+   "highlight": "Ativa",
+   "highlight_cover": null,
+   "note": "Пост x2 в 19:00"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "19:00",
+   "app": "Ativa",
+   "title": "MIUT: 97 countries since 2008",
+   "image": "stories/2026-12-16.png",
+   "link": "https://azenha.ai/ativa/?utm_source=instagram&utm_medium=social&utm_campaign=miut",
+   "sticker": "MIUT results",
+   "highlight": "Ativa",
+   "highlight_cover": null,
+   "note": "Пост 11 в 19:00"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "19:00",
+   "app": "PapaGaio",
+   "title": "Portugal doesn’t say that (Reels)",
+   "image": null,
+   "link": "https://azenha.ai/papagaio/?utm_source=instagram&utm_medium=social&utm_campaign=expats",
+   "sticker": "Try PapaGaio",
+   "highlight": "PapaGaio",
+   "highlight_cover": null,
+   "note": "Картинки нет: после выхода Reels ✈ → Add to story, добавьте стикер"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "19:00",
+   "app": "PapaGaio",
+   "title": "Portugal or Brazil? Quiz",
+   "image": "stories/2026-12-18.png",
+   "link": "https://azenha.ai/papagaio/?utm_source=instagram&utm_medium=social&utm_campaign=quiz",
+   "sticker": "Try PapaGaio",
+   "highlight": "PapaGaio",
+   "highlight_cover": null,
+   "note": "Пост 12 (карусель) в 19:00"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "19:00",
+   "app": "Ativa",
+   "title": "Madeiran words from English (Reels)",
+   "image": null,
+   "link": "https://azenha.ai/ativa/madeira_words?utm_source=instagram&utm_medium=social&utm_campaign=words",
+   "sticker": "More words",
+   "highlight": "Ativa",
+   "highlight_cover": null,
+   "note": "Картинки нет: после выхода Reels ✈ → Add to story, добавьте стикер"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "19:00",
+   "app": "Ativa",
+   "title": "Madeira since 1419 (Reels)",
+   "image": null,
+   "link": "https://azenha.ai/ativa/madeira_history?utm_source=instagram&utm_medium=social&utm_campaign=history",
+   "sticker": "Island history",
+   "highlight": "Ativa",
+   "highlight_cover": null,
+   "note": "Картинки нет: после выхода Reels ✈ → Add to story, добавьте стикер"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "19:00",
+   "app": "Ativa",
+   "title": "Noites do Mercado: last night",
+   "image": "stories/2026-12-23.png",
+   "link": "https://azenha.ai/ativa/events?utm_source=instagram&utm_medium=social&utm_campaign=xmas",
+   "sticker": "Christmas events",
+   "highlight": "Ativa",
+   "highlight_cover": null,
+   "note": "Последняя ночь Noites do Mercado"
   }
  ]
 }
