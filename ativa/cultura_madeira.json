@@ -1,8 +1,8 @@
 {
   "note": "Cultural agenda of the Regional Directorate for Culture. Accumulates: the site lists only what is current. Dates carry no year on the page and are derived from the printed weekday, which identifies the year uniquely.",
   "source": "https://cultura.madeira.gov.pt/index.php/agenda-cultural",
-  "fetched": "2026-12-06T12:21:19",
-  "count": 232,
+  "fetched": "2026-12-08T12:07:41",
+  "count": 234,
   "items": [
     {
       "id": "114",
@@ -2253,6 +2253,26 @@
       "time": "10:00",
       "place": "Museu de Arte Sacra do Funchal",
       "category": "Activity"
+    },
+    {
+      "id": "483",
+      "title": "Concerto de Natal com o Coro Infantil e Juvenil e as Ninfas do Atlântico",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/concerto-de-natal-com-o-coro-infantil-e-juvenil-e-as-ninfas-do-atlantico",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "time": "20:00",
+      "place": "Igreja do Sagrado Coração de Jesus, Boa Nova",
+      "category": "Music"
+    },
+    {
+      "id": "490",
+      "title": "Concerto de Natal com as \"Ninfas do Atlântico\"",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/concerto-de-natal-com-as-ninfas-do-atlantico",
+      "start": "2026-12-13",
+      "end": "2026-12-13",
+      "time": "14:00",
+      "place": "Capela da Santa Santa Casa da Misericórdia de Santa cruz",
+      "category": "Music"
     },
     {
       "id": "445",

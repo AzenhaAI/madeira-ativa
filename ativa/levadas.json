@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-11-29T14:40:51",
+  "fetched": "2026-12-06T14:49:02",
   "attribution": "Trails © OpenStreetMap · Elevation © EU-DEM/opentopodata",
   "count": 44,
   "levadas": [
@@ -326,85 +326,6 @@
                 "CAM 885"
               ],
               "departures": {
-                "2026-12-06": [
-                  [
-                    "08:12",
-                    "CAM 850",
-                    "Santana · Arco de São Jorge"
-                  ],
-                  [
-                    "08:50",
-                    "CAM 860",
-                    "Funchal via Poiso"
-                  ],
-                  [
-                    "11:15",
-                    "CAM 801",
-                    "Santana via Faial"
-                  ],
-                  [
-                    "18:30",
-                    "CAM 860",
-                    "Funchal via Poiso"
-                  ],
-                  [
-                    "18:40",
-                    "CAM 850",
-                    "Santana · Arco de São Jorge"
-                  ]
-                ],
-                "2026-12-07": [
-                  [
-                    "06:56",
-                    "CAM 885",
-                    "Funchal via Poiso"
-                  ],
-                  [
-                    "08:50",
-                    "CAM 801",
-                    "Santana via Faial"
-                  ],
-                  [
-                    "09:41",
-                    "CAM 801",
-                    "Santana via Faial"
-                  ],
-                  [
-                    "10:41",
-                    "CAM 801",
-                    "Santana via Faial"
-                  ],
-                  [
-                    "11:40",
-                    "CAM 801",
-                    "Funchal via Poiso"
-                  ],
-                  [
-                    "13:15",
-                    "CAM 801",
-                    "Funchal via Poiso"
-                  ],
-                  [
-                    "14:31",
-                    "CAM 802",
-                    "Santana · Arco de São Jorge via Faial"
-                  ],
-                  [
-                    "17:55",
-                    "CAM 801",
-                    "Santana via Faial"
-                  ],
-                  [
-                    "18:12",
-                    "CAM 860",
-                    "Funchal via Poiso"
-                  ],
-                  [
-                    "19:18",
-                    "CAM 875",
-                    "Santana · São Jorge via Faial"
-                  ]
-                ],
                 "2026-12-08": [
                   [
                     "08:12",
@@ -618,6 +539,85 @@
                     "18:40",
                     "CAM 850",
                     "Santana · Arco de São Jorge"
+                  ]
+                ],
+                "2026-12-13": [
+                  [
+                    "08:12",
+                    "CAM 850",
+                    "Santana · Arco de São Jorge"
+                  ],
+                  [
+                    "08:50",
+                    "CAM 860",
+                    "Funchal via Poiso"
+                  ],
+                  [
+                    "11:15",
+                    "CAM 801",
+                    "Santana via Faial"
+                  ],
+                  [
+                    "18:30",
+                    "CAM 860",
+                    "Funchal via Poiso"
+                  ],
+                  [
+                    "18:40",
+                    "CAM 850",
+                    "Santana · Arco de São Jorge"
+                  ]
+                ],
+                "2026-12-14": [
+                  [
+                    "06:56",
+                    "CAM 885",
+                    "Funchal via Poiso"
+                  ],
+                  [
+                    "08:50",
+                    "CAM 801",
+                    "Santana via Faial"
+                  ],
+                  [
+                    "09:41",
+                    "CAM 801",
+                    "Santana via Faial"
+                  ],
+                  [
+                    "10:41",
+                    "CAM 801",
+                    "Santana via Faial"
+                  ],
+                  [
+                    "11:40",
+                    "CAM 801",
+                    "Funchal via Poiso"
+                  ],
+                  [
+                    "13:15",
+                    "CAM 801",
+                    "Funchal via Poiso"
+                  ],
+                  [
+                    "14:31",
+                    "CAM 802",
+                    "Santana · Arco de São Jorge via Faial"
+                  ],
+                  [
+                    "17:55",
+                    "CAM 801",
+                    "Santana via Faial"
+                  ],
+                  [
+                    "18:12",
+                    "CAM 860",
+                    "Funchal via Poiso"
+                  ],
+                  [
+                    "19:18",
+                    "CAM 875",
+                    "Santana · São Jorge via Faial"
                   ]
                 ]
               },
@@ -1127,6 +1127,227 @@
       }
     },
     {
+      "code": "PR 19",
+      "name": "Caminho Real do Paúl do Mar",
+      "alt_name": "Caminho Real do Paúl do Mar",
+      "status": "open",
+      "island": "Madeira",
+      "distance_km": 1.8,
+      "ascent_m": 0,
+      "descent_m": 347,
+      "profile": [
+        473,
+        473,
+        473,
+        445,
+        402,
+        380,
+        348,
+        323,
+        271,
+        236,
+        220,
+        153,
+        126,
+        126,
+        92
+      ],
+      "profile_breaks": [],
+      "roundtrip": false,
+      "from": "Prazeres",
+      "to": "Paúl do Mar",
+      "fee": true,
+      "charge": "",
+      "marking": "yellow",
+      "desc_en": "",
+      "desc_pt": "",
+      "url_en": "https://visitmadeira.com/en/what-to-do/nature-seekers/activities/hiking/pr-19-caminho-real-do-paul-do-mar/",
+      "url_pt": "https://visitmadeira.com/pt/o-que-fazer/exploradores-da-natureza/atividades/caminhadas/pr-19-caminho-real-do-paul-do-mar/",
+      "center": [
+        32.7537887,
+        -17.2196281
+      ],
+      "official": {
+        "distance": "1.8 km",
+        "difficulty": "Moderate",
+        "duration": "1:20 hours",
+        "start_end": "Prazeres / Paul do Mar",
+        "altitude": "550 m / 16 m",
+        "duration_min": 80,
+        "alt_max": 550,
+        "alt_min": 16
+      },
+      "profile_tidy": true,
+      "access": {
+        "ends": [
+          {
+            "lat": 32.75248,
+            "lon": -17.21693,
+            "elev": 473,
+            "parking": {
+              "dist": 27,
+              "name": "Parking Hotel Jardim Atlântico",
+              "fee": "no",
+              "lat": 32.75269,
+              "lon": -17.21679
+            },
+            "bus": {
+              "dist": 0,
+              "stop": "Prazeres (ER 222)",
+              "lines": [
+                "80"
+              ],
+              "departures": {
+                "2026-12-09": [
+                  [
+                    "17:00",
+                    "80",
+                    "Funchal via Calheta, Ribeira Brava"
+                  ]
+                ],
+                "2026-12-10": [
+                  [
+                    "17:00",
+                    "80",
+                    "Funchal via Calheta, Ribeira Brava"
+                  ]
+                ],
+                "2026-12-11": [
+                  [
+                    "17:00",
+                    "80",
+                    "Funchal via Calheta, Ribeira Brava"
+                  ]
+                ],
+                "2026-12-14": [
+                  [
+                    "17:00",
+                    "80",
+                    "Funchal via Calheta, Ribeira Brava"
+                  ]
+                ]
+              },
+              "source": "hand-read timetable"
+            },
+            "lines": [
+              {
+                "line": "80",
+                "operator": "Rodoeste",
+                "dist": 196,
+                "timetable": "https://siga.madeira.gov.pt/horarios/2009",
+                "siga_name": "Porto Moniz Via Calheta"
+              }
+            ]
+          },
+          {
+            "lat": 32.75296,
+            "lon": -17.22401,
+            "elev": 92,
+            "parking": {
+              "dist": 69,
+              "name": "",
+              "fee": "no",
+              "lat": 32.75238,
+              "lon": -17.22427
+            },
+            "bus": {
+              "dist": 0,
+              "stop": "Paul do Mar",
+              "lines": [
+                "80"
+              ],
+              "departures": {
+                "2026-12-08": [
+                  [
+                    "11:40",
+                    "80",
+                    "Porto Moniz via Ponta do Pargo"
+                  ],
+                  [
+                    "17:00",
+                    "80",
+                    "Funchal via Calheta, Ribeira Brava"
+                  ]
+                ],
+                "2026-12-09": [
+                  [
+                    "11:50",
+                    "80",
+                    "Porto Moniz via Ponta do Pargo"
+                  ]
+                ],
+                "2026-12-10": [
+                  [
+                    "11:50",
+                    "80",
+                    "Porto Moniz via Ponta do Pargo"
+                  ]
+                ],
+                "2026-12-11": [
+                  [
+                    "11:50",
+                    "80",
+                    "Porto Moniz via Ponta do Pargo"
+                  ]
+                ],
+                "2026-12-12": [
+                  [
+                    "11:40",
+                    "80",
+                    "Porto Moniz via Ponta do Pargo"
+                  ],
+                  [
+                    "17:00",
+                    "80",
+                    "Funchal via Calheta, Ribeira Brava"
+                  ]
+                ],
+                "2026-12-13": [
+                  [
+                    "11:40",
+                    "80",
+                    "Porto Moniz via Ponta do Pargo"
+                  ],
+                  [
+                    "17:00",
+                    "80",
+                    "Funchal via Calheta, Ribeira Brava"
+                  ]
+                ],
+                "2026-12-14": [
+                  [
+                    "11:50",
+                    "80",
+                    "Porto Moniz via Ponta do Pargo"
+                  ]
+                ]
+              },
+              "source": "hand-read timetable"
+            },
+            "lines": [
+              {
+                "line": "80",
+                "operator": "Rodoeste",
+                "dist": 48,
+                "timetable": "https://siga.madeira.gov.pt/horarios/2009",
+                "siga_name": "Porto Moniz Via Calheta"
+              }
+            ]
+          }
+        ]
+      },
+      "exposure": {
+        "length_km": 1.7,
+        "mapped_pct": 92,
+        "railing_pct": 47,
+        "no_railing_pct": 0,
+        "narrow_pct": 0,
+        "demanding_pct": 0,
+        "tunnels": 0,
+        "tunnel_m": 0
+      }
+    },
+    {
       "code": "PR 2 VE",
       "name": "Vereda do Pico do Castelo (Este)",
       "alt_name": "Vereda do Pico do Castelo",
@@ -1354,70 +1575,6 @@
                 "6"
               ],
               "departures": {
-                "2026-12-06": [
-                  [
-                    "08:15",
-                    "6",
-                    "Funchal via Ribeira Brava · 📍 Túnel da Encumeada"
-                  ],
-                  [
-                    "09:25",
-                    "6",
-                    "São Vicente · Arco de São Jorge"
-                  ],
-                  [
-                    "16:00",
-                    "6",
-                    "Funchal via Ribeira Brava"
-                  ],
-                  [
-                    "19:20",
-                    "6",
-                    "São Vicente · Arco de São Jorge · 📍 Túnel da Encumeada"
-                  ]
-                ],
-                "2026-12-07": [
-                  [
-                    "06:45",
-                    "6",
-                    "Funchal via Ribeira Brava · 📍 Túnel da Encumeada"
-                  ],
-                  [
-                    "08:15",
-                    "6",
-                    "Funchal via Ribeira Brava · 📍 Túnel da Encumeada"
-                  ],
-                  [
-                    "09:25",
-                    "6",
-                    "São Vicente · Arco de São Jorge"
-                  ],
-                  [
-                    "13:10",
-                    "6",
-                    "Funchal via Ribeira Brava · 📍 Túnel da Encumeada"
-                  ],
-                  [
-                    "15:20",
-                    "6",
-                    "São Vicente · Arco de São Jorge · 📍 Túnel da Encumeada"
-                  ],
-                  [
-                    "16:00",
-                    "6",
-                    "Funchal via Ribeira Brava"
-                  ],
-                  [
-                    "19:20",
-                    "6",
-                    "São Vicente · Arco de São Jorge · 📍 Túnel da Encumeada"
-                  ],
-                  [
-                    "19:50",
-                    "6",
-                    "São Vicente · Arco de São Jorge · 📍 Túnel da Encumeada"
-                  ]
-                ],
                 "2026-12-08": [
                   [
                     "08:15",
@@ -1589,6 +1746,70 @@
                   ],
                   [
                     "19:20",
+                    "6",
+                    "São Vicente · Arco de São Jorge · 📍 Túnel da Encumeada"
+                  ]
+                ],
+                "2026-12-13": [
+                  [
+                    "08:15",
+                    "6",
+                    "Funchal via Ribeira Brava · 📍 Túnel da Encumeada"
+                  ],
+                  [
+                    "09:25",
+                    "6",
+                    "São Vicente · Arco de São Jorge"
+                  ],
+                  [
+                    "16:00",
+                    "6",
+                    "Funchal via Ribeira Brava"
+                  ],
+                  [
+                    "19:20",
+                    "6",
+                    "São Vicente · Arco de São Jorge · 📍 Túnel da Encumeada"
+                  ]
+                ],
+                "2026-12-14": [
+                  [
+                    "06:45",
+                    "6",
+                    "Funchal via Ribeira Brava · 📍 Túnel da Encumeada"
+                  ],
+                  [
+                    "08:15",
+                    "6",
+                    "Funchal via Ribeira Brava · 📍 Túnel da Encumeada"
+                  ],
+                  [
+                    "09:25",
+                    "6",
+                    "São Vicente · Arco de São Jorge"
+                  ],
+                  [
+                    "13:10",
+                    "6",
+                    "Funchal via Ribeira Brava · 📍 Túnel da Encumeada"
+                  ],
+                  [
+                    "15:20",
+                    "6",
+                    "São Vicente · Arco de São Jorge · 📍 Túnel da Encumeada"
+                  ],
+                  [
+                    "16:00",
+                    "6",
+                    "Funchal via Ribeira Brava"
+                  ],
+                  [
+                    "19:20",
+                    "6",
+                    "São Vicente · Arco de São Jorge · 📍 Túnel da Encumeada"
+                  ],
+                  [
+                    "19:50",
                     "6",
                     "São Vicente · Arco de São Jorge · 📍 Túnel da Encumeada"
                   ]
@@ -1624,70 +1845,6 @@
                 "6"
               ],
               "departures": {
-                "2026-12-06": [
-                  [
-                    "08:15",
-                    "6",
-                    "Funchal via Ribeira Brava · 📍 Túnel da Encumeada"
-                  ],
-                  [
-                    "09:25",
-                    "6",
-                    "São Vicente · Arco de São Jorge"
-                  ],
-                  [
-                    "16:00",
-                    "6",
-                    "Funchal via Ribeira Brava"
-                  ],
-                  [
-                    "19:20",
-                    "6",
-                    "São Vicente · Arco de São Jorge · 📍 Túnel da Encumeada"
-                  ]
-                ],
-                "2026-12-07": [
-                  [
-                    "06:45",
-                    "6",
-                    "Funchal via Ribeira Brava · 📍 Túnel da Encumeada"
-                  ],
-                  [
-                    "08:15",
-                    "6",
-                    "Funchal via Ribeira Brava · 📍 Túnel da Encumeada"
-                  ],
-                  [
-                    "09:25",
-                    "6",
-                    "São Vicente · Arco de São Jorge"
-                  ],
-                  [
-                    "13:10",
-                    "6",
-                    "Funchal via Ribeira Brava · 📍 Túnel da Encumeada"
-                  ],
-                  [
-                    "15:20",
-                    "6",
-                    "São Vicente · Arco de São Jorge · 📍 Túnel da Encumeada"
-                  ],
-                  [
-                    "16:00",
-                    "6",
-                    "Funchal via Ribeira Brava"
-                  ],
-                  [
-                    "19:20",
-                    "6",
-                    "São Vicente · Arco de São Jorge · 📍 Túnel da Encumeada"
-                  ],
-                  [
-                    "19:50",
-                    "6",
-                    "São Vicente · Arco de São Jorge · 📍 Túnel da Encumeada"
-                  ]
-                ],
                 "2026-12-08": [
                   [
                     "08:15",
@@ -1859,6 +2016,70 @@
                   ],
                   [
                     "19:20",
+                    "6",
+                    "São Vicente · Arco de São Jorge · 📍 Túnel da Encumeada"
+                  ]
+                ],
+                "2026-12-13": [
+                  [
+                    "08:15",
+                    "6",
+                    "Funchal via Ribeira Brava · 📍 Túnel da Encumeada"
+                  ],
+                  [
+                    "09:25",
+                    "6",
+                    "São Vicente · Arco de São Jorge"
+                  ],
+                  [
+                    "16:00",
+                    "6",
+                    "Funchal via Ribeira Brava"
+                  ],
+                  [
+                    "19:20",
+                    "6",
+                    "São Vicente · Arco de São Jorge · 📍 Túnel da Encumeada"
+                  ]
+                ],
+                "2026-12-14": [
+                  [
+                    "06:45",
+                    "6",
+                    "Funchal via Ribeira Brava · 📍 Túnel da Encumeada"
+                  ],
+                  [
+                    "08:15",
+                    "6",
+                    "Funchal via Ribeira Brava · 📍 Túnel da Encumeada"
+                  ],
+                  [
+                    "09:25",
+                    "6",
+                    "São Vicente · Arco de São Jorge"
+                  ],
+                  [
+                    "13:10",
+                    "6",
+                    "Funchal via Ribeira Brava · 📍 Túnel da Encumeada"
+                  ],
+                  [
+                    "15:20",
+                    "6",
+                    "São Vicente · Arco de São Jorge · 📍 Túnel da Encumeada"
+                  ],
+                  [
+                    "16:00",
+                    "6",
+                    "Funchal via Ribeira Brava"
+                  ],
+                  [
+                    "19:20",
+                    "6",
+                    "São Vicente · Arco de São Jorge · 📍 Túnel da Encumeada"
+                  ],
+                  [
+                    "19:50",
                     "6",
                     "São Vicente · Arco de São Jorge · 📍 Túnel da Encumeada"
                   ]
@@ -1976,6 +2197,174 @@
         "railing_pct": 0,
         "no_railing_pct": 0,
         "narrow_pct": 0,
+        "demanding_pct": 0,
+        "tunnels": 0,
+        "tunnel_m": 0
+      }
+    },
+    {
+      "code": "PR 3",
+      "name": "Vereda do Burro",
+      "alt_name": "",
+      "status": "open",
+      "island": "Madeira",
+      "distance_km": 7.2,
+      "ascent_m": 0,
+      "descent_m": 558,
+      "profile": [
+        1784,
+        1784,
+        1758,
+        1724,
+        1700,
+        1683,
+        1650,
+        1623,
+        1615,
+        1608,
+        1608,
+        1615,
+        1615,
+        1615,
+        1615,
+        1581,
+        1571,
+        1571,
+        1571,
+        1576,
+        1576,
+        1588,
+        1588,
+        1588,
+        1585,
+        1574,
+        1559,
+        1533,
+        1516,
+        1508,
+        1499,
+        1491,
+        1486,
+        1483,
+        1476,
+        1473,
+        1465,
+        1459,
+        1449,
+        1433,
+        1431,
+        1396,
+        1368,
+        1339,
+        1322,
+        1295,
+        1273,
+        1273,
+        1268,
+        1235,
+        1235,
+        1208,
+        1200,
+        1194,
+        1188,
+        1179,
+        1179,
+        1160
+      ],
+      "profile_breaks": [
+        49
+      ],
+      "roundtrip": false,
+      "from": "Pico do Areeiro",
+      "to": "Ribeira das Cales",
+      "fee": true,
+      "charge": "",
+      "marking": "yellow",
+      "desc_en": "",
+      "desc_pt": "",
+      "url_en": "https://visitmadeira.com/en/what-to-do/nature-seekers/activities/hiking/pr-3-vereda-do-burro/",
+      "url_pt": "https://visitmadeira.com/pt/o-que-fazer/exploradores-da-natureza/atividades/caminhadas/pr-3-vereda-do-burro/",
+      "center": [
+        32.719865,
+        -16.916388
+      ],
+      "official": {
+        "distance": "7.2 km",
+        "difficulty": "Easy",
+        "duration": "2:40 hours",
+        "start_end": "Pico do Areeiro / Ribeira das Cales - Funchal Ecological Park Welcome Centre",
+        "altitude": "1805 m / 1130 m",
+        "duration_min": 160,
+        "alt_max": 1805,
+        "alt_min": 1130
+      },
+      "profile_tidy": true,
+      "access": {
+        "ends": [
+          {
+            "lat": 32.73514,
+            "lon": -16.92885,
+            "elev": 1784,
+            "parking": {
+              "dist": 28,
+              "name": "",
+              "fee": "no",
+              "lat": 32.73494,
+              "lon": -16.92867
+            },
+            "bus": null,
+            "lines": []
+          },
+          {
+            "lat": 32.70134,
+            "lon": -16.90301,
+            "elev": 1160,
+            "parking": {
+              "dist": 41,
+              "name": "",
+              "fee": "no",
+              "lat": 32.70101,
+              "lon": -16.9028
+            },
+            "bus": null,
+            "lines": [
+              {
+                "line": "56",
+                "operator": "Horários do Funchal",
+                "dist": 43,
+                "timetable": "https://siga.madeira.gov.pt/horarios/5000",
+                "siga_name": "Santana"
+              },
+              {
+                "line": "103",
+                "operator": "Horários do Funchal",
+                "dist": 43,
+                "timetable": "https://siga.madeira.gov.pt/horarios/5004",
+                "siga_name": "Arco São Jorge"
+              },
+              {
+                "line": "138",
+                "operator": "Horários do Funchal",
+                "dist": 43,
+                "timetable": "https://siga.madeira.gov.pt/horarios/5011",
+                "siga_name": "São Jorge"
+              }
+            ]
+          }
+        ],
+        "webcams": [
+          {
+            "name": "Pico do Arieiro",
+            "url": "https://www.netmadeira.com/webcams-madeira/pico-do-arieiro"
+          }
+        ]
+      },
+      "exposure": {
+        "length_km": 7.1,
+        "mapped_pct": 32,
+        "railing_pct": 0,
+        "no_railing_pct": 11,
+        "narrow_pct": 22,
         "demanding_pct": 0,
         "tunnels": 0,
         "tunnel_m": 0
@@ -3104,95 +3493,6 @@
                 "113"
               ],
               "departures": {
-                "2026-12-06": [
-                  [
-                    "09:20",
-                    "113",
-                    "Funchal via Caniçal, Machico"
-                  ],
-                  [
-                    "11:55",
-                    "113",
-                    "Funchal via Caniçal, Machico"
-                  ],
-                  [
-                    "14:00",
-                    "113",
-                    "Funchal via Caniçal, Machico"
-                  ],
-                  [
-                    "15:30",
-                    "113",
-                    "Funchal via Caniçal, Machico"
-                  ],
-                  [
-                    "17:00",
-                    "113",
-                    "Funchal via Caniçal, Machico"
-                  ],
-                  [
-                    "18:15",
-                    "113",
-                    "Funchal via Caniçal, Machico"
-                  ]
-                ],
-                "2026-12-07": [
-                  [
-                    "09:20",
-                    "113",
-                    "Funchal via Caniçal, Machico"
-                  ],
-                  [
-                    "10:30",
-                    "113",
-                    "Funchal via Caniçal, Machico"
-                  ],
-                  [
-                    "11:30",
-                    "113",
-                    "Funchal via Caniçal, Machico"
-                  ],
-                  [
-                    "12:00",
-                    "113",
-                    "Funchal via Caniçal, Machico"
-                  ],
-                  [
-                    "12:55",
-                    "113",
-                    "Funchal via Caniçal, Machico"
-                  ],
-                  [
-                    "13:55",
-                    "113",
-                    "Funchal via Caniçal, Machico"
-                  ],
-                  [
-                    "15:00",
-                    "113",
-                    "Funchal via Caniçal, Machico"
-                  ],
-                  [
-                    "16:00",
-                    "113",
-                    "Funchal via Caniçal, Machico"
-                  ],
-                  [
-                    "17:00",
-                    "113",
-                    "Funchal via Caniçal, Machico"
-                  ],
-                  [
-                    "18:15",
-                    "113",
-                    "Funchal via Caniçal, Machico"
-                  ],
-                  [
-                    "19:35",
-                    "113",
-                    "Funchal via Caniçal, Machico"
-                  ]
-                ],
                 "2026-12-08": [
                   [
                     "09:20",
@@ -3429,6 +3729,95 @@
                   ],
                   [
                     "17:00",
+                    "113",
+                    "Funchal via Caniçal, Machico"
+                  ],
+                  [
+                    "19:35",
+                    "113",
+                    "Funchal via Caniçal, Machico"
+                  ]
+                ],
+                "2026-12-13": [
+                  [
+                    "09:20",
+                    "113",
+                    "Funchal via Caniçal, Machico"
+                  ],
+                  [
+                    "11:55",
+                    "113",
+                    "Funchal via Caniçal, Machico"
+                  ],
+                  [
+                    "14:00",
+                    "113",
+                    "Funchal via Caniçal, Machico"
+                  ],
+                  [
+                    "15:30",
+                    "113",
+                    "Funchal via Caniçal, Machico"
+                  ],
+                  [
+                    "17:00",
+                    "113",
+                    "Funchal via Caniçal, Machico"
+                  ],
+                  [
+                    "18:15",
+                    "113",
+                    "Funchal via Caniçal, Machico"
+                  ]
+                ],
+                "2026-12-14": [
+                  [
+                    "09:20",
+                    "113",
+                    "Funchal via Caniçal, Machico"
+                  ],
+                  [
+                    "10:30",
+                    "113",
+                    "Funchal via Caniçal, Machico"
+                  ],
+                  [
+                    "11:30",
+                    "113",
+                    "Funchal via Caniçal, Machico"
+                  ],
+                  [
+                    "12:00",
+                    "113",
+                    "Funchal via Caniçal, Machico"
+                  ],
+                  [
+                    "12:55",
+                    "113",
+                    "Funchal via Caniçal, Machico"
+                  ],
+                  [
+                    "13:55",
+                    "113",
+                    "Funchal via Caniçal, Machico"
+                  ],
+                  [
+                    "15:00",
+                    "113",
+                    "Funchal via Caniçal, Machico"
+                  ],
+                  [
+                    "16:00",
+                    "113",
+                    "Funchal via Caniçal, Machico"
+                  ],
+                  [
+                    "17:00",
+                    "113",
+                    "Funchal via Caniçal, Machico"
+                  ],
+                  [
+                    "18:15",
                     "113",
                     "Funchal via Caniçal, Machico"
                   ],
@@ -3928,70 +4317,6 @@
                 "6"
               ],
               "departures": {
-                "2026-12-06": [
-                  [
-                    "08:15",
-                    "6",
-                    "Funchal via Ribeira Brava · 📍 Túnel da Encumeada"
-                  ],
-                  [
-                    "09:25",
-                    "6",
-                    "São Vicente · Arco de São Jorge"
-                  ],
-                  [
-                    "16:00",
-                    "6",
-                    "Funchal via Ribeira Brava"
-                  ],
-                  [
-                    "19:20",
-                    "6",
-                    "São Vicente · Arco de São Jorge · 📍 Túnel da Encumeada"
-                  ]
-                ],
-                "2026-12-07": [
-                  [
-                    "06:45",
-                    "6",
-                    "Funchal via Ribeira Brava · 📍 Túnel da Encumeada"
-                  ],
-                  [
-                    "08:15",
-                    "6",
-                    "Funchal via Ribeira Brava · 📍 Túnel da Encumeada"
-                  ],
-                  [
-                    "09:25",
-                    "6",
-                    "São Vicente · Arco de São Jorge"
-                  ],
-                  [
-                    "13:10",
-                    "6",
-                    "Funchal via Ribeira Brava · 📍 Túnel da Encumeada"
-                  ],
-                  [
-                    "15:20",
-                    "6",
-                    "São Vicente · Arco de São Jorge · 📍 Túnel da Encumeada"
-                  ],
-                  [
-                    "16:00",
-                    "6",
-                    "Funchal via Ribeira Brava"
-                  ],
-                  [
-                    "19:20",
-                    "6",
-                    "São Vicente · Arco de São Jorge · 📍 Túnel da Encumeada"
-                  ],
-                  [
-                    "19:50",
-                    "6",
-                    "São Vicente · Arco de São Jorge · 📍 Túnel da Encumeada"
-                  ]
-                ],
                 "2026-12-08": [
                   [
                     "08:15",
@@ -4166,6 +4491,70 @@
                     "6",
                     "São Vicente · Arco de São Jorge · 📍 Túnel da Encumeada"
                   ]
+                ],
+                "2026-12-13": [
+                  [
+                    "08:15",
+                    "6",
+                    "Funchal via Ribeira Brava · 📍 Túnel da Encumeada"
+                  ],
+                  [
+                    "09:25",
+                    "6",
+                    "São Vicente · Arco de São Jorge"
+                  ],
+                  [
+                    "16:00",
+                    "6",
+                    "Funchal via Ribeira Brava"
+                  ],
+                  [
+                    "19:20",
+                    "6",
+                    "São Vicente · Arco de São Jorge · 📍 Túnel da Encumeada"
+                  ]
+                ],
+                "2026-12-14": [
+                  [
+                    "06:45",
+                    "6",
+                    "Funchal via Ribeira Brava · 📍 Túnel da Encumeada"
+                  ],
+                  [
+                    "08:15",
+                    "6",
+                    "Funchal via Ribeira Brava · 📍 Túnel da Encumeada"
+                  ],
+                  [
+                    "09:25",
+                    "6",
+                    "São Vicente · Arco de São Jorge"
+                  ],
+                  [
+                    "13:10",
+                    "6",
+                    "Funchal via Ribeira Brava · 📍 Túnel da Encumeada"
+                  ],
+                  [
+                    "15:20",
+                    "6",
+                    "São Vicente · Arco de São Jorge · 📍 Túnel da Encumeada"
+                  ],
+                  [
+                    "16:00",
+                    "6",
+                    "Funchal via Ribeira Brava"
+                  ],
+                  [
+                    "19:20",
+                    "6",
+                    "São Vicente · Arco de São Jorge · 📍 Túnel da Encumeada"
+                  ],
+                  [
+                    "19:50",
+                    "6",
+                    "São Vicente · Arco de São Jorge · 📍 Túnel da Encumeada"
+                  ]
                 ]
               },
               "source": "hand-read timetable"
@@ -4337,85 +4726,6 @@
                 "CAM 885"
               ],
               "departures": {
-                "2026-12-06": [
-                  [
-                    "08:12",
-                    "CAM 850",
-                    "Santana · Arco de São Jorge"
-                  ],
-                  [
-                    "08:50",
-                    "CAM 860",
-                    "Funchal via Poiso"
-                  ],
-                  [
-                    "11:15",
-                    "CAM 801",
-                    "Santana via Faial"
-                  ],
-                  [
-                    "18:30",
-                    "CAM 860",
-                    "Funchal via Poiso"
-                  ],
-                  [
-                    "18:40",
-                    "CAM 850",
-                    "Santana · Arco de São Jorge"
-                  ]
-                ],
-                "2026-12-07": [
-                  [
-                    "06:56",
-                    "CAM 885",
-                    "Funchal via Poiso"
-                  ],
-                  [
-                    "08:50",
-                    "CAM 801",
-                    "Santana via Faial"
-                  ],
-                  [
-                    "09:41",
-                    "CAM 801",
-                    "Santana via Faial"
-                  ],
-                  [
-                    "10:41",
-                    "CAM 801",
-                    "Santana via Faial"
-                  ],
-                  [
-                    "11:40",
-                    "CAM 801",
-                    "Funchal via Poiso"
-                  ],
-                  [
-                    "13:15",
-                    "CAM 801",
-                    "Funchal via Poiso"
-                  ],
-                  [
-                    "14:31",
-                    "CAM 802",
-                    "Santana · Arco de São Jorge via Faial"
-                  ],
-                  [
-                    "17:55",
-                    "CAM 801",
-                    "Santana via Faial"
-                  ],
-                  [
-                    "18:12",
-                    "CAM 860",
-                    "Funchal via Poiso"
-                  ],
-                  [
-                    "19:18",
-                    "CAM 875",
-                    "Santana · São Jorge via Faial"
-                  ]
-                ],
                 "2026-12-08": [
                   [
                     "08:12",
@@ -4629,6 +4939,85 @@
                     "18:40",
                     "CAM 850",
                     "Santana · Arco de São Jorge"
+                  ]
+                ],
+                "2026-12-13": [
+                  [
+                    "08:12",
+                    "CAM 850",
+                    "Santana · Arco de São Jorge"
+                  ],
+                  [
+                    "08:50",
+                    "CAM 860",
+                    "Funchal via Poiso"
+                  ],
+                  [
+                    "11:15",
+                    "CAM 801",
+                    "Santana via Faial"
+                  ],
+                  [
+                    "18:30",
+                    "CAM 860",
+                    "Funchal via Poiso"
+                  ],
+                  [
+                    "18:40",
+                    "CAM 850",
+                    "Santana · Arco de São Jorge"
+                  ]
+                ],
+                "2026-12-14": [
+                  [
+                    "06:56",
+                    "CAM 885",
+                    "Funchal via Poiso"
+                  ],
+                  [
+                    "08:50",
+                    "CAM 801",
+                    "Santana via Faial"
+                  ],
+                  [
+                    "09:41",
+                    "CAM 801",
+                    "Santana via Faial"
+                  ],
+                  [
+                    "10:41",
+                    "CAM 801",
+                    "Santana via Faial"
+                  ],
+                  [
+                    "11:40",
+                    "CAM 801",
+                    "Funchal via Poiso"
+                  ],
+                  [
+                    "13:15",
+                    "CAM 801",
+                    "Funchal via Poiso"
+                  ],
+                  [
+                    "14:31",
+                    "CAM 802",
+                    "Santana · Arco de São Jorge via Faial"
+                  ],
+                  [
+                    "17:55",
+                    "CAM 801",
+                    "Santana via Faial"
+                  ],
+                  [
+                    "18:12",
+                    "CAM 860",
+                    "Funchal via Poiso"
+                  ],
+                  [
+                    "19:18",
+                    "CAM 875",
+                    "Santana · São Jorge via Faial"
                   ]
                 ]
               },
@@ -4868,70 +5257,6 @@
                 "6"
               ],
               "departures": {
-                "2026-12-06": [
-                  [
-                    "08:15",
-                    "6",
-                    "Funchal via Ribeira Brava · 📍 Túnel da Encumeada"
-                  ],
-                  [
-                    "09:25",
-                    "6",
-                    "São Vicente · Arco de São Jorge"
-                  ],
-                  [
-                    "16:00",
-                    "6",
-                    "Funchal via Ribeira Brava"
-                  ],
-                  [
-                    "19:20",
-                    "6",
-                    "São Vicente · Arco de São Jorge · 📍 Túnel da Encumeada"
-                  ]
-                ],
-                "2026-12-07": [
-                  [
-                    "06:45",
-                    "6",
-                    "Funchal via Ribeira Brava · 📍 Túnel da Encumeada"
-                  ],
-                  [
-                    "08:15",
-                    "6",
-                    "Funchal via Ribeira Brava · 📍 Túnel da Encumeada"
-                  ],
-                  [
-                    "09:25",
-                    "6",
-                    "São Vicente · Arco de São Jorge"
-                  ],
-                  [
-                    "13:10",
-                    "6",
-                    "Funchal via Ribeira Brava · 📍 Túnel da Encumeada"
-                  ],
-                  [
-                    "15:20",
-                    "6",
-                    "São Vicente · Arco de São Jorge · 📍 Túnel da Encumeada"
-                  ],
-                  [
-                    "16:00",
-                    "6",
-                    "Funchal via Ribeira Brava"
-                  ],
-                  [
-                    "19:20",
-                    "6",
-                    "São Vicente · Arco de São Jorge · 📍 Túnel da Encumeada"
-                  ],
-                  [
-                    "19:50",
-                    "6",
-                    "São Vicente · Arco de São Jorge · 📍 Túnel da Encumeada"
-                  ]
-                ],
                 "2026-12-08": [
                   [
                     "08:15",
@@ -5103,6 +5428,70 @@
                   ],
                   [
                     "19:20",
+                    "6",
+                    "São Vicente · Arco de São Jorge · 📍 Túnel da Encumeada"
+                  ]
+                ],
+                "2026-12-13": [
+                  [
+                    "08:15",
+                    "6",
+                    "Funchal via Ribeira Brava · 📍 Túnel da Encumeada"
+                  ],
+                  [
+                    "09:25",
+                    "6",
+                    "São Vicente · Arco de São Jorge"
+                  ],
+                  [
+                    "16:00",
+                    "6",
+                    "Funchal via Ribeira Brava"
+                  ],
+                  [
+                    "19:20",
+                    "6",
+                    "São Vicente · Arco de São Jorge · 📍 Túnel da Encumeada"
+                  ]
+                ],
+                "2026-12-14": [
+                  [
+                    "06:45",
+                    "6",
+                    "Funchal via Ribeira Brava · 📍 Túnel da Encumeada"
+                  ],
+                  [
+                    "08:15",
+                    "6",
+                    "Funchal via Ribeira Brava · 📍 Túnel da Encumeada"
+                  ],
+                  [
+                    "09:25",
+                    "6",
+                    "São Vicente · Arco de São Jorge"
+                  ],
+                  [
+                    "13:10",
+                    "6",
+                    "Funchal via Ribeira Brava · 📍 Túnel da Encumeada"
+                  ],
+                  [
+                    "15:20",
+                    "6",
+                    "São Vicente · Arco de São Jorge · 📍 Túnel da Encumeada"
+                  ],
+                  [
+                    "16:00",
+                    "6",
+                    "Funchal via Ribeira Brava"
+                  ],
+                  [
+                    "19:20",
+                    "6",
+                    "São Vicente · Arco de São Jorge · 📍 Túnel da Encumeada"
+                  ],
+                  [
+                    "19:50",
                     "6",
                     "São Vicente · Arco de São Jorge · 📍 Túnel da Encumeada"
                   ]
@@ -5507,70 +5896,6 @@
                 "6"
               ],
               "departures": {
-                "2026-12-06": [
-                  [
-                    "08:15",
-                    "6",
-                    "Funchal via Ribeira Brava · 📍 Túnel da Encumeada"
-                  ],
-                  [
-                    "09:25",
-                    "6",
-                    "São Vicente · Arco de São Jorge"
-                  ],
-                  [
-                    "16:00",
-                    "6",
-                    "Funchal via Ribeira Brava"
-                  ],
-                  [
-                    "19:20",
-                    "6",
-                    "São Vicente · Arco de São Jorge · 📍 Túnel da Encumeada"
-                  ]
-                ],
-                "2026-12-07": [
-                  [
-                    "06:45",
-                    "6",
-                    "Funchal via Ribeira Brava · 📍 Túnel da Encumeada"
-                  ],
-                  [
-                    "08:15",
-                    "6",
-                    "Funchal via Ribeira Brava · 📍 Túnel da Encumeada"
-                  ],
-                  [
-                    "09:25",
-                    "6",
-                    "São Vicente · Arco de São Jorge"
-                  ],
-                  [
-                    "13:10",
-                    "6",
-                    "Funchal via Ribeira Brava · 📍 Túnel da Encumeada"
-                  ],
-                  [
-                    "15:20",
-                    "6",
-                    "São Vicente · Arco de São Jorge · 📍 Túnel da Encumeada"
-                  ],
-                  [
-                    "16:00",
-                    "6",
-                    "Funchal via Ribeira Brava"
-                  ],
-                  [
-                    "19:20",
-                    "6",
-                    "São Vicente · Arco de São Jorge · 📍 Túnel da Encumeada"
-                  ],
-                  [
-                    "19:50",
-                    "6",
-                    "São Vicente · Arco de São Jorge · 📍 Túnel da Encumeada"
-                  ]
-                ],
                 "2026-12-08": [
                   [
                     "08:15",
@@ -5742,6 +6067,70 @@
                   ],
                   [
                     "19:20",
+                    "6",
+                    "São Vicente · Arco de São Jorge · 📍 Túnel da Encumeada"
+                  ]
+                ],
+                "2026-12-13": [
+                  [
+                    "08:15",
+                    "6",
+                    "Funchal via Ribeira Brava · 📍 Túnel da Encumeada"
+                  ],
+                  [
+                    "09:25",
+                    "6",
+                    "São Vicente · Arco de São Jorge"
+                  ],
+                  [
+                    "16:00",
+                    "6",
+                    "Funchal via Ribeira Brava"
+                  ],
+                  [
+                    "19:20",
+                    "6",
+                    "São Vicente · Arco de São Jorge · 📍 Túnel da Encumeada"
+                  ]
+                ],
+                "2026-12-14": [
+                  [
+                    "06:45",
+                    "6",
+                    "Funchal via Ribeira Brava · 📍 Túnel da Encumeada"
+                  ],
+                  [
+                    "08:15",
+                    "6",
+                    "Funchal via Ribeira Brava · 📍 Túnel da Encumeada"
+                  ],
+                  [
+                    "09:25",
+                    "6",
+                    "São Vicente · Arco de São Jorge"
+                  ],
+                  [
+                    "13:10",
+                    "6",
+                    "Funchal via Ribeira Brava · 📍 Túnel da Encumeada"
+                  ],
+                  [
+                    "15:20",
+                    "6",
+                    "São Vicente · Arco de São Jorge · 📍 Túnel da Encumeada"
+                  ],
+                  [
+                    "16:00",
+                    "6",
+                    "Funchal via Ribeira Brava"
+                  ],
+                  [
+                    "19:20",
+                    "6",
+                    "São Vicente · Arco de São Jorge · 📍 Túnel da Encumeada"
+                  ],
+                  [
+                    "19:50",
                     "6",
                     "São Vicente · Arco de São Jorge · 📍 Túnel da Encumeada"
                   ]
@@ -5770,227 +6159,6 @@
         "demanding_pct": 0,
         "tunnels": 7,
         "tunnel_m": 1511
-      }
-    },
-    {
-      "code": "PR 19",
-      "name": "Caminho Real do Paúl do Mar",
-      "alt_name": "Caminho Real do Paúl do Mar",
-      "status": "closed",
-      "island": "Madeira",
-      "distance_km": 1.8,
-      "ascent_m": 0,
-      "descent_m": 347,
-      "profile": [
-        473,
-        473,
-        473,
-        445,
-        402,
-        380,
-        348,
-        323,
-        271,
-        236,
-        220,
-        153,
-        126,
-        126,
-        92
-      ],
-      "profile_breaks": [],
-      "roundtrip": false,
-      "from": "Prazeres",
-      "to": "Paúl do Mar",
-      "fee": true,
-      "charge": "",
-      "marking": "yellow",
-      "desc_en": "",
-      "desc_pt": "",
-      "url_en": "https://visitmadeira.com/en/what-to-do/nature-seekers/activities/hiking/pr-19-caminho-real-do-paul-do-mar/",
-      "url_pt": "https://visitmadeira.com/pt/o-que-fazer/exploradores-da-natureza/atividades/caminhadas/pr-19-caminho-real-do-paul-do-mar/",
-      "center": [
-        32.7537887,
-        -17.2196281
-      ],
-      "official": {
-        "distance": "1.8 km",
-        "difficulty": "Moderate",
-        "duration": "1:20 hours",
-        "start_end": "Prazeres / Paul do Mar",
-        "altitude": "550 m / 16 m",
-        "duration_min": 80,
-        "alt_max": 550,
-        "alt_min": 16
-      },
-      "profile_tidy": true,
-      "access": {
-        "ends": [
-          {
-            "lat": 32.75248,
-            "lon": -17.21693,
-            "elev": 473,
-            "parking": {
-              "dist": 27,
-              "name": "Parking Hotel Jardim Atlântico",
-              "fee": "no",
-              "lat": 32.75269,
-              "lon": -17.21679
-            },
-            "bus": {
-              "dist": 0,
-              "stop": "Prazeres (ER 222)",
-              "lines": [
-                "80"
-              ],
-              "departures": {
-                "2026-12-07": [
-                  [
-                    "17:00",
-                    "80",
-                    "Funchal via Calheta, Ribeira Brava"
-                  ]
-                ],
-                "2026-12-09": [
-                  [
-                    "17:00",
-                    "80",
-                    "Funchal via Calheta, Ribeira Brava"
-                  ]
-                ],
-                "2026-12-10": [
-                  [
-                    "17:00",
-                    "80",
-                    "Funchal via Calheta, Ribeira Brava"
-                  ]
-                ],
-                "2026-12-11": [
-                  [
-                    "17:00",
-                    "80",
-                    "Funchal via Calheta, Ribeira Brava"
-                  ]
-                ]
-              },
-              "source": "hand-read timetable"
-            },
-            "lines": [
-              {
-                "line": "80",
-                "operator": "Rodoeste",
-                "dist": 196,
-                "timetable": "https://siga.madeira.gov.pt/horarios/2009",
-                "siga_name": "Porto Moniz Via Calheta"
-              }
-            ]
-          },
-          {
-            "lat": 32.75296,
-            "lon": -17.22401,
-            "elev": 92,
-            "parking": {
-              "dist": 69,
-              "name": "",
-              "fee": "no",
-              "lat": 32.75238,
-              "lon": -17.22427
-            },
-            "bus": {
-              "dist": 0,
-              "stop": "Paul do Mar",
-              "lines": [
-                "80"
-              ],
-              "departures": {
-                "2026-12-06": [
-                  [
-                    "11:40",
-                    "80",
-                    "Porto Moniz via Ponta do Pargo"
-                  ],
-                  [
-                    "17:00",
-                    "80",
-                    "Funchal via Calheta, Ribeira Brava"
-                  ]
-                ],
-                "2026-12-07": [
-                  [
-                    "11:50",
-                    "80",
-                    "Porto Moniz via Ponta do Pargo"
-                  ]
-                ],
-                "2026-12-08": [
-                  [
-                    "11:40",
-                    "80",
-                    "Porto Moniz via Ponta do Pargo"
-                  ],
-                  [
-                    "17:00",
-                    "80",
-                    "Funchal via Calheta, Ribeira Brava"
-                  ]
-                ],
-                "2026-12-09": [
-                  [
-                    "11:50",
-                    "80",
-                    "Porto Moniz via Ponta do Pargo"
-                  ]
-                ],
-                "2026-12-10": [
-                  [
-                    "11:50",
-                    "80",
-                    "Porto Moniz via Ponta do Pargo"
-                  ]
-                ],
-                "2026-12-11": [
-                  [
-                    "11:50",
-                    "80",
-                    "Porto Moniz via Ponta do Pargo"
-                  ]
-                ],
-                "2026-12-12": [
-                  [
-                    "11:40",
-                    "80",
-                    "Porto Moniz via Ponta do Pargo"
-                  ],
-                  [
-                    "17:00",
-                    "80",
-                    "Funchal via Calheta, Ribeira Brava"
-                  ]
-                ]
-              },
-              "source": "hand-read timetable"
-            },
-            "lines": [
-              {
-                "line": "80",
-                "operator": "Rodoeste",
-                "dist": 48,
-                "timetable": "https://siga.madeira.gov.pt/horarios/2009",
-                "siga_name": "Porto Moniz Via Calheta"
-              }
-            ]
-          }
-        ]
-      },
-      "exposure": {
-        "length_km": 1.7,
-        "mapped_pct": 92,
-        "railing_pct": 47,
-        "no_railing_pct": 0,
-        "narrow_pct": 0,
-        "demanding_pct": 0,
-        "tunnels": 0,
-        "tunnel_m": 0
       }
     },
     {
@@ -6119,195 +6287,6 @@
                 "181"
               ],
               "departures": {
-                "2026-12-06": [
-                  [
-                    "06:49",
-                    "181",
-                    "Funchal"
-                  ],
-                  [
-                    "07:27",
-                    "181",
-                    "Curral Freiras"
-                  ],
-                  [
-                    "08:11",
-                    "181",
-                    "Funchal"
-                  ],
-                  [
-                    "08:21",
-                    "181",
-                    "Igreja Curral Freiras"
-                  ],
-                  [
-                    "10:07",
-                    "181",
-                    "Curral Freiras"
-                  ],
-                  [
-                    "10:17",
-                    "181",
-                    "Igreja Curral Freiras"
-                  ],
-                  [
-                    "10:51",
-                    "181",
-                    "Funchal"
-                  ],
-                  [
-                    "12:42",
-                    "181",
-                    "Curral Freiras"
-                  ],
-                  [
-                    "13:20",
-                    "181",
-                    "Funchal"
-                  ],
-                  [
-                    "14:03",
-                    "181",
-                    "Curral Freiras"
-                  ],
-                  [
-                    "14:52",
-                    "181",
-                    "Funchal"
-                  ],
-                  [
-                    "17:17",
-                    "181",
-                    "Curral Freiras"
-                  ],
-                  [
-                    "17:57",
-                    "181",
-                    "Funchal"
-                  ],
-                  [
-                    "20:18",
-                    "181",
-                    "Curral Freiras"
-                  ]
-                ],
-                "2026-12-07": [
-                  [
-                    "06:51",
-                    "181",
-                    "Funchal"
-                  ],
-                  [
-                    "07:51",
-                    "181",
-                    "Funchal"
-                  ],
-                  [
-                    "08:27",
-                    "181",
-                    "Curral Freiras"
-                  ],
-                  [
-                    "09:09",
-                    "181",
-                    "Funchal"
-                  ],
-                  [
-                    "09:58",
-                    "181",
-                    "Curral Freiras"
-                  ],
-                  [
-                    "10:36",
-                    "181",
-                    "Funchal"
-                  ],
-                  [
-                    "10:58",
-                    "181",
-                    "Curral Freiras"
-                  ],
-                  [
-                    "11:34",
-                    "181",
-                    "Funchal"
-                  ],
-                  [
-                    "12:02",
-                    "181",
-                    "Curral Freiras"
-                  ],
-                  [
-                    "12:46",
-                    "181",
-                    "Funchal"
-                  ],
-                  [
-                    "14:10",
-                    "181",
-                    "Curral Freiras"
-                  ],
-                  [
-                    "14:49",
-                    "181",
-                    "Funchal"
-                  ],
-                  [
-                    "15:55",
-                    "181",
-                    "Curral Freiras"
-                  ],
-                  [
-                    "16:34",
-                    "181",
-                    "Funchal"
-                  ],
-                  [
-                    "17:25",
-                    "181",
-                    "Curral Freiras"
-                  ],
-                  [
-                    "17:54",
-                    "181",
-                    "Curral Freiras"
-                  ],
-                  [
-                    "18:11",
-                    "181",
-                    "Funchal"
-                  ],
-                  [
-                    "18:22",
-                    "181",
-                    "Curral Freiras"
-                  ],
-                  [
-                    "19:02",
-                    "181",
-                    "Curral Freiras"
-                  ],
-                  [
-                    "19:27",
-                    "181",
-                    "Curral Freiras"
-                  ],
-                  [
-                    "20:14",
-                    "181",
-                    "Curral Freiras"
-                  ],
-                  [
-                    "21:17",
-                    "181",
-                    "Curral Freiras"
-                  ],
-                  [
-                    "22:25",
-                    "181",
-                    "Curral Freiras"
-                  ]
-                ],
                 "2026-12-08": [
                   [
                     "06:49",
@@ -6807,6 +6786,195 @@
                     "181",
                     "Curral Freiras"
                   ]
+                ],
+                "2026-12-13": [
+                  [
+                    "06:49",
+                    "181",
+                    "Funchal"
+                  ],
+                  [
+                    "07:27",
+                    "181",
+                    "Curral Freiras"
+                  ],
+                  [
+                    "08:11",
+                    "181",
+                    "Funchal"
+                  ],
+                  [
+                    "08:21",
+                    "181",
+                    "Igreja Curral Freiras"
+                  ],
+                  [
+                    "10:07",
+                    "181",
+                    "Curral Freiras"
+                  ],
+                  [
+                    "10:17",
+                    "181",
+                    "Igreja Curral Freiras"
+                  ],
+                  [
+                    "10:51",
+                    "181",
+                    "Funchal"
+                  ],
+                  [
+                    "12:42",
+                    "181",
+                    "Curral Freiras"
+                  ],
+                  [
+                    "13:20",
+                    "181",
+                    "Funchal"
+                  ],
+                  [
+                    "14:03",
+                    "181",
+                    "Curral Freiras"
+                  ],
+                  [
+                    "14:52",
+                    "181",
+                    "Funchal"
+                  ],
+                  [
+                    "17:17",
+                    "181",
+                    "Curral Freiras"
+                  ],
+                  [
+                    "17:57",
+                    "181",
+                    "Funchal"
+                  ],
+                  [
+                    "20:18",
+                    "181",
+                    "Curral Freiras"
+                  ]
+                ],
+                "2026-12-14": [
+                  [
+                    "06:51",
+                    "181",
+                    "Funchal"
+                  ],
+                  [
+                    "07:51",
+                    "181",
+                    "Funchal"
+                  ],
+                  [
+                    "08:27",
+                    "181",
+                    "Curral Freiras"
+                  ],
+                  [
+                    "09:09",
+                    "181",
+                    "Funchal"
+                  ],
+                  [
+                    "09:58",
+                    "181",
+                    "Curral Freiras"
+                  ],
+                  [
+                    "10:36",
+                    "181",
+                    "Funchal"
+                  ],
+                  [
+                    "10:58",
+                    "181",
+                    "Curral Freiras"
+                  ],
+                  [
+                    "11:34",
+                    "181",
+                    "Funchal"
+                  ],
+                  [
+                    "12:02",
+                    "181",
+                    "Curral Freiras"
+                  ],
+                  [
+                    "12:46",
+                    "181",
+                    "Funchal"
+                  ],
+                  [
+                    "14:10",
+                    "181",
+                    "Curral Freiras"
+                  ],
+                  [
+                    "14:49",
+                    "181",
+                    "Funchal"
+                  ],
+                  [
+                    "15:55",
+                    "181",
+                    "Curral Freiras"
+                  ],
+                  [
+                    "16:34",
+                    "181",
+                    "Funchal"
+                  ],
+                  [
+                    "17:25",
+                    "181",
+                    "Curral Freiras"
+                  ],
+                  [
+                    "17:54",
+                    "181",
+                    "Curral Freiras"
+                  ],
+                  [
+                    "18:11",
+                    "181",
+                    "Funchal"
+                  ],
+                  [
+                    "18:22",
+                    "181",
+                    "Curral Freiras"
+                  ],
+                  [
+                    "19:02",
+                    "181",
+                    "Curral Freiras"
+                  ],
+                  [
+                    "19:27",
+                    "181",
+                    "Curral Freiras"
+                  ],
+                  [
+                    "20:14",
+                    "181",
+                    "Curral Freiras"
+                  ],
+                  [
+                    "21:17",
+                    "181",
+                    "Curral Freiras"
+                  ],
+                  [
+                    "22:25",
+                    "181",
+                    "Curral Freiras"
+                  ]
                 ]
               }
             },
@@ -6920,13 +7088,6 @@
                 "80"
               ],
               "departures": {
-                "2026-12-07": [
-                  [
-                    "17:00",
-                    "80",
-                    "Funchal via Calheta, Ribeira Brava"
-                  ]
-                ],
                 "2026-12-09": [
                   [
                     "17:00",
@@ -6942,6 +7103,13 @@
                   ]
                 ],
                 "2026-12-11": [
+                  [
+                    "17:00",
+                    "80",
+                    "Funchal via Calheta, Ribeira Brava"
+                  ]
+                ],
+                "2026-12-14": [
                   [
                     "17:00",
                     "80",
@@ -7059,70 +7227,6 @@
                 "6"
               ],
               "departures": {
-                "2026-12-06": [
-                  [
-                    "08:15",
-                    "6",
-                    "Funchal via Ribeira Brava · 📍 Túnel da Encumeada"
-                  ],
-                  [
-                    "09:25",
-                    "6",
-                    "São Vicente · Arco de São Jorge"
-                  ],
-                  [
-                    "16:00",
-                    "6",
-                    "Funchal via Ribeira Brava"
-                  ],
-                  [
-                    "19:20",
-                    "6",
-                    "São Vicente · Arco de São Jorge · 📍 Túnel da Encumeada"
-                  ]
-                ],
-                "2026-12-07": [
-                  [
-                    "06:45",
-                    "6",
-                    "Funchal via Ribeira Brava · 📍 Túnel da Encumeada"
-                  ],
-                  [
-                    "08:15",
-                    "6",
-                    "Funchal via Ribeira Brava · 📍 Túnel da Encumeada"
-                  ],
-                  [
-                    "09:25",
-                    "6",
-                    "São Vicente · Arco de São Jorge"
-                  ],
-                  [
-                    "13:10",
-                    "6",
-                    "Funchal via Ribeira Brava · 📍 Túnel da Encumeada"
-                  ],
-                  [
-                    "15:20",
-                    "6",
-                    "São Vicente · Arco de São Jorge · 📍 Túnel da Encumeada"
-                  ],
-                  [
-                    "16:00",
-                    "6",
-                    "Funchal via Ribeira Brava"
-                  ],
-                  [
-                    "19:20",
-                    "6",
-                    "São Vicente · Arco de São Jorge · 📍 Túnel da Encumeada"
-                  ],
-                  [
-                    "19:50",
-                    "6",
-                    "São Vicente · Arco de São Jorge · 📍 Túnel da Encumeada"
-                  ]
-                ],
                 "2026-12-08": [
                   [
                     "08:15",
@@ -7294,6 +7398,70 @@
                   ],
                   [
                     "19:20",
+                    "6",
+                    "São Vicente · Arco de São Jorge · 📍 Túnel da Encumeada"
+                  ]
+                ],
+                "2026-12-13": [
+                  [
+                    "08:15",
+                    "6",
+                    "Funchal via Ribeira Brava · 📍 Túnel da Encumeada"
+                  ],
+                  [
+                    "09:25",
+                    "6",
+                    "São Vicente · Arco de São Jorge"
+                  ],
+                  [
+                    "16:00",
+                    "6",
+                    "Funchal via Ribeira Brava"
+                  ],
+                  [
+                    "19:20",
+                    "6",
+                    "São Vicente · Arco de São Jorge · 📍 Túnel da Encumeada"
+                  ]
+                ],
+                "2026-12-14": [
+                  [
+                    "06:45",
+                    "6",
+                    "Funchal via Ribeira Brava · 📍 Túnel da Encumeada"
+                  ],
+                  [
+                    "08:15",
+                    "6",
+                    "Funchal via Ribeira Brava · 📍 Túnel da Encumeada"
+                  ],
+                  [
+                    "09:25",
+                    "6",
+                    "São Vicente · Arco de São Jorge"
+                  ],
+                  [
+                    "13:10",
+                    "6",
+                    "Funchal via Ribeira Brava · 📍 Túnel da Encumeada"
+                  ],
+                  [
+                    "15:20",
+                    "6",
+                    "São Vicente · Arco de São Jorge · 📍 Túnel da Encumeada"
+                  ],
+                  [
+                    "16:00",
+                    "6",
+                    "Funchal via Ribeira Brava"
+                  ],
+                  [
+                    "19:20",
+                    "6",
+                    "São Vicente · Arco de São Jorge · 📍 Túnel da Encumeada"
+                  ],
+                  [
+                    "19:50",
                     "6",
                     "São Vicente · Arco de São Jorge · 📍 Túnel da Encumeada"
                   ]
@@ -7389,70 +7557,6 @@
                 "6"
               ],
               "departures": {
-                "2026-12-06": [
-                  [
-                    "08:15",
-                    "6",
-                    "Funchal via Ribeira Brava · 📍 Túnel da Encumeada"
-                  ],
-                  [
-                    "09:25",
-                    "6",
-                    "São Vicente · Arco de São Jorge"
-                  ],
-                  [
-                    "16:00",
-                    "6",
-                    "Funchal via Ribeira Brava"
-                  ],
-                  [
-                    "19:20",
-                    "6",
-                    "São Vicente · Arco de São Jorge · 📍 Túnel da Encumeada"
-                  ]
-                ],
-                "2026-12-07": [
-                  [
-                    "06:45",
-                    "6",
-                    "Funchal via Ribeira Brava · 📍 Túnel da Encumeada"
-                  ],
-                  [
-                    "08:15",
-                    "6",
-                    "Funchal via Ribeira Brava · 📍 Túnel da Encumeada"
-                  ],
-                  [
-                    "09:25",
-                    "6",
-                    "São Vicente · Arco de São Jorge"
-                  ],
-                  [
-                    "13:10",
-                    "6",
-                    "Funchal via Ribeira Brava · 📍 Túnel da Encumeada"
-                  ],
-                  [
-                    "15:20",
-                    "6",
-                    "São Vicente · Arco de São Jorge · 📍 Túnel da Encumeada"
-                  ],
-                  [
-                    "16:00",
-                    "6",
-                    "Funchal via Ribeira Brava"
-                  ],
-                  [
-                    "19:20",
-                    "6",
-                    "São Vicente · Arco de São Jorge · 📍 Túnel da Encumeada"
-                  ],
-                  [
-                    "19:50",
-                    "6",
-                    "São Vicente · Arco de São Jorge · 📍 Túnel da Encumeada"
-                  ]
-                ],
                 "2026-12-08": [
                   [
                     "08:15",
@@ -7624,6 +7728,70 @@
                   ],
                   [
                     "19:20",
+                    "6",
+                    "São Vicente · Arco de São Jorge · 📍 Túnel da Encumeada"
+                  ]
+                ],
+                "2026-12-13": [
+                  [
+                    "08:15",
+                    "6",
+                    "Funchal via Ribeira Brava · 📍 Túnel da Encumeada"
+                  ],
+                  [
+                    "09:25",
+                    "6",
+                    "São Vicente · Arco de São Jorge"
+                  ],
+                  [
+                    "16:00",
+                    "6",
+                    "Funchal via Ribeira Brava"
+                  ],
+                  [
+                    "19:20",
+                    "6",
+                    "São Vicente · Arco de São Jorge · 📍 Túnel da Encumeada"
+                  ]
+                ],
+                "2026-12-14": [
+                  [
+                    "06:45",
+                    "6",
+                    "Funchal via Ribeira Brava · 📍 Túnel da Encumeada"
+                  ],
+                  [
+                    "08:15",
+                    "6",
+                    "Funchal via Ribeira Brava · 📍 Túnel da Encumeada"
+                  ],
+                  [
+                    "09:25",
+                    "6",
+                    "São Vicente · Arco de São Jorge"
+                  ],
+                  [
+                    "13:10",
+                    "6",
+                    "Funchal via Ribeira Brava · 📍 Túnel da Encumeada"
+                  ],
+                  [
+                    "15:20",
+                    "6",
+                    "São Vicente · Arco de São Jorge · 📍 Túnel da Encumeada"
+                  ],
+                  [
+                    "16:00",
+                    "6",
+                    "Funchal via Ribeira Brava"
+                  ],
+                  [
+                    "19:20",
+                    "6",
+                    "São Vicente · Arco de São Jorge · 📍 Túnel da Encumeada"
+                  ],
+                  [
+                    "19:50",
                     "6",
                     "São Vicente · Arco de São Jorge · 📍 Túnel da Encumeada"
                   ]
@@ -7659,70 +7827,6 @@
                 "6"
               ],
               "departures": {
-                "2026-12-06": [
-                  [
-                    "08:15",
-                    "6",
-                    "Funchal via Ribeira Brava · 📍 Túnel da Encumeada"
-                  ],
-                  [
-                    "09:25",
-                    "6",
-                    "São Vicente · Arco de São Jorge"
-                  ],
-                  [
-                    "16:00",
-                    "6",
-                    "Funchal via Ribeira Brava"
-                  ],
-                  [
-                    "19:20",
-                    "6",
-                    "São Vicente · Arco de São Jorge · 📍 Túnel da Encumeada"
-                  ]
-                ],
-                "2026-12-07": [
-                  [
-                    "06:45",
-                    "6",
-                    "Funchal via Ribeira Brava · 📍 Túnel da Encumeada"
-                  ],
-                  [
-                    "08:15",
-                    "6",
-                    "Funchal via Ribeira Brava · 📍 Túnel da Encumeada"
-                  ],
-                  [
-                    "09:25",
-                    "6",
-                    "São Vicente · Arco de São Jorge"
-                  ],
-                  [
-                    "13:10",
-                    "6",
-                    "Funchal via Ribeira Brava · 📍 Túnel da Encumeada"
-                  ],
-                  [
-                    "15:20",
-                    "6",
-                    "São Vicente · Arco de São Jorge · 📍 Túnel da Encumeada"
-                  ],
-                  [
-                    "16:00",
-                    "6",
-                    "Funchal via Ribeira Brava"
-                  ],
-                  [
-                    "19:20",
-                    "6",
-                    "São Vicente · Arco de São Jorge · 📍 Túnel da Encumeada"
-                  ],
-                  [
-                    "19:50",
-                    "6",
-                    "São Vicente · Arco de São Jorge · 📍 Túnel da Encumeada"
-                  ]
-                ],
                 "2026-12-08": [
                   [
                     "08:15",
@@ -7894,6 +7998,70 @@
                   ],
                   [
                     "19:20",
+                    "6",
+                    "São Vicente · Arco de São Jorge · 📍 Túnel da Encumeada"
+                  ]
+                ],
+                "2026-12-13": [
+                  [
+                    "08:15",
+                    "6",
+                    "Funchal via Ribeira Brava · 📍 Túnel da Encumeada"
+                  ],
+                  [
+                    "09:25",
+                    "6",
+                    "São Vicente · Arco de São Jorge"
+                  ],
+                  [
+                    "16:00",
+                    "6",
+                    "Funchal via Ribeira Brava"
+                  ],
+                  [
+                    "19:20",
+                    "6",
+                    "São Vicente · Arco de São Jorge · 📍 Túnel da Encumeada"
+                  ]
+                ],
+                "2026-12-14": [
+                  [
+                    "06:45",
+                    "6",
+                    "Funchal via Ribeira Brava · 📍 Túnel da Encumeada"
+                  ],
+                  [
+                    "08:15",
+                    "6",
+                    "Funchal via Ribeira Brava · 📍 Túnel da Encumeada"
+                  ],
+                  [
+                    "09:25",
+                    "6",
+                    "São Vicente · Arco de São Jorge"
+                  ],
+                  [
+                    "13:10",
+                    "6",
+                    "Funchal via Ribeira Brava · 📍 Túnel da Encumeada"
+                  ],
+                  [
+                    "15:20",
+                    "6",
+                    "São Vicente · Arco de São Jorge · 📍 Túnel da Encumeada"
+                  ],
+                  [
+                    "16:00",
+                    "6",
+                    "Funchal via Ribeira Brava"
+                  ],
+                  [
+                    "19:20",
+                    "6",
+                    "São Vicente · Arco de São Jorge · 📍 Túnel da Encumeada"
+                  ],
+                  [
+                    "19:50",
                     "6",
                     "São Vicente · Arco de São Jorge · 📍 Túnel da Encumeada"
                   ]
@@ -8163,174 +8331,6 @@
     },
     {
       "code": "PR 3",
-      "name": "Vereda do Burro",
-      "alt_name": "",
-      "status": "closed",
-      "island": "Madeira",
-      "distance_km": 7.2,
-      "ascent_m": 0,
-      "descent_m": 558,
-      "profile": [
-        1784,
-        1784,
-        1758,
-        1724,
-        1700,
-        1683,
-        1650,
-        1623,
-        1615,
-        1608,
-        1608,
-        1615,
-        1615,
-        1615,
-        1615,
-        1581,
-        1571,
-        1571,
-        1571,
-        1576,
-        1576,
-        1588,
-        1588,
-        1588,
-        1585,
-        1574,
-        1559,
-        1533,
-        1516,
-        1508,
-        1499,
-        1491,
-        1486,
-        1483,
-        1476,
-        1473,
-        1465,
-        1459,
-        1449,
-        1433,
-        1431,
-        1396,
-        1368,
-        1339,
-        1322,
-        1295,
-        1273,
-        1273,
-        1268,
-        1235,
-        1235,
-        1208,
-        1200,
-        1194,
-        1188,
-        1179,
-        1179,
-        1160
-      ],
-      "profile_breaks": [
-        49
-      ],
-      "roundtrip": false,
-      "from": "Pico do Areeiro",
-      "to": "Ribeira das Cales",
-      "fee": true,
-      "charge": "",
-      "marking": "yellow",
-      "desc_en": "",
-      "desc_pt": "",
-      "url_en": "https://visitmadeira.com/en/what-to-do/nature-seekers/activities/hiking/pr-3-vereda-do-burro/",
-      "url_pt": "https://visitmadeira.com/pt/o-que-fazer/exploradores-da-natureza/atividades/caminhadas/pr-3-vereda-do-burro/",
-      "center": [
-        32.719865,
-        -16.916388
-      ],
-      "official": {
-        "distance": "7.2 km",
-        "difficulty": "Easy",
-        "duration": "2:40 hours",
-        "start_end": "Pico do Areeiro / Ribeira das Cales - Funchal Ecological Park Welcome Centre",
-        "altitude": "1805 m / 1130 m",
-        "duration_min": 160,
-        "alt_max": 1805,
-        "alt_min": 1130
-      },
-      "profile_tidy": true,
-      "access": {
-        "ends": [
-          {
-            "lat": 32.73514,
-            "lon": -16.92885,
-            "elev": 1784,
-            "parking": {
-              "dist": 28,
-              "name": "",
-              "fee": "no",
-              "lat": 32.73494,
-              "lon": -16.92867
-            },
-            "bus": null,
-            "lines": []
-          },
-          {
-            "lat": 32.70134,
-            "lon": -16.90301,
-            "elev": 1160,
-            "parking": {
-              "dist": 41,
-              "name": "",
-              "fee": "no",
-              "lat": 32.70101,
-              "lon": -16.9028
-            },
-            "bus": null,
-            "lines": [
-              {
-                "line": "56",
-                "operator": "Horários do Funchal",
-                "dist": 43,
-                "timetable": "https://siga.madeira.gov.pt/horarios/5000",
-                "siga_name": "Santana"
-              },
-              {
-                "line": "103",
-                "operator": "Horários do Funchal",
-                "dist": 43,
-                "timetable": "https://siga.madeira.gov.pt/horarios/5004",
-                "siga_name": "Arco São Jorge"
-              },
-              {
-                "line": "138",
-                "operator": "Horários do Funchal",
-                "dist": 43,
-                "timetable": "https://siga.madeira.gov.pt/horarios/5011",
-                "siga_name": "São Jorge"
-              }
-            ]
-          }
-        ],
-        "webcams": [
-          {
-            "name": "Pico do Arieiro",
-            "url": "https://www.netmadeira.com/webcams-madeira/pico-do-arieiro"
-          }
-        ]
-      },
-      "exposure": {
-        "length_km": 7.1,
-        "mapped_pct": 32,
-        "railing_pct": 0,
-        "no_railing_pct": 11,
-        "narrow_pct": 22,
-        "demanding_pct": 0,
-        "tunnels": 0,
-        "tunnel_m": 0
-      }
-    },
-    {
-      "code": "PR 3",
       "name": "Levada do Pico do Castelo",
       "alt_name": "Levada do Pico do Castelo",
       "status": "closed",
@@ -8540,1125 +8540,6 @@
                 "48"
               ],
               "departures": {
-                "2026-12-06": [
-                  [
-                    "06:54",
-                    "21",
-                    "Monte Via Largo Fonte Lajinhas"
-                  ],
-                  [
-                    "07:00",
-                    "22",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "07:25",
-                    "21",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "07:50",
-                    "22",
-                    "Babosas"
-                  ],
-                  [
-                    "07:50",
-                    "22",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "07:52",
-                    "21",
-                    "Monte Via Largo Fonte"
-                  ],
-                  [
-                    "08:17",
-                    "21",
-                    "Monte Via Largo Fonte"
-                  ],
-                  [
-                    "08:40",
-                    "22",
-                    "Babosas"
-                  ],
-                  [
-                    "08:50",
-                    "22",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "08:55",
-                    "20",
-                    "Monte Via Corujeira Dentro"
-                  ],
-                  [
-                    "09:00",
-                    "20",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "09:40",
-                    "22",
-                    "Babosas"
-                  ],
-                  [
-                    "09:45",
-                    "20",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "09:45",
-                    "20",
-                    "Monte Via Corujeira Dentro"
-                  ],
-                  [
-                    "09:45",
-                    "22",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "10:10",
-                    "20",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "10:10",
-                    "20",
-                    "Monte Via Corujeira Dentro"
-                  ],
-                  [
-                    "10:33",
-                    "20",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "10:40",
-                    "22",
-                    "Babosas"
-                  ],
-                  [
-                    "10:45",
-                    "22",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "10:57",
-                    "21",
-                    "Monte Via Largo Fonte"
-                  ],
-                  [
-                    "11:20",
-                    "20",
-                    "Monte Via Corujeira Dentro"
-                  ],
-                  [
-                    "11:30",
-                    "20",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "11:33",
-                    "48",
-                    "Monte Via Penteada"
-                  ],
-                  [
-                    "11:40",
-                    "22",
-                    "Babosas"
-                  ],
-                  [
-                    "11:45",
-                    "22",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "11:55",
-                    "20",
-                    "Monte Via Corujeira Dentro"
-                  ],
-                  [
-                    "12:05",
-                    "20",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "12:22",
-                    "21",
-                    "Monte Via Largo Fonte"
-                  ],
-                  [
-                    "12:40",
-                    "22",
-                    "Babosas"
-                  ],
-                  [
-                    "12:45",
-                    "22",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "12:55",
-                    "20",
-                    "Monte Via Corujeira Dentro"
-                  ],
-                  [
-                    "13:00",
-                    "20",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "13:23",
-                    "48",
-                    "Monte Via Penteada"
-                  ],
-                  [
-                    "13:25",
-                    "20",
-                    "Monte Via Corujeira Dentro"
-                  ],
-                  [
-                    "13:30",
-                    "20",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "13:40",
-                    "22",
-                    "Babosas"
-                  ],
-                  [
-                    "13:44",
-                    "21",
-                    "Monte Via Largo Fonte Lajinhas"
-                  ],
-                  [
-                    "13:45",
-                    "22",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "13:55",
-                    "21",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "14:17",
-                    "21",
-                    "Monte Via Largo Fonte"
-                  ],
-                  [
-                    "14:37",
-                    "21",
-                    "Monte Via Largo Fonte"
-                  ],
-                  [
-                    "14:40",
-                    "22",
-                    "Babosas"
-                  ],
-                  [
-                    "14:45",
-                    "22",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "15:05",
-                    "20",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "15:13",
-                    "48",
-                    "Monte Via Penteada"
-                  ],
-                  [
-                    "15:25",
-                    "20",
-                    "Monte Via Corujeira Dentro"
-                  ],
-                  [
-                    "15:30",
-                    "20",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "15:57",
-                    "21",
-                    "Monte Via Largo Fonte"
-                  ],
-                  [
-                    "16:10",
-                    "22",
-                    "Babosas"
-                  ],
-                  [
-                    "16:15",
-                    "22",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "16:25",
-                    "20",
-                    "Monte Via Corujeira Dentro"
-                  ],
-                  [
-                    "16:30",
-                    "20",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "17:00",
-                    "20",
-                    "Monte Via Corujeira Dentro"
-                  ],
-                  [
-                    "17:03",
-                    "48",
-                    "Monte Via Penteada"
-                  ],
-                  [
-                    "17:05",
-                    "20",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "17:25",
-                    "20",
-                    "Monte Via Corujeira Dentro"
-                  ],
-                  [
-                    "17:35",
-                    "20",
-                    "Centro Até ESTR Monumental"
-                  ],
-                  [
-                    "17:40",
-                    "22",
-                    "Babosas"
-                  ],
-                  [
-                    "17:45",
-                    "22",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "17:52",
-                    "21",
-                    "Monte Via Largo Fonte"
-                  ],
-                  [
-                    "18:24",
-                    "21",
-                    "Monte Via Largo Fonte Lajinhas"
-                  ],
-                  [
-                    "18:35",
-                    "21",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "18:52",
-                    "48",
-                    "Monte Via CORJ Dentro Até Tanque"
-                  ],
-                  [
-                    "19:10",
-                    "20",
-                    "Monte Via Corujeira Dentro"
-                  ],
-                  [
-                    "19:10",
-                    "22",
-                    "Babosas"
-                  ],
-                  [
-                    "19:15",
-                    "20",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "19:15",
-                    "22",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "20:04",
-                    "20",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "20:24",
-                    "21",
-                    "Monte Via Largo Fonte Lajinhas"
-                  ],
-                  [
-                    "20:30",
-                    "21",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "20:55",
-                    "22",
-                    "Babosas"
-                  ],
-                  [
-                    "21:15",
-                    "22",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "21:20",
-                    "20",
-                    "Monte Via Corujeira Dentro"
-                  ],
-                  [
-                    "21:25",
-                    "20",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "22:34",
-                    "20",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "22:40",
-                    "22",
-                    "Babosas"
-                  ],
-                  [
-                    "22:57",
-                    "20",
-                    "Monte Corujeira Dentro Até Tanque"
-                  ]
-                ],
-                "2026-12-07": [
-                  [
-                    "06:45",
-                    "21",
-                    "Monte Via Largo Fonte Lombos"
-                  ],
-                  [
-                    "07:00",
-                    "22",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "07:10",
-                    "21",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "07:22",
-                    "21",
-                    "Monte Via Largo Fonte"
-                  ],
-                  [
-                    "07:25",
-                    "20",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "07:33",
-                    "21",
-                    "Monte Via Largo Fonte Lajinhas"
-                  ],
-                  [
-                    "07:40",
-                    "21",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "07:45",
-                    "22",
-                    "Babosas"
-                  ],
-                  [
-                    "07:45",
-                    "22",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "07:52",
-                    "21",
-                    "Monte Via Largo Fonte"
-                  ],
-                  [
-                    "07:55",
-                    "20",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "07:57",
-                    "48",
-                    "Monte Via Penteada"
-                  ],
-                  [
-                    "08:08",
-                    "21",
-                    "Monte Via Largo Fonte Lajinhas"
-                  ],
-                  [
-                    "08:10",
-                    "22",
-                    "Babosas"
-                  ],
-                  [
-                    "08:15",
-                    "21",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "08:15",
-                    "22",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "08:35",
-                    "20",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "08:45",
-                    "22",
-                    "Babosas"
-                  ],
-                  [
-                    "08:45",
-                    "22",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "08:52",
-                    "21",
-                    "Monte Via Largo Fonte"
-                  ],
-                  [
-                    "08:52",
-                    "48",
-                    "Monte Via Penteada"
-                  ],
-                  [
-                    "09:15",
-                    "20",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "09:15",
-                    "20",
-                    "Monte Via Corujeira Dentro"
-                  ],
-                  [
-                    "09:15",
-                    "22",
-                    "Babosas"
-                  ],
-                  [
-                    "09:20",
-                    "22",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "09:22",
-                    "21",
-                    "Monte Via Largo Fonte"
-                  ],
-                  [
-                    "09:37",
-                    "21",
-                    "Monte Via Largo Fonte"
-                  ],
-                  [
-                    "09:42",
-                    "48",
-                    "Monte Via Penteada"
-                  ],
-                  [
-                    "09:55",
-                    "22",
-                    "Babosas"
-                  ],
-                  [
-                    "09:55",
-                    "22",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "10:00",
-                    "20",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "10:00",
-                    "20",
-                    "Monte Via Corujeira Dentro"
-                  ],
-                  [
-                    "10:14",
-                    "21",
-                    "Monte Via Largo Fonte Lajinhas"
-                  ],
-                  [
-                    "10:20",
-                    "21",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "10:22",
-                    "48",
-                    "Monte Via Penteada"
-                  ],
-                  [
-                    "10:45",
-                    "20",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "10:45",
-                    "20",
-                    "Monte Via Corujeira Dentro"
-                  ],
-                  [
-                    "10:55",
-                    "22",
-                    "Babosas"
-                  ],
-                  [
-                    "11:00",
-                    "22",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "11:05",
-                    "20",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "11:07",
-                    "21",
-                    "Monte Via Largo Fonte"
-                  ],
-                  [
-                    "11:15",
-                    "20",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "11:17",
-                    "21",
-                    "Monte Via Largo Fonte"
-                  ],
-                  [
-                    "11:22",
-                    "48",
-                    "Monte Via Penteada"
-                  ],
-                  [
-                    "11:37",
-                    "21",
-                    "Monte Via Largo Fonte"
-                  ],
-                  [
-                    "11:50",
-                    "20",
-                    "Monte Via Corujeira Dentro"
-                  ],
-                  [
-                    "11:55",
-                    "20",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "12:00",
-                    "22",
-                    "Babosas"
-                  ],
-                  [
-                    "12:00",
-                    "22",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "12:10",
-                    "20",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "12:10",
-                    "20",
-                    "Monte Via Corujeira Dentro"
-                  ],
-                  [
-                    "12:28",
-                    "21",
-                    "Monte Via Largo Fonte Lajinhas"
-                  ],
-                  [
-                    "12:32",
-                    "48",
-                    "Monte Via Penteada"
-                  ],
-                  [
-                    "12:35",
-                    "21",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "12:45",
-                    "20",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "12:45",
-                    "20",
-                    "Monte Via Corujeira Dentro"
-                  ],
-                  [
-                    "12:45",
-                    "22",
-                    "Babosas"
-                  ],
-                  [
-                    "12:45",
-                    "22",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "13:02",
-                    "21",
-                    "Monte Via Largo Fonte"
-                  ],
-                  [
-                    "13:10",
-                    "22",
-                    "Babosas"
-                  ],
-                  [
-                    "13:15",
-                    "22",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "13:32",
-                    "21",
-                    "Monte Via Largo Fonte"
-                  ],
-                  [
-                    "13:35",
-                    "20",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "13:35",
-                    "22",
-                    "Babosas"
-                  ],
-                  [
-                    "13:35",
-                    "22",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "13:51",
-                    "20",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "13:52",
-                    "48",
-                    "Monte Via Penteada"
-                  ],
-                  [
-                    "13:53",
-                    "21",
-                    "Monte Via Largo Fonte Lajinhas"
-                  ],
-                  [
-                    "13:55",
-                    "22",
-                    "Babosas"
-                  ],
-                  [
-                    "13:55",
-                    "22",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "14:00",
-                    "21",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "14:07",
-                    "21",
-                    "Monte Via Largo Fonte"
-                  ],
-                  [
-                    "14:12",
-                    "48",
-                    "Monte Via Penteada"
-                  ],
-                  [
-                    "14:15",
-                    "22",
-                    "Babosas"
-                  ],
-                  [
-                    "14:20",
-                    "22",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "14:36",
-                    "20",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "14:37",
-                    "21",
-                    "Monte Via Largo Fonte"
-                  ],
-                  [
-                    "14:50",
-                    "22",
-                    "Babosas"
-                  ],
-                  [
-                    "14:50",
-                    "22",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "14:57",
-                    "48",
-                    "Monte Via Penteada"
-                  ],
-                  [
-                    "15:02",
-                    "21",
-                    "Monte Via Largo Fonte"
-                  ],
-                  [
-                    "15:30",
-                    "20",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "15:30",
-                    "20",
-                    "Monte Via Corujeira Dentro"
-                  ],
-                  [
-                    "15:32",
-                    "21",
-                    "Monte Via Largo Fonte"
-                  ],
-                  [
-                    "15:55",
-                    "22",
-                    "Babosas"
-                  ],
-                  [
-                    "16:00",
-                    "20",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "16:00",
-                    "20",
-                    "Monte Via Corujeira Dentro"
-                  ],
-                  [
-                    "16:05",
-                    "22",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "16:07",
-                    "21",
-                    "Monte Via Largo Fonte"
-                  ],
-                  [
-                    "16:25",
-                    "20",
-                    "Monte Via Corujeira Dentro"
-                  ],
-                  [
-                    "16:27",
-                    "48",
-                    "Monte Via Penteada"
-                  ],
-                  [
-                    "16:30",
-                    "20",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "16:45",
-                    "20",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "16:45",
-                    "20",
-                    "Monte Via Corujeira Dentro"
-                  ],
-                  [
-                    "17:00",
-                    "22",
-                    "Babosas"
-                  ],
-                  [
-                    "17:00",
-                    "22",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "17:05",
-                    "20",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "17:17",
-                    "48",
-                    "Monte Via Penteada"
-                  ],
-                  [
-                    "17:22",
-                    "21",
-                    "Monte Via Largo Fonte"
-                  ],
-                  [
-                    "17:37",
-                    "21",
-                    "Monte Via Largo Fonte"
-                  ],
-                  [
-                    "17:55",
-                    "20",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "17:55",
-                    "20",
-                    "Monte Via Corujeira Dentro"
-                  ],
-                  [
-                    "17:55",
-                    "22",
-                    "Babosas"
-                  ],
-                  [
-                    "18:00",
-                    "22",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "18:25",
-                    "20",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "18:34",
-                    "21",
-                    "Monte Via Largo Fonte Lajinhas"
-                  ],
-                  [
-                    "18:35",
-                    "22",
-                    "Babosas"
-                  ],
-                  [
-                    "18:35",
-                    "22",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "18:39",
-                    "20",
-                    "Monte Via Corujeira Dentro"
-                  ],
-                  [
-                    "18:40",
-                    "20",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "18:40",
-                    "21",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "18:42",
-                    "48",
-                    "Monte Via Penteada"
-                  ],
-                  [
-                    "18:55",
-                    "20",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "19:00",
-                    "22",
-                    "Babosas"
-                  ],
-                  [
-                    "19:03",
-                    "21",
-                    "Monte Via Largo Fonte"
-                  ],
-                  [
-                    "19:10",
-                    "22",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "19:30",
-                    "20",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "19:30",
-                    "20",
-                    "Monte Via Corujeira Dentro"
-                  ],
-                  [
-                    "19:31",
-                    "48",
-                    "Monte Via CORJ Dentro Até Tanque"
-                  ],
-                  [
-                    "19:40",
-                    "22",
-                    "Babosas"
-                  ],
-                  [
-                    "19:56",
-                    "20",
-                    "Monte Corujeira Dentro Até Tanque"
-                  ],
-                  [
-                    "20:04",
-                    "20",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "20:10",
-                    "22",
-                    "Babosas"
-                  ],
-                  [
-                    "20:10",
-                    "22",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "20:20",
-                    "20",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "20:20",
-                    "20",
-                    "Monte Via Corujeira Dentro"
-                  ],
-                  [
-                    "20:50",
-                    "20",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "20:50",
-                    "20",
-                    "Monte Via Corujeira Dentro"
-                  ],
-                  [
-                    "20:52",
-                    "48",
-                    "Monte Via CORJ Dentro Até Tanque"
-                  ],
-                  [
-                    "21:10",
-                    "21",
-                    "Monte Via Corujeira Dentro Lombos Lajinhas"
-                  ],
-                  [
-                    "21:15",
-                    "22",
-                    "Babosas"
-                  ],
-                  [
-                    "21:15",
-                    "22",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "21:20",
-                    "21",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "21:40",
-                    "20",
-                    "Monte Via Corujeira Dentro"
-                  ],
-                  [
-                    "21:45",
-                    "20",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "22:15",
-                    "20",
-                    "Monte Via Corujeira Dentro Lombos Lajinhas"
-                  ],
-                  [
-                    "22:19",
-                    "20",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "22:30",
-                    "22",
-                    "Babosas"
-                  ],
-                  [
-                    "22:40",
-                    "20",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "22:40",
-                    "20",
-                    "Monte Via Corujeira Dentro"
-                  ],
-                  [
-                    "22:45",
-                    "22",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "23:01",
-                    "21",
-                    "Monte Via Corujeira Dentro Lombos Lajinhas"
-                  ],
-                  [
-                    "23:10",
-                    "21",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "23:50",
-                    "20",
-                    "Centro Autonomia"
-                  ],
-                  [
-                    "23:55",
-                    "22",
-                    "Babosas"
-                  ]
-                ],
                 "2026-12-08": [
                   [
                     "06:54",
@@ -12627,6 +11508,1125 @@
                     "22:56",
                     "20",
                     "Monte Corujeira Dentro Até Tanque"
+                  ]
+                ],
+                "2026-12-13": [
+                  [
+                    "06:54",
+                    "21",
+                    "Monte Via Largo Fonte Lajinhas"
+                  ],
+                  [
+                    "07:00",
+                    "22",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "07:25",
+                    "21",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "07:50",
+                    "22",
+                    "Babosas"
+                  ],
+                  [
+                    "07:50",
+                    "22",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "07:52",
+                    "21",
+                    "Monte Via Largo Fonte"
+                  ],
+                  [
+                    "08:17",
+                    "21",
+                    "Monte Via Largo Fonte"
+                  ],
+                  [
+                    "08:40",
+                    "22",
+                    "Babosas"
+                  ],
+                  [
+                    "08:50",
+                    "22",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "08:55",
+                    "20",
+                    "Monte Via Corujeira Dentro"
+                  ],
+                  [
+                    "09:00",
+                    "20",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "09:40",
+                    "22",
+                    "Babosas"
+                  ],
+                  [
+                    "09:45",
+                    "20",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "09:45",
+                    "20",
+                    "Monte Via Corujeira Dentro"
+                  ],
+                  [
+                    "09:45",
+                    "22",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "10:10",
+                    "20",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "10:10",
+                    "20",
+                    "Monte Via Corujeira Dentro"
+                  ],
+                  [
+                    "10:33",
+                    "20",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "10:40",
+                    "22",
+                    "Babosas"
+                  ],
+                  [
+                    "10:45",
+                    "22",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "10:57",
+                    "21",
+                    "Monte Via Largo Fonte"
+                  ],
+                  [
+                    "11:20",
+                    "20",
+                    "Monte Via Corujeira Dentro"
+                  ],
+                  [
+                    "11:30",
+                    "20",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "11:33",
+                    "48",
+                    "Monte Via Penteada"
+                  ],
+                  [
+                    "11:40",
+                    "22",
+                    "Babosas"
+                  ],
+                  [
+                    "11:45",
+                    "22",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "11:55",
+                    "20",
+                    "Monte Via Corujeira Dentro"
+                  ],
+                  [
+                    "12:05",
+                    "20",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "12:22",
+                    "21",
+                    "Monte Via Largo Fonte"
+                  ],
+                  [
+                    "12:40",
+                    "22",
+                    "Babosas"
+                  ],
+                  [
+                    "12:45",
+                    "22",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "12:55",
+                    "20",
+                    "Monte Via Corujeira Dentro"
+                  ],
+                  [
+                    "13:00",
+                    "20",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "13:23",
+                    "48",
+                    "Monte Via Penteada"
+                  ],
+                  [
+                    "13:25",
+                    "20",
+                    "Monte Via Corujeira Dentro"
+                  ],
+                  [
+                    "13:30",
+                    "20",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "13:40",
+                    "22",
+                    "Babosas"
+                  ],
+                  [
+                    "13:44",
+                    "21",
+                    "Monte Via Largo Fonte Lajinhas"
+                  ],
+                  [
+                    "13:45",
+                    "22",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "13:55",
+                    "21",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "14:17",
+                    "21",
+                    "Monte Via Largo Fonte"
+                  ],
+                  [
+                    "14:37",
+                    "21",
+                    "Monte Via Largo Fonte"
+                  ],
+                  [
+                    "14:40",
+                    "22",
+                    "Babosas"
+                  ],
+                  [
+                    "14:45",
+                    "22",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "15:05",
+                    "20",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "15:13",
+                    "48",
+                    "Monte Via Penteada"
+                  ],
+                  [
+                    "15:25",
+                    "20",
+                    "Monte Via Corujeira Dentro"
+                  ],
+                  [
+                    "15:30",
+                    "20",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "15:57",
+                    "21",
+                    "Monte Via Largo Fonte"
+                  ],
+                  [
+                    "16:10",
+                    "22",
+                    "Babosas"
+                  ],
+                  [
+                    "16:15",
+                    "22",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "16:25",
+                    "20",
+                    "Monte Via Corujeira Dentro"
+                  ],
+                  [
+                    "16:30",
+                    "20",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "17:00",
+                    "20",
+                    "Monte Via Corujeira Dentro"
+                  ],
+                  [
+                    "17:03",
+                    "48",
+                    "Monte Via Penteada"
+                  ],
+                  [
+                    "17:05",
+                    "20",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "17:25",
+                    "20",
+                    "Monte Via Corujeira Dentro"
+                  ],
+                  [
+                    "17:35",
+                    "20",
+                    "Centro Até ESTR Monumental"
+                  ],
+                  [
+                    "17:40",
+                    "22",
+                    "Babosas"
+                  ],
+                  [
+                    "17:45",
+                    "22",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "17:52",
+                    "21",
+                    "Monte Via Largo Fonte"
+                  ],
+                  [
+                    "18:24",
+                    "21",
+                    "Monte Via Largo Fonte Lajinhas"
+                  ],
+                  [
+                    "18:35",
+                    "21",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "18:52",
+                    "48",
+                    "Monte Via CORJ Dentro Até Tanque"
+                  ],
+                  [
+                    "19:10",
+                    "20",
+                    "Monte Via Corujeira Dentro"
+                  ],
+                  [
+                    "19:10",
+                    "22",
+                    "Babosas"
+                  ],
+                  [
+                    "19:15",
+                    "20",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "19:15",
+                    "22",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "20:04",
+                    "20",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "20:24",
+                    "21",
+                    "Monte Via Largo Fonte Lajinhas"
+                  ],
+                  [
+                    "20:30",
+                    "21",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "20:55",
+                    "22",
+                    "Babosas"
+                  ],
+                  [
+                    "21:15",
+                    "22",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "21:20",
+                    "20",
+                    "Monte Via Corujeira Dentro"
+                  ],
+                  [
+                    "21:25",
+                    "20",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "22:34",
+                    "20",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "22:40",
+                    "22",
+                    "Babosas"
+                  ],
+                  [
+                    "22:57",
+                    "20",
+                    "Monte Corujeira Dentro Até Tanque"
+                  ]
+                ],
+                "2026-12-14": [
+                  [
+                    "06:45",
+                    "21",
+                    "Monte Via Largo Fonte Lombos"
+                  ],
+                  [
+                    "07:00",
+                    "22",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "07:10",
+                    "21",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "07:22",
+                    "21",
+                    "Monte Via Largo Fonte"
+                  ],
+                  [
+                    "07:25",
+                    "20",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "07:33",
+                    "21",
+                    "Monte Via Largo Fonte Lajinhas"
+                  ],
+                  [
+                    "07:40",
+                    "21",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "07:45",
+                    "22",
+                    "Babosas"
+                  ],
+                  [
+                    "07:45",
+                    "22",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "07:52",
+                    "21",
+                    "Monte Via Largo Fonte"
+                  ],
+                  [
+                    "07:55",
+                    "20",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "07:57",
+                    "48",
+                    "Monte Via Penteada"
+                  ],
+                  [
+                    "08:08",
+                    "21",
+                    "Monte Via Largo Fonte Lajinhas"
+                  ],
+                  [
+                    "08:10",
+                    "22",
+                    "Babosas"
+                  ],
+                  [
+                    "08:15",
+                    "21",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "08:15",
+                    "22",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "08:35",
+                    "20",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "08:45",
+                    "22",
+                    "Babosas"
+                  ],
+                  [
+                    "08:45",
+                    "22",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "08:52",
+                    "21",
+                    "Monte Via Largo Fonte"
+                  ],
+                  [
+                    "08:52",
+                    "48",
+                    "Monte Via Penteada"
+                  ],
+                  [
+                    "09:15",
+                    "20",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "09:15",
+                    "20",
+                    "Monte Via Corujeira Dentro"
+                  ],
+                  [
+                    "09:15",
+                    "22",
+                    "Babosas"
+                  ],
+                  [
+                    "09:20",
+                    "22",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "09:22",
+                    "21",
+                    "Monte Via Largo Fonte"
+                  ],
+                  [
+                    "09:37",
+                    "21",
+                    "Monte Via Largo Fonte"
+                  ],
+                  [
+                    "09:42",
+                    "48",
+                    "Monte Via Penteada"
+                  ],
+                  [
+                    "09:55",
+                    "22",
+                    "Babosas"
+                  ],
+                  [
+                    "09:55",
+                    "22",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "10:00",
+                    "20",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "10:00",
+                    "20",
+                    "Monte Via Corujeira Dentro"
+                  ],
+                  [
+                    "10:14",
+                    "21",
+                    "Monte Via Largo Fonte Lajinhas"
+                  ],
+                  [
+                    "10:20",
+                    "21",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "10:22",
+                    "48",
+                    "Monte Via Penteada"
+                  ],
+                  [
+                    "10:45",
+                    "20",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "10:45",
+                    "20",
+                    "Monte Via Corujeira Dentro"
+                  ],
+                  [
+                    "10:55",
+                    "22",
+                    "Babosas"
+                  ],
+                  [
+                    "11:00",
+                    "22",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "11:05",
+                    "20",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "11:07",
+                    "21",
+                    "Monte Via Largo Fonte"
+                  ],
+                  [
+                    "11:15",
+                    "20",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "11:17",
+                    "21",
+                    "Monte Via Largo Fonte"
+                  ],
+                  [
+                    "11:22",
+                    "48",
+                    "Monte Via Penteada"
+                  ],
+                  [
+                    "11:37",
+                    "21",
+                    "Monte Via Largo Fonte"
+                  ],
+                  [
+                    "11:50",
+                    "20",
+                    "Monte Via Corujeira Dentro"
+                  ],
+                  [
+                    "11:55",
+                    "20",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "12:00",
+                    "22",
+                    "Babosas"
+                  ],
+                  [
+                    "12:00",
+                    "22",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "12:10",
+                    "20",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "12:10",
+                    "20",
+                    "Monte Via Corujeira Dentro"
+                  ],
+                  [
+                    "12:28",
+                    "21",
+                    "Monte Via Largo Fonte Lajinhas"
+                  ],
+                  [
+                    "12:32",
+                    "48",
+                    "Monte Via Penteada"
+                  ],
+                  [
+                    "12:35",
+                    "21",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "12:45",
+                    "20",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "12:45",
+                    "20",
+                    "Monte Via Corujeira Dentro"
+                  ],
+                  [
+                    "12:45",
+                    "22",
+                    "Babosas"
+                  ],
+                  [
+                    "12:45",
+                    "22",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "13:02",
+                    "21",
+                    "Monte Via Largo Fonte"
+                  ],
+                  [
+                    "13:10",
+                    "22",
+                    "Babosas"
+                  ],
+                  [
+                    "13:15",
+                    "22",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "13:32",
+                    "21",
+                    "Monte Via Largo Fonte"
+                  ],
+                  [
+                    "13:35",
+                    "20",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "13:35",
+                    "22",
+                    "Babosas"
+                  ],
+                  [
+                    "13:35",
+                    "22",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "13:51",
+                    "20",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "13:52",
+                    "48",
+                    "Monte Via Penteada"
+                  ],
+                  [
+                    "13:53",
+                    "21",
+                    "Monte Via Largo Fonte Lajinhas"
+                  ],
+                  [
+                    "13:55",
+                    "22",
+                    "Babosas"
+                  ],
+                  [
+                    "13:55",
+                    "22",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "14:00",
+                    "21",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "14:07",
+                    "21",
+                    "Monte Via Largo Fonte"
+                  ],
+                  [
+                    "14:12",
+                    "48",
+                    "Monte Via Penteada"
+                  ],
+                  [
+                    "14:15",
+                    "22",
+                    "Babosas"
+                  ],
+                  [
+                    "14:20",
+                    "22",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "14:36",
+                    "20",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "14:37",
+                    "21",
+                    "Monte Via Largo Fonte"
+                  ],
+                  [
+                    "14:50",
+                    "22",
+                    "Babosas"
+                  ],
+                  [
+                    "14:50",
+                    "22",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "14:57",
+                    "48",
+                    "Monte Via Penteada"
+                  ],
+                  [
+                    "15:02",
+                    "21",
+                    "Monte Via Largo Fonte"
+                  ],
+                  [
+                    "15:30",
+                    "20",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "15:30",
+                    "20",
+                    "Monte Via Corujeira Dentro"
+                  ],
+                  [
+                    "15:32",
+                    "21",
+                    "Monte Via Largo Fonte"
+                  ],
+                  [
+                    "15:55",
+                    "22",
+                    "Babosas"
+                  ],
+                  [
+                    "16:00",
+                    "20",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "16:00",
+                    "20",
+                    "Monte Via Corujeira Dentro"
+                  ],
+                  [
+                    "16:05",
+                    "22",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "16:07",
+                    "21",
+                    "Monte Via Largo Fonte"
+                  ],
+                  [
+                    "16:25",
+                    "20",
+                    "Monte Via Corujeira Dentro"
+                  ],
+                  [
+                    "16:27",
+                    "48",
+                    "Monte Via Penteada"
+                  ],
+                  [
+                    "16:30",
+                    "20",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "16:45",
+                    "20",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "16:45",
+                    "20",
+                    "Monte Via Corujeira Dentro"
+                  ],
+                  [
+                    "17:00",
+                    "22",
+                    "Babosas"
+                  ],
+                  [
+                    "17:00",
+                    "22",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "17:05",
+                    "20",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "17:17",
+                    "48",
+                    "Monte Via Penteada"
+                  ],
+                  [
+                    "17:22",
+                    "21",
+                    "Monte Via Largo Fonte"
+                  ],
+                  [
+                    "17:37",
+                    "21",
+                    "Monte Via Largo Fonte"
+                  ],
+                  [
+                    "17:55",
+                    "20",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "17:55",
+                    "20",
+                    "Monte Via Corujeira Dentro"
+                  ],
+                  [
+                    "17:55",
+                    "22",
+                    "Babosas"
+                  ],
+                  [
+                    "18:00",
+                    "22",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "18:25",
+                    "20",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "18:34",
+                    "21",
+                    "Monte Via Largo Fonte Lajinhas"
+                  ],
+                  [
+                    "18:35",
+                    "22",
+                    "Babosas"
+                  ],
+                  [
+                    "18:35",
+                    "22",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "18:39",
+                    "20",
+                    "Monte Via Corujeira Dentro"
+                  ],
+                  [
+                    "18:40",
+                    "20",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "18:40",
+                    "21",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "18:42",
+                    "48",
+                    "Monte Via Penteada"
+                  ],
+                  [
+                    "18:55",
+                    "20",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "19:00",
+                    "22",
+                    "Babosas"
+                  ],
+                  [
+                    "19:03",
+                    "21",
+                    "Monte Via Largo Fonte"
+                  ],
+                  [
+                    "19:10",
+                    "22",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "19:30",
+                    "20",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "19:30",
+                    "20",
+                    "Monte Via Corujeira Dentro"
+                  ],
+                  [
+                    "19:31",
+                    "48",
+                    "Monte Via CORJ Dentro Até Tanque"
+                  ],
+                  [
+                    "19:40",
+                    "22",
+                    "Babosas"
+                  ],
+                  [
+                    "19:56",
+                    "20",
+                    "Monte Corujeira Dentro Até Tanque"
+                  ],
+                  [
+                    "20:04",
+                    "20",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "20:10",
+                    "22",
+                    "Babosas"
+                  ],
+                  [
+                    "20:10",
+                    "22",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "20:20",
+                    "20",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "20:20",
+                    "20",
+                    "Monte Via Corujeira Dentro"
+                  ],
+                  [
+                    "20:50",
+                    "20",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "20:50",
+                    "20",
+                    "Monte Via Corujeira Dentro"
+                  ],
+                  [
+                    "20:52",
+                    "48",
+                    "Monte Via CORJ Dentro Até Tanque"
+                  ],
+                  [
+                    "21:10",
+                    "21",
+                    "Monte Via Corujeira Dentro Lombos Lajinhas"
+                  ],
+                  [
+                    "21:15",
+                    "22",
+                    "Babosas"
+                  ],
+                  [
+                    "21:15",
+                    "22",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "21:20",
+                    "21",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "21:40",
+                    "20",
+                    "Monte Via Corujeira Dentro"
+                  ],
+                  [
+                    "21:45",
+                    "20",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "22:15",
+                    "20",
+                    "Monte Via Corujeira Dentro Lombos Lajinhas"
+                  ],
+                  [
+                    "22:19",
+                    "20",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "22:30",
+                    "22",
+                    "Babosas"
+                  ],
+                  [
+                    "22:40",
+                    "20",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "22:40",
+                    "20",
+                    "Monte Via Corujeira Dentro"
+                  ],
+                  [
+                    "22:45",
+                    "22",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "23:01",
+                    "21",
+                    "Monte Via Corujeira Dentro Lombos Lajinhas"
+                  ],
+                  [
+                    "23:10",
+                    "21",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "23:50",
+                    "20",
+                    "Centro Autonomia"
+                  ],
+                  [
+                    "23:55",
+                    "22",
+                    "Babosas"
                   ]
                 ]
               }

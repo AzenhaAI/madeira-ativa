@@ -1,17 +1,18 @@
 {
-  "fetched": "2026-12-06T08:17:49",
-  "source_updated": "2026-11-28",
-  "source_stale_days": 8,
+  "fetched": "2026-12-08T02:44:32",
+  "source_updated": "2026-12-07",
+  "source_stale_days": 1,
   "source": "https://ifcn.madeira.gov.pt/pt/atividades-de-natureza/percursos-pedestres-recomendados/percursos-pedestres-recomendados.html",
   "notice": "https://ifcn.madeira.gov.pt/pt/atividades-de-natureza/percursos-pedestres-recomendados/percursos-pedestres-recomendados.html",
   "announcement": {
     "title": "Solicita-se a atenção para o novo modelo de taxas e reservas no acesso aos Percursos pedestres classificados, em vigor desde o dia 01 de janeiro de 2026, podendo ser consultado as FAQ's para esclarecimento do mesmo",
-    "text": ""
+    "text": "",
+    "kind": "note"
   },
   "counts": {
-    "open": 24,
+    "open": 26,
     "partial": 1,
-    "closed": 19
+    "closed": 17
   },
   "total": 44,
   "alerts": [
@@ -52,12 +53,6 @@
       "island": "Madeira"
     },
     {
-      "code": "PR 19",
-      "name": "Caminho Real do Paul do Mar",
-      "status": "closed",
-      "island": "Madeira"
-    },
-    {
       "code": "PR 2",
       "name": "Vereda do Urzal",
       "status": "closed",
@@ -84,12 +79,6 @@
     {
       "code": "PR 28",
       "name": "Levada da Rocha Vermelha",
-      "status": "closed",
-      "island": "Madeira"
-    },
-    {
-      "code": "PR 3",
-      "name": "Vereda do Burro",
       "status": "closed",
       "island": "Madeira"
     },
@@ -168,12 +157,6 @@
       "island": "Madeira"
     },
     {
-      "code": "PR 19",
-      "name": "Caminho Real do Paul do Mar",
-      "status": "closed",
-      "island": "Madeira"
-    },
-    {
       "code": "PR 2",
       "name": "Vereda do Urzal",
       "status": "closed",
@@ -200,12 +183,6 @@
     {
       "code": "PR 28",
       "name": "Levada da Rocha Vermelha",
-      "status": "closed",
-      "island": "Madeira"
-    },
-    {
-      "code": "PR 3",
-      "name": "Vereda do Burro",
       "status": "closed",
       "island": "Madeira"
     },
@@ -288,6 +265,12 @@
       "island": "Madeira"
     },
     {
+      "code": "PR 19",
+      "name": "Caminho Real do Paul do Mar",
+      "status": "open",
+      "island": "Madeira"
+    },
+    {
       "code": "PR 22",
       "name": "Vereda do Chão dos Louros",
       "status": "open",
@@ -296,6 +279,12 @@
     {
       "code": "PR 23",
       "name": "Levada da Azenha",
+      "status": "open",
+      "island": "Madeira"
+    },
+    {
+      "code": "PR 3",
+      "name": "Vereda do Burro",
       "status": "open",
       "island": "Madeira"
     },

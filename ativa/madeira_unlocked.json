@@ -1,8 +1,8 @@
 {
   "note": "One-off events from madeira-unlocked.com, in Ativa's categories only. Facts from the page's schema.org markup; no editorial text. Accumulates.",
   "source": "https://www.madeira-unlocked.com/sitemap/events.xml",
-  "fetched": "2026-12-06T12:21:06",
-  "count": 825,
+  "fetched": "2026-12-08T12:07:27",
+  "count": 880,
   "items": [
     {
       "id": "visita-livre-na-quinta-pedagogica-da-camacha-2026-01-01",
@@ -10055,6 +10055,21 @@
       "source_category": "market"
     },
     {
+      "id": "international-squash-tournament-2026-12-07",
+      "title": "International Squash Tournament",
+      "url": "https://www.madeira-unlocked.com/en/events/international-squash-tournament-2026-12-07",
+      "start": "2026-12-07T11:00:00+00:00",
+      "end": "2026-12-07T13:00:00+00:00",
+      "date": "2026-12-07",
+      "time": "11:00",
+      "venue": "Galo Active Health Club",
+      "municipality": "Santa Cruz",
+      "price": 0,
+      "organizer": "Associação Desportiva Galomar",
+      "category": "sport",
+      "source_category": "sport-fitness"
+    },
+    {
       "id": "christmas-village-at-jardim-das-grutas-2026-12-07-old",
       "title": "Christmas Village at Jardim das Grutas",
       "url": "https://www.madeira-unlocked.com/en/events/christmas-village-at-jardim-das-grutas-2026-12-07-old",
@@ -10190,6 +10205,36 @@
       "source_category": "market"
     },
     {
+      "id": "concerto-tuna-de-camara-de-machico-2026-12-08",
+      "title": "Concerto Tuna de Câmara de Machico",
+      "url": "https://www.madeira-unlocked.com/en/events/concerto-tuna-de-camara-de-machico-2026-12-08",
+      "start": "2026-12-08T10:00:00+00:00",
+      "end": "2026-12-08T12:00:00+00:00",
+      "date": "2026-12-08",
+      "time": "10:00",
+      "venue": "Igreja da Ribeira Seca",
+      "municipality": "Machico",
+      "price": 0,
+      "organizer": "Tuna de Câmara de Machico",
+      "category": "concert",
+      "source_category": "music-concerts"
+    },
+    {
+      "id": "mercadinho-de-natal-nomada-2026-12-08",
+      "title": "Mercadinho de Natal Nómada",
+      "url": "https://www.madeira-unlocked.com/en/events/mercadinho-de-natal-nomada-2026-12-08",
+      "start": "2026-12-08T10:00:00+00:00",
+      "end": "2026-12-08T18:00:00+00:00",
+      "date": "2026-12-08",
+      "time": "10:00",
+      "venue": "Hotel Quintinha de São João",
+      "municipality": "Funchal",
+      "price": 0,
+      "organizer": "Nómada Arquitetura",
+      "category": "market",
+      "source_category": "market"
+    },
+    {
       "id": "christmas-in-camara-de-lobos-2026-12-08",
       "title": "Christmas in Câmara de Lobos",
       "url": "https://www.madeira-unlocked.com/en/events/christmas-in-camara-de-lobos-2026-12-08",
@@ -10233,6 +10278,51 @@
       "organizer": "Associação Cultural do Socorro",
       "category": "festival",
       "source_category": "festivals-parades"
+    },
+    {
+      "id": "christmas-in-camacha-2026-12-08",
+      "title": "Christmas in Camacha",
+      "url": "https://www.madeira-unlocked.com/en/events/christmas-in-camacha-2026-12-08",
+      "start": "2026-12-08T11:00:00+00:00",
+      "end": "2026-12-08T20:00:00+00:00",
+      "date": "2026-12-08",
+      "time": "11:00",
+      "venue": "Igreja Paroquial da Camacha, Casa do Povo da Camacha and Largo da Achada",
+      "municipality": "Santa Cruz",
+      "price": 0,
+      "organizer": "Casa do Povo da Camacha",
+      "category": "festival",
+      "source_category": "festivals-parades"
+    },
+    {
+      "id": "christmas-lights-and-feast-of-the-immaculate-conception-2026-12-08",
+      "title": "Parish Day and Feast of Nossa Senhora da Conceição",
+      "url": "https://www.madeira-unlocked.com/en/events/christmas-lights-and-feast-of-the-immaculate-conception-2026-12-08",
+      "start": "2026-12-08T11:00:00+00:00",
+      "end": "2026-12-08T13:00:00+00:00",
+      "date": "2026-12-08",
+      "time": "11:00",
+      "venue": "Espaço Multiusos do Porto Moniz, Vila de Porto Moniz",
+      "municipality": "Porto Moniz",
+      "price": 0,
+      "organizer": "Município do Porto Moniz",
+      "category": "festival",
+      "source_category": "festivals-parades"
+    },
+    {
+      "id": "international-squash-tournament-2026-12-08",
+      "title": "International Squash Tournament",
+      "url": "https://www.madeira-unlocked.com/en/events/international-squash-tournament-2026-12-08",
+      "start": "2026-12-08T12:00:00+00:00",
+      "end": "2026-12-08T20:00:00+00:00",
+      "date": "2026-12-08",
+      "time": "12:00",
+      "venue": "Galo Active Health Club",
+      "municipality": "Santa Cruz",
+      "price": 0,
+      "organizer": "Associação Desportiva Galomar",
+      "category": "sport",
+      "source_category": "sport-fitness"
     },
     {
       "id": "christmas-village-in-ponta-do-sol-2026-12-08",
@@ -10280,6 +10370,21 @@
       "source_category": "festivals-parades"
     },
     {
+      "id": "international-squash-tournament-2026-12-09",
+      "title": "International Squash Tournament",
+      "url": "https://www.madeira-unlocked.com/en/events/international-squash-tournament-2026-12-09",
+      "start": "2026-12-09T11:30:00+00:00",
+      "end": "2026-12-09T19:00:00+00:00",
+      "date": "2026-12-09",
+      "time": "11:30",
+      "venue": "Galo Active Health Club",
+      "municipality": "Santa Cruz",
+      "price": 0,
+      "organizer": "Associação Desportiva Galomar",
+      "category": "sport",
+      "source_category": "sport-fitness"
+    },
+    {
       "id": "bachata-styling-in-couple-solo-2026-12-09",
       "title": "Bachata Styling (in Couple & Solo)",
       "url": "https://www.madeira-unlocked.com/en/events/bachata-styling-in-couple-solo-2026-12-09",
@@ -10310,6 +10415,21 @@
       "source_category": "dance"
     },
     {
+      "id": "international-squash-tournament-2026-12-10",
+      "title": "International Squash Tournament",
+      "url": "https://www.madeira-unlocked.com/en/events/international-squash-tournament-2026-12-10",
+      "start": "2026-12-10T15:00:00+00:00",
+      "end": "2026-12-10T18:30:00+00:00",
+      "date": "2026-12-10",
+      "time": "15:00",
+      "venue": "Galo Active Health Club",
+      "municipality": "Santa Cruz",
+      "price": 0,
+      "organizer": "Associação Desportiva Galomar",
+      "category": "sport",
+      "source_category": "sport-fitness"
+    },
+    {
       "id": "recital-porto-mare-hotel-2026-12-10",
       "title": "Recital Porto Mare Hotel",
       "url": "https://www.madeira-unlocked.com/en/events/recital-porto-mare-hotel-2026-12-10",
@@ -10338,6 +10458,21 @@
       "organizer": "CM de São Vicente",
       "category": "festival",
       "source_category": "festivals-parades"
+    },
+    {
+      "id": "international-squash-tournament-2026-12-11",
+      "title": "International Squash Tournament",
+      "url": "https://www.madeira-unlocked.com/en/events/international-squash-tournament-2026-12-11",
+      "start": "2026-12-11T09:50:00+00:00",
+      "end": "2026-12-11T20:00:00+00:00",
+      "date": "2026-12-11",
+      "time": "09:50",
+      "venue": "Galo Active Health Club",
+      "municipality": "Santa Cruz",
+      "price": 0,
+      "organizer": "Associação Desportiva Galomar",
+      "category": "sport",
+      "source_category": "sport-fitness"
     },
     {
       "id": "christmas-in-santana-2026-12-11",
@@ -10409,7 +10544,7 @@
       "time": "18:30",
       "venue": "Casa dos Amigos, R. do Bom Jesus 9, Room 3F, Funchal",
       "municipality": "Funchal",
-      "price": 20,
+      "price": 18,
       "organizer": "Monica",
       "category": "workshop",
       "source_category": "handicraft-workshops"
@@ -10428,6 +10563,36 @@
       "organizer": "Município da Ponta do Sol",
       "category": "festival",
       "source_category": "festivals-parades"
+    },
+    {
+      "id": "christmas-weekend-bachata-influence-workshops-and-festa-latina-2026-12-11",
+      "title": "Christmas Weekend, Bachata Influence Workshops and Festa Latina",
+      "url": "https://www.madeira-unlocked.com/en/events/christmas-weekend-bachata-influence-workshops-and-festa-latina-2026-12-11",
+      "start": "2026-12-11T19:00:00+00:00",
+      "end": "2026-12-12T01:00:00+00:00",
+      "date": "2026-12-11",
+      "time": "19:00",
+      "venue": "Instituto Golden Prana, Estrada Monumental 368 (workshops), and BrunchVille Marina (party)",
+      "municipality": "Funchal",
+      "price": 18,
+      "organizer": "Level Up Dance Studio",
+      "category": "dance",
+      "source_category": "dance"
+    },
+    {
+      "id": "a-dancarina-1957-2026-12-11",
+      "title": "A Dançarina (1957)",
+      "url": "https://www.madeira-unlocked.com/en/events/a-dancarina-1957-2026-12-11",
+      "start": "2026-12-11T21:00:00+00:00",
+      "end": "2026-12-11T22:36:00+00:00",
+      "date": "2026-12-11",
+      "time": "21:00",
+      "venue": "Cinemas NOS Fórum Madeira",
+      "municipality": "Funchal",
+      "price": 0,
+      "organizer": "Screenings Funchal",
+      "category": "cinema",
+      "source_category": "movies-cinema"
     },
     {
       "id": "traditional-christmas-delicacies-fair-in-boaventura-2026-12-12",
@@ -10490,6 +10655,21 @@
       "source_category": "festivals-parades"
     },
     {
+      "id": "natal-no-masf-2026-12-12",
+      "title": "Natal no MASF",
+      "url": "https://www.madeira-unlocked.com/en/events/natal-no-masf-2026-12-12",
+      "start": "2026-12-12T10:00:00+00:00",
+      "end": "2026-12-12T13:00:00+00:00",
+      "date": "2026-12-12",
+      "time": "10:00",
+      "venue": "Museu de Arte Sacra do Funchal",
+      "municipality": "Funchal",
+      "price": 30,
+      "organizer": "Museu de Arte Sacra do Funchal",
+      "category": "workshop",
+      "source_category": "handicraft-workshops"
+    },
+    {
       "id": "christmas-village-at-jardim-das-grutas-2026-12-12",
       "title": "Christmas Village at Jardim das Grutas",
       "url": "https://www.madeira-unlocked.com/en/events/christmas-village-at-jardim-das-grutas-2026-12-12",
@@ -10546,6 +10726,21 @@
       "municipality": "Câmara de Lobos",
       "price": 0,
       "organizer": "Câmara Municipal de Câmara de Lobos",
+      "category": "festival",
+      "source_category": "festivals-parades"
+    },
+    {
+      "id": "christmas-in-camacha-2026-12-12",
+      "title": "Christmas in Camacha",
+      "url": "https://www.madeira-unlocked.com/en/events/christmas-in-camacha-2026-12-12",
+      "start": "2026-12-12T17:00:00+00:00",
+      "end": "2026-12-12T20:00:00+00:00",
+      "date": "2026-12-12",
+      "time": "17:00",
+      "venue": "Capela de São José, Camacha, and Praça do Povo, Cais 8, Funchal.",
+      "municipality": "Santa Cruz",
+      "price": 0,
+      "organizer": "Casa do Povo da Camacha",
       "category": "festival",
       "source_category": "festivals-parades"
     },
@@ -10640,6 +10835,21 @@
       "source_category": "music-concerts"
     },
     {
+      "id": "a-dancarina-1957-2026-12-12",
+      "title": "A Dançarina (1957)",
+      "url": "https://www.madeira-unlocked.com/en/events/a-dancarina-1957-2026-12-12",
+      "start": "2026-12-12T21:00:00+00:00",
+      "end": "2026-12-12T22:36:00+00:00",
+      "date": "2026-12-12",
+      "time": "21:00",
+      "venue": "Cinemas NOS Fórum Madeira",
+      "municipality": "Funchal",
+      "price": 0,
+      "organizer": "Screenings Funchal",
+      "category": "cinema",
+      "source_category": "movies-cinema"
+    },
+    {
       "id": "taca-da-madeira-de-karting-2026-12-13",
       "title": "Taça da Madeira de Karting",
       "url": "https://www.madeira-unlocked.com/en/events/taca-da-madeira-de-karting-2026-12-13",
@@ -10730,6 +10940,21 @@
       "source_category": "handicraft-workshops"
     },
     {
+      "id": "christmas-in-camacha-2026-12-13",
+      "title": "Christmas in Camacha",
+      "url": "https://www.madeira-unlocked.com/en/events/christmas-in-camacha-2026-12-13",
+      "start": "2026-12-13T11:30:00+00:00",
+      "end": "2026-12-13T16:00:00+00:00",
+      "date": "2026-12-13",
+      "time": "11:30",
+      "venue": "Largo da Achada",
+      "municipality": "Santa Cruz",
+      "price": 0,
+      "organizer": "Casa do Povo da Camacha",
+      "category": "festival",
+      "source_category": "festivals-parades"
+    },
+    {
       "id": "christmas-clay-decoration-workshop-2026-12-13-1200",
       "title": "🎄Christmas Clay Decoration Workshop🎄",
       "url": "https://www.madeira-unlocked.com/en/events/christmas-clay-decoration-workshop-2026-12-13-1200",
@@ -10754,7 +10979,7 @@
       "time": "12:00",
       "venue": "Casa dos Amigos, R. do Bom Jesus 9, Room 3F, Funchal",
       "municipality": "Funchal",
-      "price": 20,
+      "price": 18,
       "organizer": "Monica",
       "category": "workshop",
       "source_category": "handicraft-workshops"
@@ -10773,6 +10998,21 @@
       "organizer": "Junta de Freguesia do Caniço",
       "category": "concert",
       "source_category": "music-concerts"
+    },
+    {
+      "id": "christmas-lights-and-feast-of-the-immaculate-conception-2026-12-13",
+      "title": "Stand Up Comedy Fest",
+      "url": "https://www.madeira-unlocked.com/en/events/christmas-lights-and-feast-of-the-immaculate-conception-2026-12-13",
+      "start": "2026-12-13T16:00:00+00:00",
+      "end": "2026-12-13T18:00:00+00:00",
+      "date": "2026-12-13",
+      "time": "16:00",
+      "venue": "Espaço Multiusos do Porto Moniz",
+      "municipality": "Porto Moniz",
+      "price": 0,
+      "organizer": "Município do Porto Moniz",
+      "category": "theatre",
+      "source_category": "theater"
     },
     {
       "id": "christmas-in-camara-de-lobos-2026-12-13",
@@ -10835,6 +11075,21 @@
       "source_category": "sport-fitness"
     },
     {
+      "id": "christmas-in-camacha-2026-12-14",
+      "title": "Christmas in Camacha",
+      "url": "https://www.madeira-unlocked.com/en/events/christmas-in-camacha-2026-12-14",
+      "start": "2026-12-14T09:00:00+00:00",
+      "end": "2026-12-14T17:00:00+00:00",
+      "date": "2026-12-14",
+      "time": "09:00",
+      "venue": "Camacha Shopping",
+      "municipality": "Santa Cruz",
+      "price": 0,
+      "organizer": "Casa do Povo da Camacha",
+      "category": "festival",
+      "source_category": "festivals-parades"
+    },
+    {
       "id": "christmas-in-camara-de-lobos-2026-12-14",
       "title": "Christmas in Câmara de Lobos",
       "url": "https://www.madeira-unlocked.com/en/events/christmas-in-camara-de-lobos-2026-12-14",
@@ -10846,6 +11101,21 @@
       "municipality": "Câmara de Lobos",
       "price": 0,
       "organizer": "Câmara Municipal de Câmara de Lobos",
+      "category": "festival",
+      "source_category": "festivals-parades"
+    },
+    {
+      "id": "christmas-in-camacha-2026-12-15",
+      "title": "Christmas in Camacha",
+      "url": "https://www.madeira-unlocked.com/en/events/christmas-in-camacha-2026-12-15",
+      "start": "2026-12-15T06:00:00+00:00",
+      "end": "2026-12-15T17:00:00+00:00",
+      "date": "2026-12-15",
+      "time": "06:00",
+      "venue": "Camacha Shopping, Igreja Paroquial da Camacha",
+      "municipality": "Santa Cruz",
+      "price": 0,
+      "organizer": "Casa do Povo da Camacha",
       "category": "festival",
       "source_category": "festivals-parades"
     },
@@ -10906,6 +11176,21 @@
       "municipality": "Ponta do Sol",
       "price": 0,
       "organizer": "Município da Ponta do Sol",
+      "category": "festival",
+      "source_category": "festivals-parades"
+    },
+    {
+      "id": "christmas-in-camacha-2026-12-16",
+      "title": "Christmas in Camacha",
+      "url": "https://www.madeira-unlocked.com/en/events/christmas-in-camacha-2026-12-16",
+      "start": "2026-12-16T06:00:00+00:00",
+      "end": "2026-12-16T08:00:00+00:00",
+      "date": "2026-12-16",
+      "time": "06:00",
+      "venue": "Igreja Paroquial da Camacha",
+      "municipality": "Santa Cruz",
+      "price": 0,
+      "organizer": "Casa do Povo da Camacha",
       "category": "festival",
       "source_category": "festivals-parades"
     },
@@ -10985,6 +11270,36 @@
       "source_category": "music-concerts"
     },
     {
+      "id": "christmas-in-camacha-2026-12-17",
+      "title": "Christmas in Camacha",
+      "url": "https://www.madeira-unlocked.com/en/events/christmas-in-camacha-2026-12-17",
+      "start": "2026-12-17T06:00:00+00:00",
+      "end": "2026-12-17T08:00:00+00:00",
+      "date": "2026-12-17",
+      "time": "06:00",
+      "venue": "Igreja Paroquial da Camacha",
+      "municipality": "Santa Cruz",
+      "price": 0,
+      "organizer": "Casa do Povo da Camacha",
+      "category": "festival",
+      "source_category": "festivals-parades"
+    },
+    {
+      "id": "natal-no-masf-oficina-para-criancas-2026-12-17",
+      "title": "Natal no MASF, Oficina para crianças",
+      "url": "https://www.madeira-unlocked.com/en/events/natal-no-masf-oficina-para-criancas-2026-12-17",
+      "start": "2026-12-17T10:00:00+00:00",
+      "end": "2026-12-17T17:30:00+00:00",
+      "date": "2026-12-17",
+      "time": "10:00",
+      "venue": "Museu de Arte Sacra do Funchal",
+      "municipality": "Funchal",
+      "price": 25,
+      "organizer": "Museu de Arte Sacra do Funchal",
+      "category": "family",
+      "source_category": "kids-family"
+    },
+    {
       "id": "christmas-in-camara-de-lobos-2026-12-17",
       "title": "Christmas in Câmara de Lobos",
       "url": "https://www.madeira-unlocked.com/en/events/christmas-in-camara-de-lobos-2026-12-17",
@@ -11011,6 +11326,21 @@
       "municipality": "Santa Cruz",
       "price": 0,
       "organizer": "Município De Santa Cruz",
+      "category": "family",
+      "source_category": "kids-family"
+    },
+    {
+      "id": "christmas-lights-and-feast-of-the-immaculate-conception-2026-12-17",
+      "title": "Father Christmas Visits the School",
+      "url": "https://www.madeira-unlocked.com/en/events/christmas-lights-and-feast-of-the-immaculate-conception-2026-12-17",
+      "start": "2026-12-17T12:00:00+00:00",
+      "end": "2026-12-17T14:00:00+00:00",
+      "date": "2026-12-17",
+      "time": "12:00",
+      "venue": "R. da Escola Velha 5",
+      "municipality": "Porto Moniz",
+      "price": 0,
+      "organizer": "Município do Porto Moniz",
       "category": "family",
       "source_category": "kids-family"
     },
@@ -11075,6 +11405,36 @@
       "source_category": "music-concerts"
     },
     {
+      "id": "christmas-in-camacha-2026-12-18",
+      "title": "Christmas in Camacha",
+      "url": "https://www.madeira-unlocked.com/en/events/christmas-in-camacha-2026-12-18",
+      "start": "2026-12-18T06:00:00+00:00",
+      "end": "2026-12-18T08:00:00+00:00",
+      "date": "2026-12-18",
+      "time": "06:00",
+      "venue": "Igreja Paroquial da Camacha",
+      "municipality": "Santa Cruz",
+      "price": 0,
+      "organizer": "Casa do Povo da Camacha",
+      "category": "festival",
+      "source_category": "festivals-parades"
+    },
+    {
+      "id": "christmas-lights-and-feast-of-the-immaculate-conception-2026-12-18",
+      "title": "Missa do Parto",
+      "url": "https://www.madeira-unlocked.com/en/events/christmas-lights-and-feast-of-the-immaculate-conception-2026-12-18",
+      "start": "2026-12-18T06:00:00+00:00",
+      "end": "2026-12-18T08:00:00+00:00",
+      "date": "2026-12-18",
+      "time": "06:00",
+      "venue": "Paróquia do Seixal",
+      "municipality": "Porto Moniz",
+      "price": 0,
+      "organizer": "Município do Porto Moniz",
+      "category": "culture",
+      "source_category": "culture-museums"
+    },
+    {
       "id": "christmas-in-santana-2026-12-18",
       "title": "Christmas in Santana",
       "url": "https://www.madeira-unlocked.com/en/events/christmas-in-santana-2026-12-18",
@@ -11090,6 +11450,21 @@
       "source_category": "festivals-parades"
     },
     {
+      "id": "natal-no-masf-oficina-para-criancas-e-visita-tematica-2026-12-18",
+      "title": "Natal no MASF, Oficina para crianças e Visita temática",
+      "url": "https://www.madeira-unlocked.com/en/events/natal-no-masf-oficina-para-criancas-e-visita-tematica-2026-12-18",
+      "start": "2026-12-18T10:00:00+00:00",
+      "end": "2026-12-18T18:00:00+00:00",
+      "date": "2026-12-18",
+      "time": "10:00",
+      "venue": "Museu de Arte Sacra do Funchal",
+      "municipality": "Funchal",
+      "price": 15,
+      "organizer": "Museu de Arte Sacra do Funchal",
+      "category": "culture",
+      "source_category": "culture-museums"
+    },
+    {
       "id": "natal-na-casa-creative-christmas-workshop-for-children-2026-12-18",
       "title": "Natal na Casa, Creative Christmas Workshop for Children",
       "url": "https://www.madeira-unlocked.com/en/events/natal-na-casa-creative-christmas-workshop-for-children-2026-12-18",
@@ -11103,6 +11478,21 @@
       "organizer": "Município De Santa Cruz",
       "category": "family",
       "source_category": "kids-family"
+    },
+    {
+      "id": "concerto-miminho-de-natal-2026-12-18",
+      "title": "Concerto Miminho de Natal",
+      "url": "https://www.madeira-unlocked.com/en/events/concerto-miminho-de-natal-2026-12-18",
+      "start": "2026-12-18T15:00:00+00:00",
+      "end": "2026-12-18T16:00:00+00:00",
+      "date": "2026-12-18",
+      "time": "15:00",
+      "venue": "Igreja Matriz da Ribeira Brava",
+      "municipality": "Ribeira Brava",
+      "price": 0,
+      "organizer": "Escola-Projeto Mais e Melhor Música",
+      "category": "concert",
+      "source_category": "music-concerts"
     },
     {
       "id": "christmas-in-camara-de-lobos-2026-12-18",
@@ -11238,6 +11628,36 @@
       "organizer": "Beanup Specialty Coffee - Brunch - Dinner",
       "category": "concert",
       "source_category": "music-concerts"
+    },
+    {
+      "id": "o-idiota-sentimental-1956-2026-12-18",
+      "title": "O Idiota Sentimental (1956)",
+      "url": "https://www.madeira-unlocked.com/en/events/o-idiota-sentimental-1956-2026-12-18",
+      "start": "2026-12-18T21:00:00+00:00",
+      "end": "2026-12-18T22:11:00+00:00",
+      "date": "2026-12-18",
+      "time": "21:00",
+      "venue": "Cinemas NOS Fórum Madeira",
+      "municipality": "Funchal",
+      "price": 0,
+      "organizer": "Screenings Funchal",
+      "category": "cinema",
+      "source_category": "movies-cinema"
+    },
+    {
+      "id": "christmas-in-camacha-2026-12-19",
+      "title": "Christmas in Camacha",
+      "url": "https://www.madeira-unlocked.com/en/events/christmas-in-camacha-2026-12-19",
+      "start": "2026-12-19T06:00:00+00:00",
+      "end": "2026-12-19T08:00:00+00:00",
+      "date": "2026-12-19",
+      "time": "06:00",
+      "venue": "Igreja Paroquial da Camacha",
+      "municipality": "Santa Cruz",
+      "price": 0,
+      "organizer": "Casa do Povo da Camacha",
+      "category": "festival",
+      "source_category": "festivals-parades"
     },
     {
       "id": "queer-friends-christmas-market-2026-12-19",
@@ -11420,6 +11840,51 @@
       "source_category": "music-concerts"
     },
     {
+      "id": "as-muitas-faces-do-natal-2026-12-19",
+      "title": "As Muitas Faces do Natal",
+      "url": "https://www.madeira-unlocked.com/en/events/as-muitas-faces-do-natal-2026-12-19",
+      "start": "2026-12-19T18:00:00+00:00",
+      "end": "2026-12-19T20:00:00+00:00",
+      "date": "2026-12-19",
+      "time": "18:00",
+      "venue": "Igreja Inglesa do Funchal",
+      "municipality": "Funchal",
+      "price": 21.48,
+      "organizer": "Associação dos Amigos do Conservatório de Música da Madeira",
+      "category": "concert",
+      "source_category": "music-concerts"
+    },
+    {
+      "id": "o-idiota-sentimental-1956-2026-12-19",
+      "title": "O Idiota Sentimental (1956)",
+      "url": "https://www.madeira-unlocked.com/en/events/o-idiota-sentimental-1956-2026-12-19",
+      "start": "2026-12-19T21:00:00+00:00",
+      "end": "2026-12-19T22:11:00+00:00",
+      "date": "2026-12-19",
+      "time": "21:00",
+      "venue": "Cinemas NOS Fórum Madeira",
+      "municipality": "Funchal",
+      "price": 0,
+      "organizer": "Screenings Funchal",
+      "category": "cinema",
+      "source_category": "movies-cinema"
+    },
+    {
+      "id": "christmas-in-camacha-2026-12-20",
+      "title": "Christmas in Camacha",
+      "url": "https://www.madeira-unlocked.com/en/events/christmas-in-camacha-2026-12-20",
+      "start": "2026-12-20T06:00:00+00:00",
+      "end": "2026-12-20T20:00:00+00:00",
+      "date": "2026-12-20",
+      "time": "06:00",
+      "venue": "Igreja Paroquial do Rochão, Casa do Povo da Camacha and Igreja Matriz da Camacha",
+      "municipality": "Santa Cruz",
+      "price": 0,
+      "organizer": "Casa do Povo da Camacha",
+      "category": "festival",
+      "source_category": "festivals-parades"
+    },
+    {
       "id": "christmas-in-santana-2026-12-20",
       "title": "Christmas in Santana",
       "url": "https://www.madeira-unlocked.com/en/events/christmas-in-santana-2026-12-20",
@@ -11431,6 +11896,21 @@
       "municipality": "Santana",
       "price": 0,
       "organizer": "Município de Santana",
+      "category": "festival",
+      "source_category": "festivals-parades"
+    },
+    {
+      "id": "christmas-lights-and-feast-of-the-immaculate-conception-2026-12-20",
+      "title": "Christmas Market, Street Entertainment and Aquarium Tree Celebration",
+      "url": "https://www.madeira-unlocked.com/en/events/christmas-lights-and-feast-of-the-immaculate-conception-2026-12-20",
+      "start": "2026-12-20T10:00:00+00:00",
+      "end": "2026-12-20T22:00:00+00:00",
+      "date": "2026-12-20",
+      "time": "10:00",
+      "venue": "Largo da Santa, natural pools, Aquário da Madeira",
+      "municipality": "Porto Moniz",
+      "price": 0,
+      "organizer": "Município do Porto Moniz",
       "category": "festival",
       "source_category": "festivals-parades"
     },
@@ -11495,6 +11975,21 @@
       "source_category": "festivals-parades"
     },
     {
+      "id": "concerto-de-natal-com-orgao-2026-12-20",
+      "title": "Concerto de Natal com Órgão",
+      "url": "https://www.madeira-unlocked.com/en/events/concerto-de-natal-com-orgao-2026-12-20",
+      "start": "2026-12-20T17:30:00+00:00",
+      "end": "2026-12-20T18:30:00+00:00",
+      "date": "2026-12-20",
+      "time": "17:30",
+      "venue": "Igreja de São João Evangelista",
+      "municipality": "Funchal",
+      "price": 21.48,
+      "organizer": "Tatiana Vizir",
+      "category": "concert",
+      "source_category": "music-concerts"
+    },
+    {
       "id": "ja-e-meia-noite-2026-12-20",
       "title": "Já é meia-noite?",
       "url": "https://www.madeira-unlocked.com/en/events/ja-e-meia-noite-2026-12-20",
@@ -11508,6 +12003,21 @@
       "organizer": "O Conservatório – Escola das Artes da Madeira",
       "category": "theatre",
       "source_category": "theater"
+    },
+    {
+      "id": "christmas-in-camacha-2026-12-21",
+      "title": "Christmas in Camacha",
+      "url": "https://www.madeira-unlocked.com/en/events/christmas-in-camacha-2026-12-21",
+      "start": "2026-12-21T06:00:00+00:00",
+      "end": "2026-12-21T08:00:00+00:00",
+      "date": "2026-12-21",
+      "time": "06:00",
+      "venue": "Igreja Paroquial da Camacha",
+      "municipality": "Santa Cruz",
+      "price": 0,
+      "organizer": "Casa do Povo da Camacha",
+      "category": "festival",
+      "source_category": "festivals-parades"
     },
     {
       "id": "natal-na-casa-creative-christmas-workshop-for-children-2026-12-21",
@@ -11525,6 +12035,21 @@
       "source_category": "kids-family"
     },
     {
+      "id": "christmas-lights-and-feast-of-the-immaculate-conception-2026-12-21",
+      "title": "Christmas Street Entertainment",
+      "url": "https://www.madeira-unlocked.com/en/events/christmas-lights-and-feast-of-the-immaculate-conception-2026-12-21",
+      "start": "2026-12-21T12:00:00+00:00",
+      "end": "2026-12-21T14:30:00+00:00",
+      "date": "2026-12-21",
+      "time": "12:00",
+      "venue": "Piscinas Naturais do Porto Moniz",
+      "municipality": "Porto Moniz",
+      "price": 0,
+      "organizer": "Município do Porto Moniz",
+      "category": "festival",
+      "source_category": "festivals-parades"
+    },
+    {
       "id": "christmas-village-in-ponta-do-sol-2026-12-21",
       "title": "Christmas Village in Ponta do Sol",
       "url": "https://www.madeira-unlocked.com/en/events/christmas-village-in-ponta-do-sol-2026-12-21",
@@ -11536,6 +12061,21 @@
       "municipality": "Ponta do Sol",
       "price": 0,
       "organizer": "Município da Ponta do Sol",
+      "category": "festival",
+      "source_category": "festivals-parades"
+    },
+    {
+      "id": "christmas-in-camacha-2026-12-22",
+      "title": "Christmas in Camacha",
+      "url": "https://www.madeira-unlocked.com/en/events/christmas-in-camacha-2026-12-22",
+      "start": "2026-12-22T06:00:00+00:00",
+      "end": "2026-12-22T08:00:00+00:00",
+      "date": "2026-12-22",
+      "time": "06:00",
+      "venue": "Igreja Paroquial da Camacha",
+      "municipality": "Santa Cruz",
+      "price": 0,
+      "organizer": "Casa do Povo da Camacha",
       "category": "festival",
       "source_category": "festivals-parades"
     },
@@ -11553,6 +12093,21 @@
       "organizer": "Município De Santa Cruz",
       "category": "family",
       "source_category": "kids-family"
+    },
+    {
+      "id": "christmas-street-entertainment-2026-12-22",
+      "title": "Christmas Street Entertainment",
+      "url": "https://www.madeira-unlocked.com/en/events/christmas-street-entertainment-2026-12-22",
+      "start": "2026-12-22T12:00:00+00:00",
+      "end": "2026-12-22T14:30:00+00:00",
+      "date": "2026-12-22",
+      "time": "12:00",
+      "venue": "Piscinas Naturais do Porto Moniz",
+      "municipality": "Porto Moniz",
+      "price": 0,
+      "organizer": "Município do Porto Moniz",
+      "category": "festival",
+      "source_category": "festivals-parades"
     },
     {
       "id": "christmas-in-camara-de-lobos-2026-12-22",
@@ -11600,17 +12155,17 @@
       "source_category": "festivals-parades"
     },
     {
-      "id": "noite-do-mercado-2026-12-23",
-      "title": "Noite do Mercado",
-      "url": "https://www.madeira-unlocked.com/en/events/noite-do-mercado-2026-12-23",
-      "start": "2026-12-23T00:00:00+00:00",
-      "end": "2026-12-23T04:00:00+00:00",
+      "id": "christmas-in-camacha-2026-12-23",
+      "title": "Christmas in Camacha",
+      "url": "https://www.madeira-unlocked.com/en/events/christmas-in-camacha-2026-12-23",
+      "start": "2026-12-23T06:00:00+00:00",
+      "end": "2026-12-23T08:00:00+00:00",
       "date": "2026-12-23",
-      "time": "00:00",
-      "venue": "Beanup",
-      "municipality": "Funchal",
+      "time": "06:00",
+      "venue": "Igreja Paroquial da Camacha",
+      "municipality": "Santa Cruz",
       "price": 0,
-      "organizer": "Beanup Specialty Coffee - Brunch - Dinner",
+      "organizer": "Casa do Povo da Camacha",
       "category": "festival",
       "source_category": "festivals-parades"
     },
@@ -11660,6 +12215,21 @@
       "source_category": "market"
     },
     {
+      "id": "noite-do-mercado-2026-12-23",
+      "title": "Noite do Mercado",
+      "url": "https://www.madeira-unlocked.com/en/events/noite-do-mercado-2026-12-23",
+      "start": "2026-12-23T23:45:00+00:00",
+      "end": "2026-12-24T04:00:00+00:00",
+      "date": "2026-12-23",
+      "time": "23:45",
+      "venue": "Beanup",
+      "municipality": "Funchal",
+      "price": 0,
+      "organizer": "Beanup Specialty Coffee - Brunch - Dinner",
+      "category": "festival",
+      "source_category": "festivals-parades"
+    },
+    {
       "id": "rocky-shore-melodies-live-at-beanup-2026-12-24",
       "title": "Rocky Shore Melodies Live at Beanup",
       "url": "https://www.madeira-unlocked.com/en/events/rocky-shore-melodies-live-at-beanup-2026-12-24",
@@ -11673,6 +12243,21 @@
       "organizer": "Beanup Specialty Coffee - Brunch - Dinner",
       "category": "concert",
       "source_category": "music-concerts"
+    },
+    {
+      "id": "christmas-in-camacha-2026-12-24",
+      "title": "Christmas in Camacha",
+      "url": "https://www.madeira-unlocked.com/en/events/christmas-in-camacha-2026-12-24",
+      "start": "2026-12-25T00:00:00+00:00",
+      "end": "2026-12-25T02:00:00+00:00",
+      "date": "2026-12-25",
+      "time": "00:00",
+      "venue": "Igreja Paroquial da Camacha",
+      "municipality": "Santa Cruz",
+      "price": 0,
+      "organizer": "Casa do Povo da Camacha",
+      "category": "festival",
+      "source_category": "festivals-parades"
     },
     {
       "id": "madeira-running-xmas-edition-2026-12-25",
@@ -11735,6 +12320,21 @@
       "source_category": "festivals-parades"
     },
     {
+      "id": "o-caminho-de-uma-mae-1958-2026-12-26",
+      "title": "O Caminho de Uma Mãe (1958)",
+      "url": "https://www.madeira-unlocked.com/en/events/o-caminho-de-uma-mae-1958-2026-12-26",
+      "start": "2026-12-26T21:00:00+00:00",
+      "end": "2026-12-26T22:32:00+00:00",
+      "date": "2026-12-26",
+      "time": "21:00",
+      "venue": "Cinemas NOS Fórum Madeira",
+      "municipality": "Funchal",
+      "price": 0,
+      "organizer": "Screenings Funchal",
+      "category": "cinema",
+      "source_category": "movies-cinema"
+    },
+    {
       "id": "christmas-in-santana-2026-12-27",
       "title": "Christmas in Santana",
       "url": "https://www.madeira-unlocked.com/en/events/christmas-in-santana-2026-12-27",
@@ -11750,6 +12350,21 @@
       "source_category": "festivals-parades"
     },
     {
+      "id": "christmas-lights-and-feast-of-the-immaculate-conception-2026-12-27",
+      "title": "Born to Shine and Christmas Street Entertainment",
+      "url": "https://www.madeira-unlocked.com/en/events/christmas-lights-and-feast-of-the-immaculate-conception-2026-12-27",
+      "start": "2026-12-27T12:00:00+00:00",
+      "end": "2026-12-27T16:00:00+00:00",
+      "date": "2026-12-27",
+      "time": "12:00",
+      "venue": "Natural pools, Espaço Multiusos do Porto Moniz",
+      "municipality": "Porto Moniz",
+      "price": 0,
+      "organizer": "Município do Porto Moniz",
+      "category": "concert",
+      "source_category": "music-concerts"
+    },
+    {
       "id": "ribeira-brava-christmas-market-festivities-2026-12-27",
       "title": "Ribeira Brava Christmas Market & Festivities",
       "url": "https://www.madeira-unlocked.com/en/events/ribeira-brava-christmas-market-festivities-2026-12-27",
@@ -11763,6 +12378,21 @@
       "organizer": "Câmara Municipal da Ribeira Brava",
       "category": "festival",
       "source_category": "festivals-parades"
+    },
+    {
+      "id": "orquestra-de-formacao-mais-e-melhor-musica-at-ribeira-brava-christmas-market-2026-12-27",
+      "title": "Orquestra de Formação Mais e Melhor Música at Ribeira Brava Christmas Market",
+      "url": "https://www.madeira-unlocked.com/en/events/orquestra-de-formacao-mais-e-melhor-musica-at-ribeira-brava-christmas-market-2026-12-27",
+      "start": "2026-12-27T16:30:00+00:00",
+      "end": "2026-12-27T17:30:00+00:00",
+      "date": "2026-12-27",
+      "time": "16:30",
+      "venue": "Frente de Mar da Ribeira Brava",
+      "municipality": "Ribeira Brava",
+      "price": 0,
+      "organizer": "Associação de Bandolins da Madeira",
+      "category": "concert",
+      "source_category": "music-concerts"
     },
     {
       "id": "christmas-village-in-ponta-do-sol-2026-12-27",
@@ -11795,6 +12425,21 @@
       "source_category": "festivals-parades"
     },
     {
+      "id": "especial-20-anos-4litro-2026-12-27",
+      "title": "Especial 20 Anos, 4LITRO",
+      "url": "https://www.madeira-unlocked.com/en/events/especial-20-anos-4litro-2026-12-27",
+      "start": "2026-12-27T20:00:00+00:00",
+      "end": "2026-12-27T22:00:00+00:00",
+      "date": "2026-12-27",
+      "time": "20:00",
+      "venue": "Pavilhão Gimnodesportivo dos Prazeres",
+      "municipality": "Calheta",
+      "price": 12.89,
+      "organizer": "4litro Cultural Association",
+      "category": "theatre",
+      "source_category": "theater"
+    },
+    {
       "id": "natal-na-casa-creative-christmas-workshop-for-children-2026-12-28",
       "title": "Natal na Casa, Creative Christmas Workshop for Children",
       "url": "https://www.madeira-unlocked.com/en/events/natal-na-casa-creative-christmas-workshop-for-children-2026-12-28",
@@ -11808,6 +12453,21 @@
       "organizer": "Município De Santa Cruz",
       "category": "family",
       "source_category": "kids-family"
+    },
+    {
+      "id": "christmas-street-entertainment-2026-12-28",
+      "title": "Christmas Street Entertainment",
+      "url": "https://www.madeira-unlocked.com/en/events/christmas-street-entertainment-2026-12-28",
+      "start": "2026-12-28T12:00:00+00:00",
+      "end": "2026-12-28T14:30:00+00:00",
+      "date": "2026-12-28",
+      "time": "12:00",
+      "venue": "Piscinas Naturais do Porto Moniz",
+      "municipality": "Porto Moniz",
+      "price": 0,
+      "organizer": "Município do Porto Moniz",
+      "category": "festival",
+      "source_category": "festivals-parades"
     },
     {
       "id": "madeira-classical-orchestra-2026-12-28",
@@ -11870,6 +12530,21 @@
       "source_category": "sport-fitness"
     },
     {
+      "id": "christmas-in-camacha-2026-12-28",
+      "title": "Christmas in Camacha",
+      "url": "https://www.madeira-unlocked.com/en/events/christmas-in-camacha-2026-12-28",
+      "start": "2026-12-28T19:00:00+00:00",
+      "end": "2026-12-28T21:00:00+00:00",
+      "date": "2026-12-28",
+      "time": "19:00",
+      "venue": "Igreja Paroquial da Camacha",
+      "municipality": "Santa Cruz",
+      "price": 0,
+      "organizer": "Casa do Povo da Camacha",
+      "category": "festival",
+      "source_category": "festivals-parades"
+    },
+    {
       "id": "natal-na-casa-creative-christmas-workshop-for-children-2026-12-29",
       "title": "Natal na Casa, Creative Christmas Workshop for Children",
       "url": "https://www.madeira-unlocked.com/en/events/natal-na-casa-creative-christmas-workshop-for-children-2026-12-29",
@@ -11885,6 +12560,21 @@
       "source_category": "kids-family"
     },
     {
+      "id": "christmas-street-entertainment-2026-12-29",
+      "title": "Christmas Street Entertainment",
+      "url": "https://www.madeira-unlocked.com/en/events/christmas-street-entertainment-2026-12-29",
+      "start": "2026-12-29T12:00:00+00:00",
+      "end": "2026-12-29T14:30:00+00:00",
+      "date": "2026-12-29",
+      "time": "12:00",
+      "venue": "Piscinas Naturais do Porto Moniz",
+      "municipality": "Porto Moniz",
+      "price": 0,
+      "organizer": "Município do Porto Moniz",
+      "category": "festival",
+      "source_category": "festivals-parades"
+    },
+    {
       "id": "latin-jazz-2026-12-29",
       "title": "LATIN JAZZ",
       "url": "https://www.madeira-unlocked.com/en/events/latin-jazz-2026-12-29",
@@ -11898,6 +12588,21 @@
       "organizer": "MAMMA - Museum of Art and Music of Madeira",
       "category": "concert",
       "source_category": "music-concerts"
+    },
+    {
+      "id": "christmas-in-camacha-2026-12-29",
+      "title": "Christmas in Camacha",
+      "url": "https://www.madeira-unlocked.com/en/events/christmas-in-camacha-2026-12-29",
+      "start": "2026-12-29T19:00:00+00:00",
+      "end": "2026-12-29T21:00:00+00:00",
+      "date": "2026-12-29",
+      "time": "19:00",
+      "venue": "Igreja Matriz da Camacha",
+      "municipality": "Santa Cruz",
+      "price": 0,
+      "organizer": "Casa do Povo da Camacha",
+      "category": "festival",
+      "source_category": "festivals-parades"
     },
     {
       "id": "madeira-guitar-nights-funchal-guitar-quartet-in-concert-2026-12-29",
@@ -11928,6 +12633,21 @@
       "organizer": "Município De Santa Cruz",
       "category": "family",
       "source_category": "kids-family"
+    },
+    {
+      "id": "christmas-street-entertainment-2026-12-30",
+      "title": "Christmas Street Entertainment",
+      "url": "https://www.madeira-unlocked.com/en/events/christmas-street-entertainment-2026-12-30",
+      "start": "2026-12-30T12:00:00+00:00",
+      "end": "2026-12-30T14:30:00+00:00",
+      "date": "2026-12-30",
+      "time": "12:00",
+      "venue": "Piscinas Naturais do Porto Moniz",
+      "municipality": "Porto Moniz",
+      "price": 0,
+      "organizer": "Município do Porto Moniz",
+      "category": "festival",
+      "source_category": "festivals-parades"
     },
     {
       "id": "com-musica-para-o-ano-novo-2026-12-30",
@@ -12050,6 +12770,21 @@
       "source_category": "festivals-parades"
     },
     {
+      "id": "christmas-lights-and-feast-of-the-immaculate-conception-2027-01-01",
+      "title": "New Year Fireworks",
+      "url": "https://www.madeira-unlocked.com/en/events/christmas-lights-and-feast-of-the-immaculate-conception-2027-01-01",
+      "start": "2027-01-01T00:00:00+00:00",
+      "end": "2027-01-01T00:30:00+00:00",
+      "date": "2027-01-01",
+      "time": "00:00",
+      "venue": "Miradouro do Porto de Abrigo",
+      "municipality": "Porto Moniz",
+      "price": 0,
+      "organizer": "Município do Porto Moniz",
+      "category": "festival",
+      "source_category": "festivals-parades"
+    },
+    {
       "id": "christmas-in-santana-2027-01-01",
       "title": "Christmas in Santana",
       "url": "https://www.madeira-unlocked.com/en/events/christmas-in-santana-2027-01-01",
@@ -12110,6 +12845,21 @@
       "source_category": "festivals-parades"
     },
     {
+      "id": "christmas-street-entertainment-2027-01-02",
+      "title": "Christmas Street Entertainment",
+      "url": "https://www.madeira-unlocked.com/en/events/christmas-street-entertainment-2027-01-02",
+      "start": "2027-01-02T12:00:00+00:00",
+      "end": "2027-01-02T14:30:00+00:00",
+      "date": "2027-01-02",
+      "time": "12:00",
+      "venue": "Piscinas Naturais do Porto Moniz",
+      "municipality": "Porto Moniz",
+      "price": 0,
+      "organizer": "Município do Porto Moniz",
+      "category": "festival",
+      "source_category": "festivals-parades"
+    },
+    {
       "id": "christmas-in-camara-de-lobos-2027-01-02",
       "title": "Christmas in Câmara de Lobos",
       "url": "https://www.madeira-unlocked.com/en/events/christmas-in-camara-de-lobos-2027-01-02",
@@ -12136,6 +12886,21 @@
       "municipality": "Ponta do Sol",
       "price": 0,
       "organizer": "Município da Ponta do Sol",
+      "category": "festival",
+      "source_category": "festivals-parades"
+    },
+    {
+      "id": "christmas-in-camacha-2027-01-03",
+      "title": "Christmas in Camacha",
+      "url": "https://www.madeira-unlocked.com/en/events/christmas-in-camacha-2027-01-03",
+      "start": "2027-01-03T09:00:00+00:00",
+      "end": "2027-01-03T11:00:00+00:00",
+      "date": "2027-01-03",
+      "time": "09:00",
+      "venue": "Largo da Achada",
+      "municipality": "Santa Cruz",
+      "price": 0,
+      "organizer": "Casa do Povo da Camacha",
       "category": "festival",
       "source_category": "festivals-parades"
     },
@@ -12170,6 +12935,21 @@
       "source_category": "festivals-parades"
     },
     {
+      "id": "christmas-lights-and-feast-of-the-immaculate-conception-2027-01-03",
+      "title": "Nativity Scene Competition Awards and Street Entertainment",
+      "url": "https://www.madeira-unlocked.com/en/events/christmas-lights-and-feast-of-the-immaculate-conception-2027-01-03",
+      "start": "2027-01-03T12:00:00+00:00",
+      "end": "2027-01-03T16:00:00+00:00",
+      "date": "2027-01-03",
+      "time": "12:00",
+      "venue": "Natural pools, Espaço Multiusos do Porto Moniz",
+      "municipality": "Porto Moniz",
+      "price": 0,
+      "organizer": "Município do Porto Moniz",
+      "category": "festival",
+      "source_category": "festivals-parades"
+    },
+    {
       "id": "christmas-village-in-ponta-do-sol-2027-01-03",
       "title": "Christmas Village in Ponta do Sol",
       "url": "https://www.madeira-unlocked.com/en/events/christmas-village-in-ponta-do-sol-2027-01-03",
@@ -12183,6 +12963,21 @@
       "organizer": "Município da Ponta do Sol",
       "category": "festival",
       "source_category": "festivals-parades"
+    },
+    {
+      "id": "christmas-lights-and-feast-of-the-immaculate-conception-2027-01-05",
+      "title": "Cantar dos Reis, Three Kings Singing",
+      "url": "https://www.madeira-unlocked.com/en/events/christmas-lights-and-feast-of-the-immaculate-conception-2027-01-05",
+      "start": "2027-01-05T15:00:00+00:00",
+      "end": "2027-01-05T20:30:00+00:00",
+      "date": "2027-01-05",
+      "time": "15:00",
+      "venue": "Câmara Municipal do Porto Moniz",
+      "municipality": "Porto Moniz",
+      "price": 0,
+      "organizer": "Município do Porto Moniz",
+      "category": "concert",
+      "source_category": "music-concerts"
     },
     {
       "id": "christmas-in-camara-de-lobos-2027-01-05",
@@ -12258,6 +13053,21 @@
       "organizer": "Câmara Municipal de Câmara de Lobos",
       "category": "festival",
       "source_category": "festivals-parades"
+    },
+    {
+      "id": "soloists-ocm-wind-quintet-at-reid-s-palace-2027-01-07",
+      "title": "“Soloists OCM” Wind Quintet at Reid’s Palace",
+      "url": "https://www.madeira-unlocked.com/en/events/soloists-ocm-wind-quintet-at-reid-s-palace-2027-01-07",
+      "start": "2027-01-07T21:30:00+00:00",
+      "end": "2027-01-07T23:30:00+00:00",
+      "date": "2027-01-07",
+      "time": "21:30",
+      "venue": "Reid's Palace, A Belmond Hotel",
+      "municipality": "Funchal",
+      "price": 20,
+      "organizer": "Orquestra Clássica da Madeira",
+      "category": "concert",
+      "source_category": "music-concerts"
     },
     {
       "id": "christmas-in-camara-de-lobos-2027-01-08",
@@ -12378,6 +13188,21 @@
       "organizer": "Câmara Municipal de Câmara de Lobos",
       "category": "festival",
       "source_category": "festivals-parades"
+    },
+    {
+      "id": "ensemble-xxi-string-orchestra-at-savoy-palace-2027-01-20",
+      "title": "Ensemble XXI String Orchestra at Savoy Palace",
+      "url": "https://www.madeira-unlocked.com/en/events/ensemble-xxi-string-orchestra-at-savoy-palace-2027-01-20",
+      "start": "2027-01-20T21:00:00+00:00",
+      "end": "2027-01-20T22:30:00+00:00",
+      "date": "2027-01-20",
+      "time": "21:00",
+      "venue": "Savoy Palace",
+      "municipality": "Funchal",
+      "price": 20,
+      "organizer": "Orquestra Clássica da Madeira",
+      "category": "concert",
+      "source_category": "music-concerts"
     }
   ]
 }

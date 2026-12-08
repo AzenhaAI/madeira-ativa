@@ -1,22 +1,10 @@
 {
-  "generated_at": "2026-12-06",
+  "generated_at": "2026-12-08",
   "events": [
-    {
-      "mode": "cycling",
-      "name": "Avalanche Raposeira, 18th Edition",
-      "date": "2026-12-06",
-      "location": "Fajã da Ovelha, Calheta",
-      "url": "",
-      "event_type": "cycling",
-      "time": "08:00",
-      "price": "€25",
-      "organizer": "Associação de Ciclismo da Madeira",
-      "category": "sport"
-    },
     {
       "mode": "festivals",
       "name": "\"31 de Fevereiro com a Ribeira Seca - II\"",
-      "date": "2026-12-06",
+      "date": "2026-12-08",
       "location": "Casa da Cultura de Santa Cruz",
       "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/exposicoes/31-de-fevereiro-com-a-ribeira-seca-ii",
       "event_type": "festival",
@@ -27,7 +15,7 @@
     {
       "mode": "festivals",
       "name": "\"A Festa\" em Câmara de Lobos",
-      "date": "2026-12-06",
+      "date": "2026-12-08",
       "location": "Madeira",
       "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/outros-eventos/a-festa-em-camara-de-lobos",
       "event_type": "festival",
@@ -38,7 +26,7 @@
     {
       "mode": "festivals",
       "name": "\"Dear Lourdes,\"",
-      "date": "2026-12-06",
+      "date": "2026-12-08",
       "location": "Galeria Tratuário",
       "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/exposicoes/dear-lourdes",
       "event_type": "festival",
@@ -49,7 +37,7 @@
     {
       "mode": "festivals",
       "name": "\"Imagens e Memórias do Porto Santo\"",
-      "date": "2026-12-06",
+      "date": "2026-12-08",
       "location": "Câmara Municipal do Porto Santo",
       "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/exposicoes/imagens-e-memorias-do-porto-santo",
       "event_type": "festival",
@@ -61,7 +49,7 @@
     {
       "mode": "festivals",
       "name": "\"Mudar a Escola para Mudar o Mundo\"",
-      "date": "2026-12-06",
+      "date": "2026-12-08",
       "location": "PORTA 33",
       "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/exposicoes/mudar-a-escola-para-mudar-o-mundo",
       "event_type": "festival",
@@ -72,7 +60,7 @@
     {
       "mode": "festivals",
       "name": "\"O Caminho nas Águas. Depois da Última Ceia\"",
-      "date": "2026-12-06",
+      "date": "2026-12-08",
       "location": "Núcleo Histórico de Santo Amaro - Torre do Capitão",
       "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/exposicoes/o-caminho-nas-aguas-depois-da-ultima-ceia",
       "event_type": "festival",
@@ -83,7 +71,7 @@
     {
       "mode": "festivals",
       "name": "\"Outra Vez Alice Que Chatice\"",
-      "date": "2026-12-06",
+      "date": "2026-12-08",
       "location": "Cine Teatro de Santo António",
       "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/teatro/outra-vez-alice-que-chatice",
       "event_type": "festival",
@@ -94,7 +82,7 @@
     {
       "mode": "festivals",
       "name": "\"Profundo: Light, Layer, & Form\"",
-      "date": "2026-12-06",
+      "date": "2026-12-08",
       "location": "Galeria Restock",
       "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/exposicoes/profundo-light-layer-form",
       "event_type": "festival",
@@ -105,545 +93,13 @@
     {
       "mode": "festivals",
       "name": "\"Traços de Silêncio\"",
-      "date": "2026-12-06",
+      "date": "2026-12-08",
       "location": "Museu de Arte Sacra do Funchal",
       "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/exposicoes/tracos-de-silencio",
       "event_type": "festival",
       "category": "exhibition",
       "date_end": "2027-01-30",
       "about": "A mostra propõe um diálogo entre os desenhos de Ricardo Veloza e de Margarida Lemos Gomes, e as obras que integram a coleção do Museu de Arte Sacra do Funchal (MASF). Curadoria: Diogo Goes."
-    },
-    {
-      "mode": "festivals",
-      "name": "Aldeia Etnográfica",
-      "date": "2026-12-06",
-      "location": "Largo da Restauração, Funchal",
-      "url": "https://eventsmadeira.com/evento/aldeia-etnografica/",
-      "event_type": "festival",
-      "category": "folklore",
-      "date_end": "2027-01-10",
-      "about": "No Largo da Restauração, a Aldeia Etnográfica recria uma aldeia tradicional madeirense, dando a conhecer costumes e tradições das, através da gastronomia, do artesanato e do folclore. Entre antiguidades e réplicas de objetos ligados às…"
-    },
-    {
-      "mode": "festivals",
-      "name": "Aldeia de Natal",
-      "date": "2026-12-06",
-      "location": "Praça do Municipio, Funchal",
-      "url": "https://eventsmadeira.com/evento/aldeia-de-natal/",
-      "event_type": "festival",
-      "time": "16:00",
-      "price": "Free",
-      "organizer": "Município da Ponta do Sol",
-      "category": "family",
-      "date_end": "2027-01-06",
-      "about": "A Praça do Município fica inteiramente dedicada aos mais novos e às famílias e desenvolve uma panóplia de atividades, onde se proporcionam momentos de diversão e alegria, recriando todo o espírito e a envolvência natalícia. A Aldeia Natal…"
-    },
-    {
-      "mode": "festivals",
-      "name": "Casa da Cultura de Câmara de Lobos celebra 25 anos com concerto comemorativo",
-      "date": "2026-12-06",
-      "location": "Casa da Cultura de Câmara de Lobos",
-      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/casa-da-cultura-de-camara-de-lobos-celebra-25-anos-com-concerto-comemorativo",
-      "event_type": "festival",
-      "time": "09:30",
-      "price": "Free",
-      "organizer": "Câmara Municipal de Câmara de Lobos",
-      "category": "concert",
-      "about": "A Casa da Cultura de Câmara de Lobos assinala, no dia 6 de dezembro, 25 anos de atividade ao serviço da cultura e da comunidade."
-    },
-    {
-      "mode": "festivals",
-      "name": "Christmas Lunch & Paint",
-      "date": "2026-12-06",
-      "location": "Terracotta ceramic cafe brunch&speacialty Coffe, Funchal",
-      "url": "",
-      "event_type": "festival",
-      "time": "13:00",
-      "price": "Free",
-      "organizer": "Terracotta Ceramic Cafe",
-      "category": "workshop"
-    },
-    {
-      "mode": "festivals",
-      "name": "Christmas in Estreito de Câmara de Lobos",
-      "date": "2026-12-06",
-      "location": "Igreja de Nossa Senhora do Bom Sucesso, Câmara de Lobos",
-      "url": "",
-      "event_type": "festival",
-      "time": "09:30",
-      "price": "Free",
-      "organizer": "Junta de Freguesia de Câmara de Lobos",
-      "category": "festival"
-    },
-    {
-      "mode": "festivals",
-      "name": "Christmas in Santana",
-      "date": "2026-12-06",
-      "location": "Igreja de São Roque do Faial, Praça da Cidade, Santana",
-      "url": "",
-      "event_type": "festival",
-      "time": "10:00",
-      "price": "Free",
-      "organizer": "Município de Santana",
-      "category": "festival"
-    },
-    {
-      "mode": "festivals",
-      "name": "Ciclo de Concertos – Escola das Artes da Madeira",
-      "date": "2026-12-06",
-      "location": "Salão Nobre do Conservatório - Escola Profissional das Artes da Madeira, Funchal",
-      "url": "https://eventsmadeira.com/evento/ciclo-de-concertos-escola-das-artes-da-madeira/",
-      "event_type": "festival",
-      "category": "concert",
-      "date_end": "2026-12-18",
-      "about": "O Conservatório – Escola das Artes da Madeira, Eng.º Luiz Peter Clode, retoma o Ciclo de Concertos para o ano letivo 2026/2027. Este ciclo conta com uma série de atuações protagonizadas pelos alunos dos Cursos Profissionais de…"
-    },
-    {
-      "mode": "festivals",
-      "name": "Coletiva na Galeria ESPAÇOMAR",
-      "date": "2026-12-06",
-      "location": "Galeria Espaçomar - Escola Básica Secundária Gonçalves Zarco (EBSGZ)",
-      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/exposicoes/pequenos-rumores-na-casa-dos-passaros",
-      "event_type": "festival",
-      "category": "exhibition",
-      "date_end": "2027-02-12",
-      "about": "A Galeria espaçomar, reabre as suas portas com a inauguração da exposição \"Pequenos.Rumores.Na.Casa.Dos.Pássaros\". Uma mostra que reúne cerca de 54 obras de mais de 20 artistas, com direção artística de Paulo Sérgio BEJu."
-    },
-    {
-      "mode": "festivals",
-      "name": "Concerto \"A História do Natal Coral\"",
-      "date": "2026-12-06",
-      "location": "Museu de Arte Sacra do Funchal",
-      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/concerto-a-historia-do-natal-coral",
-      "event_type": "festival",
-      "time": "18:00",
-      "price": "€21.48",
-      "organizer": "Associação dos Amigos do Conservatório de Música da Madeira",
-      "category": "concert",
-      "about": "Com o subtítulo \"Da história até aos clássicos de sempre\", o concerto tem início, com aquela que é considerada a primeira composição associada ao Natal: a sequência medieval “Laetabundus”."
-    },
-    {
-      "mode": "festivals",
-      "name": "Concertos Semanais da Orquestra de Bandolins",
-      "date": "2026-12-06",
-      "location": "Assembleia Legislativa Regional - Igreja Inglesa, Funchal",
-      "url": "https://eventsmadeira.com/evento/concertos-semanais-da-orquestra-de-bandolins/",
-      "event_type": "festival",
-      "category": "concert",
-      "date_end": "2027-01-27",
-      "about": "Reconhecida como a Orquestra de Bandolins mais antiga e mais jovem da Europa, uma distinção de relevância numa região de excelência no seio da comunidade europeia, a Orquestra de Bandolins da Madeira® apresenta-se na Temporada Artística…"
-    },
-    {
-      "mode": "festivals",
-      "name": "Contact Dance & Body Medicine – Retreat in Nature",
-      "date": "2026-12-06",
-      "location": "Camacha, Santa Cruz",
-      "url": "",
-      "event_type": "festival",
-      "time": "09:00",
-      "price": "€90",
-      "organizer": "Heart of Madeira",
-      "category": "dance"
-    },
-    {
-      "mode": "festivals",
-      "name": "DIREÇÃO ARTÍSTICA: ZÉLIA GOMES PIANO; ROBERT ANDRES",
-      "date": "2026-12-06",
-      "location": "Sé",
-      "url": "https://t.me/festas_madeira/2809",
-      "event_type": "festival",
-      "category": "concert"
-    },
-    {
-      "mode": "festivals",
-      "name": "Espetáculo “A Lâmpada Mágica – Uma História de Natal”",
-      "date": "2026-12-06",
-      "location": "Auditório do Centro de Congressos da Madeira",
-      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/teatro/espetaculo-a-lampada-magica-uma-historia-de-natal",
-      "event_type": "festival",
-      "category": "theatre",
-      "date_end": "2026-12-06",
-      "about": "A co-organização entre o Diário de Notícias da Madeira e a MADS traz ao palco do Centro de Congressos da Madeira, o espetáculo “A Lâmpada Mágica – Uma História de Natal”, nos dias 4 de dezembro às 21h00 e 5 e 6 de dezembro às 18h00."
-    },
-    {
-      "mode": "festivals",
-      "name": "Exposição Waterline",
-      "date": "2026-12-06",
-      "location": "Museu de História Natural, Funchal",
-      "url": "https://eventsmadeira.com/evento/exposicao-waterline/",
-      "event_type": "festival",
-      "category": "exhibition",
-      "date_end": "2028-06-20",
-      "about": "O Museu de História Natural do Funchal acolhe a exposição subordinada ao tema “Waterline” da autoria de Gonçalo Gomes, numa mostra que apresenta imagens inéditas e exclusivas da biodiversidade marinha do arquipélago da Madeira.Esta…"
-    },
-    {
-      "mode": "festivals",
-      "name": "Exposição “Mesas de Natal com Bordado Madeira”",
-      "date": "2026-12-06",
-      "location": "Salão Nobre Teatro Municipal Baltazar Dias, Funchal",
-      "url": "https://eventsmadeira.com/evento/exposicao-mesas-de-natal-com-bordado-madeira-na-fabrica-de-bordados-bordal/",
-      "event_type": "festival",
-      "category": "exhibition",
-      "date_end": "2027-01-04",
-      "about": "A 11.ª edição desta exposição, promovida pela Bordal, volta a inspirar residentes e visitantes para a decoração da mesa de Natal, tendo como elemento central o genuíno Bordado Madeira. No Salão Nobre do Teatro Municipal Baltazar Dias…"
-    },
-    {
-      "mode": "festivals",
-      "name": "Família · Curral Das Freiras",
-      "date": "2026-12-06",
-      "location": "Curral Das Freiras",
-      "url": "https://t.me/festas_madeira/2849",
-      "event_type": "festival",
-      "category": "family"
-    },
-    {
-      "mode": "festivals",
-      "name": "Festas de Natal 2026",
-      "date": "2026-12-06",
-      "location": "Madeira",
-      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/outros-eventos/festas-de-natal-e-fim-de-ano-2026-2027",
-      "event_type": "festival",
-      "category": "arraial",
-      "date_end": "2027-01-10",
-      "about": "O programa das Festas de Natal e de Fim de Ano 2026/2027, tem início no dia 1 de dezembro, pelas 19h00, na Praça do Povo, com a tradicional cerimónia de inauguração da iluminação de Natal, seguida do Concerto das Luzes, que assinala…"
-    },
-    {
-      "mode": "festivals",
-      "name": "Festival · Ponta Do Sol",
-      "date": "2026-12-06",
-      "location": "Ponta Do Sol",
-      "url": "https://t.me/festas_madeira/2846",
-      "event_type": "festival",
-      "category": "festival"
-    },
-    {
-      "mode": "festivals",
-      "name": "Festividades de Natal em Santana",
-      "date": "2026-12-06",
-      "location": "Santana Centro",
-      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/outros-eventos/festividades-de-natal-em-santana",
-      "event_type": "festival",
-      "category": "festival",
-      "date_end": "2027-01-05",
-      "about": "A magia do Natal está de regresso a Santana! De 6 de dezembro a 5 de janeiro, esta cidade transforma-se num verdadeiro cenário natalício, onde a luz, a cor, a tradição e a alegria se juntam para celebrar esta época."
-    },
-    {
-      "mode": "festivals",
-      "name": "From Broadway To West End",
-      "date": "2026-12-06",
-      "location": "MAMMA Club, Funchal",
-      "url": "",
-      "event_type": "festival",
-      "time": "18:00",
-      "price": "€25",
-      "organizer": "MAMMA - Museum of Art and Music of Madeira",
-      "category": "concert"
-    },
-    {
-      "mode": "festivals",
-      "name": "I Encontro de Grupos Corais \"Vozes da Festa\"",
-      "date": "2026-12-06",
-      "location": "Igreja Matriz da Ponta do Sol",
-      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/i-encontro-de-grupos-corais-vozes-da-festa",
-      "event_type": "festival",
-      "time": "16:00",
-      "price": "Free",
-      "category": "concert",
-      "about": "Entrada livre. Encontro integrado nas festividades de Natal no Concelho da Ponta do Sol."
-    },
-    {
-      "mode": "festivals",
-      "name": "Liquid Sounds: painting the song of your year",
-      "date": "2026-12-06",
-      "location": "Ribeira Brava (address revealed after the reservation)",
-      "url": "",
-      "event_type": "festival",
-      "time": "17:00",
-      "price": "€55",
-      "organizer": "BSP",
-      "category": "exhibition"
-    },
-    {
-      "mode": "festivals",
-      "name": "Maracuja Gathering",
-      "date": "2026-12-06",
-      "location": "Mercado de Santo António da Serra, Santa Cruz",
-      "url": "",
-      "event_type": "festival",
-      "time": "12:00",
-      "price": "Free",
-      "organizer": "Associação InFinito - Arte e Comunidade",
-      "category": "market"
-    },
-    {
-      "mode": "festivals",
-      "name": "Mercadinho de Natal",
-      "date": "2026-12-06",
-      "location": "Placa central Av. Arriaga, Funchal",
-      "url": "https://eventsmadeira.com/evento/mercadinho-de-natal/",
-      "event_type": "festival",
-      "time": "10:00",
-      "price": "Free",
-      "organizer": "Casa do Povo do Campanário",
-      "category": "market",
-      "date_end": "2027-01-10",
-      "about": "No coração do Funchal, o Mercadinho de Natal reúne alguns dos sabores e produtos mais emblemáticos da Madeira. Frutas frescas, plantas, bolo do caco, poncha, Vinho Madeira, mel de cana e seus derivados, bem como iguarias da gastronomia…"
-    },
-    {
-      "mode": "festivals",
-      "name": "Natal em Santa Cruz 2026",
-      "date": "2026-12-06",
-      "location": "Santa Cruz - Centro",
-      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/outros-eventos/natal-em-santa-cruz-2026",
-      "event_type": "festival",
-      "category": "culture",
-      "date_end": "2027-01-08",
-      "about": "No próximo dia 21 de novembro, Santa Cruz dá as boas-vindas à época mais mágica do ano, assinalando o início das suas festividades de Natal."
-    },
-    {
-      "mode": "festivals",
-      "name": "Natal na Ribeira Brava",
-      "date": "2026-12-06",
-      "location": "Marginal da Ribeira Brava",
-      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/outros-eventos/natal-na-ribeira-brava",
-      "event_type": "festival",
-      "category": "culture",
-      "date_end": "2027-01-09",
-      "about": "De 30 de novembro a 9 de janeiro, a Ribeira Brava transforma-se num cenário de magia e encanto, com um programa de Natal repleto de iniciativas, para toda a família. A noite de abertura promete muitas novidades e surpresas!"
-    },
-    {
-      "mode": "festivals",
-      "name": "Oficinas de Desenho Out. 2026 - Jun. 2027",
-      "date": "2026-12-06",
-      "location": "PORTA33",
-      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/atividades/oficinas-de-desenho",
-      "event_type": "festival",
-      "category": "workshop",
-      "date_end": "2027-06-30",
-      "about": "Prática do desenho como atividade de mapeamento das relações perceptivas com o mundo e com o próprio universo do pensamento."
-    },
-    {
-      "mode": "festivals",
-      "name": "Oficinas de Natal",
-      "date": "2026-12-06",
-      "location": "Palco dos Concertos | Placa Central da Avenida Arriaga",
-      "url": "https://eventsmadeira.com/evento/oficinas-de-natal/",
-      "event_type": "festival",
-      "time": "12:00",
-      "price": "Free",
-      "organizer": "Monica",
-      "category": "workshop",
-      "date_end": "2027-01-08",
-      "about": "As oficinas de Natal promovem a confeção e partilha de produtos tradicionais, valorizando as mais genuínas tradições madeirenses desta época festiva. Em dias e horários definidos, junto ao palco da Avenida Arriaga, poderá participar…"
-    },
-    {
-      "mode": "festivals",
-      "name": "Orquestra Clássica da Madeira | Concertos Dezembro",
-      "date": "2026-12-06",
-      "location": "Madeira",
-      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/orquestra-classica-da-madeira-concertos-dezembro",
-      "event_type": "festival",
-      "category": "concert",
-      "date_end": "2026-12-28",
-      "about": "Dias 5, 12, 13, 15, 16, 17 e 28 de dezembro. Dia 5 de dezembro | 21h00. Elisa e Orquestra Clássica da Madeira num concerto especial de Natal. Pavilhão Gimnodesportivo dos Prazeres. Maestro Francisco Loreto. Dias 12 e 13 de dezembro | 18h00."
-    },
-    {
-      "mode": "festivals",
-      "name": "PRAÇA DA CIDADE / PAÇOS DO CONCELHO",
-      "date": "2026-12-06",
-      "location": "Santana",
-      "url": "https://t.me/festas_madeira/2823",
-      "event_type": "festival",
-      "category": "show"
-    },
-    {
-      "mode": "festivals",
-      "name": "Programa InfantoJuvenil Out · Nov · Dez 2026",
-      "date": "2026-12-06",
-      "location": "Direção Regional dos Arquivos, das Bibliotecas e do Livro",
-      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/atividades/programa-infantojuvenil-out-nov-dez-2026",
-      "event_type": "festival",
-      "category": "family",
-      "date_end": "2026-12-19",
-      "about": "De outubro a dezembro, há muitas histórias para descobrir, momentos para partilhar e atividades para viver em família. O programa inclui: ABM Bebés. ABM Miúdos. BORA LER. Sessões de Histórias em Inglês. Festa de Natal."
-    },
-    {
-      "mode": "festivals",
-      "name": "SCALARIFORM (em forma de escada)",
-      "date": "2026-12-06",
-      "location": "MUDAS.Museu de Arte Contemporânea da Madeira",
-      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/exposicoes/scalariform-em-forma-de-escada",
-      "event_type": "festival",
-      "category": "exhibition",
-      "date_end": "2027-03-31",
-      "about": "Dia 24 de novembro, pelas 16h30, o MUDAS.Museu de Arte Contemporânea da Madeira, na Calheta, inaugura a exposição «SCALARIFORM (em forma de escada)», da autoria do artista madeirense Nuno Henrique, com curadoria de Márcia de Sousa."
-    },
-    {
-      "mode": "festivals",
-      "name": "Santa Cruz Christmas Lights",
-      "date": "2026-12-06",
-      "location": "Mercado de Santo António da Serra, Santa Cruz",
-      "url": "",
-      "event_type": "festival",
-      "time": "12:00",
-      "price": "Free",
-      "organizer": "Câmara Municipal de Santa Cruz",
-      "category": "festival"
-    },
-    {
-      "mode": "festivals",
-      "name": "Vila Natal da Ponta do Sol",
-      "date": "2026-12-06",
-      "location": "Centro da Ponta do Sol",
-      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/outros-eventos/vila-natal-da-ponta-do-sol",
-      "event_type": "festival",
-      "category": "culture",
-      "date_end": "2027-01-05",
-      "about": "De 4 de dezembro a 5 de janeiro, a Ponta do Sol prepara-se para viver mais uma época natalícia repleta de música, animação, tradição e atividades para todas as idades. Consulte o programa em Vila Natal"
-    },
-    {
-      "mode": "festivals",
-      "name": "Winter Festival and Feast of the Immaculate Conception",
-      "date": "2026-12-06",
-      "location": "Largo do Socorro, Funchal",
-      "url": "",
-      "event_type": "festival",
-      "time": "13:00",
-      "price": "Free",
-      "organizer": "Associação Cultural do Socorro",
-      "category": "arraial"
-    },
-    {
-      "mode": "festivals",
-      "name": "XXIII Encontro de Grupos Corais em Santana",
-      "date": "2026-12-06",
-      "location": "Igreja Matriz de São Roque do Faial",
-      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/xxiii-encontro-de-grupos-corais-em-santana",
-      "event_type": "festival",
-      "time": "16:00",
-      "category": "concert",
-      "about": "Com a participação do Grupo Coral da Casa do Povo de São Roque do Faial, Grupo Coral Infantil de São Jorge, Orfeão de Almeirim e Orfeão Madeirense."
-    },
-    {
-      "mode": "festivals",
-      "name": "“A Tua Fazenda Também Dá Chocolates?”",
-      "date": "2026-12-06",
-      "location": "Capela da Boa Viagem – Núcleo Difusor de Arte e Cultura Contemporânea",
-      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/exposicoes/a-tua-fazenda-tambem-da-chocolates",
-      "event_type": "festival",
-      "category": "exhibition",
-      "date_end": "2027-01-22",
-      "about": "Da artista madeirense Joana Viveiros, que marca o início do novo ciclo de curadoria de Miguel Ângelo Martins para o biénio 2026–2027."
-    },
-    {
-      "mode": "festivals",
-      "name": "“Blessed Ground”",
-      "date": "2026-12-06",
-      "location": "Museu de Fotografia da Madeira - Atelier Vicente's",
-      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/exposicoes/blessed-ground",
-      "event_type": "festival",
-      "category": "exhibition",
-      "date_end": "2027-01-30",
-      "about": "O Museu de Fotografia da Madeira – Atelier Vicente’s, inaugura dia 8 de outubro, quinta-feira, pelas 17h00, a exposição “Blessed Ground”, do fotógrafo documental e fotojornalista Ricardo Lopes."
-    },
-    {
-      "mode": "festivals",
-      "name": "“Che Cosa Sono le Nuvole?” de Nuno Henrique",
-      "date": "2026-12-06",
-      "location": "Núcleo Histórico de Santo Amaro - Torre do Capitão",
-      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/exposicoes/che-cosa-sono-le-nuvole",
-      "event_type": "festival",
-      "category": "exhibition",
-      "date_end": "2027-02-28",
-      "about": "No dia 5 de novembro, a Torre do Capitão - Núcleo Histórico e Museológico de Santo Amaro, acolhe a abertura da exposição itinerante “Che Cosa Sono le Nuvole?”, do artista plástico madeirense Nuno Henrique Este projeto integra o ciclo…"
-    },
-    {
-      "mode": "festivals",
-      "name": "“Nostalgic Madeira Music”",
-      "date": "2026-12-06",
-      "location": "Instituto do Vinho da Madeira",
-      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/nostalgic-madeira-music",
-      "event_type": "festival",
-      "category": "concert",
-      "date_end": "2026-12-18",
-      "about": "Evento inédito e verdadeiramente singular, a realizar-se todas as quintas-feiras no Instituto do Vinho, do Bordado e do Artesanato da Madeira."
-    },
-    {
-      "mode": "other",
-      "name": "Gymnastics Gala, Second Session",
-      "date": "2026-12-06",
-      "location": "Pavilhão Gimnodesportivo do Caniçal, Caminho da Ribeira de Natal, Machico",
-      "url": "",
-      "event_type": "",
-      "time": "14:00",
-      "price": "€6.56",
-      "organizer": "Associação de Ginástica da Madeira",
-      "category": "sport"
-    },
-    {
-      "mode": "pro",
-      "name": "XVIII Edição da Avalanche Raposeira",
-      "date": "2026-12-06",
-      "location": "Raposeira, Calheta",
-      "url": "https://acmadeira.pt/wp-content/uploads/2026/03/Calendario-Atividades-11_03_2026.pdf",
-      "event_type": "cycling_pro"
-    },
-    {
-      "mode": "festivals",
-      "name": "Dj Hugo Basilio",
-      "date": "2026-12-07",
-      "location": "Beanup, Funchal",
-      "url": "",
-      "event_type": "festival",
-      "time": "21:00",
-      "price": "Free",
-      "organizer": "Beanup Specialty Coffee - Brunch - Dinner",
-      "category": "dance"
-    },
-    {
-      "mode": "festivals",
-      "name": "MERCADINHO",
-      "date": "2026-12-07",
-      "location": "Machico",
-      "url": "https://t.me/festas_madeira/2796",
-      "event_type": "festival",
-      "category": "festival"
-    },
-    {
-      "mode": "festivals",
-      "name": "Natal nos Museus",
-      "date": "2026-12-07",
-      "location": "Funchal and Ribeira Brava",
-      "url": "https://eventsmadeira.com/evento/natal-nos-museus/",
-      "event_type": "festival",
-      "time": "09:00",
-      "category": "culture",
-      "date_end": "2027-01-30",
-      "about": "Nesta quadra, os museus tutelados pela Direção Regional da Cultura assinalam o Natal com exposições e atividades que dão a conhecer tradições, memórias e expressões artísticas associadas à época. Dos presépios tradicionais madeirenses à…"
-    },
-    {
-      "mode": "pro",
-      "name": "XIV Circuito do Porto Moniz 2026 (5.7 km)",
-      "date": "2026-12-07",
-      "location": "Starting point Aquário da Madeira, Porto Moniz",
-      "url": "https://atletismodamadeira.pt/wp-content/uploads/2026/11/MC-27_Quadro.pdf",
-      "event_type": "running",
-      "time": "20:00",
-      "price": "Free",
-      "organizer": "AARAM – Associação de Atletismo da Região Autónoma da Madeira",
-      "category": "sport"
-    },
-    {
-      "mode": "road",
-      "name": "XIV Circuito do Porto Moniz 2026 (5.7 km)",
-      "date": "2026-12-07",
-      "location": "Starting point Aquário da Madeira, Porto Moniz",
-      "url": "https://atletismodamadeira.pt/wp-content/uploads/2026/11/MC-27_Quadro.pdf",
-      "event_type": "running",
-      "time": "20:00",
-      "price": "Free",
-      "organizer": "AARAM – Associação de Atletismo da Região Autónoma da Madeira",
-      "category": "sport"
     },
     {
       "mode": "festivals",
@@ -656,6 +112,70 @@
       "price": "Free",
       "organizer": "Rebentos à Descoberta",
       "category": "family"
+    },
+    {
+      "mode": "festivals",
+      "name": "Aldeia Etnográfica",
+      "date": "2026-12-08",
+      "location": "Largo da Restauração, Funchal",
+      "url": "https://eventsmadeira.com/evento/aldeia-etnografica/",
+      "event_type": "festival",
+      "category": "folklore",
+      "date_end": "2027-01-10",
+      "about": "No Largo da Restauração, a Aldeia Etnográfica recria uma aldeia tradicional madeirense, dando a conhecer costumes e tradições das, através da gastronomia, do artesanato e do folclore. Entre antiguidades e réplicas de objetos ligados às…"
+    },
+    {
+      "mode": "festivals",
+      "name": "Aldeia de Natal",
+      "date": "2026-12-08",
+      "location": "Praça do Municipio, Funchal",
+      "url": "https://eventsmadeira.com/evento/aldeia-de-natal/",
+      "event_type": "festival",
+      "time": "16:30",
+      "price": "Free",
+      "organizer": "Município da Ponta do Sol",
+      "category": "family",
+      "date_end": "2027-01-06",
+      "about": "A Praça do Município fica inteiramente dedicada aos mais novos e às famílias e desenvolve uma panóplia de atividades, onde se proporcionam momentos de diversão e alegria, recriando todo o espírito e a envolvência natalícia. A Aldeia Natal…"
+    },
+    {
+      "mode": "festivals",
+      "name": "Arraial · Feirasegastronomia",
+      "date": "2026-12-08",
+      "location": "Feirasegastronomia",
+      "url": "https://t.me/festas_madeira/2853",
+      "event_type": "festival",
+      "category": "arraial"
+    },
+    {
+      "mode": "festivals",
+      "name": "Arraial · Machico",
+      "date": "2026-12-08",
+      "location": "Machico",
+      "url": "https://t.me/festas_madeira/2864",
+      "event_type": "festival",
+      "category": "arraial"
+    },
+    {
+      "mode": "festivals",
+      "name": "Arraial · São Vicente",
+      "date": "2026-12-08",
+      "location": "São Vicente",
+      "url": "https://t.me/festas_madeira/2860",
+      "event_type": "festival",
+      "category": "arraial"
+    },
+    {
+      "mode": "festivals",
+      "name": "Christmas in Camacha",
+      "date": "2026-12-08",
+      "location": "Igreja Paroquial da Camacha, Casa do Povo da Camacha and Largo da Achada, Santa Cruz",
+      "url": "",
+      "event_type": "festival",
+      "time": "11:00",
+      "price": "Free",
+      "organizer": "Casa do Povo da Camacha",
+      "category": "festival"
     },
     {
       "mode": "festivals",
@@ -683,6 +203,40 @@
     },
     {
       "mode": "festivals",
+      "name": "Ciclo de Concertos – Escola das Artes da Madeira",
+      "date": "2026-12-08",
+      "location": "Salão Nobre do Conservatório - Escola Profissional das Artes da Madeira, Funchal",
+      "url": "https://eventsmadeira.com/evento/ciclo-de-concertos-escola-das-artes-da-madeira/",
+      "event_type": "festival",
+      "category": "concert",
+      "date_end": "2026-12-18",
+      "about": "O Conservatório – Escola das Artes da Madeira, Eng.º Luiz Peter Clode, retoma o Ciclo de Concertos para o ano letivo 2026/2027. Este ciclo conta com uma série de atuações protagonizadas pelos alunos dos Cursos Profissionais de…"
+    },
+    {
+      "mode": "festivals",
+      "name": "Coletiva na Galeria ESPAÇOMAR",
+      "date": "2026-12-08",
+      "location": "Galeria Espaçomar - Escola Básica Secundária Gonçalves Zarco (EBSGZ)",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/exposicoes/pequenos-rumores-na-casa-dos-passaros",
+      "event_type": "festival",
+      "category": "exhibition",
+      "date_end": "2027-02-12",
+      "about": "A Galeria espaçomar, reabre as suas portas com a inauguração da exposição \"Pequenos.Rumores.Na.Casa.Dos.Pássaros\". Uma mostra que reúne cerca de 54 obras de mais de 20 artistas, com direção artística de Paulo Sérgio BEJu."
+    },
+    {
+      "mode": "festivals",
+      "name": "Concerto Tuna de Câmara de Machico",
+      "date": "2026-12-08",
+      "location": "Igreja da Ribeira Seca, Machico",
+      "url": "",
+      "event_type": "festival",
+      "time": "10:00",
+      "price": "Free",
+      "organizer": "Tuna de Câmara de Machico",
+      "category": "concert"
+    },
+    {
+      "mode": "festivals",
       "name": "Concerto de Natal com os alunos de Orgão, Canto e Trompete do Conservatório",
       "date": "2026-12-08",
       "location": "Igreja de São João Evangelista",
@@ -696,6 +250,216 @@
     },
     {
       "mode": "festivals",
+      "name": "Concertos Semanais da Orquestra de Bandolins",
+      "date": "2026-12-08",
+      "location": "Assembleia Legislativa Regional - Igreja Inglesa, Funchal",
+      "url": "https://eventsmadeira.com/evento/concertos-semanais-da-orquestra-de-bandolins/",
+      "event_type": "festival",
+      "category": "concert",
+      "date_end": "2027-01-27",
+      "about": "Reconhecida como a Orquestra de Bandolins mais antiga e mais jovem da Europa, uma distinção de relevância numa região de excelência no seio da comunidade europeia, a Orquestra de Bandolins da Madeira® apresenta-se na Temporada Artística…"
+    },
+    {
+      "mode": "festivals",
+      "name": "Exposição Waterline",
+      "date": "2026-12-08",
+      "location": "Museu de História Natural, Funchal",
+      "url": "https://eventsmadeira.com/evento/exposicao-waterline/",
+      "event_type": "festival",
+      "category": "exhibition",
+      "date_end": "2028-06-20",
+      "about": "O Museu de História Natural do Funchal acolhe a exposição subordinada ao tema “Waterline” da autoria de Gonçalo Gomes, numa mostra que apresenta imagens inéditas e exclusivas da biodiversidade marinha do arquipélago da Madeira.Esta…"
+    },
+    {
+      "mode": "festivals",
+      "name": "Exposição “Mesas de Natal com Bordado Madeira”",
+      "date": "2026-12-08",
+      "location": "Salão Nobre Teatro Municipal Baltazar Dias, Funchal",
+      "url": "https://eventsmadeira.com/evento/exposicao-mesas-de-natal-com-bordado-madeira-na-fabrica-de-bordados-bordal/",
+      "event_type": "festival",
+      "category": "exhibition",
+      "date_end": "2027-01-04",
+      "about": "A 11.ª edição desta exposição, promovida pela Bordal, volta a inspirar residentes e visitantes para a decoração da mesa de Natal, tendo como elemento central o genuíno Bordado Madeira. No Salão Nobre do Teatro Municipal Baltazar Dias…"
+    },
+    {
+      "mode": "festivals",
+      "name": "Festas de Natal 2026",
+      "date": "2026-12-08",
+      "location": "Madeira",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/outros-eventos/festas-de-natal-e-fim-de-ano-2026-2027",
+      "event_type": "festival",
+      "category": "arraial",
+      "date_end": "2027-01-10",
+      "about": "O programa das Festas de Natal e de Fim de Ano 2026/2027, tem início no dia 1 de dezembro, pelas 19h00, na Praça do Povo, com a tradicional cerimónia de inauguração da iluminação de Natal, seguida do Concerto das Luzes, que assinala…"
+    },
+    {
+      "mode": "festivals",
+      "name": "Festividades",
+      "date": "2026-12-08",
+      "location": "Feiras",
+      "url": "https://t.me/festas_madeira/2870",
+      "event_type": "festival",
+      "category": "arraial"
+    },
+    {
+      "mode": "festivals",
+      "name": "Festividades de Natal em Santana",
+      "date": "2026-12-08",
+      "location": "Santana Centro",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/outros-eventos/festividades-de-natal-em-santana",
+      "event_type": "festival",
+      "category": "festival",
+      "date_end": "2027-01-05",
+      "about": "A magia do Natal está de regresso a Santana! De 6 de dezembro a 5 de janeiro, esta cidade transforma-se num verdadeiro cenário natalício, onde a luz, a cor, a tradição e a alegria se juntam para celebrar esta época."
+    },
+    {
+      "mode": "festivals",
+      "name": "Mercadinho de Natal",
+      "date": "2026-12-08",
+      "location": "Placa central Av. Arriaga, Funchal",
+      "url": "https://eventsmadeira.com/evento/mercadinho-de-natal/",
+      "event_type": "festival",
+      "time": "08:00",
+      "price": "Free",
+      "organizer": "Junta de freguesia de Machico",
+      "category": "market",
+      "date_end": "2027-01-10",
+      "about": "No coração do Funchal, o Mercadinho de Natal reúne alguns dos sabores e produtos mais emblemáticos da Madeira. Frutas frescas, plantas, bolo do caco, poncha, Vinho Madeira, mel de cana e seus derivados, bem como iguarias da gastronomia…"
+    },
+    {
+      "mode": "festivals",
+      "name": "Natal em Santa Cruz 2026",
+      "date": "2026-12-08",
+      "location": "Santa Cruz - Centro",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/outros-eventos/natal-em-santa-cruz-2026",
+      "event_type": "festival",
+      "category": "culture",
+      "date_end": "2027-01-08",
+      "about": "No próximo dia 21 de novembro, Santa Cruz dá as boas-vindas à época mais mágica do ano, assinalando o início das suas festividades de Natal."
+    },
+    {
+      "mode": "festivals",
+      "name": "Natal na Ribeira Brava",
+      "date": "2026-12-08",
+      "location": "Marginal da Ribeira Brava",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/outros-eventos/natal-na-ribeira-brava",
+      "event_type": "festival",
+      "category": "culture",
+      "date_end": "2027-01-09",
+      "about": "De 30 de novembro a 9 de janeiro, a Ribeira Brava transforma-se num cenário de magia e encanto, com um programa de Natal repleto de iniciativas, para toda a família. A noite de abertura promete muitas novidades e surpresas!"
+    },
+    {
+      "mode": "festivals",
+      "name": "Natal nos Museus",
+      "date": "2026-12-08",
+      "location": "Funchal and Ribeira Brava",
+      "url": "https://eventsmadeira.com/evento/natal-nos-museus/",
+      "event_type": "festival",
+      "category": "culture",
+      "date_end": "2027-01-30",
+      "about": "Nesta quadra, os museus tutelados pela Direção Regional da Cultura assinalam o Natal com exposições e atividades que dão a conhecer tradições, memórias e expressões artísticas associadas à época. Dos presépios tradicionais madeirenses à…"
+    },
+    {
+      "mode": "festivals",
+      "name": "Oficinas de Desenho Out. 2026 - Jun. 2027",
+      "date": "2026-12-08",
+      "location": "PORTA33",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/atividades/oficinas-de-desenho",
+      "event_type": "festival",
+      "category": "workshop",
+      "date_end": "2027-06-30",
+      "about": "Prática do desenho como atividade de mapeamento das relações perceptivas com o mundo e com o próprio universo do pensamento."
+    },
+    {
+      "mode": "festivals",
+      "name": "Oficinas de Natal",
+      "date": "2026-12-08",
+      "location": "Palco dos Concertos | Placa Central da Avenida Arriaga",
+      "url": "https://eventsmadeira.com/evento/oficinas-de-natal/",
+      "event_type": "festival",
+      "time": "18:30",
+      "price": "Free",
+      "organizer": "Monica",
+      "category": "workshop",
+      "date_end": "2027-01-08",
+      "about": "As oficinas de Natal promovem a confeção e partilha de produtos tradicionais, valorizando as mais genuínas tradições madeirenses desta época festiva. Em dias e horários definidos, junto ao palco da Avenida Arriaga, poderá participar…"
+    },
+    {
+      "mode": "festivals",
+      "name": "Orquestra Clássica da Madeira | Concertos Dezembro",
+      "date": "2026-12-08",
+      "location": "Madeira",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/orquestra-classica-da-madeira-concertos-dezembro",
+      "event_type": "festival",
+      "category": "concert",
+      "date_end": "2026-12-28",
+      "about": "Dias 5, 12, 13, 15, 16, 17 e 28 de dezembro. Dia 5 de dezembro | 21h00. Elisa e Orquestra Clássica da Madeira num concerto especial de Natal. Pavilhão Gimnodesportivo dos Prazeres. Maestro Francisco Loreto. Dias 12 e 13 de dezembro | 18h00."
+    },
+    {
+      "mode": "festivals",
+      "name": "Parish Day and Feast of Nossa Senhora da Conceição",
+      "date": "2026-12-08",
+      "location": "Espaço Multiusos do Porto Moniz, Vila de Porto Moniz",
+      "url": "",
+      "event_type": "festival",
+      "time": "11:00",
+      "price": "Free",
+      "organizer": "Município do Porto Moniz",
+      "category": "arraial"
+    },
+    {
+      "mode": "festivals",
+      "name": "Programa InfantoJuvenil Out · Nov · Dez 2026",
+      "date": "2026-12-08",
+      "location": "Direção Regional dos Arquivos, das Bibliotecas e do Livro",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/atividades/programa-infantojuvenil-out-nov-dez-2026",
+      "event_type": "festival",
+      "category": "family",
+      "date_end": "2026-12-19",
+      "about": "De outubro a dezembro, há muitas histórias para descobrir, momentos para partilhar e atividades para viver em família. O programa inclui: ABM Bebés. ABM Miúdos. BORA LER. Sessões de Histórias em Inglês. Festa de Natal."
+    },
+    {
+      "mode": "festivals",
+      "name": "Religioso · Feirasegastronomia",
+      "date": "2026-12-08",
+      "location": "Feirasegastronomia",
+      "url": "https://t.me/festas_madeira/2859",
+      "event_type": "festival",
+      "category": "religious"
+    },
+    {
+      "mode": "festivals",
+      "name": "SCALARIFORM (em forma de escada)",
+      "date": "2026-12-08",
+      "location": "MUDAS.Museu de Arte Contemporânea da Madeira",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/exposicoes/scalariform-em-forma-de-escada",
+      "event_type": "festival",
+      "category": "exhibition",
+      "date_end": "2027-03-31",
+      "about": "Dia 24 de novembro, pelas 16h30, o MUDAS.Museu de Arte Contemporânea da Madeira, na Calheta, inaugura a exposição «SCALARIFORM (em forma de escada)», da autoria do artista madeirense Nuno Henrique, com curadoria de Márcia de Sousa."
+    },
+    {
+      "mode": "festivals",
+      "name": "Seca Pipas Ponta do Sol",
+      "date": "2026-12-08",
+      "location": "Ponta Do Sol",
+      "url": "https://t.me/festas_madeira/2857",
+      "event_type": "festival",
+      "category": "arraial"
+    },
+    {
+      "mode": "festivals",
+      "name": "Vila Natal da Ponta do Sol",
+      "date": "2026-12-08",
+      "location": "Centro da Ponta do Sol",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/outros-eventos/vila-natal-da-ponta-do-sol",
+      "event_type": "festival",
+      "category": "culture",
+      "date_end": "2027-01-05",
+      "about": "De 4 de dezembro a 5 de janeiro, a Ponta do Sol prepara-se para viver mais uma época natalícia repleta de música, animação, tradição e atividades para todas as idades. Consulte o programa em Vila Natal"
+    },
+    {
+      "mode": "festivals",
       "name": "Winter Festival and Feast of the Immaculate Conception",
       "date": "2026-12-08",
       "location": "Largo do Socorro, Funchal",
@@ -705,6 +469,62 @@
       "price": "Free",
       "organizer": "Associação Cultural do Socorro",
       "category": "arraial"
+    },
+    {
+      "mode": "festivals",
+      "name": "“A Tua Fazenda Também Dá Chocolates?”",
+      "date": "2026-12-08",
+      "location": "Capela da Boa Viagem – Núcleo Difusor de Arte e Cultura Contemporânea",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/exposicoes/a-tua-fazenda-tambem-da-chocolates",
+      "event_type": "festival",
+      "category": "exhibition",
+      "date_end": "2027-01-22",
+      "about": "Da artista madeirense Joana Viveiros, que marca o início do novo ciclo de curadoria de Miguel Ângelo Martins para o biénio 2026–2027."
+    },
+    {
+      "mode": "festivals",
+      "name": "“Blessed Ground”",
+      "date": "2026-12-08",
+      "location": "Museu de Fotografia da Madeira - Atelier Vicente's",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/exposicoes/blessed-ground",
+      "event_type": "festival",
+      "category": "exhibition",
+      "date_end": "2027-01-30",
+      "about": "O Museu de Fotografia da Madeira – Atelier Vicente’s, inaugura dia 8 de outubro, quinta-feira, pelas 17h00, a exposição “Blessed Ground”, do fotógrafo documental e fotojornalista Ricardo Lopes."
+    },
+    {
+      "mode": "festivals",
+      "name": "“Che Cosa Sono le Nuvole?” de Nuno Henrique",
+      "date": "2026-12-08",
+      "location": "Núcleo Histórico de Santo Amaro - Torre do Capitão",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/exposicoes/che-cosa-sono-le-nuvole",
+      "event_type": "festival",
+      "category": "exhibition",
+      "date_end": "2027-02-28",
+      "about": "No dia 5 de novembro, a Torre do Capitão - Núcleo Histórico e Museológico de Santo Amaro, acolhe a abertura da exposição itinerante “Che Cosa Sono le Nuvole?”, do artista plástico madeirense Nuno Henrique Este projeto integra o ciclo…"
+    },
+    {
+      "mode": "festivals",
+      "name": "“Nostalgic Madeira Music”",
+      "date": "2026-12-08",
+      "location": "Instituto do Vinho da Madeira",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/nostalgic-madeira-music",
+      "event_type": "festival",
+      "category": "concert",
+      "date_end": "2026-12-18",
+      "about": "Evento inédito e verdadeiramente singular, a realizar-se todas as quintas-feiras no Instituto do Vinho, do Bordado e do Artesanato da Madeira."
+    },
+    {
+      "mode": "other",
+      "name": "International Squash Tournament",
+      "date": "2026-12-08",
+      "location": "Galo Active Health Club, Santa Cruz",
+      "url": "",
+      "event_type": "",
+      "time": "12:00",
+      "price": "Free",
+      "organizer": "Associação Desportiva Galomar",
+      "category": "sport"
     },
     {
       "mode": "festivals",
@@ -826,6 +646,30 @@
       "category": "concert"
     },
     {
+      "mode": "other",
+      "name": "International Squash Tournament",
+      "date": "2026-12-10",
+      "location": "Galo Active Health Club, Santa Cruz",
+      "url": "",
+      "event_type": "",
+      "time": "15:00",
+      "price": "Free",
+      "organizer": "Associação Desportiva Galomar",
+      "category": "sport"
+    },
+    {
+      "mode": "festivals",
+      "name": "A Dançarina (1957)",
+      "date": "2026-12-11",
+      "location": "Cinemas NOS Fórum Madeira, Funchal",
+      "url": "",
+      "event_type": "festival",
+      "time": "21:00",
+      "price": "Free",
+      "organizer": "Screenings Funchal",
+      "category": "cinema"
+    },
+    {
       "mode": "festivals",
       "name": "Aldeia de Natal nos Jardins das Grutas - São Vicente",
       "date": "2026-12-11",
@@ -874,6 +718,15 @@
       "category": "festival"
     },
     {
+      "mode": "festivals",
+      "name": "LARGO PADRE LOMELINO",
+      "date": "2026-12-11",
+      "location": "Feirasegastronomia",
+      "url": "https://t.me/festas_madeira/2862",
+      "event_type": "festival",
+      "category": "arraial"
+    },
+    {
       "mode": "cycling",
       "name": "Funchal Christmas Lights Bike Ride",
       "date": "2026-12-12",
@@ -916,6 +769,18 @@
       "price": "€15",
       "organizer": "Câmara Municipal de Câmara de Lobos",
       "category": "concert"
+    },
+    {
+      "mode": "festivals",
+      "name": "Christmas in Camacha",
+      "date": "2026-12-12",
+      "location": "Capela de São José, Camacha, and Praça do Povo, Cais 8, Funchal., Santa Cruz",
+      "url": "",
+      "event_type": "festival",
+      "time": "17:00",
+      "price": "Free",
+      "organizer": "Casa do Povo da Camacha",
+      "category": "festival"
     },
     {
       "mode": "festivals",
@@ -995,8 +860,19 @@
       "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/atividades/oficina-criativa-para-adultos-o-arquinho-do-menino",
       "event_type": "festival",
       "time": "10:00",
+      "price": "€30",
+      "organizer": "Museu de Arte Sacra do Funchal",
       "category": "workshop",
       "about": "O Museu de Arte Sacra do Funchal, convida a redescobrir uma das mais bonitas expressões da cultura popular madeirense, hoje quase em desuso: os tradicionais arquinhos da lapinha (ou do Menino Jesus)."
+    },
+    {
+      "mode": "festivals",
+      "name": "Paroquial de São Tiago Jardim da Serra",
+      "date": "2026-12-12",
+      "location": "Feiras",
+      "url": "https://t.me/festas_madeira/2865",
+      "event_type": "festival",
+      "category": "religious"
     },
     {
       "mode": "other",
@@ -1021,14 +897,6 @@
       "price": "Free",
       "organizer": "Associação de Karting da Madeira",
       "category": "sport"
-    },
-    {
-      "mode": "trail",
-      "name": "Orientação: XMAS (Extra)",
-      "date": "2026-12-12",
-      "location": "Madeira",
-      "url": "https://aoram.pt/calendario/",
-      "event_type": "orienteering"
     },
     {
       "mode": "trail",
@@ -1074,18 +942,6 @@
     },
     {
       "mode": "festivals",
-      "name": "Christmas Concert with Ninfas do Atlântico",
-      "date": "2026-12-13",
-      "location": "Capela da Santa Casa da Misericórdia, Santa Cruz",
-      "url": "",
-      "event_type": "festival",
-      "time": "14:00",
-      "price": "Free",
-      "organizer": "Junta de Freguesia do Caniço",
-      "category": "concert"
-    },
-    {
-      "mode": "festivals",
       "name": "Christmas in Câmara de Lobos",
       "date": "2026-12-13",
       "location": "PC da Autonomia, Câmara de Lobos",
@@ -1107,6 +963,19 @@
       "price": "Free",
       "organizer": "Município de Santana",
       "category": "festival"
+    },
+    {
+      "mode": "festivals",
+      "name": "Concerto de Natal com as \"Ninfas do Atlântico\"",
+      "date": "2026-12-13",
+      "location": "Capela da Santa Santa Casa da Misericórdia de Santa cruz",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/concerto-de-natal-com-as-ninfas-do-atlantico",
+      "event_type": "festival",
+      "time": "14:00",
+      "price": "Free",
+      "organizer": "Junta de Freguesia do Caniço",
+      "category": "concert",
+      "about": "Ensemble vocal feminino do Conservatório - Escola das Artes da Madeira. Entrada gratuita."
     },
     {
       "mode": "festivals",
@@ -1143,6 +1012,18 @@
     },
     {
       "mode": "festivals",
+      "name": "Stand Up Comedy Fest",
+      "date": "2026-12-13",
+      "location": "Espaço Multiusos do Porto Moniz",
+      "url": "",
+      "event_type": "festival",
+      "time": "16:00",
+      "price": "Free",
+      "organizer": "Município do Porto Moniz",
+      "category": "theatre"
+    },
+    {
+      "mode": "festivals",
       "name": "The living local workshop São Vicente",
       "date": "2026-12-13",
       "location": "WE FLOW YOGA São Vicente",
@@ -1163,6 +1044,18 @@
     },
     {
       "mode": "festivals",
+      "name": "Christmas in Camacha",
+      "date": "2026-12-14",
+      "location": "Camacha Shopping, Santa Cruz",
+      "url": "",
+      "event_type": "festival",
+      "time": "09:00",
+      "price": "Free",
+      "organizer": "Casa do Povo da Camacha",
+      "category": "festival"
+    },
+    {
+      "mode": "festivals",
       "name": "Christmas in Câmara de Lobos",
       "date": "2026-12-15",
       "location": "Quinta Grande and Curral das Freiras nativity displays, Estreito Civic Centre for Presépios Africanos, Câmara de Lobos",
@@ -1175,14 +1068,22 @@
     },
     {
       "mode": "festivals",
-      "name": "Missas do Parto",
+      "name": "Coro São Lourenço + Movimentos Paroquiais",
       "date": "2026-12-15",
-      "location": "Madeira",
-      "url": "https://eventsmadeira.com/evento/missas-do-parto/",
+      "location": "Camacha",
+      "url": "https://t.me/festas_madeira/2868",
+      "event_type": "festival",
+      "category": "arraial"
+    },
+    {
+      "mode": "festivals",
+      "name": "Intenções e Colaboradores das MISSAS DO PARTO",
+      "date": "2026-12-15",
+      "location": "Santa Maria Maior",
+      "url": "https://t.me/festas_madeira/2867",
       "event_type": "festival",
       "time": "07:30",
-      "category": "religious",
-      "about": "Entre os dias 15 e 23 de dezembro, ainda de madrugada, as igrejas da Madeira acolhem as tradicionais Missas do Parto, um novenário que marca o início das celebrações religiosas de Natal. Considerada uma das tradições mais genuínas da…"
+      "category": "religious"
     },
     {
       "mode": "festivals",
@@ -1198,6 +1099,15 @@
     },
     {
       "mode": "festivals",
+      "name": "Religioso · Ponta Delgada",
+      "date": "2026-12-15",
+      "location": "Ponta Delgada",
+      "url": "https://t.me/festas_madeira/2869",
+      "event_type": "festival",
+      "category": "religious"
+    },
+    {
+      "mode": "festivals",
       "name": "Bachata Styling (in Couple & Solo)",
       "date": "2026-12-16",
       "location": "Funchal, Marina (below beerhouse)",
@@ -1207,6 +1117,18 @@
       "price": "Free",
       "organizer": "Level Up Dance Studio",
       "category": "dance"
+    },
+    {
+      "mode": "festivals",
+      "name": "Christmas in Camacha",
+      "date": "2026-12-16",
+      "location": "Igreja Paroquial da Camacha, Santa Cruz",
+      "url": "",
+      "event_type": "festival",
+      "time": "06:00",
+      "price": "Free",
+      "organizer": "Casa do Povo da Camacha",
+      "category": "festival"
     },
     {
       "mode": "festivals",
@@ -1278,6 +1200,18 @@
     },
     {
       "mode": "festivals",
+      "name": "Father Christmas Visits the School",
+      "date": "2026-12-17",
+      "location": "R. da Escola Velha 5, Porto Moniz",
+      "url": "",
+      "event_type": "festival",
+      "time": "12:00",
+      "price": "Free",
+      "organizer": "Município do Porto Moniz",
+      "category": "family"
+    },
+    {
+      "mode": "festivals",
       "name": "Feiras temáticas – Gastronomia",
       "date": "2026-12-17",
       "location": "Mercado dos Lavradores // Farmers Market, Funchal",
@@ -1298,6 +1232,18 @@
       "price": "€25",
       "organizer": "MAMMA - Museum of Art and Music of Madeira",
       "category": "concert"
+    },
+    {
+      "mode": "festivals",
+      "name": "Natal no MASF, Oficina para crianças",
+      "date": "2026-12-17",
+      "location": "Museu de Arte Sacra do Funchal",
+      "url": "",
+      "event_type": "festival",
+      "time": "10:00",
+      "price": "€25",
+      "organizer": "Museu de Arte Sacra do Funchal",
+      "category": "family"
     },
     {
       "mode": "festivals",
@@ -1337,6 +1283,18 @@
     },
     {
       "mode": "festivals",
+      "name": "Christmas in Camacha",
+      "date": "2026-12-18",
+      "location": "Igreja Paroquial da Camacha, Santa Cruz",
+      "url": "",
+      "event_type": "festival",
+      "time": "06:00",
+      "price": "Free",
+      "organizer": "Casa do Povo da Camacha",
+      "category": "festival"
+    },
+    {
+      "mode": "festivals",
       "name": "Christmas in Santana",
       "date": "2026-12-18",
       "location": "Praça da Cidade and Paços do Concelho, Santana",
@@ -1360,12 +1318,33 @@
     },
     {
       "mode": "festivals",
+      "name": "Concerto Miminho de Natal",
+      "date": "2026-12-18",
+      "location": "Igreja Matriz da Ribeira Brava",
+      "url": "",
+      "event_type": "festival",
+      "time": "15:00",
+      "price": "Free",
+      "organizer": "Escola-Projeto Mais e Melhor Música",
+      "category": "concert"
+    },
+    {
+      "mode": "festivals",
       "name": "Concerto · Sé",
       "date": "2026-12-18",
       "location": "Sé",
       "url": "https://t.me/festas_madeira/2789",
       "event_type": "festival",
       "category": "concert"
+    },
+    {
+      "mode": "festivals",
+      "name": "Desporto · Porto Santo",
+      "date": "2026-12-18",
+      "location": "Porto Santo",
+      "url": "https://t.me/festas_madeira/2850",
+      "event_type": "festival",
+      "category": "sport"
     },
     {
       "mode": "festivals",
@@ -1389,6 +1368,30 @@
       "price": "€10",
       "organizer": "Terracotta Ceramic Cafe",
       "category": "workshop"
+    },
+    {
+      "mode": "festivals",
+      "name": "Missa do Parto",
+      "date": "2026-12-18",
+      "location": "Paróquia do Seixal, Porto Moniz",
+      "url": "",
+      "event_type": "festival",
+      "time": "06:00",
+      "price": "Free",
+      "organizer": "Município do Porto Moniz",
+      "category": "religious"
+    },
+    {
+      "mode": "festivals",
+      "name": "O Idiota Sentimental (1956)",
+      "date": "2026-12-18",
+      "location": "Cinemas NOS Fórum Madeira, Funchal",
+      "url": "",
+      "event_type": "festival",
+      "time": "21:00",
+      "price": "Free",
+      "organizer": "Screenings Funchal",
+      "category": "cinema"
     },
     {
       "mode": "festivals",
@@ -1449,6 +1452,18 @@
       "price": "Free",
       "organizer": "Direção Regional dos Arquivos",
       "category": "family"
+    },
+    {
+      "mode": "festivals",
+      "name": "As Muitas Faces do Natal",
+      "date": "2026-12-19",
+      "location": "Igreja Inglesa do Funchal",
+      "url": "",
+      "event_type": "festival",
+      "time": "18:00",
+      "price": "€21.48",
+      "organizer": "Associação dos Amigos do Conservatório de Música da Madeira",
+      "category": "concert"
     },
     {
       "mode": "festivals",
@@ -1569,6 +1584,26 @@
       "event_type": "swimming_kids"
     },
     {
+      "mode": "trail",
+      "name": "Orientação: Final Época AORAM (Rogaine)",
+      "date": "2026-12-19",
+      "location": "Madeira",
+      "url": "https://aoram.pt/calendario/",
+      "event_type": "orienteering"
+    },
+    {
+      "mode": "festivals",
+      "name": "Christmas in Camacha",
+      "date": "2026-12-20",
+      "location": "Igreja Paroquial do Rochão, Casa do Povo da Camacha and Igreja Matriz da Camacha, Santa Cruz",
+      "url": "",
+      "event_type": "festival",
+      "time": "06:00",
+      "price": "Free",
+      "organizer": "Casa do Povo da Camacha",
+      "category": "festival"
+    },
+    {
       "mode": "festivals",
       "name": "Christmas in Santana",
       "date": "2026-12-20",
@@ -1579,6 +1614,18 @@
       "price": "Free",
       "organizer": "Município de Santana",
       "category": "festival"
+    },
+    {
+      "mode": "festivals",
+      "name": "Concerto de Natal com Órgão",
+      "date": "2026-12-20",
+      "location": "Igreja de São João Evangelista, Funchal",
+      "url": "",
+      "event_type": "festival",
+      "time": "17:30",
+      "price": "€21.48",
+      "organizer": "Tatiana Vizir",
+      "category": "concert"
     },
     {
       "mode": "festivals",
@@ -1623,6 +1670,18 @@
     },
     {
       "mode": "festivals",
+      "name": "Christmas Street Entertainment",
+      "date": "2026-12-21",
+      "location": "Piscinas Naturais do Porto Moniz",
+      "url": "",
+      "event_type": "festival",
+      "time": "12:00",
+      "price": "Free",
+      "organizer": "Município do Porto Moniz",
+      "category": "festival"
+    },
+    {
+      "mode": "festivals",
       "name": "Oficina de Natal \"Lapinha-Luminária\", inspirada na exposição \"Dear Lourdes,\"",
       "date": "2026-12-21",
       "location": "Galeria Tratuário",
@@ -1644,6 +1703,18 @@
       "price": "€25",
       "organizer": "MAMMA - Museum of Art and Music of Madeira",
       "category": "concert"
+    },
+    {
+      "mode": "festivals",
+      "name": "Christmas in Camacha",
+      "date": "2026-12-22",
+      "location": "Igreja Paroquial da Camacha, Santa Cruz",
+      "url": "",
+      "event_type": "festival",
+      "time": "06:00",
+      "price": "Free",
+      "organizer": "Casa do Povo da Camacha",
+      "category": "festival"
     },
     {
       "mode": "festivals",
@@ -1692,26 +1763,15 @@
     },
     {
       "mode": "festivals",
-      "name": "Missas do Parto",
+      "name": "Noite do Mercado no Mercado dos Lavradores",
       "date": "2026-12-23",
-      "location": "Madeira",
-      "url": "https://eventsmadeira.com/evento/missas-do-parto/",
-      "event_type": "festival",
-      "time": "07:30",
-      "category": "religious",
-      "about": "Entre os dias 15 e 23 de dezembro, ainda de madrugada, as igrejas da Madeira acolhem as tradicionais Missas do Parto, um novenário que marca o início das celebrações religiosas de Natal. Considerada uma das tradições mais genuínas da…"
-    },
-    {
-      "mode": "festivals",
-      "name": "Noite do Mercado",
-      "date": "2026-12-23",
-      "location": "Beanup, Funchal",
+      "location": "Farmers' Market, Funchal",
       "url": "",
       "event_type": "festival",
-      "time": "00:00",
+      "time": "20:00",
       "price": "Free",
-      "organizer": "Beanup Specialty Coffee - Brunch - Dinner",
-      "category": "festival"
+      "organizer": "Município do Funchal",
+      "category": "market"
     },
     {
       "mode": "festivals",
@@ -1735,6 +1795,18 @@
       "price": "Free",
       "organizer": "Beanup Specialty Coffee - Brunch - Dinner",
       "category": "concert"
+    },
+    {
+      "mode": "festivals",
+      "name": "Christmas in Camacha",
+      "date": "2026-12-25",
+      "location": "Igreja Paroquial da Camacha, Santa Cruz",
+      "url": "",
+      "event_type": "festival",
+      "time": "00:00",
+      "price": "Free",
+      "organizer": "Casa do Povo da Camacha",
+      "category": "festival"
     },
     {
       "mode": "festivals",
@@ -1762,6 +1834,30 @@
     },
     {
       "mode": "festivals",
+      "name": "O Caminho de Uma Mãe (1958)",
+      "date": "2026-12-26",
+      "location": "Cinemas NOS Fórum Madeira, Funchal",
+      "url": "",
+      "event_type": "festival",
+      "time": "21:00",
+      "price": "Free",
+      "organizer": "Screenings Funchal",
+      "category": "cinema"
+    },
+    {
+      "mode": "festivals",
+      "name": "Born to Shine and Christmas Street Entertainment",
+      "date": "2026-12-27",
+      "location": "Natural pools, Espaço Multiusos do Porto Moniz",
+      "url": "",
+      "event_type": "festival",
+      "time": "12:00",
+      "price": "Free",
+      "organizer": "Município do Porto Moniz",
+      "category": "concert"
+    },
+    {
+      "mode": "festivals",
       "name": "Christmas in Câmara de Lobos",
       "date": "2026-12-27",
       "location": "Estreito, Quinta Grande, Jardim da Serra, Curral das Freiras, Praça da Autonomia, Câmara de Lobos",
@@ -1786,6 +1882,18 @@
     },
     {
       "mode": "festivals",
+      "name": "Especial 20 Anos, 4LITRO",
+      "date": "2026-12-27",
+      "location": "Pavilhão Gimnodesportivo dos Prazeres, Calheta",
+      "url": "",
+      "event_type": "festival",
+      "time": "20:00",
+      "price": "€12.89",
+      "organizer": "4litro Cultural Association",
+      "category": "theatre"
+    },
+    {
+      "mode": "festivals",
       "name": "Rota dos Presépios 2026",
       "date": "2026-12-27",
       "location": "Madeira",
@@ -1795,6 +1903,18 @@
       "price": "Free",
       "category": "workshop",
       "about": "A Junta de Freguesia do Seixal convida toda a população a juntar-se a mais uma edição desta iniciativa, dedicada à magia do Natal, e à descoberta das tradições. Dia 27 de dezembro | 14h00 Saída Junto à Igreja do Seixal."
+    },
+    {
+      "mode": "festivals",
+      "name": "Christmas in Camacha",
+      "date": "2026-12-28",
+      "location": "Igreja Paroquial da Camacha, Santa Cruz",
+      "url": "",
+      "event_type": "festival",
+      "time": "19:00",
+      "price": "Free",
+      "organizer": "Casa do Povo da Camacha",
+      "category": "festival"
     },
     {
       "mode": "festivals",
@@ -1874,6 +1994,18 @@
         ],
         "source": "lap2go"
       }
+    },
+    {
+      "mode": "festivals",
+      "name": "Christmas Street Entertainment",
+      "date": "2026-12-29",
+      "location": "Piscinas Naturais do Porto Moniz",
+      "url": "",
+      "event_type": "festival",
+      "time": "12:00",
+      "price": "Free",
+      "organizer": "Município do Porto Moniz",
+      "category": "festival"
     },
     {
       "mode": "festivals",
@@ -2012,6 +2144,18 @@
     },
     {
       "mode": "festivals",
+      "name": "Christmas Street Entertainment",
+      "date": "2027-01-02",
+      "location": "Piscinas Naturais do Porto Moniz",
+      "url": "",
+      "event_type": "festival",
+      "time": "12:00",
+      "price": "Free",
+      "organizer": "Município do Porto Moniz",
+      "category": "festival"
+    },
+    {
+      "mode": "festivals",
       "name": "Christmas in Câmara de Lobos",
       "date": "2027-01-02",
       "location": "PC da Autonomia, Câmara de Lobos",
@@ -2024,6 +2168,18 @@
     },
     {
       "mode": "festivals",
+      "name": "Christmas in Camacha",
+      "date": "2027-01-03",
+      "location": "Largo da Achada, Santa Cruz",
+      "url": "",
+      "event_type": "festival",
+      "time": "09:00",
+      "price": "Free",
+      "organizer": "Casa do Povo da Camacha",
+      "category": "festival"
+    },
+    {
+      "mode": "festivals",
       "name": "Christmas in Santana",
       "date": "2027-01-03",
       "location": "Praça da Cidade, Santana",
@@ -2032,6 +2188,18 @@
       "time": "10:00",
       "price": "Free",
       "organizer": "Município de Santana",
+      "category": "festival"
+    },
+    {
+      "mode": "festivals",
+      "name": "Nativity Scene Competition Awards and Street Entertainment",
+      "date": "2027-01-03",
+      "location": "Natural pools, Espaço Multiusos do Porto Moniz",
+      "url": "",
+      "event_type": "festival",
+      "time": "12:00",
+      "price": "Free",
+      "organizer": "Município do Porto Moniz",
       "category": "festival"
     },
     {
@@ -2054,6 +2222,18 @@
       "organizer": "Direção Regional da Cultura da Madeira",
       "category": "arraial",
       "about": "A edição de 2027 do “Cantar dos Reis” contará com a participação das Casa do Povo da Tábua, Casa do Povo da Ponta Delgada, Casa do Povo de Gaula, Casa do Povo de Santa Cruz, Casa do Povo de São Roque do Faial, Casa do Povo da Serra de…"
+    },
+    {
+      "mode": "festivals",
+      "name": "Cantar dos Reis, Three Kings Singing",
+      "date": "2027-01-05",
+      "location": "Câmara Municipal do Porto Moniz",
+      "url": "",
+      "event_type": "festival",
+      "time": "15:00",
+      "price": "Free",
+      "organizer": "Município do Porto Moniz",
+      "category": "folklore"
     },
     {
       "mode": "festivals",
@@ -2224,6 +2404,15 @@
       "price": "€20",
       "organizer": "Orquestra Clássica da Madeira",
       "category": "concert"
+    },
+    {
+      "mode": "festivals",
+      "name": "ESPAÇO MULTIUSOS PORTO MONIZ",
+      "date": "2027-01-23",
+      "location": "Porto Moniz",
+      "url": "https://t.me/festas_madeira/2851",
+      "event_type": "festival",
+      "category": "sport"
     },
     {
       "mode": "festivals",
@@ -3068,6 +3257,14 @@
       "location": "Madeira",
       "url": "https://atletismodamadeira.pt/wp-content/uploads/2026/11/MC-27_Quadro.pdf",
       "event_type": "running"
+    },
+    {
+      "mode": "swim",
+      "name": "Madeira SwimRun",
+      "date": "2027-09-05",
+      "location": "Machico, Madeira",
+      "url": "https://www.swimrunportugal.com/madeira",
+      "event_type": "swimrun"
     },
     {
       "mode": "road",

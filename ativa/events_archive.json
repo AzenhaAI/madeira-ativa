@@ -1,7 +1,7 @@
 {
   "note": "Past events — preserved so history is never lost on rebuild",
-  "generated_at": "2026-12-06",
-  "count": 3912,
+  "generated_at": "2026-12-08",
+  "count": 4048,
   "events": [
     {
       "mode": "trail",
@@ -165,9 +165,33 @@
     },
     {
       "mode": "trail",
+      "name": "Orientação: MOF: Sprint noturno (Pedestre)",
+      "date": "2026-01-08",
+      "location": "Madeira",
+      "url": "https://aoram.pt/calendario/",
+      "event_type": "orienteering"
+    },
+    {
+      "mode": "trail",
+      "name": "Orientação: MOF: Floresta (Extra)",
+      "date": "2026-01-09",
+      "location": "Madeira",
+      "url": "https://aoram.pt/calendario/",
+      "event_type": "orienteering"
+    },
+    {
+      "mode": "trail",
       "name": "Orientação: MOF: Sprint - Machico (noturno) (Urbana)",
       "date": "2026-01-09",
       "location": "Machico",
+      "url": "https://aoram.pt/calendario/",
+      "event_type": "orienteering"
+    },
+    {
+      "mode": "trail",
+      "name": "Orientação: MOF: Sprint noturno (Pedestre)",
+      "date": "2026-01-09",
+      "location": "Madeira",
       "url": "https://aoram.pt/calendario/",
       "event_type": "orienteering"
     },
@@ -192,6 +216,14 @@
       "name": "Orientação: MOF: Distância Sprint WRE - Camacha (Extra)",
       "date": "2026-01-10",
       "location": "Camacha",
+      "url": "https://aoram.pt/calendario/",
+      "event_type": "orienteering"
+    },
+    {
+      "mode": "trail",
+      "name": "Orientação: MOF: Floresta (Extra)",
+      "date": "2026-01-10",
+      "location": "Madeira",
       "url": "https://aoram.pt/calendario/",
       "event_type": "orienteering"
     },
@@ -266,6 +298,22 @@
       "location": "Madeira",
       "url": "https://triatlomadeira.com/2026/01/start-list-duatlo-madalena-do-mar-ponta-do-sol-2026/",
       "event_type": "triathlon"
+    },
+    {
+      "mode": "trail",
+      "name": "Orientação: Troféu Ori Santa Cruz (Extra)",
+      "date": "2026-01-23",
+      "location": "Santa Cruz",
+      "url": "https://aoram.pt/calendario/",
+      "event_type": "orienteering"
+    },
+    {
+      "mode": "trail",
+      "name": "Orientação: Troféu Ori Santa Cruz (Pedestre)",
+      "date": "2026-01-24",
+      "location": "Santa Cruz",
+      "url": "https://aoram.pt/calendario/",
+      "event_type": "orienteering"
     },
     {
       "mode": "trail",
@@ -380,6 +428,14 @@
       "event_type": "festival"
     },
     {
+      "mode": "trail",
+      "name": "Orientação: Oritoiça: Achada do Loural (Pedestre)",
+      "date": "2026-02-21",
+      "location": "Madeira",
+      "url": "https://aoram.pt/calendario/",
+      "event_type": "orienteering"
+    },
+    {
       "mode": "road",
       "name": "Estafeta Camara de Lobos - Funchal (9.4 km)",
       "date": "2026-02-22",
@@ -404,12 +460,28 @@
       "event_type": "triathlon"
     },
     {
+      "mode": "trail",
+      "name": "Orientação: Ori Porto Santo (Extra)",
+      "date": "2026-02-27",
+      "location": "Porto Santo",
+      "url": "https://aoram.pt/calendario/",
+      "event_type": "orienteering"
+    },
+    {
       "mode": "road",
       "name": "Quilometro Jovem (1.000 m)",
       "date": "2026-02-28",
       "location": "Madeira",
       "url": "https://atletismodamadeira.pt/wp-content/uploads/2026/05/MC-26_Quadro-v14.pdf",
       "event_type": "road_run"
+    },
+    {
+      "mode": "trail",
+      "name": "Orientação: Ori Porto Santo (Extra)",
+      "date": "2026-02-28",
+      "location": "Porto Santo",
+      "url": "https://aoram.pt/calendario/",
+      "event_type": "orienteering"
     },
     {
       "mode": "trail",
@@ -516,6 +588,14 @@
       "event_type": "triathlon"
     },
     {
+      "mode": "trail",
+      "name": "Orientação: Troféu de Orientação da Floresta (Extra)",
+      "date": "2026-03-21",
+      "location": "Madeira",
+      "url": "https://aoram.pt/calendario/",
+      "event_type": "orienteering"
+    },
+    {
       "mode": "swim",
       "name": "Aquatlo Nacional Santa Cruz – Magda Dias 2026",
       "date": "2026-03-23",
@@ -604,12 +684,36 @@
       "event_type": "orienteering"
     },
     {
+      "mode": "trail",
+      "name": "Orientação: Orientação Madalena do Mar (Pedestre)",
+      "date": "2026-04-03",
+      "location": "Madeira",
+      "url": "https://aoram.pt/calendario/",
+      "event_type": "orienteering"
+    },
+    {
+      "mode": "trail",
+      "name": "Orientação: Orientação Seixal (Urbana)",
+      "date": "2026-04-04",
+      "location": "Madeira",
+      "url": "https://aoram.pt/calendario/",
+      "event_type": "orienteering"
+    },
+    {
       "mode": "swim",
       "name": "Filipa Jesus e Guilherme Neves brilham e vencem o Nacional de Aquatlo em Santa Cruz",
       "date": "2026-04-07",
       "location": "Machico",
       "url": "https://triatlomadeira.com/2026/04/filipa-jesus-e-guilherme-neves-brilham-e-vencem-o-nacional-de-aquatlo-em-santa-cruz/",
       "event_type": "triathlon"
+    },
+    {
+      "mode": "trail",
+      "name": "Orientação: 0 Orientação Vila da Ribeira Brava (Pedestre)",
+      "date": "2026-04-10",
+      "location": "Ribeira Brava",
+      "url": "https://aoram.pt/calendario/",
+      "event_type": "orienteering"
     },
     {
       "mode": "trail",
@@ -764,6 +868,14 @@
       "event_type": ""
     },
     {
+      "mode": "trail",
+      "name": "Orientação: I Troféu Orinorte (Pedestre)",
+      "date": "2026-05-01",
+      "location": "Madeira",
+      "url": "https://aoram.pt/calendario/",
+      "event_type": "orienteering"
+    },
+    {
       "mode": "cycling",
       "name": "Aquabike do Porto Moniz",
       "date": "2026-05-02",
@@ -860,6 +972,14 @@
       "event_type": "trail"
     },
     {
+      "mode": "trail",
+      "name": "Orientação: III Orientação Madeira Shopping (Pedestre)",
+      "date": "2026-05-09",
+      "location": "Madeira",
+      "url": "https://aoram.pt/calendario/",
+      "event_type": "orienteering"
+    },
+    {
       "mode": "road",
       "name": "Caminho de Ferro (1/2.5/3.9 km)",
       "date": "2026-05-10",
@@ -895,6 +1015,14 @@
       "date": "2026-05-15",
       "location": "Centro do Canico, Santa Cruz",
       "url": "https://www.jf-canico.pt/autarquia/noticias/523-festa_da_cebola_2026"
+    },
+    {
+      "mode": "trail",
+      "name": "Orientação: Orientação Cidade de Santana (Pedestre)",
+      "date": "2026-05-15",
+      "location": "Santana",
+      "url": "https://aoram.pt/calendario/",
+      "event_type": "orienteering"
     },
     {
       "mode": "kids",
@@ -1072,11 +1200,27 @@
       "url": "https://fpacompeticoes.pt/"
     },
     {
+      "mode": "trail",
+      "name": "Orientação: Oritoiça: Achadas da Cruz (Pedestre)",
+      "date": "2026-05-27",
+      "location": "Madeira",
+      "url": "https://aoram.pt/calendario/",
+      "event_type": "orienteering"
+    },
+    {
       "mode": "festivals",
       "name": "[Fest] Exhibition AQVA e AGUA. Sobre Aquedutos",
       "date": "2026-05-29",
       "location": "Centro Cultural e de Congressos do Porto Santo",
       "url": "https://cultura.madeira.gov.pt/in%C3%ADcio/a-saber/agenda-cultural.html"
+    },
+    {
+      "mode": "trail",
+      "name": "Orientação: Rogaine da Santa (Urbana)",
+      "date": "2026-05-29",
+      "location": "Madeira",
+      "url": "https://aoram.pt/calendario/",
+      "event_type": "orienteering"
     },
     {
       "mode": "kids",
@@ -1663,6 +1807,14 @@
       "date": "2026-06-10",
       "location": "Madeira",
       "url": "https://atletismodamadeira.pt/wp-content/uploads/2026/05/MC-26_Quadro-v14.pdf"
+    },
+    {
+      "mode": "trail",
+      "name": "Orientação: Orientação Floresta CAM (Extra)",
+      "date": "2026-06-10",
+      "location": "Madeira",
+      "url": "https://aoram.pt/calendario/",
+      "event_type": "orienteering"
     },
     {
       "mode": "trail",
@@ -2275,6 +2427,14 @@
       "url": "https://fpacompeticoes.pt/"
     },
     {
+      "mode": "trail",
+      "name": "Orientação: Orientação Aventura Santa Cruz (Urbana)",
+      "date": "2026-06-19",
+      "location": "Santa Cruz",
+      "url": "https://aoram.pt/calendario/",
+      "event_type": "orienteering"
+    },
+    {
       "mode": "festivals",
       "name": "Atlantic Fireworks Contest",
       "date": "2026-06-20",
@@ -2377,6 +2537,14 @@
       "name": "Orientação: Orientação Aventura Santana (Rogaine)",
       "date": "2026-06-20",
       "location": "Santana",
+      "url": "https://aoram.pt/calendario/",
+      "event_type": "orienteering"
+    },
+    {
+      "mode": "trail",
+      "name": "Orientação: TOM (Rogaine)",
+      "date": "2026-06-20",
+      "location": "Madeira",
       "url": "https://aoram.pt/calendario/",
       "event_type": "orienteering"
     },
@@ -2614,6 +2782,14 @@
       "location": "Canico, Madeira",
       "url": "https://lap2go.com/pt/event/cristo-rei-trail-2026",
       "event_type": "trail"
+    },
+    {
+      "mode": "trail",
+      "name": "Orientação: Orientação Calheta (Pedestre)",
+      "date": "2026-06-27",
+      "location": "Calheta",
+      "url": "https://aoram.pt/calendario/",
+      "event_type": "orienteering"
     },
     {
       "mode": "trail",
@@ -3037,6 +3213,14 @@
       "url": "https://acmadeira.pt/wp-content/uploads/2026/03/Calendario-Atividades-11_03_2026.pdf"
     },
     {
+      "mode": "trail",
+      "name": "Orientação: 7 Orientação Funchal (Pedestre)",
+      "date": "2026-07-17",
+      "location": "Funchal",
+      "url": "https://aoram.pt/calendario/",
+      "event_type": "orienteering"
+    },
+    {
       "mode": "festivals",
       "name": "[Fest] OCM Season Closing Concert",
       "date": "2026-07-18",
@@ -3183,6 +3367,14 @@
       "url": "https://www.trail-natura.com/"
     },
     {
+      "mode": "trail",
+      "name": "Orientação: MOSS 2027 (Rogaine)",
+      "date": "2026-07-24",
+      "location": "Madeira",
+      "url": "https://aoram.pt/calendario/",
+      "event_type": "orienteering"
+    },
+    {
       "mode": "festivals",
       "name": "Classics at Magnolia",
       "date": "2026-07-25",
@@ -3200,6 +3392,14 @@
     {
       "mode": "trail",
       "name": "Orientação: MOSS (Extra) (25/07-26/07)",
+      "date": "2026-07-25",
+      "location": "Madeira",
+      "url": "https://aoram.pt/calendario/",
+      "event_type": "orienteering"
+    },
+    {
+      "mode": "trail",
+      "name": "Orientação: MOSS 2027 (Rogaine)",
       "date": "2026-07-25",
       "location": "Madeira",
       "url": "https://aoram.pt/calendario/",
@@ -5116,6 +5316,14 @@
     },
     {
       "mode": "trail",
+      "name": "Orientação: Rogaine Machico (Urbana)",
+      "date": "2026-09-05",
+      "location": "Machico",
+      "url": "https://aoram.pt/calendario/",
+      "event_type": "orienteering"
+    },
+    {
+      "mode": "trail",
       "name": "Run Up 158 (350 m, +30 m)",
       "date": "2026-09-05",
       "location": "Funchal, Madeira",
@@ -6353,6 +6561,14 @@
       "location": "Instituto do Vinho da Madeira",
       "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/nostalgic-madeira-music",
       "event_type": "festival"
+    },
+    {
+      "mode": "trail",
+      "name": "Orientação: Rogaine CDEFF (Urbana)",
+      "date": "2026-09-11",
+      "location": "Madeira",
+      "url": "https://aoram.pt/calendario/",
+      "event_type": "orienteering"
     },
     {
       "mode": "festivals",
@@ -10495,6 +10711,14 @@
       "category": "dance"
     },
     {
+      "mode": "trail",
+      "name": "Orientação: 5 V Ori das Vinhas (Pedestre)",
+      "date": "2026-09-25",
+      "location": "Madeira",
+      "url": "https://aoram.pt/calendario/",
+      "event_type": "orienteering"
+    },
+    {
       "mode": "festivals",
       "name": "\"Bordado da Madeira\"",
       "date": "2026-09-26",
@@ -11095,6 +11319,14 @@
       "location": "Funchal (RG3)",
       "url": "https://fpacompeticoes.pt/",
       "event_type": "running"
+    },
+    {
+      "mode": "trail",
+      "name": "Orientação: Orientação Câmara de Lobos (Pedestre)",
+      "date": "2026-09-26",
+      "location": "Câmara de Lobos",
+      "url": "https://aoram.pt/calendario/",
+      "event_type": "orienteering"
     },
     {
       "mode": "cycling",
@@ -13431,6 +13663,14 @@
     },
     {
       "mode": "trail",
+      "name": "Orientação: XXXIII Troféu Orientação CAMadeira (Extra)",
+      "date": "2026-10-03",
+      "location": "Madeira",
+      "url": "https://aoram.pt/calendario/",
+      "event_type": "orienteering"
+    },
+    {
+      "mode": "trail",
       "name": "Ultra Madeira",
       "date": "2026-10-03",
       "location": "Madeira",
@@ -14177,6 +14417,14 @@
       "location": "Machico",
       "url": "https://triatlomadeira.com/2026/10/ilha-dourada-recebeu-ultimo-triatlo-da-epoca-2026/",
       "event_type": "triathlon"
+    },
+    {
+      "mode": "trail",
+      "name": "Orientação: Troféu Pedro Gonçalo (Pedestre)",
+      "date": "2026-10-05",
+      "location": "Madeira",
+      "url": "https://aoram.pt/calendario/",
+      "event_type": "orienteering"
     },
     {
       "mode": "festivals",
@@ -15506,6 +15754,14 @@
       "price": "€40",
       "organizer": "Madeira Nature Festival",
       "category": "sport"
+    },
+    {
+      "mode": "trail",
+      "name": "Orientação: Rogaine Curral das Freiras (Urbana)",
+      "date": "2026-10-09",
+      "location": "Madeira",
+      "url": "https://aoram.pt/calendario/",
+      "event_type": "orienteering"
     },
     {
       "mode": "festivals",
@@ -19015,6 +19271,14 @@
       "name": "Orientação: I Rogaine do Estreito (Rogaine)",
       "date": "2026-10-17",
       "location": "Estreito de Câmara de Lobos",
+      "url": "https://aoram.pt/calendario/",
+      "event_type": "orienteering"
+    },
+    {
+      "mode": "trail",
+      "name": "Orientação: Troféu de Orientação São Vicente (Pedestre)",
+      "date": "2026-10-17",
+      "location": "São Vicente",
       "url": "https://aoram.pt/calendario/",
       "event_type": "orienteering"
     },
@@ -23573,6 +23837,14 @@
       "about": "O Museu Etnográfico da Madeira inaugura, dia 29 de outubro, a exposição temporária “Rituais de Passagem: A MORTE”."
     },
     {
+      "mode": "trail",
+      "name": "Orientação: GOW 2027 - Orientação Ribeira Seca (Extra)",
+      "date": "2026-10-30",
+      "location": "Madeira",
+      "url": "https://aoram.pt/calendario/",
+      "event_type": "orienteering"
+    },
+    {
       "mode": "cycling",
       "name": "Halloween Cycling Marathon",
       "date": "2026-10-31",
@@ -24305,6 +24577,14 @@
     },
     {
       "mode": "trail",
+      "name": "Orientação: GOW 2027 - Orientação Caniço (Pedestre)",
+      "date": "2026-10-31",
+      "location": "Madeira",
+      "url": "https://aoram.pt/calendario/",
+      "event_type": "orienteering"
+    },
+    {
+      "mode": "trail",
       "name": "Orientação: Vila Ponta do Sol (noturno) (Urbana)",
       "date": "2026-10-31",
       "location": "Ponta do Sol",
@@ -24595,6 +24875,14 @@
       "name": "Orientação: Floresta Poiso (Pedestre)",
       "date": "2026-11-01",
       "location": "Poiso",
+      "url": "https://aoram.pt/calendario/",
+      "event_type": "orienteering"
+    },
+    {
+      "mode": "trail",
+      "name": "Orientação: GOW 2027 - Orientação Chão da Ribeira (Pedestre)",
+      "date": "2026-11-01",
+      "location": "Madeira",
       "url": "https://aoram.pt/calendario/",
       "event_type": "orienteering"
     },
@@ -29209,6 +29497,14 @@
     },
     {
       "mode": "trail",
+      "name": "Orientação: 8º Funchal City Race (Pedestre)",
+      "date": "2026-11-14",
+      "location": "Funchal",
+      "url": "https://aoram.pt/calendario/",
+      "event_type": "orienteering"
+    },
+    {
+      "mode": "trail",
       "name": "Orientação: Sprint Jardim do Mar (Urbana)",
       "date": "2026-11-14",
       "location": "Jardim do Mar, Calheta",
@@ -31432,6 +31728,22 @@
       "category": "sport"
     },
     {
+      "mode": "trail",
+      "name": "Orientação: Ribeira Brava Ori-Valley (Noturna) (Pedestre)",
+      "date": "2026-11-20",
+      "location": "Ribeira Brava",
+      "url": "https://aoram.pt/calendario/",
+      "event_type": "orienteering"
+    },
+    {
+      "mode": "trail",
+      "name": "Orientação: Ribeira Brava Ori-Valley (Rogaine)",
+      "date": "2026-11-20",
+      "location": "Ribeira Brava",
+      "url": "https://aoram.pt/calendario/",
+      "event_type": "orienteering"
+    },
+    {
       "mode": "cycling",
       "name": "Fun Athletics - sub-12 - 1º encontro",
       "date": "2026-11-21",
@@ -31967,6 +32279,14 @@
       "location": "Madeira",
       "url": "https://atletismodamadeira.pt/wp-content/uploads/2026/11/MC-27_Quadro.pdf",
       "event_type": "road_run"
+    },
+    {
+      "mode": "trail",
+      "name": "Orientação: Campeonato Nacional Sprint Relay (Rogaine)",
+      "date": "2026-11-21",
+      "location": "Madeira",
+      "url": "https://aoram.pt/calendario/",
+      "event_type": "orienteering"
     },
     {
       "mode": "festivals",
@@ -34756,6 +35076,14 @@
       "event_type": "orienteering"
     },
     {
+      "mode": "trail",
+      "name": "Orientação: Orientação Vila do Caniçal (Pedestre)",
+      "date": "2026-11-28",
+      "location": "Caniçal, Machico",
+      "url": "https://aoram.pt/calendario/",
+      "event_type": "orienteering"
+    },
+    {
       "mode": "festivals",
       "name": "\"31 de Fevereiro com a Ribeira Seca - II\"",
       "date": "2026-11-29",
@@ -35927,6 +36255,14 @@
       "location": "Madeira",
       "url": "https://atletismodamadeira.pt/wp-content/uploads/2026/11/MC-27_Quadro.pdf",
       "event_type": "road_run"
+    },
+    {
+      "mode": "trail",
+      "name": "Orientação: Ori Stº. António (Pedestre)",
+      "date": "2026-12-01",
+      "location": "Madeira",
+      "url": "https://aoram.pt/calendario/",
+      "event_type": "orienteering"
     },
     {
       "mode": "festivals",
@@ -37898,6 +38234,14 @@
     },
     {
       "mode": "pro",
+      "name": "Campeonatos Regionais de Provas Combinadas de Inverno",
+      "date": "2026-12-05",
+      "location": "Câmara de Lobos – Estádio, Sítio do Carmo, Câmara de Lobos, Madeira, 9300, Portugal",
+      "url": "https://atletismodamadeira.pt/event/campeonatos-regionais-de-provas-combinadas-de-inverno/",
+      "event_type": "running"
+    },
+    {
+      "mode": "pro",
       "name": "Grande Prémio de Natal",
       "date": "2026-12-05",
       "location": "Machico, Portugal",
@@ -37930,6 +38274,1053 @@
       "time": "17:00",
       "price": "Free",
       "organizer": "Câmara Municipal de Machico",
+      "category": "sport"
+    },
+    {
+      "mode": "cycling",
+      "name": "Avalanche Raposeira, 18th Edition",
+      "date": "2026-12-06",
+      "location": "Fajã da Ovelha, Calheta",
+      "url": "",
+      "event_type": "cycling",
+      "time": "08:00",
+      "price": "€25",
+      "organizer": "Associação de Ciclismo da Madeira",
+      "category": "sport"
+    },
+    {
+      "mode": "festivals",
+      "name": "\"31 de Fevereiro com a Ribeira Seca - II\"",
+      "date": "2026-12-06",
+      "location": "Casa da Cultura de Santa Cruz",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/exposicoes/31-de-fevereiro-com-a-ribeira-seca-ii",
+      "event_type": "festival",
+      "category": "exhibition",
+      "date_end": "2027-01-09",
+      "about": "Do artista Rigo 23. Exposição organizada em co-autoria com um grupo de artistas, activistas e académicos madeirenses."
+    },
+    {
+      "mode": "festivals",
+      "name": "\"A Festa\" em Câmara de Lobos",
+      "date": "2026-12-06",
+      "location": "Madeira",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/outros-eventos/a-festa-em-camara-de-lobos",
+      "event_type": "festival",
+      "category": "culture",
+      "date_end": "2027-01-17",
+      "about": "As festividades de Natal em Câmara de Lobos começam a 28 de novembro, com a inauguração das tradicionais iluminações natalícias e um espetáculo pirotécnico."
+    },
+    {
+      "mode": "festivals",
+      "name": "\"Dear Lourdes,\"",
+      "date": "2026-12-06",
+      "location": "Galeria Tratuário",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/exposicoes/dear-lourdes",
+      "event_type": "festival",
+      "category": "exhibition",
+      "date_end": "2027-01-08",
+      "about": "A Galeria Tratuário apresenta \"Dear Lourdes,\" uma exposição de Leah Singer e Lee Ranaldo, que nasce da descoberta de afinidades inesperadas entre as suas práticas artísticas e a obra da artista madeirense Lourdes de Castro."
+    },
+    {
+      "mode": "festivals",
+      "name": "\"Imagens e Memórias do Porto Santo\"",
+      "date": "2026-12-06",
+      "location": "Câmara Municipal do Porto Santo",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/exposicoes/imagens-e-memorias-do-porto-santo",
+      "event_type": "festival",
+      "price": "Free",
+      "category": "exhibition",
+      "date_end": "2026-12-31",
+      "about": "A mostra reúne mais de 130 fotografias antigas que retratam quase um século da história e do quotidiano da \"ilha dourada\". Os registos abrangem um período que vai desde o final do século XIX até à década de 1970. Entrada livre"
+    },
+    {
+      "mode": "festivals",
+      "name": "\"Mudar a Escola para Mudar o Mundo\"",
+      "date": "2026-12-06",
+      "location": "PORTA 33",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/exposicoes/mudar-a-escola-para-mudar-o-mundo",
+      "event_type": "festival",
+      "category": "exhibition",
+      "date_end": "2027-03-06",
+      "about": "Projeto artístico-pedagógico desenvolvido por Carlos Bunga e Ainhoa González, em colaboração com a Porta 33."
+    },
+    {
+      "mode": "festivals",
+      "name": "\"O Caminho nas Águas. Depois da Última Ceia\"",
+      "date": "2026-12-06",
+      "location": "Núcleo Histórico de Santo Amaro - Torre do Capitão",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/exposicoes/o-caminho-nas-aguas-depois-da-ultima-ceia",
+      "event_type": "festival",
+      "category": "exhibition",
+      "date_end": "2027-01-30",
+      "about": "Da artista Carla Cabral. Curadoria: Márcia de Sousa. Ciclo dedicado à arte contemporânea com a chancela do MUDAS.Museu de Arte Contemporânea da Madeira."
+    },
+    {
+      "mode": "festivals",
+      "name": "\"Outra Vez Alice Que Chatice\"",
+      "date": "2026-12-06",
+      "location": "Cine Teatro de Santo António",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/teatro/outra-vez-alice-que-chatice",
+      "event_type": "festival",
+      "category": "theatre",
+      "date_end": "2026-12-27",
+      "about": "165.ª Produção da Associação Teatro Experimental do Funchal - ATEF. Encenação: Zacarias Gomes. Um espetáculo pensado especialmente para um público mais jovem. destinada a todo o público que se atreve a questionar o mundo."
+    },
+    {
+      "mode": "festivals",
+      "name": "\"Profundo: Light, Layer, & Form\"",
+      "date": "2026-12-06",
+      "location": "Galeria Restock",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/exposicoes/profundo-light-layer-form",
+      "event_type": "festival",
+      "category": "exhibition",
+      "date_end": "2027-01-05",
+      "about": "De Malcom Dare. Indo além da fotografia clássica, os seus mais recentes trabalhos exploram a construção física e visual da profundidade, desafiando as fronteiras entre imagem, pintura e objeto."
+    },
+    {
+      "mode": "festivals",
+      "name": "\"Traços de Silêncio\"",
+      "date": "2026-12-06",
+      "location": "Museu de Arte Sacra do Funchal",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/exposicoes/tracos-de-silencio",
+      "event_type": "festival",
+      "category": "exhibition",
+      "date_end": "2027-01-30",
+      "about": "A mostra propõe um diálogo entre os desenhos de Ricardo Veloza e de Margarida Lemos Gomes, e as obras que integram a coleção do Museu de Arte Sacra do Funchal (MASF). Curadoria: Diogo Goes."
+    },
+    {
+      "mode": "festivals",
+      "name": "Aldeia Etnográfica",
+      "date": "2026-12-06",
+      "location": "Largo da Restauração, Funchal",
+      "url": "https://eventsmadeira.com/evento/aldeia-etnografica/",
+      "event_type": "festival",
+      "category": "folklore",
+      "date_end": "2027-01-10",
+      "about": "No Largo da Restauração, a Aldeia Etnográfica recria uma aldeia tradicional madeirense, dando a conhecer costumes e tradições das, através da gastronomia, do artesanato e do folclore. Entre antiguidades e réplicas de objetos ligados às…"
+    },
+    {
+      "mode": "festivals",
+      "name": "Aldeia de Natal",
+      "date": "2026-12-06",
+      "location": "Praça do Municipio, Funchal",
+      "url": "https://eventsmadeira.com/evento/aldeia-de-natal/",
+      "event_type": "festival",
+      "time": "16:00",
+      "price": "Free",
+      "organizer": "Município da Ponta do Sol",
+      "category": "family",
+      "date_end": "2027-01-06",
+      "about": "A Praça do Município fica inteiramente dedicada aos mais novos e às famílias e desenvolve uma panóplia de atividades, onde se proporcionam momentos de diversão e alegria, recriando todo o espírito e a envolvência natalícia. A Aldeia Natal…"
+    },
+    {
+      "mode": "festivals",
+      "name": "Casa da Cultura de Câmara de Lobos celebra 25 anos com concerto comemorativo",
+      "date": "2026-12-06",
+      "location": "Casa da Cultura de Câmara de Lobos",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/casa-da-cultura-de-camara-de-lobos-celebra-25-anos-com-concerto-comemorativo",
+      "event_type": "festival",
+      "time": "09:30",
+      "price": "Free",
+      "organizer": "Câmara Municipal de Câmara de Lobos",
+      "category": "concert",
+      "about": "A Casa da Cultura de Câmara de Lobos assinala, no dia 6 de dezembro, 25 anos de atividade ao serviço da cultura e da comunidade."
+    },
+    {
+      "mode": "festivals",
+      "name": "Christmas Lunch & Paint",
+      "date": "2026-12-06",
+      "location": "Terracotta ceramic cafe brunch&speacialty Coffe, Funchal",
+      "url": "",
+      "event_type": "festival",
+      "time": "13:00",
+      "price": "Free",
+      "organizer": "Terracotta Ceramic Cafe",
+      "category": "workshop"
+    },
+    {
+      "mode": "festivals",
+      "name": "Christmas in Estreito de Câmara de Lobos",
+      "date": "2026-12-06",
+      "location": "Igreja de Nossa Senhora do Bom Sucesso, Câmara de Lobos",
+      "url": "",
+      "event_type": "festival",
+      "time": "09:30",
+      "price": "Free",
+      "organizer": "Junta de Freguesia de Câmara de Lobos",
+      "category": "festival"
+    },
+    {
+      "mode": "festivals",
+      "name": "Christmas in Santana",
+      "date": "2026-12-06",
+      "location": "Igreja de São Roque do Faial, Praça da Cidade, Santana",
+      "url": "",
+      "event_type": "festival",
+      "time": "10:00",
+      "price": "Free",
+      "organizer": "Município de Santana",
+      "category": "festival"
+    },
+    {
+      "mode": "festivals",
+      "name": "Ciclo de Concertos – Escola das Artes da Madeira",
+      "date": "2026-12-06",
+      "location": "Salão Nobre do Conservatório - Escola Profissional das Artes da Madeira, Funchal",
+      "url": "https://eventsmadeira.com/evento/ciclo-de-concertos-escola-das-artes-da-madeira/",
+      "event_type": "festival",
+      "category": "concert",
+      "date_end": "2026-12-18",
+      "about": "O Conservatório – Escola das Artes da Madeira, Eng.º Luiz Peter Clode, retoma o Ciclo de Concertos para o ano letivo 2026/2027. Este ciclo conta com uma série de atuações protagonizadas pelos alunos dos Cursos Profissionais de…"
+    },
+    {
+      "mode": "festivals",
+      "name": "Coletiva na Galeria ESPAÇOMAR",
+      "date": "2026-12-06",
+      "location": "Galeria Espaçomar - Escola Básica Secundária Gonçalves Zarco (EBSGZ)",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/exposicoes/pequenos-rumores-na-casa-dos-passaros",
+      "event_type": "festival",
+      "category": "exhibition",
+      "date_end": "2027-02-12",
+      "about": "A Galeria espaçomar, reabre as suas portas com a inauguração da exposição \"Pequenos.Rumores.Na.Casa.Dos.Pássaros\". Uma mostra que reúne cerca de 54 obras de mais de 20 artistas, com direção artística de Paulo Sérgio BEJu."
+    },
+    {
+      "mode": "festivals",
+      "name": "Concerto \"A História do Natal Coral\"",
+      "date": "2026-12-06",
+      "location": "Museu de Arte Sacra do Funchal",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/concerto-a-historia-do-natal-coral",
+      "event_type": "festival",
+      "time": "18:00",
+      "price": "€21.48",
+      "organizer": "Associação dos Amigos do Conservatório de Música da Madeira",
+      "category": "concert",
+      "about": "Com o subtítulo \"Da história até aos clássicos de sempre\", o concerto tem início, com aquela que é considerada a primeira composição associada ao Natal: a sequência medieval “Laetabundus”."
+    },
+    {
+      "mode": "festivals",
+      "name": "Concertos Semanais da Orquestra de Bandolins",
+      "date": "2026-12-06",
+      "location": "Assembleia Legislativa Regional - Igreja Inglesa, Funchal",
+      "url": "https://eventsmadeira.com/evento/concertos-semanais-da-orquestra-de-bandolins/",
+      "event_type": "festival",
+      "category": "concert",
+      "date_end": "2027-01-27",
+      "about": "Reconhecida como a Orquestra de Bandolins mais antiga e mais jovem da Europa, uma distinção de relevância numa região de excelência no seio da comunidade europeia, a Orquestra de Bandolins da Madeira® apresenta-se na Temporada Artística…"
+    },
+    {
+      "mode": "festivals",
+      "name": "Contact Dance & Body Medicine – Retreat in Nature",
+      "date": "2026-12-06",
+      "location": "Camacha, Santa Cruz",
+      "url": "",
+      "event_type": "festival",
+      "time": "09:00",
+      "price": "€90",
+      "organizer": "Heart of Madeira",
+      "category": "dance"
+    },
+    {
+      "mode": "festivals",
+      "name": "DIREÇÃO ARTÍSTICA: ZÉLIA GOMES PIANO; ROBERT ANDRES",
+      "date": "2026-12-06",
+      "location": "Sé",
+      "url": "https://t.me/festas_madeira/2809",
+      "event_type": "festival",
+      "category": "concert"
+    },
+    {
+      "mode": "festivals",
+      "name": "Espetáculo “A Lâmpada Mágica – Uma História de Natal”",
+      "date": "2026-12-06",
+      "location": "Auditório do Centro de Congressos da Madeira",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/teatro/espetaculo-a-lampada-magica-uma-historia-de-natal",
+      "event_type": "festival",
+      "category": "theatre",
+      "date_end": "2026-12-06",
+      "about": "A co-organização entre o Diário de Notícias da Madeira e a MADS traz ao palco do Centro de Congressos da Madeira, o espetáculo “A Lâmpada Mágica – Uma História de Natal”, nos dias 4 de dezembro às 21h00 e 5 e 6 de dezembro às 18h00."
+    },
+    {
+      "mode": "festivals",
+      "name": "Exposição Waterline",
+      "date": "2026-12-06",
+      "location": "Museu de História Natural, Funchal",
+      "url": "https://eventsmadeira.com/evento/exposicao-waterline/",
+      "event_type": "festival",
+      "category": "exhibition",
+      "date_end": "2028-06-20",
+      "about": "O Museu de História Natural do Funchal acolhe a exposição subordinada ao tema “Waterline” da autoria de Gonçalo Gomes, numa mostra que apresenta imagens inéditas e exclusivas da biodiversidade marinha do arquipélago da Madeira.Esta…"
+    },
+    {
+      "mode": "festivals",
+      "name": "Exposição “Mesas de Natal com Bordado Madeira”",
+      "date": "2026-12-06",
+      "location": "Salão Nobre Teatro Municipal Baltazar Dias, Funchal",
+      "url": "https://eventsmadeira.com/evento/exposicao-mesas-de-natal-com-bordado-madeira-na-fabrica-de-bordados-bordal/",
+      "event_type": "festival",
+      "category": "exhibition",
+      "date_end": "2027-01-04",
+      "about": "A 11.ª edição desta exposição, promovida pela Bordal, volta a inspirar residentes e visitantes para a decoração da mesa de Natal, tendo como elemento central o genuíno Bordado Madeira. No Salão Nobre do Teatro Municipal Baltazar Dias…"
+    },
+    {
+      "mode": "festivals",
+      "name": "Família · Curral Das Freiras",
+      "date": "2026-12-06",
+      "location": "Curral Das Freiras",
+      "url": "https://t.me/festas_madeira/2849",
+      "event_type": "festival",
+      "category": "family"
+    },
+    {
+      "mode": "festivals",
+      "name": "Festas de Natal 2026",
+      "date": "2026-12-06",
+      "location": "Madeira",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/outros-eventos/festas-de-natal-e-fim-de-ano-2026-2027",
+      "event_type": "festival",
+      "category": "arraial",
+      "date_end": "2027-01-10",
+      "about": "O programa das Festas de Natal e de Fim de Ano 2026/2027, tem início no dia 1 de dezembro, pelas 19h00, na Praça do Povo, com a tradicional cerimónia de inauguração da iluminação de Natal, seguida do Concerto das Luzes, que assinala…"
+    },
+    {
+      "mode": "festivals",
+      "name": "Festival · Ponta Do Sol",
+      "date": "2026-12-06",
+      "location": "Ponta Do Sol",
+      "url": "https://t.me/festas_madeira/2846",
+      "event_type": "festival",
+      "category": "festival"
+    },
+    {
+      "mode": "festivals",
+      "name": "Festividades de Natal em Santana",
+      "date": "2026-12-06",
+      "location": "Santana Centro",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/outros-eventos/festividades-de-natal-em-santana",
+      "event_type": "festival",
+      "category": "festival",
+      "date_end": "2027-01-05",
+      "about": "A magia do Natal está de regresso a Santana! De 6 de dezembro a 5 de janeiro, esta cidade transforma-se num verdadeiro cenário natalício, onde a luz, a cor, a tradição e a alegria se juntam para celebrar esta época."
+    },
+    {
+      "mode": "festivals",
+      "name": "From Broadway To West End",
+      "date": "2026-12-06",
+      "location": "MAMMA Club, Funchal",
+      "url": "",
+      "event_type": "festival",
+      "time": "18:00",
+      "price": "€25",
+      "organizer": "MAMMA - Museum of Art and Music of Madeira",
+      "category": "concert"
+    },
+    {
+      "mode": "festivals",
+      "name": "I Encontro de Grupos Corais \"Vozes da Festa\"",
+      "date": "2026-12-06",
+      "location": "Igreja Matriz da Ponta do Sol",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/i-encontro-de-grupos-corais-vozes-da-festa",
+      "event_type": "festival",
+      "time": "16:00",
+      "price": "Free",
+      "category": "concert",
+      "about": "Entrada livre. Encontro integrado nas festividades de Natal no Concelho da Ponta do Sol."
+    },
+    {
+      "mode": "festivals",
+      "name": "Liquid Sounds: painting the song of your year",
+      "date": "2026-12-06",
+      "location": "Ribeira Brava (address revealed after the reservation)",
+      "url": "",
+      "event_type": "festival",
+      "time": "17:00",
+      "price": "€55",
+      "organizer": "BSP",
+      "category": "exhibition"
+    },
+    {
+      "mode": "festivals",
+      "name": "Maracuja Gathering",
+      "date": "2026-12-06",
+      "location": "Mercado de Santo António da Serra, Santa Cruz",
+      "url": "",
+      "event_type": "festival",
+      "time": "12:00",
+      "price": "Free",
+      "organizer": "Associação InFinito - Arte e Comunidade",
+      "category": "market"
+    },
+    {
+      "mode": "festivals",
+      "name": "Mercadinho de Natal",
+      "date": "2026-12-06",
+      "location": "Placa central Av. Arriaga, Funchal",
+      "url": "https://eventsmadeira.com/evento/mercadinho-de-natal/",
+      "event_type": "festival",
+      "time": "10:00",
+      "price": "Free",
+      "organizer": "Casa do Povo do Campanário",
+      "category": "market",
+      "date_end": "2027-01-10",
+      "about": "No coração do Funchal, o Mercadinho de Natal reúne alguns dos sabores e produtos mais emblemáticos da Madeira. Frutas frescas, plantas, bolo do caco, poncha, Vinho Madeira, mel de cana e seus derivados, bem como iguarias da gastronomia…"
+    },
+    {
+      "mode": "festivals",
+      "name": "Natal em Santa Cruz 2026",
+      "date": "2026-12-06",
+      "location": "Santa Cruz - Centro",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/outros-eventos/natal-em-santa-cruz-2026",
+      "event_type": "festival",
+      "category": "culture",
+      "date_end": "2027-01-08",
+      "about": "No próximo dia 21 de novembro, Santa Cruz dá as boas-vindas à época mais mágica do ano, assinalando o início das suas festividades de Natal."
+    },
+    {
+      "mode": "festivals",
+      "name": "Natal na Ribeira Brava",
+      "date": "2026-12-06",
+      "location": "Marginal da Ribeira Brava",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/outros-eventos/natal-na-ribeira-brava",
+      "event_type": "festival",
+      "category": "culture",
+      "date_end": "2027-01-09",
+      "about": "De 30 de novembro a 9 de janeiro, a Ribeira Brava transforma-se num cenário de magia e encanto, com um programa de Natal repleto de iniciativas, para toda a família. A noite de abertura promete muitas novidades e surpresas!"
+    },
+    {
+      "mode": "festivals",
+      "name": "Oficinas de Desenho Out. 2026 - Jun. 2027",
+      "date": "2026-12-06",
+      "location": "PORTA33",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/atividades/oficinas-de-desenho",
+      "event_type": "festival",
+      "category": "workshop",
+      "date_end": "2027-06-30",
+      "about": "Prática do desenho como atividade de mapeamento das relações perceptivas com o mundo e com o próprio universo do pensamento."
+    },
+    {
+      "mode": "festivals",
+      "name": "Oficinas de Natal",
+      "date": "2026-12-06",
+      "location": "Palco dos Concertos | Placa Central da Avenida Arriaga",
+      "url": "https://eventsmadeira.com/evento/oficinas-de-natal/",
+      "event_type": "festival",
+      "time": "12:00",
+      "price": "Free",
+      "organizer": "Monica",
+      "category": "workshop",
+      "date_end": "2027-01-08",
+      "about": "As oficinas de Natal promovem a confeção e partilha de produtos tradicionais, valorizando as mais genuínas tradições madeirenses desta época festiva. Em dias e horários definidos, junto ao palco da Avenida Arriaga, poderá participar…"
+    },
+    {
+      "mode": "festivals",
+      "name": "Orquestra Clássica da Madeira | Concertos Dezembro",
+      "date": "2026-12-06",
+      "location": "Madeira",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/orquestra-classica-da-madeira-concertos-dezembro",
+      "event_type": "festival",
+      "category": "concert",
+      "date_end": "2026-12-28",
+      "about": "Dias 5, 12, 13, 15, 16, 17 e 28 de dezembro. Dia 5 de dezembro | 21h00. Elisa e Orquestra Clássica da Madeira num concerto especial de Natal. Pavilhão Gimnodesportivo dos Prazeres. Maestro Francisco Loreto. Dias 12 e 13 de dezembro | 18h00."
+    },
+    {
+      "mode": "festivals",
+      "name": "PRAÇA DA CIDADE / PAÇOS DO CONCELHO",
+      "date": "2026-12-06",
+      "location": "Santana",
+      "url": "https://t.me/festas_madeira/2823",
+      "event_type": "festival",
+      "category": "show"
+    },
+    {
+      "mode": "festivals",
+      "name": "Programa InfantoJuvenil Out · Nov · Dez 2026",
+      "date": "2026-12-06",
+      "location": "Direção Regional dos Arquivos, das Bibliotecas e do Livro",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/atividades/programa-infantojuvenil-out-nov-dez-2026",
+      "event_type": "festival",
+      "category": "family",
+      "date_end": "2026-12-19",
+      "about": "De outubro a dezembro, há muitas histórias para descobrir, momentos para partilhar e atividades para viver em família. O programa inclui: ABM Bebés. ABM Miúdos. BORA LER. Sessões de Histórias em Inglês. Festa de Natal."
+    },
+    {
+      "mode": "festivals",
+      "name": "SCALARIFORM (em forma de escada)",
+      "date": "2026-12-06",
+      "location": "MUDAS.Museu de Arte Contemporânea da Madeira",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/exposicoes/scalariform-em-forma-de-escada",
+      "event_type": "festival",
+      "category": "exhibition",
+      "date_end": "2027-03-31",
+      "about": "Dia 24 de novembro, pelas 16h30, o MUDAS.Museu de Arte Contemporânea da Madeira, na Calheta, inaugura a exposição «SCALARIFORM (em forma de escada)», da autoria do artista madeirense Nuno Henrique, com curadoria de Márcia de Sousa."
+    },
+    {
+      "mode": "festivals",
+      "name": "Santa Cruz Christmas Lights",
+      "date": "2026-12-06",
+      "location": "Mercado de Santo António da Serra, Santa Cruz",
+      "url": "",
+      "event_type": "festival",
+      "time": "12:00",
+      "price": "Free",
+      "organizer": "Câmara Municipal de Santa Cruz",
+      "category": "festival"
+    },
+    {
+      "mode": "festivals",
+      "name": "Vila Natal da Ponta do Sol",
+      "date": "2026-12-06",
+      "location": "Centro da Ponta do Sol",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/outros-eventos/vila-natal-da-ponta-do-sol",
+      "event_type": "festival",
+      "category": "culture",
+      "date_end": "2027-01-05",
+      "about": "De 4 de dezembro a 5 de janeiro, a Ponta do Sol prepara-se para viver mais uma época natalícia repleta de música, animação, tradição e atividades para todas as idades. Consulte o programa em Vila Natal"
+    },
+    {
+      "mode": "festivals",
+      "name": "Winter Festival and Feast of the Immaculate Conception",
+      "date": "2026-12-06",
+      "location": "Largo do Socorro, Funchal",
+      "url": "",
+      "event_type": "festival",
+      "time": "13:00",
+      "price": "Free",
+      "organizer": "Associação Cultural do Socorro",
+      "category": "arraial"
+    },
+    {
+      "mode": "festivals",
+      "name": "XXIII Encontro de Grupos Corais em Santana",
+      "date": "2026-12-06",
+      "location": "Igreja Matriz de São Roque do Faial",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/xxiii-encontro-de-grupos-corais-em-santana",
+      "event_type": "festival",
+      "time": "16:00",
+      "category": "concert",
+      "about": "Com a participação do Grupo Coral da Casa do Povo de São Roque do Faial, Grupo Coral Infantil de São Jorge, Orfeão de Almeirim e Orfeão Madeirense."
+    },
+    {
+      "mode": "festivals",
+      "name": "“A Tua Fazenda Também Dá Chocolates?”",
+      "date": "2026-12-06",
+      "location": "Capela da Boa Viagem – Núcleo Difusor de Arte e Cultura Contemporânea",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/exposicoes/a-tua-fazenda-tambem-da-chocolates",
+      "event_type": "festival",
+      "category": "exhibition",
+      "date_end": "2027-01-22",
+      "about": "Da artista madeirense Joana Viveiros, que marca o início do novo ciclo de curadoria de Miguel Ângelo Martins para o biénio 2026–2027."
+    },
+    {
+      "mode": "festivals",
+      "name": "“Blessed Ground”",
+      "date": "2026-12-06",
+      "location": "Museu de Fotografia da Madeira - Atelier Vicente's",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/exposicoes/blessed-ground",
+      "event_type": "festival",
+      "category": "exhibition",
+      "date_end": "2027-01-30",
+      "about": "O Museu de Fotografia da Madeira – Atelier Vicente’s, inaugura dia 8 de outubro, quinta-feira, pelas 17h00, a exposição “Blessed Ground”, do fotógrafo documental e fotojornalista Ricardo Lopes."
+    },
+    {
+      "mode": "festivals",
+      "name": "“Che Cosa Sono le Nuvole?” de Nuno Henrique",
+      "date": "2026-12-06",
+      "location": "Núcleo Histórico de Santo Amaro - Torre do Capitão",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/exposicoes/che-cosa-sono-le-nuvole",
+      "event_type": "festival",
+      "category": "exhibition",
+      "date_end": "2027-02-28",
+      "about": "No dia 5 de novembro, a Torre do Capitão - Núcleo Histórico e Museológico de Santo Amaro, acolhe a abertura da exposição itinerante “Che Cosa Sono le Nuvole?”, do artista plástico madeirense Nuno Henrique Este projeto integra o ciclo…"
+    },
+    {
+      "mode": "festivals",
+      "name": "“Nostalgic Madeira Music”",
+      "date": "2026-12-06",
+      "location": "Instituto do Vinho da Madeira",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/nostalgic-madeira-music",
+      "event_type": "festival",
+      "category": "concert",
+      "date_end": "2026-12-18",
+      "about": "Evento inédito e verdadeiramente singular, a realizar-se todas as quintas-feiras no Instituto do Vinho, do Bordado e do Artesanato da Madeira."
+    },
+    {
+      "mode": "other",
+      "name": "Gymnastics Gala, Second Session",
+      "date": "2026-12-06",
+      "location": "Pavilhão Gimnodesportivo do Caniçal, Caminho da Ribeira de Natal, Machico",
+      "url": "",
+      "event_type": "",
+      "time": "14:00",
+      "price": "€6.56",
+      "organizer": "Associação de Ginástica da Madeira",
+      "category": "sport"
+    },
+    {
+      "mode": "pro",
+      "name": "XVIII Edição da Avalanche Raposeira",
+      "date": "2026-12-06",
+      "location": "Raposeira, Calheta",
+      "url": "https://acmadeira.pt/wp-content/uploads/2026/03/Calendario-Atividades-11_03_2026.pdf",
+      "event_type": "cycling_pro"
+    },
+    {
+      "mode": "festivals",
+      "name": "\"31 de Fevereiro com a Ribeira Seca - II\"",
+      "date": "2026-12-07",
+      "location": "Casa da Cultura de Santa Cruz",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/exposicoes/31-de-fevereiro-com-a-ribeira-seca-ii",
+      "event_type": "festival",
+      "category": "exhibition",
+      "date_end": "2027-01-09",
+      "about": "Do artista Rigo 23. Exposição organizada em co-autoria com um grupo de artistas, activistas e académicos madeirenses."
+    },
+    {
+      "mode": "festivals",
+      "name": "\"A Festa\" em Câmara de Lobos",
+      "date": "2026-12-07",
+      "location": "Madeira",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/outros-eventos/a-festa-em-camara-de-lobos",
+      "event_type": "festival",
+      "category": "culture",
+      "date_end": "2027-01-17",
+      "about": "As festividades de Natal em Câmara de Lobos começam a 28 de novembro, com a inauguração das tradicionais iluminações natalícias e um espetáculo pirotécnico."
+    },
+    {
+      "mode": "festivals",
+      "name": "\"Dear Lourdes,\"",
+      "date": "2026-12-07",
+      "location": "Galeria Tratuário",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/exposicoes/dear-lourdes",
+      "event_type": "festival",
+      "category": "exhibition",
+      "date_end": "2027-01-08",
+      "about": "A Galeria Tratuário apresenta \"Dear Lourdes,\" uma exposição de Leah Singer e Lee Ranaldo, que nasce da descoberta de afinidades inesperadas entre as suas práticas artísticas e a obra da artista madeirense Lourdes de Castro."
+    },
+    {
+      "mode": "festivals",
+      "name": "\"Imagens e Memórias do Porto Santo\"",
+      "date": "2026-12-07",
+      "location": "Câmara Municipal do Porto Santo",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/exposicoes/imagens-e-memorias-do-porto-santo",
+      "event_type": "festival",
+      "price": "Free",
+      "category": "exhibition",
+      "date_end": "2026-12-31",
+      "about": "A mostra reúne mais de 130 fotografias antigas que retratam quase um século da história e do quotidiano da \"ilha dourada\". Os registos abrangem um período que vai desde o final do século XIX até à década de 1970. Entrada livre"
+    },
+    {
+      "mode": "festivals",
+      "name": "\"Mudar a Escola para Mudar o Mundo\"",
+      "date": "2026-12-07",
+      "location": "PORTA 33",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/exposicoes/mudar-a-escola-para-mudar-o-mundo",
+      "event_type": "festival",
+      "category": "exhibition",
+      "date_end": "2027-03-06",
+      "about": "Projeto artístico-pedagógico desenvolvido por Carlos Bunga e Ainhoa González, em colaboração com a Porta 33."
+    },
+    {
+      "mode": "festivals",
+      "name": "\"O Caminho nas Águas. Depois da Última Ceia\"",
+      "date": "2026-12-07",
+      "location": "Núcleo Histórico de Santo Amaro - Torre do Capitão",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/exposicoes/o-caminho-nas-aguas-depois-da-ultima-ceia",
+      "event_type": "festival",
+      "category": "exhibition",
+      "date_end": "2027-01-30",
+      "about": "Da artista Carla Cabral. Curadoria: Márcia de Sousa. Ciclo dedicado à arte contemporânea com a chancela do MUDAS.Museu de Arte Contemporânea da Madeira."
+    },
+    {
+      "mode": "festivals",
+      "name": "\"Outra Vez Alice Que Chatice\"",
+      "date": "2026-12-07",
+      "location": "Cine Teatro de Santo António",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/teatro/outra-vez-alice-que-chatice",
+      "event_type": "festival",
+      "category": "theatre",
+      "date_end": "2026-12-27",
+      "about": "165.ª Produção da Associação Teatro Experimental do Funchal - ATEF. Encenação: Zacarias Gomes. Um espetáculo pensado especialmente para um público mais jovem. destinada a todo o público que se atreve a questionar o mundo."
+    },
+    {
+      "mode": "festivals",
+      "name": "\"Profundo: Light, Layer, & Form\"",
+      "date": "2026-12-07",
+      "location": "Galeria Restock",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/exposicoes/profundo-light-layer-form",
+      "event_type": "festival",
+      "category": "exhibition",
+      "date_end": "2027-01-05",
+      "about": "De Malcom Dare. Indo além da fotografia clássica, os seus mais recentes trabalhos exploram a construção física e visual da profundidade, desafiando as fronteiras entre imagem, pintura e objeto."
+    },
+    {
+      "mode": "festivals",
+      "name": "\"Traços de Silêncio\"",
+      "date": "2026-12-07",
+      "location": "Museu de Arte Sacra do Funchal",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/exposicoes/tracos-de-silencio",
+      "event_type": "festival",
+      "category": "exhibition",
+      "date_end": "2027-01-30",
+      "about": "A mostra propõe um diálogo entre os desenhos de Ricardo Veloza e de Margarida Lemos Gomes, e as obras que integram a coleção do Museu de Arte Sacra do Funchal (MASF). Curadoria: Diogo Goes."
+    },
+    {
+      "mode": "festivals",
+      "name": "Aldeia Etnográfica",
+      "date": "2026-12-07",
+      "location": "Largo da Restauração, Funchal",
+      "url": "https://eventsmadeira.com/evento/aldeia-etnografica/",
+      "event_type": "festival",
+      "category": "folklore",
+      "date_end": "2027-01-10",
+      "about": "No Largo da Restauração, a Aldeia Etnográfica recria uma aldeia tradicional madeirense, dando a conhecer costumes e tradições das, através da gastronomia, do artesanato e do folclore. Entre antiguidades e réplicas de objetos ligados às…"
+    },
+    {
+      "mode": "festivals",
+      "name": "Aldeia de Natal",
+      "date": "2026-12-07",
+      "location": "Praça do Municipio, Funchal",
+      "url": "https://eventsmadeira.com/evento/aldeia-de-natal/",
+      "event_type": "festival",
+      "time": "17:30",
+      "price": "€2",
+      "organizer": "CM de São Vicente",
+      "category": "family",
+      "date_end": "2027-01-06",
+      "about": "A Praça do Município fica inteiramente dedicada aos mais novos e às famílias e desenvolve uma panóplia de atividades, onde se proporcionam momentos de diversão e alegria, recriando todo o espírito e a envolvência natalícia. A Aldeia Natal…"
+    },
+    {
+      "mode": "festivals",
+      "name": "Christmas in Câmara de Lobos",
+      "date": "2026-12-07",
+      "location": "Nossa Senhora da Conceição Chapel, Câmara de Lobos",
+      "url": "",
+      "event_type": "festival",
+      "time": "21:00",
+      "price": "Free",
+      "organizer": "Câmara Municipal de Câmara de Lobos",
+      "category": "festival"
+    },
+    {
+      "mode": "festivals",
+      "name": "Ciclo de Concertos – Escola das Artes da Madeira",
+      "date": "2026-12-07",
+      "location": "Salão Nobre do Conservatório - Escola Profissional das Artes da Madeira, Funchal",
+      "url": "https://eventsmadeira.com/evento/ciclo-de-concertos-escola-das-artes-da-madeira/",
+      "event_type": "festival",
+      "category": "concert",
+      "date_end": "2026-12-18",
+      "about": "O Conservatório – Escola das Artes da Madeira, Eng.º Luiz Peter Clode, retoma o Ciclo de Concertos para o ano letivo 2026/2027. Este ciclo conta com uma série de atuações protagonizadas pelos alunos dos Cursos Profissionais de…"
+    },
+    {
+      "mode": "festivals",
+      "name": "Coletiva na Galeria ESPAÇOMAR",
+      "date": "2026-12-07",
+      "location": "Galeria Espaçomar - Escola Básica Secundária Gonçalves Zarco (EBSGZ)",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/exposicoes/pequenos-rumores-na-casa-dos-passaros",
+      "event_type": "festival",
+      "category": "exhibition",
+      "date_end": "2027-02-12",
+      "about": "A Galeria espaçomar, reabre as suas portas com a inauguração da exposição \"Pequenos.Rumores.Na.Casa.Dos.Pássaros\". Uma mostra que reúne cerca de 54 obras de mais de 20 artistas, com direção artística de Paulo Sérgio BEJu."
+    },
+    {
+      "mode": "festivals",
+      "name": "Concertos Semanais da Orquestra de Bandolins",
+      "date": "2026-12-07",
+      "location": "Assembleia Legislativa Regional - Igreja Inglesa, Funchal",
+      "url": "https://eventsmadeira.com/evento/concertos-semanais-da-orquestra-de-bandolins/",
+      "event_type": "festival",
+      "category": "concert",
+      "date_end": "2027-01-27",
+      "about": "Reconhecida como a Orquestra de Bandolins mais antiga e mais jovem da Europa, uma distinção de relevância numa região de excelência no seio da comunidade europeia, a Orquestra de Bandolins da Madeira® apresenta-se na Temporada Artística…"
+    },
+    {
+      "mode": "festivals",
+      "name": "Dj Hugo Basilio",
+      "date": "2026-12-07",
+      "location": "Beanup, Funchal",
+      "url": "",
+      "event_type": "festival",
+      "time": "21:00",
+      "price": "Free",
+      "organizer": "Beanup Specialty Coffee - Brunch - Dinner",
+      "category": "dance"
+    },
+    {
+      "mode": "festivals",
+      "name": "Exposição Waterline",
+      "date": "2026-12-07",
+      "location": "Museu de História Natural, Funchal",
+      "url": "https://eventsmadeira.com/evento/exposicao-waterline/",
+      "event_type": "festival",
+      "category": "exhibition",
+      "date_end": "2028-06-20",
+      "about": "O Museu de História Natural do Funchal acolhe a exposição subordinada ao tema “Waterline” da autoria de Gonçalo Gomes, numa mostra que apresenta imagens inéditas e exclusivas da biodiversidade marinha do arquipélago da Madeira.Esta…"
+    },
+    {
+      "mode": "festivals",
+      "name": "Exposição “Mesas de Natal com Bordado Madeira”",
+      "date": "2026-12-07",
+      "location": "Salão Nobre Teatro Municipal Baltazar Dias, Funchal",
+      "url": "https://eventsmadeira.com/evento/exposicao-mesas-de-natal-com-bordado-madeira-na-fabrica-de-bordados-bordal/",
+      "event_type": "festival",
+      "category": "exhibition",
+      "date_end": "2027-01-04",
+      "about": "A 11.ª edição desta exposição, promovida pela Bordal, volta a inspirar residentes e visitantes para a decoração da mesa de Natal, tendo como elemento central o genuíno Bordado Madeira. No Salão Nobre do Teatro Municipal Baltazar Dias…"
+    },
+    {
+      "mode": "festivals",
+      "name": "Festas de Natal 2026",
+      "date": "2026-12-07",
+      "location": "Madeira",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/outros-eventos/festas-de-natal-e-fim-de-ano-2026-2027",
+      "event_type": "festival",
+      "category": "arraial",
+      "date_end": "2027-01-10",
+      "about": "O programa das Festas de Natal e de Fim de Ano 2026/2027, tem início no dia 1 de dezembro, pelas 19h00, na Praça do Povo, com a tradicional cerimónia de inauguração da iluminação de Natal, seguida do Concerto das Luzes, que assinala…"
+    },
+    {
+      "mode": "festivals",
+      "name": "Festividades de Natal em Santana",
+      "date": "2026-12-07",
+      "location": "Santana Centro",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/outros-eventos/festividades-de-natal-em-santana",
+      "event_type": "festival",
+      "category": "festival",
+      "date_end": "2027-01-05",
+      "about": "A magia do Natal está de regresso a Santana! De 6 de dezembro a 5 de janeiro, esta cidade transforma-se num verdadeiro cenário natalício, onde a luz, a cor, a tradição e a alegria se juntam para celebrar esta época."
+    },
+    {
+      "mode": "festivals",
+      "name": "MERCADINHO",
+      "date": "2026-12-07",
+      "location": "Machico",
+      "url": "https://t.me/festas_madeira/2796",
+      "event_type": "festival",
+      "category": "festival"
+    },
+    {
+      "mode": "festivals",
+      "name": "Mercadinho de Natal",
+      "date": "2026-12-07",
+      "location": "Placa central Av. Arriaga, Funchal",
+      "url": "https://eventsmadeira.com/evento/mercadinho-de-natal/",
+      "event_type": "festival",
+      "time": "09:30",
+      "price": "Free",
+      "organizer": "Casa do Povo do Campanário",
+      "category": "market",
+      "date_end": "2027-01-10",
+      "about": "No coração do Funchal, o Mercadinho de Natal reúne alguns dos sabores e produtos mais emblemáticos da Madeira. Frutas frescas, plantas, bolo do caco, poncha, Vinho Madeira, mel de cana e seus derivados, bem como iguarias da gastronomia…"
+    },
+    {
+      "mode": "festivals",
+      "name": "Natal em Santa Cruz 2026",
+      "date": "2026-12-07",
+      "location": "Santa Cruz - Centro",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/outros-eventos/natal-em-santa-cruz-2026",
+      "event_type": "festival",
+      "category": "culture",
+      "date_end": "2027-01-08",
+      "about": "No próximo dia 21 de novembro, Santa Cruz dá as boas-vindas à época mais mágica do ano, assinalando o início das suas festividades de Natal."
+    },
+    {
+      "mode": "festivals",
+      "name": "Natal na Ribeira Brava",
+      "date": "2026-12-07",
+      "location": "Marginal da Ribeira Brava",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/outros-eventos/natal-na-ribeira-brava",
+      "event_type": "festival",
+      "category": "culture",
+      "date_end": "2027-01-09",
+      "about": "De 30 de novembro a 9 de janeiro, a Ribeira Brava transforma-se num cenário de magia e encanto, com um programa de Natal repleto de iniciativas, para toda a família. A noite de abertura promete muitas novidades e surpresas!"
+    },
+    {
+      "mode": "festivals",
+      "name": "Natal nos Museus",
+      "date": "2026-12-07",
+      "location": "Funchal and Ribeira Brava",
+      "url": "https://eventsmadeira.com/evento/natal-nos-museus/",
+      "event_type": "festival",
+      "time": "09:00",
+      "category": "culture",
+      "date_end": "2027-01-30",
+      "about": "Nesta quadra, os museus tutelados pela Direção Regional da Cultura assinalam o Natal com exposições e atividades que dão a conhecer tradições, memórias e expressões artísticas associadas à época. Dos presépios tradicionais madeirenses à…"
+    },
+    {
+      "mode": "festivals",
+      "name": "Oficinas de Desenho Out. 2026 - Jun. 2027",
+      "date": "2026-12-07",
+      "location": "PORTA33",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/atividades/oficinas-de-desenho",
+      "event_type": "festival",
+      "category": "workshop",
+      "date_end": "2027-06-30",
+      "about": "Prática do desenho como atividade de mapeamento das relações perceptivas com o mundo e com o próprio universo do pensamento."
+    },
+    {
+      "mode": "festivals",
+      "name": "Oficinas de Natal",
+      "date": "2026-12-07",
+      "location": "Palco dos Concertos | Placa Central da Avenida Arriaga",
+      "url": "https://eventsmadeira.com/evento/oficinas-de-natal/",
+      "event_type": "festival",
+      "time": "18:30",
+      "price": "Free",
+      "organizer": "Monica",
+      "category": "workshop",
+      "date_end": "2027-01-08",
+      "about": "As oficinas de Natal promovem a confeção e partilha de produtos tradicionais, valorizando as mais genuínas tradições madeirenses desta época festiva. Em dias e horários definidos, junto ao palco da Avenida Arriaga, poderá participar…"
+    },
+    {
+      "mode": "festivals",
+      "name": "Orquestra Clássica da Madeira | Concertos Dezembro",
+      "date": "2026-12-07",
+      "location": "Madeira",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/orquestra-classica-da-madeira-concertos-dezembro",
+      "event_type": "festival",
+      "category": "concert",
+      "date_end": "2026-12-28",
+      "about": "Dias 5, 12, 13, 15, 16, 17 e 28 de dezembro. Dia 5 de dezembro | 21h00. Elisa e Orquestra Clássica da Madeira num concerto especial de Natal. Pavilhão Gimnodesportivo dos Prazeres. Maestro Francisco Loreto. Dias 12 e 13 de dezembro | 18h00."
+    },
+    {
+      "mode": "festivals",
+      "name": "Programa InfantoJuvenil Out · Nov · Dez 2026",
+      "date": "2026-12-07",
+      "location": "Direção Regional dos Arquivos, das Bibliotecas e do Livro",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/atividades/programa-infantojuvenil-out-nov-dez-2026",
+      "event_type": "festival",
+      "category": "family",
+      "date_end": "2026-12-19",
+      "about": "De outubro a dezembro, há muitas histórias para descobrir, momentos para partilhar e atividades para viver em família. O programa inclui: ABM Bebés. ABM Miúdos. BORA LER. Sessões de Histórias em Inglês. Festa de Natal."
+    },
+    {
+      "mode": "festivals",
+      "name": "SCALARIFORM (em forma de escada)",
+      "date": "2026-12-07",
+      "location": "MUDAS.Museu de Arte Contemporânea da Madeira",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/exposicoes/scalariform-em-forma-de-escada",
+      "event_type": "festival",
+      "category": "exhibition",
+      "date_end": "2027-03-31",
+      "about": "Dia 24 de novembro, pelas 16h30, o MUDAS.Museu de Arte Contemporânea da Madeira, na Calheta, inaugura a exposição «SCALARIFORM (em forma de escada)», da autoria do artista madeirense Nuno Henrique, com curadoria de Márcia de Sousa."
+    },
+    {
+      "mode": "festivals",
+      "name": "Vila Natal da Ponta do Sol",
+      "date": "2026-12-07",
+      "location": "Centro da Ponta do Sol",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/outros-eventos/vila-natal-da-ponta-do-sol",
+      "event_type": "festival",
+      "category": "culture",
+      "date_end": "2027-01-05",
+      "about": "De 4 de dezembro a 5 de janeiro, a Ponta do Sol prepara-se para viver mais uma época natalícia repleta de música, animação, tradição e atividades para todas as idades. Consulte o programa em Vila Natal"
+    },
+    {
+      "mode": "festivals",
+      "name": "Winter Festival and Feast of the Immaculate Conception",
+      "date": "2026-12-07",
+      "location": "Largo do Socorro, Funchal",
+      "url": "",
+      "event_type": "festival",
+      "time": "19:00",
+      "price": "Free",
+      "organizer": "Associação Cultural do Socorro",
+      "category": "arraial"
+    },
+    {
+      "mode": "festivals",
+      "name": "“A Tua Fazenda Também Dá Chocolates?”",
+      "date": "2026-12-07",
+      "location": "Capela da Boa Viagem – Núcleo Difusor de Arte e Cultura Contemporânea",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/exposicoes/a-tua-fazenda-tambem-da-chocolates",
+      "event_type": "festival",
+      "category": "exhibition",
+      "date_end": "2027-01-22",
+      "about": "Da artista madeirense Joana Viveiros, que marca o início do novo ciclo de curadoria de Miguel Ângelo Martins para o biénio 2026–2027."
+    },
+    {
+      "mode": "festivals",
+      "name": "“Blessed Ground”",
+      "date": "2026-12-07",
+      "location": "Museu de Fotografia da Madeira - Atelier Vicente's",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/exposicoes/blessed-ground",
+      "event_type": "festival",
+      "category": "exhibition",
+      "date_end": "2027-01-30",
+      "about": "O Museu de Fotografia da Madeira – Atelier Vicente’s, inaugura dia 8 de outubro, quinta-feira, pelas 17h00, a exposição “Blessed Ground”, do fotógrafo documental e fotojornalista Ricardo Lopes."
+    },
+    {
+      "mode": "festivals",
+      "name": "“Che Cosa Sono le Nuvole?” de Nuno Henrique",
+      "date": "2026-12-07",
+      "location": "Núcleo Histórico de Santo Amaro - Torre do Capitão",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/exposicoes/che-cosa-sono-le-nuvole",
+      "event_type": "festival",
+      "category": "exhibition",
+      "date_end": "2027-02-28",
+      "about": "No dia 5 de novembro, a Torre do Capitão - Núcleo Histórico e Museológico de Santo Amaro, acolhe a abertura da exposição itinerante “Che Cosa Sono le Nuvole?”, do artista plástico madeirense Nuno Henrique Este projeto integra o ciclo…"
+    },
+    {
+      "mode": "festivals",
+      "name": "“Nostalgic Madeira Music”",
+      "date": "2026-12-07",
+      "location": "Instituto do Vinho da Madeira",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/nostalgic-madeira-music",
+      "event_type": "festival",
+      "category": "concert",
+      "date_end": "2026-12-18",
+      "about": "Evento inédito e verdadeiramente singular, a realizar-se todas as quintas-feiras no Instituto do Vinho, do Bordado e do Artesanato da Madeira."
+    },
+    {
+      "mode": "other",
+      "name": "International Squash Tournament",
+      "date": "2026-12-07",
+      "location": "Galo Active Health Club, Santa Cruz",
+      "url": "",
+      "event_type": "",
+      "time": "11:00",
+      "price": "Free",
+      "organizer": "Associação Desportiva Galomar",
+      "category": "sport"
+    },
+    {
+      "mode": "pro",
+      "name": "XIV Circuito do Porto Moniz 2026 (5.7 km)",
+      "date": "2026-12-07",
+      "location": "Starting point Aquário da Madeira, Porto Moniz",
+      "url": "https://atletismodamadeira.pt/wp-content/uploads/2026/11/MC-27_Quadro.pdf",
+      "event_type": "running",
+      "time": "20:00",
+      "price": "Free",
+      "organizer": "AARAM – Associação de Atletismo da Região Autónoma da Madeira",
+      "category": "sport"
+    },
+    {
+      "mode": "road",
+      "name": "Circuito do Porto Moniz",
+      "date": "2026-12-07",
+      "location": "Porto Moniz, Portugal",
+      "url": "https://atletismodamadeira.pt/event/circuito-do-porto-moniz-8/",
+      "event_type": "running"
+    },
+    {
+      "mode": "road",
+      "name": "Porto Moniz (5.7 km)",
+      "date": "2026-12-07",
+      "location": "Madeira",
+      "url": "https://atletismodamadeira.pt/wp-content/uploads/2026/11/MC-27_Quadro.pdf",
+      "event_type": "road_run"
+    },
+    {
+      "mode": "road",
+      "name": "XIV Circuito do Porto Moniz 2026 (5.7 km)",
+      "date": "2026-12-07",
+      "location": "Starting point Aquário da Madeira, Porto Moniz",
+      "url": "https://atletismodamadeira.pt/wp-content/uploads/2026/11/MC-27_Quadro.pdf",
+      "event_type": "running",
+      "time": "20:00",
+      "price": "Free",
+      "organizer": "AARAM – Associação de Atletismo da Região Autónoma da Madeira",
       "category": "sport"
     }
   ]
