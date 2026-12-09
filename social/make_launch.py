@@ -94,6 +94,8 @@ def make_miut(slug, kicker, years, vals, fmtv, label_tpl, punch, final_idx=-1, d
 
     # cover = final frame minus nothing secret (number posts have no spoiler)
     frame(dur - 0.1).save(os.path.join(OUT, f"{slug}_cover.png"))
+    frame = mv.with_app_end(frame, dur, "ativa")
+    dur += mv.END_SEC
     audio = [(T0 + i * (T1 - T0) / n, 500 + 25 * i, 0.07, 0.07) for i in range(n)]
     audio += [(TP, 1046.5, 0.6, 0.25), (TP, 1318.5, 0.6, 0.2)]
     encode(slug, dur, frame, audio)

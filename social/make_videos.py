@@ -287,9 +287,9 @@ def make_levada(tr, idx, n, end=False, slug=None):
     audio = [(CD0 + k, 880, 0.18, 0.35) for k in range(3)]
     audio += [(REV, 1046.5, 0.6, 0.25), (REV, 1318.5, 0.6, 0.2), (REV, 1568, 0.7, 0.18)]
     audio += [(DRAW0 + i * 0.5, 440 + 30 * i, 0.06, 0.06) for i in range(12)]
-    if end:  # 3 s studio end card with app icons + socials
-        frame = with_end(frame, DUR, GREEN, CREAM, YEL)
-        DUR += 3.0
+    if end:  # official app endcard (rule 2026-12-09): last 2.5 s
+        frame = with_app_end(frame, DUR, "ativa")
+        DUR += END_SEC
     encode(slug, DUR, frame, audio)
     return slug
 
@@ -365,6 +365,8 @@ def make_papagaio(i, en, pt, br):
         return im
 
     cov = frame(DUR - 0.1)
+    frame = with_app_end(frame, DUR, "papagaio")
+    DUR += END_SEC
     cov.convert("RGB").save(os.path.join(OUT, f"{slug}_cover.png"))
     audio = [(T_EN, 660, 0.25, 0.3), (T_PT, 784, 0.3, 0.3), (T_BR, 988, 0.3, 0.3), (T_Q, 1175, 0.4, 0.2)]
     encode(slug, DUR, frame, audio)
@@ -443,6 +445,30 @@ def end_card(bg, fg, accent):
     ctext(d, 1420, "azenha.ai", font(64, "Black"), hexc(accent))
     _END_CACHE[key] = im
     return im
+
+
+END_SEC = 2.5
+ENDCARD_DIR = os.path.join(HERE, "assets", "endcards")
+_APP_END = {}
+
+
+def app_endcard(app):
+    """Official per-app endcard (badges, QR to azenha.ai/qr/<app>), used exactly as supplied."""
+    if app not in _APP_END:
+        im = Image.open(os.path.join(ENDCARD_DIR, f"{app}-endcard-9x16.png")).convert("RGB")
+        assert im.size == (W, H), im.size
+        _APP_END[app] = im
+    return _APP_END[app]
+
+
+def with_app_end(frame_fn, t_end, app, fade=0.35):
+    def f(t):
+        if t < t_end:
+            return frame_fn(t)
+        a = clamp((t - t_end) / fade)
+        card = app_endcard(app)
+        return card if a >= 1 else Image.blend(frame_fn(t_end - 1e-3).convert("RGB"), card, a)
+    return f
 
 
 def with_end(frame_fn, t_end, bg, fg, accent, fade=0.4):
