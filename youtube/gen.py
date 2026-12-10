@@ -11,8 +11,7 @@ def wheel(d,cx,cy,R,lw,col=C,hub=Y):
     for a in (90,30,150):
         r=math.radians(a); dx,dy=R*math.cos(r),R*math.sin(r)
         d.line([cx-dx,cy-dy,cx+dx,cy+dy],fill=col,width=lw)
-    for x,y in [(cx+R*math.cos(math.radians(a)),cy+R*math.sin(math.radians(a))) for a in range(30,390,60)]:
-        d.ellipse([x-lw/2,y-lw/2,x+lw/2,y+lw/2],fill=col)
+    # no knobs at the rim: official logo is azenha.ai/favicon.svg (spokes end flush with the rim)
     h=R*4/22.7; d.ellipse([cx-h,cy-h,cx+h,cy+h],fill=hub)
 
 # 1 avatar
