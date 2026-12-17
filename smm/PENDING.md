@@ -1,0 +1,163 @@
+# Долить в Business Suite (письма 12–17.12 не ушли)
+
+Все в 19:00, обе строки Schedule (Facebook и Instagram). Картинки лежат в папке `smm/jan/`.
+
+## пн 11.01 — 2,646 instruments, one app (alfacat)
+Картинка: smm/jan/j02-book.png
+
+**IG:**
+
+2,646 instruments in one free app: 1,524 US stocks, 634 in Asia, 330 in Europe, 60 in Canada, 50 ETFs, plus currencies, crypto and commodities.
+
+End-of-day data, news, theme baskets, a screener and a portfolio that stays on your phone. No account, no ads.
+
+Information, not investment advice.
+
+Link in bio.
+
+#Markets #Stocks #ETF #Investing #FinTech
+
+**FB:**
+
+2,646 instruments in one free app: 1,524 US stocks, 634 in Asia, 330 in Europe, 60 in Canada, 50 ETFs, plus currencies, crypto and commodities.
+
+End-of-day data, news, theme baskets, a screener and a portfolio that stays on your phone. No account, no ads.
+
+Information, not investment advice.
+
+https://azenha.ai/alfacat/?utm_source=facebook&utm_medium=social&utm_campaign=alfacat
+
+## вт 12.01 — Earnings season in one picture (alfacat)
+Картинка: smm/jan/j04-earnings.png
+
+**IG:**
+
+Earnings season starts this week.
+
+347 reports are scheduled for January. TSMC on the 13th, the big US banks on the 14th, Netflix on the 18th. Microsoft, Meta and Tesla on the 26th. Apple, ASML, Visa and Mastercard on the 27th, the busiest day with 76 reports.
+
+The full calendar, with times and estimates, in AlfaCat. Dates can move.
+
+Link in bio.
+
+#EarningsSeason #Stocks #Markets #Investing
+
+**FB:**
+
+Earnings season starts this week.
+
+347 reports are scheduled for January. TSMC on the 13th, the big US banks on the 14th, Netflix on the 18th. Microsoft, Meta and Tesla on the 26th. Apple, ASML, Visa and Mastercard on the 27th, the busiest day with 76 reports.
+
+The full calendar, with times and estimates, in AlfaCat. Dates can move.
+
+https://azenha.ai/alfacat/calendar/?utm_source=facebook&utm_medium=social&utm_campaign=earnings
+
+## ср 13.01 — Can you beat a chimp? (bulldozer)
+Картинка: smm/jan/j03-chimp.png
+
+**IG:**
+
+Can you beat a chimp?
+
+One mystery country per round, up to five real statistics as clues, the flag last. Ten rounds, 50 points. A chimp clicking at random gets about 12.
+
+Play in BullDozer Stats and post your score in the comments.
+
+Link in bio.
+
+#Quiz #Geography #TriviaNight #DataViz
+
+**FB:**
+
+Can you beat a chimp?
+
+One mystery country per round, up to five real statistics as clues, the flag last. Ten rounds, 50 points. A chimp clicking at random gets about 12.
+
+Play in BullDozer Stats and post your score in the comments.
+
+https://azenha.ai/bulldozer/quiz/?utm_source=facebook&utm_medium=social&utm_campaign=quiz
+
+## чт 14.01 — Translate without leaving (papagaio)
+Картинка: smm/jan/j18-papagaio.png
+
+**IG:**
+
+Translate without leaving what you are doing.
+
+On iPhone and iPad, set PapaGaio as your system translator. In Chrome and Safari, select a word and the answer appears next to it. In Telegram, type @papagaio_ebot in any chat.
+
+Always European Portuguese, with Brazilian words flagged: autocarro, not ônibus.
+
+Link in bio.
+
+#EuropeanPortuguese #LearnPortuguese #ptPT #LivingInPortugal #ExpatsInPortugal
+
+**FB:**
+
+Translate without leaving what you are doing.
+
+On iPhone and iPad, set PapaGaio as your system translator. In Chrome and Safari, select a word and the answer appears next to it. In Telegram, type @papagaio_ebot in any chat.
+
+Always European Portuguese, with Brazilian words flagged: autocarro, not ônibus.
+
+https://azenha.ai/papagaio/features/?utm_source=facebook&utm_medium=social&utm_campaign=everywhere
+
+## пт 15.01 — Club running on Madeira (ativa)
+Картинка: smm/jan/j08-clubs.png
+
+**IG:**
+
+7,185 club names appear in the race results in Madeira Ativa.
+
+Most finishers: Clube de Montanha do Funchal with 1,624, then Porto da Cruz Trail Team (950), Clube Naval de São Vicente (942), ACD Jardim da Serra (878) and CD Infante (855).
+
+Find your club and its results in Madeira Ativa.
+
+Link in bio.
+
+#TrailRunning #Madeira #MadeiraIsland #RunningClub #MIUT
+
+**FB:**
+
+7,185 club names appear in the race results in Madeira Ativa.
+
+Most finishers: Clube de Montanha do Funchal with 1,624, then Porto da Cruz Trail Team (950), Clube Naval de São Vicente (942), ACD Jardim da Serra (878) and CD Infante (855).
+
+Find your club and its results in Madeira Ativa.
+
+https://azenha.ai/ativa/?utm_source=facebook&utm_medium=social&utm_campaign=clubs
+
+После публикации: ⋯ → Edit → Tag people → Invite collaborator → @aaram.1997
+
+## сб 16.01 — The “it depends” country (bulldozer)
+Картинка: smm/jan/j06-hofstede.png
+
+**IG:**
+
+Ever heard “depende” as an answer in Portugal?
+
+On Hofstede’s uncertainty avoidance scale Portugal scores 104, second only to Greece (112). Germany scores 65, the United States 46.
+
+On individualism, Portugal scores 27, the United States 91.
+
+Cultural dimensions for every country in BullDozer Stats.
+
+Link in bio.
+
+#Portugal #Culture #Hofstede #LivingInPortugal #ExpatLife
+
+**FB:**
+
+Ever heard “depende” as an answer in Portugal?
+
+On Hofstede’s uncertainty avoidance scale Portugal scores 104, second only to Greece (112). Germany scores 65, the United States 46.
+
+On individualism, Portugal scores 27, the United States 91.
+
+Cultural dimensions for every country in BullDozer Stats.
+
+https://azenha.ai/bulldozer/stories/cultural-dimensions/?utm_source=facebook&utm_medium=social&utm_campaign=hofstede
+
+Reels 2.01 (BullDozer): если в тексте «291 indicators», заменить на «300+ indicators».
+
+Цифры AlfaCat сверены с сайтом 12–13.12, их ещё раз проверим 11.01.
