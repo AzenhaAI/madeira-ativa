@@ -1,4 +1,4 @@
-# Долить в Business Suite (письма 12–17.12 не ушли)
+# Долить в Business Suite (письма 12–19.12 не ушли)
 
 Все в 19:00, обе строки Schedule (Facebook и Instagram). Картинки лежат в папке `smm/jan/`.
 
@@ -157,6 +157,27 @@ On individualism, Portugal scores 27, the United States 91.
 Cultural dimensions for every country in BullDozer Stats.
 
 https://azenha.ai/bulldozer/stories/cultural-dimensions/?utm_source=facebook&utm_medium=social&utm_campaign=hofstede
+
+## пн 18.01 — Ten years, rebased to 100 (alfacat)
+Картинка: smm/jan/j07-10y.png
+
+**IG:**
+
+Start at 100 in November 2016. Ten years later: Bitcoin 7,693, Nasdaq-100 569, S&P 500 334, gold 296, WTI oil 159, wheat 145.
+
+Weekly data to 30 November 2026, on the 10Y view of the AlfaCat chart. Past data, not a forecast. Information, not investment advice.
+
+Link in bio.
+
+#Markets #Bitcoin #Gold #SP500 #DataViz
+
+**FB:**
+
+Start at 100 in November 2016. Ten years later: Bitcoin 7,693, Nasdaq-100 569, S&P 500 334, gold 296, WTI oil 159, wheat 145.
+
+Weekly data to 30 November 2026, on the 10Y view of the AlfaCat chart. Past data, not a forecast. Information, not investment advice.
+
+https://azenha.ai/alfacat/?utm_source=facebook&utm_medium=social&utm_campaign=tenyears
 
 Reels 2.01 (BullDozer): если в тексте «291 indicators», заменить на «300+ indicators».
 
