@@ -18,3 +18,20 @@ Talking-animal shorts, one mascot per app. The character bible, scripts, sketche
 - **Teira:** the clip states the trail counts of 20.12.2026 (27 open, 16 closed). Check the live status on the posting day; rebuild if the counts changed.
 - **AlfaCat:** «Not investment advice» stays on screen for the whole clip. Repeat it in the caption.
 - **QR codes** lead to each app's page on azenha.ai with `utm_source=video&utm_medium=qr`.
+
+## Series «How the levadas were made» (`levadas_series/`)
+
+Six episodes, 11.5 s each, narrated by Teira. One a day at 12:30 from 28.12.2026 to 2.1.2027.
+
+| Date | File | Episode |
+|---|---|---|
+| Пн 28.12 | `levadas_1_forest_en_1080x1920.mp4` | 1419, the island was one laurel forest |
+| Вт 29.12 | `levadas_2_water_en_1080x1920.mp4` | Rain in the north, farms in the south |
+| Ср 30.12 | `levadas_3_terraces_en_1080x1920.mp4` | Terraces, every basket of soil on someone's back |
+| Чт 31.12 | `levadas_4_baskets_en_1080x1920.mp4` | 1460s, builders hanging in baskets |
+| Пт 1.1 | `levadas_5_scale_en_1080x1920.mp4` | Over 3,000 km through cliffs and tunnels |
+| Сб 2.1 | `levadas_6_today_en_1080x1920.mp4` | The levadeiro's path is today's trail |
+
+- **AI label: yes.** The lizard and the people (episodes 3, 4, 6; seen from behind or far away, fictional) are generated.
+- **Facts:** the Madeira Ativa history page (`/ativa/madeira_history`).
+- **Captions** use the exact script text; the series plaque and end card are drawn by `marketing/characters/finish.py` (`EP` and `SCRIPT` variables).

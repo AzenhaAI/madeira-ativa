@@ -84,10 +84,16 @@
 | Сб 26.12, 12:30 | Short (герой) | `characters/owl_birth_time_en_1080x1920.mp4` | **да** | Герой: сова Lunario Duo. Ссылка только на App Store. Запуск героев 21–26.12, отдельный пост в 12:30 |
 | Вс 27.12 | Short | `ativa_pr23_levada_da_azenha/azenha_studio_why_the_name_en_1080x1920.mp4` | нет | Ролик студии, подходит для закрепа в профиле |
 | Пн 28.12 | Short | `ativa_pr23_levada_da_azenha/micro/fact_how_madeira_mills_worked_en_1080x1920.mp4` | нет | Микро-факт: как работали мельницы (родизиу) |
+| Пн 28.12, 12:30 | Short (сериал) | `characters/levadas_series/levadas_1_forest_en_1080x1920.mp4` | **да** | «How the levadas were made» 1/6: 1419, остров-лес. Отдельный пост в 12:30 |
 | **Вт 29.12, 19:00** | Длинный | `ativa_pr23_levada_da_azenha/ativa_pr23_levada_da_azenha_slow_walk_1920x1080.mp4` | нет | Слоу-ТВ по PR 23. Всё для загрузки: `ativa_pr23_levada_da_azenha/UPLOAD.md`. Утром проверить статус PR 23 |
+| Вт 29.12, 12:30 | Short (сериал) | `characters/levadas_series/levadas_2_water_en_1080x1920.mp4` | **да** | «How the levadas were made» 2/6: дождь на севере, поля на юге. Отдельный пост в 12:30 |
 | Ср 30.12 | Short | `ativa_levada_walk/levada_history_en_1080x1920.mp4` | нет | Как строили левады, 0:39 |
+| Ср 30.12, 12:30 | Short (сериал) | `characters/levadas_series/levadas_3_terraces_en_1080x1920.mp4` | **да** | «How the levadas were made» 3/6: террасы. Отдельный пост в 12:30 |
 | Чт 31.12 | Short | `ativa_pr23_levada_da_azenha/micro/fact_what_is_a_levada_en_1080x1920.mp4` | нет | Микро-факт: что такое левада |
+| Чт 31.12, 12:30 | Short (сериал) | `characters/levadas_series/levadas_4_baskets_en_1080x1920.mp4` | **да** | «How the levadas were made» 4/6: строители в корзинах. Отдельный пост в 12:30 |
+| Пт 1.1, 12:30 | Short (сериал) | `characters/levadas_series/levadas_5_scale_en_1080x1920.mp4` | **да** | «How the levadas were made» 5/6: больше 3 000 км. Отдельный пост в 12:30 |
 | Сб 2.1 | Short | `ativa_pr23_levada_da_azenha/pr23_guess_the_trail_en_1080x1920.mp4` | нет | Квиз «Угадай тропу» |
+| Сб 2.1, 12:30 | Short (сериал) | `characters/levadas_series/levadas_6_today_en_1080x1920.mp4` | **да** | «How the levadas were made» 6/6: тропа levadeiro сегодня. Утром проверить, что приложение показывает статус троп. Отдельный пост в 12:30 |
 | Вс 3.1 | Short | `ativa_levada_walk/pr10_closed_quiz_en_1080x1920.mp4` | нет | Квиз «Почему здесь лента?». **Утром проверить, что PR 10 всё ещё закрыта**; если открыта, не публиковать |
 | Пн 4.1 | Short | `ativa_pr23_levada_da_azenha/micro/quest_tf_rain_in_south_en_1080x1920.mp4` | нет | Квест: где на Мадейре больше дождей |
 | Ср 6.1 | Short | `ativa_pr23_levada_da_azenha/micro/fact_first_mill_of_madeira_en_1080x1920.mp4` | нет | Микро-факт: первая мельница острова |
