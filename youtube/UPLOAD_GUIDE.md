@@ -82,7 +82,6 @@
 | Ср 23.12, 12:30 | Short (герой) | `characters/papagaio_comboio_en_1080x1920.mp4` | **да** | Герой: попугай PapaGaio, comboio или trem. Запуск героев 21–26.12, отдельный пост в 12:30 |
 | Ср 23.12, 16:00 | Short (серия) | `characters/alfacat_series/alfacat_3_anthropic_nvidia_chips_en_1080x1920.mp4` | **да** | «AlfaCat explains» 3/3: Anthropic и чипы Nvidia на $17 млрд (заголовки из ленты, 17.12). «Not investment advice» в подписи. Anthropic в приложении пока нет |
 | Чт 24.12, 12:30 | Short (герой) | `characters/alfacat_drawdown_en_1080x1920.mp4` | **да** | Герой: кот AlfaCat. «Not investment advice» в кадре и в подписи. Запуск героев 21–26.12, отдельный пост в 12:30 |
-| Чт 24.12, 19:00 | Short (открытка) | `characters/xmas/night_on_the_shelf_1080x1920.mp4` | **да** | «Ночь на полке», 59 с, рождественская открытка студии. В подписи: "Dance of the Sugar Plum Fairies" Kevin MacLeod (incompetech.com), CC BY 4.0. Во всех сетях в один вечер |
 | **Пт 25.12, 19:00** | Длинный | `ativa_levada_walk/ativa_madeira_levada_slow_walk_stories_1920x1080.mp4` | нет | Слоу-ТВ с историями. Всё для загрузки: `ativa_levada_walk/UPLOAD.md`. Утром проверить статус PR 10 |
 | Пт 25.12, 12:30 | Short (герой) | `characters/chimp_close_enough_en_1080x1920.mp4` | **да** | Герой: шимпанзе BullDozer. Запуск героев 21–26.12, отдельный пост в 12:30 |
 | Сб 26.12 | Short | `ativa_pr23_levada_da_azenha/micro/quest_tf_vertical_wheels_en_1080x1920.mp4` | нет | Квест «правда или ложь» 12 с: колёса мельниц |
