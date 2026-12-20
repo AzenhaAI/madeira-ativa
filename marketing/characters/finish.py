@@ -25,6 +25,19 @@ subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", raw, "-ar", "16000", "-ac",
 a, _ = sf.read(f"{T}/a.wav", dtype="float32")
 words = [w for s in WhisperModel("small.en", compute_type="int8").transcribe(a, word_timestamps=True)[0] for w in s.words]
 dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", raw], capture_output=True, text=True).stdout)
+# ---- optional exact script: SCRIPT="..." replaces the recognised words, keeping their timing
+SCRIPT = os.environ.get("SCRIPT", "")
+if SCRIPT:
+    class Wd:
+        def __init__(s, word, start, end): s.word, s.start, s.end = word, start, end
+    toks = SCRIPT.split()
+    if len(toks) == len(words): words = [Wd(t, w.start, w.end) for t, w in zip(toks, words)]
+    else:  # counts differ: spread the script over the spoken span by word length
+        t0 = 0.1 if len(toks) > len(words) else words[0].start; t1 = words[-1].end; tot = sum(len(t) + 1 for t in toks); acc = 0; nw = []
+        for t in toks:
+            a0 = t0 + (t1 - t0) * acc / tot; acc += len(t) + 1; nw.append(Wd(t, a0, t0 + (t1 - t0) * acc / tot))
+        words = nw
+    print("script words", len(toks), "recognised", "same" if len(toks) == len(nw if 'nw' in dir() else words) else "")
 # ---- caption chunks: up to 3 words, break at punctuation
 chunks, cur = [], []
 for w in words:
