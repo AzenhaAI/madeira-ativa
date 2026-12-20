@@ -17,6 +17,8 @@ B = {"ativa": ((31, 77, 50), (245, 242, 234), (255, 210, 41), ("Madeira ", "Ativ
      "bulldozer": ((26, 19, 0), (255, 246, 224), (255, 176, 0), ("Bull", "Dozer"), "The world in numbers, sourced", "bulldozer", ("b_appstore", "b_gplay"), ""),
      "lunario": ((11, 20, 38), (232, 228, 216), (201, 162, 74), ("Lunario", " Duo"), "Star atlas & birth chart, offline", "lunario", ("b_appstore",), "")}
 BG, INK, ACC, NAME, TAG, SLUG, BADGES, FOOT = B[brand]; W, Hh = 1080, 1920
+TAG = os.environ.get("TAGLINE", TAG)  # end-card tagline override
+STUDIO = os.environ.get("STUDIO", "")  # any value: add the "Azenha.AI · Made in Madeira" strip to the end card
 NOTE = os.environ.get("NOTE", "")  # second on-screen line under the disclaimer, e.g. data date and source
 T = os.path.splitext(out)[0] + "_tmp"; os.makedirs(T, exist_ok=True)
 URL = f"https://azenha.ai/{SLUG}/?utm_source=video&utm_medium=qr&utm_campaign={camp}"
@@ -73,7 +75,9 @@ ec = Image.new("RGB", (W, Hh), BG); d = ImageDraw.Draw(ec)
 ic = Image.open(f"{A}/{brand}_icon.png").convert("RGBA").resize((220, 220), Image.LANCZOS); m = Image.new("L", (220, 220), 0); ImageDraw.Draw(m).rounded_rectangle([0, 0, 219, 219], 48, fill=255); ec.paste(ic, (430, 250), m)
 f = F("InterDisplay-Black", 112); n1, n2 = NAME; x = (W - d.textlength(n1 + n2, font=f)) / 2
 d.text((x, 570), n1, font=f, fill=INK, anchor="lm"); d.text((x + d.textlength(n1, font=f), 570), n2, font=f, fill=ACC, anchor="lm")
-d.text((540, 672), TAG, font=F("Inter-SemiBold", 44), fill=INK, anchor="mm")
+ft = F("Inter-SemiBold", 44)
+while d.textlength(TAG, font=ft) > W - 120: ft = F("Inter-SemiBold", ft.size - 1)
+d.text((540, 672), TAG, font=ft, fill=INK, anchor="mm")
 qr = qrcode.QRCode(error_correction=qrcode.constants.ERROR_CORRECT_M, box_size=10, border=2); qr.add_data(URL); qr.make(fit=True)
 q = qr.make_image(fill_color=tuple(int(c * 0.7) for c in BG), back_color=(245, 242, 234)).convert("RGB").resize((460, 460), Image.NEAREST)
 d.rounded_rectangle([290, 770, 790, 1270], 36, fill=(245, 242, 234)); ec.paste(q, (310, 790))
@@ -83,6 +87,12 @@ x = (W - sum(b.width for b in bs) - 30 * (len(bs) - 1)) // 2
 for b in bs: ec.paste(b, (x, 1400), b); x += b.width + 30
 d.text((540, 1590), f"azenha.ai/{SLUG}", font=F("Inter-Bold", 52), fill=ACC, anchor="mm")
 if FOOT: d.text((540, 1680), FOOT, font=F("Inter-SemiBold", 38), fill=INK, anchor="mm")
+if STUDIO:
+    d.line([(140, 1722), (940, 1722)], fill=tuple(min(255, c + 40) for c in BG), width=2)
+    lg = Image.open(f"{A}/studio_icon.png").convert("RGBA").resize((88, 88), Image.LANCZOS); f1 = F("Inter-Bold", 42); f2 = F("Inter-SemiBold", 36)
+    tw = max(d.textlength("Azenha.AI", font=f1), d.textlength("Made in Madeira", font=f2)); x0 = (W - (88 + 26 + tw)) / 2
+    ec.paste(lg, (int(x0), 1754), lg); d.text((x0 + 114, 1776), "Azenha", font=f1, fill=INK, anchor="lm"); d.text((x0 + 114 + d.textlength("Azenha", font=f1), 1776), ".AI", font=f1, fill=(201, 162, 39), anchor="lm")
+    d.text((x0 + 114, 1824), "Made in Madeira", font=f2, fill=(214, 222, 212), anchor="lm")
 ec.save(f"{T}/end.png")
 # ---- compose
 END = 3.5; XF = 0.4; inp = ["-i", raw, "-loop", "1", "-framerate", "30", "-t", f"{END + XF:.2f}", "-i", f"{T}/end.png", "-i", f"{T}/chip.png"]
