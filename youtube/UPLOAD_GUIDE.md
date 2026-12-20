@@ -72,28 +72,28 @@
 | Сб 19.12 | Short | `ativa_pr23_levada_da_azenha/pr23_what_is_this_stone_en_1080x1920.mp4` | нет | Квиз про жёрнов. Тексты в `ativa_pr23_levada_da_azenha/UPLOAD.md` |
 | Вс 20.12 | Short | `ativa_guess_PR9_1080x1920.mp4` (перенесён с 9.12) | **да** | **1.12 PR 9 закрыт** (статус в Madeira Ativa). Если 20.12 он всё ещё закрыт, не публиковать: заменить на `quizzes/quiz_trail_highest_en_1080x1920.mp4` |
 | Пн 21.12 | Short | `ativa_pr23_levada_da_azenha/pr23_levada_da_azenha_story_en_1080x1920.mp4` (TikTok/Reels: `pr23_levada_da_azenha_facts_walk_en`) | нет | Левада, в честь которой названа студия |
+| Пн 21.12, 12:30 | Short (герой) | `characters/teira_trails_status_en_1080x1920.mp4` | **да** | Герой: ящерица Teira. Числа на 20.12 (27 открыто, 16 закрыто) — утром сверить со статусом. Запуск героев 21–26.12, отдельный пост в 12:30 |
 | Вт 22.12, 19:00 | Длинный | `video_madeira_docs/ativa_sport_and_outdoors_1920x1080.mp4` | нет | |
+| Вт 22.12, 12:30 | Short (герой) | `characters/tentilhao_crumbs_en_1080x1920.mp4` | **да** | Герой: зяблик Tentilhão. Запуск героев 21–26.12, отдельный пост в 12:30 |
 | Ср 23.12 | Short | `ativa_pr23_levada_da_azenha/micro/fact_what_azenha_means_en_1080x1920.mp4` | нет | Микро-факт 10 с: что значит azenha |
-| Чт 24.12 | Short | `characters/tentilhao_crumbs_en_1080x1920.mp4` | **да** | Герой: зяблик Tentilhão, 11,5 с. Проверить статус не нужно: цифр нет |
+| Ср 23.12, 12:30 | Short (герой) | `characters/papagaio_comboio_en_1080x1920.mp4` | **да** | Герой: попугай PapaGaio, comboio или trem. Запуск героев 21–26.12, отдельный пост в 12:30 |
+| Чт 24.12, 12:30 | Short (герой) | `characters/alfacat_drawdown_en_1080x1920.mp4` | **да** | Герой: кот AlfaCat. «Not investment advice» в кадре и в подписи. Запуск героев 21–26.12, отдельный пост в 12:30 |
 | **Пт 25.12, 19:00** | Длинный | `ativa_levada_walk/ativa_madeira_levada_slow_walk_stories_1920x1080.mp4` | нет | Слоу-ТВ с историями. Всё для загрузки: `ativa_levada_walk/UPLOAD.md`. Утром проверить статус PR 10 |
+| Пт 25.12, 12:30 | Short (герой) | `characters/chimp_close_enough_en_1080x1920.mp4` | **да** | Герой: шимпанзе BullDozer. Запуск героев 21–26.12, отдельный пост в 12:30 |
 | Сб 26.12 | Short | `ativa_pr23_levada_da_azenha/micro/quest_tf_vertical_wheels_en_1080x1920.mp4` | нет | Квест «правда или ложь» 12 с: колёса мельниц |
+| Сб 26.12, 12:30 | Short (герой) | `characters/owl_birth_time_en_1080x1920.mp4` | **да** | Герой: сова Lunario Duo. Ссылка только на App Store. Запуск героев 21–26.12, отдельный пост в 12:30 |
 | Вс 27.12 | Short | `ativa_pr23_levada_da_azenha/azenha_studio_why_the_name_en_1080x1920.mp4` | нет | Ролик студии, подходит для закрепа в профиле |
 | Пн 28.12 | Short | `ativa_pr23_levada_da_azenha/micro/fact_how_madeira_mills_worked_en_1080x1920.mp4` | нет | Микро-факт: как работали мельницы (родизиу) |
 | **Вт 29.12, 19:00** | Длинный | `ativa_pr23_levada_da_azenha/ativa_pr23_levada_da_azenha_slow_walk_1920x1080.mp4` | нет | Слоу-ТВ по PR 23. Всё для загрузки: `ativa_pr23_levada_da_azenha/UPLOAD.md`. Утром проверить статус PR 23 |
 | Ср 30.12 | Short | `ativa_levada_walk/levada_history_en_1080x1920.mp4` | нет | Как строили левады, 0:39 |
 | Чт 31.12 | Short | `ativa_pr23_levada_da_azenha/micro/fact_what_is_a_levada_en_1080x1920.mp4` | нет | Микро-факт: что такое левада |
-| Пт 1.1 | Short | `characters/teira_trails_status_en_1080x1920.mp4` | **да** | Герой: ящерица Teira. **В ролике числа на 20.12 (27 открыто, 16 закрыто). Утром сверить со статусом; если изменились — попросить пересобрать** |
 | Сб 2.1 | Short | `ativa_pr23_levada_da_azenha/pr23_guess_the_trail_en_1080x1920.mp4` | нет | Квиз «Угадай тропу» |
 | Вс 3.1 | Short | `ativa_levada_walk/pr10_closed_quiz_en_1080x1920.mp4` | нет | Квиз «Почему здесь лента?». **Утром проверить, что PR 10 всё ещё закрыта**; если открыта, не публиковать |
 | Пн 4.1 | Short | `ativa_pr23_levada_da_azenha/micro/quest_tf_rain_in_south_en_1080x1920.mp4` | нет | Квест: где на Мадейре больше дождей |
-| Вт 5.1 | Short | `characters/papagaio_comboio_en_1080x1920.mp4` | **да** | Герой: попугай PapaGaio, comboio или trem |
 | Ср 6.1 | Short | `ativa_pr23_levada_da_azenha/micro/fact_first_mill_of_madeira_en_1080x1920.mp4` | нет | Микро-факт: первая мельница острова |
 | Чт 7.1 | Short | `ativa_pr23_levada_da_azenha/micro/fact_twenty_minute_trail_en_1080x1920.mp4` | нет | Микро-факт: тропа за 20 минут. Проверить статус PR 23 |
-| Пт 8.1 | Short | `characters/alfacat_drawdown_en_1080x1920.mp4` | **да** | Герой: кот AlfaCat. «Not investment advice» в кадре и в подписи |
 | Сб 9.1 | Short | `ativa_pr23_levada_da_azenha/micro/quest_tf_levadas_by_hand_en_1080x1920.mp4` | нет | Квест: левады вручную |
-| Вс 10.1 | Short | `characters/chimp_close_enough_en_1080x1920.mp4` | **да** | Герой: шимпанзе BullDozer, место Португалии по продолжительности жизни |
 | Пн 11.1 | Short | `ativa_pr23_levada_da_azenha/micro/fact_stream_between_captaincies_en_1080x1920.mp4` | нет | Микро-факт: ручей-граница капитаний |
-| Вт 12.1 | Short | `characters/owl_birth_time_en_1080x1920.mp4` | **да** | Герой: сова Lunario Duo. Ссылка только на App Store |
 | Ср 13.1 | Short | `ativa_pr23_levada_da_azenha/micro/fact_stone_washhouse_en_1080x1920.mp4` | нет | Микро-факт: каменная прачечная |
 | Пт 15.1 | Short | `ativa_pr23_levada_da_azenha/micro/fact_why_studio_is_azenha_en_1080x1920.mp4` | нет | Микро-факт студии: почему Azenha |
 | Сб 16.1 | Short | `ativa_pr23_levada_da_azenha/micro/quest_tf_twenty_minutes_en_1080x1920.mp4` | нет | Квест: официальная тропа за 20 минут. Проверить статус PR 23 |
