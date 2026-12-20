@@ -25,6 +25,7 @@ URL = f"https://azenha.ai/{SLUG}/?utm_source=video&utm_medium=qr&utm_campaign={c
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", raw, "-ar", "16000", "-ac", "1", f"{T}/a.wav"], check=True)
 a, _ = sf.read(f"{T}/a.wav", dtype="float32")
 words = [w for s in WhisperModel("small.en", compute_type="int8").transcribe(a, word_timestamps=True)[0] for w in s.words]
+if os.environ.get("NOCAPS"): words = []  # clips without speech: no captions
 dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", raw], capture_output=True, text=True).stdout)
 # ---- optional exact script: SCRIPT="..." replaces the recognised words, keeping their timing
 SCRIPT = os.environ.get("SCRIPT", "")

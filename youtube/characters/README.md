@@ -82,6 +82,11 @@ Three episodes, 11.5 s each, with the parrot. Dates per network: `ROTATION.md`.
 | `newyear_in_madeira_full_en_1080x1920.mp4` | Full film, 47 s: five scenes, the events list card, end card with QR |
 | `newyear_1_best_new_year_en_1080x1920.mp4` … `newyear_5_sea_dip_and_kings_en_1080x1920.mp4` | The same five scenes as separate 11.5 s reels |
 
+| `newyear_in_madeira_full_music_en_1080x1920.mp4` | The full film with Tchaikovsky under the voice |
+| `newyear_fireworks_music_en_1080x1920.mp4` | Fireworks scene with Tchaikovsky, 11.5 s, for 31.12 |
+| `newyear_dance_music_en_1080x1920.mp4` | The nutcracker dances, no words, Tchaikovsky, 11.5 s |
+
+- **Music credit (required in every caption with music):** "Dance of the Sugar Plum Fairies" Kevin MacLeod (incompetech.com), CC BY 4.0.
 - **Facts** (Madeira Ativa events calendar, 20.12.2026): Noite do Mercado 23.12; São Silvestre 28.12, 18:00; fireworks 31.12, eight minutes, Funchal and Porto Santo; Madeira Plunge 1.1; Cantar os Reis 5.1; Aldeia de Natal until 6.1.
 - **«The best New Year in the world»** is the nutcracker's opinion («They say…»), not a sourced claim.
 - **AI label: yes.** The nutcracker, the streets, the crowds and the fireworks are generated; the street scenes do not show real Funchal streets.
