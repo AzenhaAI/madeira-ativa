@@ -1,4 +1,4 @@
-# Долить в Business Suite (письма 12–19.12 не ушли)
+# Долить в Business Suite (письма 12–20.12 не ушли)
 
 Все в 19:00, обе строки Schedule (Facebook и Instagram). Картинки лежат в папке `smm/jan/`.
 
@@ -178,6 +178,31 @@ Start at 100 in November 2016. Ten years later: Bitcoin 7,693, Nasdaq-100 569, S
 Weekly data to 30 November 2026, on the 10Y view of the AlfaCat chart. Past data, not a forecast. Information, not investment advice.
 
 https://azenha.ai/alfacat/?utm_source=facebook&utm_medium=social&utm_campaign=tenyears
+
+## вт 19.01 — Fly over the island (ativa)
+Картинка: smm/jan/j12-maps.png
+
+**IG:**
+
+Fly over Madeira from your sofa.
+
+A 3D map of the island, an aerial view and a fly-through, next to the 44 official trails and their status today. And live webcams to check the clouds before you drive up.
+
+All in Madeira Ativa.
+
+Link in bio.
+
+#Madeira #MadeiraIsland #Levadas #MadeiraHiking #Maps
+
+**FB:**
+
+Fly over Madeira from your sofa.
+
+A 3D map of the island, an aerial view and a fly-through, next to the 44 official trails and their status today. And live webcams to check the clouds before you drive up.
+
+All in Madeira Ativa.
+
+https://azenha.ai/ativa/maps/?utm_source=facebook&utm_medium=social&utm_campaign=maps
 
 Reels 2.01 (BullDozer): если в тексте «291 indicators», заменить на «300+ indicators».
 
