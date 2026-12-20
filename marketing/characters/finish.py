@@ -17,6 +17,7 @@ B = {"ativa": ((31, 77, 50), (245, 242, 234), (255, 210, 41), ("Madeira ", "Ativ
      "bulldozer": ((26, 19, 0), (255, 246, 224), (255, 176, 0), ("Bull", "Dozer"), "The world in numbers, sourced", "bulldozer", ("b_appstore", "b_gplay"), ""),
      "lunario": ((11, 20, 38), (232, 228, 216), (201, 162, 74), ("Lunario", " Duo"), "Star atlas & birth chart, offline", "lunario", ("b_appstore",), "")}
 BG, INK, ACC, NAME, TAG, SLUG, BADGES, FOOT = B[brand]; W, Hh = 1080, 1920
+NOTE = os.environ.get("NOTE", "")  # second on-screen line under the disclaimer, e.g. data date and source
 T = os.path.splitext(out)[0] + "_tmp"; os.makedirs(T, exist_ok=True)
 URL = f"https://azenha.ai/{SLUG}/?utm_source=video&utm_medium=qr&utm_campaign={camp}"
 
@@ -85,7 +86,12 @@ ec.save(f"{T}/end.png")
 # ---- compose
 END = 3.5; XF = 0.4; inp = ["-i", raw, "-loop", "1", "-framerate", "30", "-t", f"{END + XF:.2f}", "-i", f"{T}/end.png", "-i", f"{T}/chip.png"]
 if FOOT:
-    fo = Image.new("RGBA", (W, 60), (0, 0, 0, 0)); ImageDraw.Draw(fo).text((540, 30), FOOT, font=F("Inter-SemiBold", 34), fill=(255, 255, 255), anchor="mm", stroke_width=5, stroke_fill=(0, 0, 0)); fo.save(f"{T}/foot.png")
+    fo = Image.new("RGBA", (W, 110), (0, 0, 0, 0)); df = ImageDraw.Draw(fo); df.text((540, 30), FOOT, font=F("Inter-SemiBold", 34), fill=(255, 255, 255), anchor="mm", stroke_width=5, stroke_fill=(0, 0, 0))
+    if NOTE:
+        fn = F("Inter-Medium", 26)
+        while df.textlength(NOTE, font=fn) > W - 80: fn = F("Inter-Medium", fn.size - 1)
+        df.text((540, 80), NOTE, font=fn, fill=(235, 235, 235), anchor="mm", stroke_width=4, stroke_fill=(0, 0, 0))
+    fo.save(f"{T}/foot.png")
 for p, _, _ in caps: inp += ["-i", p]
 fc = [f"[0:v]fps=30,scale={W}:{Hh}:flags=lanczos,setsar=1[b0]", "[b0][2:v]overlay=40:70[b1]"]; prev = "[b1]"
 for i, (_, t0, t1) in enumerate(caps):
