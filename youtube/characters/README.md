@@ -35,3 +35,18 @@ Six episodes, 11.5 s each, narrated by Teira. One a day at 12:30 from 28.12.2026
 - **AI label: yes.** The lizard and the people (episodes 3, 4, 6; seen from behind or far away, fictional) are generated.
 - **Facts:** the Madeira Ativa history page (`/ativa/madeira_history`).
 - **Captions** use the exact script text; the series plaque and end card are drawn by `marketing/characters/finish.py` (`EP` and `SCRIPT` variables).
+
+## Series «AlfaCat explains» (`alfacat_series/`)
+
+Three episodes, 11.5 s each, with the black cat. One a day at 16:00, 21–23.12.2026.
+
+| Date | File | Episode |
+|---|---|---|
+| Пн 21.12 | `alfacat_1_anthropic_market_cap_en_1080x1920.mp4` | Anthropic, $2 trillion: what market cap is |
+| Вт 22.12 | `alfacat_2_nvidia_drawdown_en_1080x1920.mp4` | Nvidia 42% below its high: what a drawdown is |
+| Ср 23.12 | `alfacat_3_anthropic_nvidia_chips_en_1080x1920.mp4` | Anthropic eyes $17 billion for Nvidia chips |
+
+- **AI label: yes.** «Not investment advice» is on screen throughout, spoken by the cat, and must be in the caption.
+- **Sources (shown on screen):** Nvidia figure from AlfaCat data as of 18 Dec 2026; the Anthropic figures are third-party news headlines in the AlfaCat feed (17–18 Dec 2026).
+- **Anthropic is not in AlfaCat's instrument list yet** (checked 19.12 data). The QR code leads to the app, where the stock cannot be found.
+- **Check before posting:** the Nvidia figure goes stale; compare with the app on the day.

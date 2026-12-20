@@ -73,10 +73,13 @@
 | Вс 20.12 | Short | `ativa_guess_PR9_1080x1920.mp4` (перенесён с 9.12) | **да** | **1.12 PR 9 закрыт** (статус в Madeira Ativa). Если 20.12 он всё ещё закрыт, не публиковать: заменить на `quizzes/quiz_trail_highest_en_1080x1920.mp4` |
 | Пн 21.12 | Short | `ativa_pr23_levada_da_azenha/pr23_levada_da_azenha_story_en_1080x1920.mp4` (TikTok/Reels: `pr23_levada_da_azenha_facts_walk_en`) | нет | Левада, в честь которой названа студия |
 | Пн 21.12, 12:30 | Short (герой) | `characters/teira_trails_status_en_1080x1920.mp4` | **да** | Герой: ящерица Teira. Числа на 20.12 (27 открыто, 16 закрыто) — утром сверить со статусом. Запуск героев 21–26.12, отдельный пост в 12:30 |
+| Пн 21.12, 16:00 | Short (серия) | `characters/alfacat_series/alfacat_1_anthropic_market_cap_en_1080x1920.mp4` | **да** | «AlfaCat explains» 1/3: Anthropic и $2 трлн (заголовок из ленты, 18.12). «Not investment advice» в подписи. Anthropic в приложении пока нет |
 | Вт 22.12, 19:00 | Длинный | `video_madeira_docs/ativa_sport_and_outdoors_1920x1080.mp4` | нет | |
 | Вт 22.12, 12:30 | Short (герой) | `characters/tentilhao_crumbs_en_1080x1920.mp4` | **да** | Герой: зяблик Tentilhão. Запуск героев 21–26.12, отдельный пост в 12:30 |
+| Вт 22.12, 16:00 | Short (серия) | `characters/alfacat_series/alfacat_2_nvidia_drawdown_en_1080x1920.mp4` | **да** | «AlfaCat explains» 2/3: Nvidia −42 % от максимума (данные AlfaCat на 18.12). **Утром сверить цифру в приложении**. «Not investment advice» в подписи. Anthropic в приложении пока нет |
 | Ср 23.12 | Short | `ativa_pr23_levada_da_azenha/micro/fact_what_azenha_means_en_1080x1920.mp4` | нет | Микро-факт 10 с: что значит azenha |
 | Ср 23.12, 12:30 | Short (герой) | `characters/papagaio_comboio_en_1080x1920.mp4` | **да** | Герой: попугай PapaGaio, comboio или trem. Запуск героев 21–26.12, отдельный пост в 12:30 |
+| Ср 23.12, 16:00 | Short (серия) | `characters/alfacat_series/alfacat_3_anthropic_nvidia_chips_en_1080x1920.mp4` | **да** | «AlfaCat explains» 3/3: Anthropic и чипы Nvidia на $17 млрд (заголовки из ленты, 17.12). «Not investment advice» в подписи. Anthropic в приложении пока нет |
 | Чт 24.12, 12:30 | Short (герой) | `characters/alfacat_drawdown_en_1080x1920.mp4` | **да** | Герой: кот AlfaCat. «Not investment advice» в кадре и в подписи. Запуск героев 21–26.12, отдельный пост в 12:30 |
 | **Пт 25.12, 19:00** | Длинный | `ativa_levada_walk/ativa_madeira_levada_slow_walk_stories_1920x1080.mp4` | нет | Слоу-ТВ с историями. Всё для загрузки: `ativa_levada_walk/UPLOAD.md`. Утром проверить статус PR 10 |
 | Пт 25.12, 12:30 | Short (герой) | `characters/chimp_close_enough_en_1080x1920.mp4` | **да** | Герой: шимпанзе BullDozer. Запуск героев 21–26.12, отдельный пост в 12:30 |
