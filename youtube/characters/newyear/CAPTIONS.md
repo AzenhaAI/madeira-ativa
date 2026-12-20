@@ -1,6 +1,6 @@
 # Подписи к мультику «New Year in Madeira»
 
-Файл: `newyear_in_madeira_full_en_1080x1920.mp4`. Публикация: пн 21.12.2026, 19:00. **AI-метка: да** во всех сетях.
+Файл: `newyear_in_madeira_full_music_en_1080x1920.mp4` (версия с музыкой). Публикация: пн 21.12.2026, 19:00. **AI-метка: да** во всех сетях.
 
 Факты в подписях — из афиши Madeira Ativa на 20.12.2026. Ссылка: `https://azenha.ai/ativa/` (в каждой сети со своей меткой, они ниже).
 
@@ -125,6 +125,7 @@ Locais e horários: https://azenha.ai/ativa/?utm_source=telegram&utm_medium=soci
 Для WhatsApp в ссылке заменить `utm_source=telegram` на `utm_source=whatsapp`.
 
 ## Перед публикацией
+- В конец каждой подписи добавить строку: `Music: "Dance of the Sugar Plum Fairies" Kevin MacLeod (incompetech.com), CC BY 4.0`.
 - Проверить в приложении, что даты и время событий не изменились.
 - Поставить AI-метку.
 - В подписи не писать «лучший Новый год в мире» как факт: в ролике это мнение щелкунчика.
