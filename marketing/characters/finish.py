@@ -48,7 +48,11 @@ for i, ch in enumerate(chunks):
 f = F("Inter-Bold", 38); cw = int(96 + ImageDraw.Draw(Image.new("RGB", (1, 1))).textlength(NAME[0] + NAME[1], font=f) + 28)
 chip = Image.new("RGBA", (cw, 96), (0, 0, 0, 0)); d = ImageDraw.Draw(chip); d.rounded_rectangle([0, 0, cw - 1, 95], 26, fill=(*[int(c * 0.55) for c in BG], 225))
 ic = Image.open(f"{A}/{brand}_icon.png").convert("RGBA").resize((64, 64), Image.LANCZOS); m0 = Image.new("L", (64, 64), 0); ImageDraw.Draw(m0).rounded_rectangle([0, 0, 63, 63], 14, fill=255); chip.paste(ic, (16, 16), m0)
-d.text((96, 48), NAME[0], font=f, fill=INK, anchor="lm"); d.text((96 + d.textlength(NAME[0], font=f), 48), NAME[1], font=f, fill=ACC, anchor="lm"); chip.save(f"{T}/chip.png")
+d.text((96, 48), NAME[0], font=f, fill=INK, anchor="lm"); d.text((96 + d.textlength(NAME[0], font=f), 48), NAME[1], font=f, fill=ACC, anchor="lm"); EP = os.environ.get("EP", "")
+if EP:  # series plaque under the brand chip, e.g. EP="How the levadas were made · 4/6"
+    f2 = F("Inter-SemiBold", 32); w2 = int(d.textlength(EP, font=f2) + 44); big = Image.new("RGBA", (max(cw, w2), 96 + 14 + 60), (0, 0, 0, 0)); big.alpha_composite(chip, (0, 0))
+    d2 = ImageDraw.Draw(big); d2.rounded_rectangle([0, 110, w2 - 1, 169], 18, fill=(0, 0, 0, 170)); d2.text((22, 140), EP, font=f2, fill=(255, 255, 255), anchor="lm"); chip = big
+chip.save(f"{T}/chip.png")
 # ---- end card: icon, name, tagline, QR, store badges, url
 ec = Image.new("RGB", (W, Hh), BG); d = ImageDraw.Draw(ec)
 ic = Image.open(f"{A}/{brand}_icon.png").convert("RGBA").resize((220, 220), Image.LANCZOS); m = Image.new("L", (220, 220), 0); ImageDraw.Draw(m).rounded_rectangle([0, 0, 219, 219], 48, fill=255); ec.paste(ic, (430, 250), m)
