@@ -9,7 +9,7 @@
 | **H** | Герои приложений: Teira, Tentilhão, попугай, кот, шимпанзе, сова | 6 | `characters/` (корень) |
 | **A** | «AlfaCat explains»: Anthropic и Nvidia | 3 | `alfacat_series/` |
 | **B** | BullDozer: шимпанзе про Португалию и Финляндию | 3 | `bulldozer_series/` |
-| **P** | PapaGaio: попугай поправляет бразильские слова | 2 (третий после пополнения счёта) | `papagaio_series/` |
+| **P** | PapaGaio: попугай поправляет бразильские слова | 3 | `papagaio_series/` |
 
 ## Матрица: сеть × неделя
 | Неделя | YouTube Shorts | TikTok | Instagram и Facebook Reels | Snapchat Spotlight |

@@ -62,4 +62,15 @@ Three episodes, 11.5 s each, with the chimpanzee. Dates per network: `ROTATION.m
 | `bulldozer_3_finland_happiness_en_1080x1920.mp4` | Happiest country: Finland, again | World Happiness Report 2025: Finland 1st of 147 |
 
 - **AI label: yes.** The source of each figure is shown on screen.
-- **PapaGaio series:** not shot yet. The OpenRouter key hit its $10 limit on 20.12.2026.
+
+## Series «Portugal, not Brazil» (`papagaio_series/`)
+
+Three episodes, 11.5 s each, with the parrot. Dates per network: `ROTATION.md`.
+
+| File | Episode |
+|---|---|
+| `papagaio_1_autocarro_en_1080x1920.mp4` | Bus: autocarro, not ônibus |
+| `papagaio_2_coffee_en_1080x1920.mp4` | Coffee: bica in Lisbon, cimbalino in Porto, chinesa in Madeira |
+| `papagaio_3_estou_a_fazer_en_1080x1920.mp4` | «Estou a fazer», not «estou fazendo» |
+
+- **AI label: yes.** Captions use the exact script; the generated voice's Portuguese pronunciation should be checked by ear before posting.
