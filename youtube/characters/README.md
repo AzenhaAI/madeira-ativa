@@ -69,8 +69,20 @@ Three episodes, 11.5 s each, with the parrot. Dates per network: `ROTATION.md`.
 
 | File | Episode |
 |---|---|
-| `papagaio_1_autocarro_en_1080x1920.mp4` | Bus: autocarro, not ônibus |
+| `papagaio_1_autocarro_en_1080x1920.mp4` | Bus: autocarro, not ônibus (re-shot 20.12 without the waiting joke) |
 | `papagaio_2_coffee_en_1080x1920.mp4` | Coffee: bica in Lisbon, cimbalino in Porto, chinesa in Madeira |
 | `papagaio_3_estou_a_fazer_en_1080x1920.mp4` | «Estou a fazer», not «estou fazendo» |
 
 - **AI label: yes.** Captions use the exact script; the generated voice's Portuguese pronunciation should be checked by ear before posting.
+
+## Film «New Year in Madeira» with the nutcracker (`newyear/`)
+
+| File | What |
+|---|---|
+| `newyear_in_madeira_full_en_1080x1920.mp4` | Full film, 47 s: five scenes, the events list card, end card with QR |
+| `newyear_1_best_new_year_en_1080x1920.mp4` … `newyear_5_sea_dip_and_kings_en_1080x1920.mp4` | The same five scenes as separate 11.5 s reels |
+
+- **Facts** (Madeira Ativa events calendar, 20.12.2026): Noite do Mercado 23.12; São Silvestre 28.12, 18:00; fireworks 31.12, eight minutes, Funchal and Porto Santo; Madeira Plunge 1.1; Cantar os Reis 5.1; Aldeia de Natal until 6.1.
+- **«The best New Year in the world»** is the nutcracker's opinion («They say…»), not a sourced claim.
+- **AI label: yes.** The nutcracker, the streets, the crowds and the fireworks are generated; the street scenes do not show real Funchal streets.
+- **Post before 23.12**, otherwise the first dates in the film are already past.
