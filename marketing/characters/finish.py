@@ -85,18 +85,19 @@ if FOOT: d.text((540, 1680), FOOT, font=F("Inter-SemiBold", 38), fill=INK, ancho
 ec.save(f"{T}/end.png")
 # ---- compose
 END = 3.5; XF = 0.4; inp = ["-i", raw, "-loop", "1", "-framerate", "30", "-t", f"{END + XF:.2f}", "-i", f"{T}/end.png", "-i", f"{T}/chip.png"]
-if FOOT:
-    fo = Image.new("RGBA", (W, 110), (0, 0, 0, 0)); df = ImageDraw.Draw(fo); df.text((540, 30), FOOT, font=F("Inter-SemiBold", 34), fill=(255, 255, 255), anchor="mm", stroke_width=5, stroke_fill=(0, 0, 0))
+if FOOT or NOTE:
+    fo = Image.new("RGBA", (W, 110), (0, 0, 0, 0)); df = ImageDraw.Draw(fo)
+    if FOOT: df.text((540, 30), FOOT, font=F("Inter-SemiBold", 34), fill=(255, 255, 255), anchor="mm", stroke_width=5, stroke_fill=(0, 0, 0))
     if NOTE:
         fn = F("Inter-Medium", 26)
         while df.textlength(NOTE, font=fn) > W - 80: fn = F("Inter-Medium", fn.size - 1)
-        df.text((540, 80), NOTE, font=fn, fill=(235, 235, 235), anchor="mm", stroke_width=4, stroke_fill=(0, 0, 0))
+        df.text((540, 80 if FOOT else 40), NOTE, font=fn, fill=(235, 235, 235), anchor="mm", stroke_width=4, stroke_fill=(0, 0, 0))
     fo.save(f"{T}/foot.png")
 for p, _, _ in caps: inp += ["-i", p]
 fc = [f"[0:v]fps=30,scale={W}:{Hh}:flags=lanczos,setsar=1[b0]", "[b0][2:v]overlay=40:70[b1]"]; prev = "[b1]"
 for i, (_, t0, t1) in enumerate(caps):
     fc.append(f"{prev}[{i + 3}:v]overlay=0:1290:enable='between(t,{t0:.2f},{t1:.2f})'[k{i}]"); prev = f"[k{i}]"
-if FOOT:
+if FOOT or NOTE:
     inp += ["-i", f"{T}/foot.png"]; fc.append(f"{prev}[{len(caps) + 3}:v]overlay=0:1560[kf]"); prev = "[kf]"
 fc.append(f"[1:v]fps=30,format=yuv420p,setsar=1[e];{prev}format=yuv420p[m];[m][e]xfade=transition=fade:duration={XF}:offset={dur - XF:.2f}[v]")
 fc.append(f"[0:a]afade=t=out:st={dur - 0.3:.2f}:d=0.3,apad=pad_dur={END:.2f},loudnorm=I=-16:TP=-1.5:LRA=7,aresample=48000[au]")

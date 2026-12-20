@@ -50,3 +50,16 @@ Three episodes, 11.5 s each, with the black cat. One a day at 16:00, 21–23.12.
 - **Sources (shown on screen):** Nvidia figure from AlfaCat data as of 18 Dec 2026; the Anthropic figures are third-party news headlines in the AlfaCat feed (17–18 Dec 2026).
 - **Anthropic is not in AlfaCat's instrument list yet** (checked 19.12 data). The QR code leads to the app, where the stock cannot be found.
 - **Check before posting:** the Nvidia figure goes stale; compare with the app on the day.
+
+## Series «Chimp vs the data» (`bulldozer_series/`)
+
+Three episodes, 11.5 s each, with the chimpanzee. Dates per network: `ROTATION.md`.
+
+| File | Episode | Figure (BullDozer data, checked 20.12.2026) |
+|---|---|---|
+| `bulldozer_1_portugal_peace_en_1080x1920.mp4` | Guess the country: seventh most peaceful | Global Peace Index 2025: Portugal 7th of 160 |
+| `bulldozer_2_portugal_renewables_en_1080x1920.mp4` | 85% renewable electricity | Renewable electricity 2024: Portugal 85.2% |
+| `bulldozer_3_finland_happiness_en_1080x1920.mp4` | Happiest country: Finland, again | World Happiness Report 2025: Finland 1st of 147 |
+
+- **AI label: yes.** The source of each figure is shown on screen.
+- **PapaGaio series:** not shot yet. The OpenRouter key hit its $10 limit on 20.12.2026.
