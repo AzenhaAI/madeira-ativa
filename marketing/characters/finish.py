@@ -14,11 +14,13 @@ brand, raw, out, camp = sys.argv[1:5]; KEYS = {k.lower() for k in (sys.argv[5].s
 B = {"ativa": ((31, 77, 50), (245, 242, 234), (255, 210, 41), ("Madeira ", "Ativa"), "Every official trail. Live status.", "ativa", ("b_appstore", "b_gplay"), ""),
      "alfacat": ((11, 31, 29), (234, 250, 247), (45, 212, 191), ("Alfa", "Cat"), "Markets without the noise", "alfacat", ("b_appstore", "b_gplay"), "Not investment advice"),
      "papagaio": ((14, 26, 20), (242, 245, 240), (52, 209, 123), ("Papa", "Gaio"), "Portuguese, the Portugal way", "papagaio", ("b_appstore", "b_gplay"), ""),
-     "bulldozer": ((26, 19, 0), (255, 246, 224), (255, 176, 0), ("Bull", "Dozer"), "The world in numbers, sourced", "bulldozer", ("b_appstore", "b_gplay"), ""),
+     "bulldozer": ((26, 19, 0), (255, 246, 224), (255, 176, 0), ("BullDozer", " Stats"), "The world in numbers, sourced", "bulldozer", ("b_appstore", "b_gplay"), ""),
      "lunario": ((11, 20, 38), (232, 228, 216), (201, 162, 74), ("Lunario", " Duo"), "Star atlas & birth chart, offline", "lunario", ("b_appstore",), "")}
 BG, INK, ACC, NAME, TAG, SLUG, BADGES, FOOT = B[brand]; W, Hh = 1080, 1920
 TAG = os.environ.get("TAGLINE", TAG)  # end-card tagline override
 STUDIO = os.environ.get("STUDIO", "")  # any value: add the "Azenha.AI · Made in Madeira" strip to the end card
+CARD = os.environ.get("CARD", "")  # path of a ready end card (e.g. the official one) used instead of the drawn one
+EXTRA = os.environ.get("EXTRA", "")  # silent on-screen captions: "TEXT@start-end;TEXT@start-end"
 NOTE = os.environ.get("NOTE", "")  # second on-screen line under the disclaimer, e.g. data date and source
 T = os.path.splitext(out)[0] + "_tmp"; os.makedirs(T, exist_ok=True)
 URL = f"https://azenha.ai/{SLUG}/?utm_source=video&utm_medium=qr&utm_campaign={camp}"
@@ -48,7 +50,10 @@ for w in words:
     cur.append(w)
     if len(cur) == 3 or re.search(r"[.?!,:]$", w.word.strip()): chunks.append(cur); cur = []
 if cur: chunks.append(cur)
-caps = []
+for e in filter(None, EXTRA.split(";")):
+    txt, sp_ = e.rsplit("@", 1); a0, a1 = map(float, sp_.split("-")); n = txt.split()
+    chunks.append([type("W", (), dict(word=t, start=a0, end=a1 - 0.5))() for t in n])
+chunks.sort(key=lambda c: c[0].start); caps = []
 for i, ch in enumerate(chunks):
     t0 = max(0, ch[0].start - 0.05); t1 = min(dur, (chunks[i + 1][0].start - 0.05) if i + 1 < len(chunks) else ch[-1].end + 0.5)
     im = Image.new("RGBA", (W, 260), (0, 0, 0, 0)); d = ImageDraw.Draw(im); f = F("InterDisplay-Black", 92)
@@ -93,6 +98,7 @@ if STUDIO:
     tw = max(d.textlength("Azenha.AI", font=f1), d.textlength("Made in Madeira", font=f2)); x0 = (W - (88 + 26 + tw)) / 2
     ec.paste(lg, (int(x0), 1754), lg); d.text((x0 + 114, 1776), "Azenha", font=f1, fill=INK, anchor="lm"); d.text((x0 + 114 + d.textlength("Azenha", font=f1), 1776), ".AI", font=f1, fill=(201, 162, 39), anchor="lm")
     d.text((x0 + 114, 1824), "Made in Madeira", font=f2, fill=(214, 222, 212), anchor="lm")
+if CARD: ec = Image.open(CARD).convert("RGB").resize((W, Hh), Image.LANCZOS)
 ec.save(f"{T}/end.png")
 # ---- compose
 END = 3.5; XF = 0.4; inp = ["-i", raw, "-loop", "1", "-framerate", "30", "-t", f"{END + XF:.2f}", "-i", f"{T}/end.png", "-i", f"{T}/chip.png"]
