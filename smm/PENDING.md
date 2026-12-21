@@ -1,4 +1,4 @@
-# Долить в Business Suite (письма 12–20.12 не ушли)
+# Долить в Business Suite (письма 12–21.12 не ушли)
 
 Все в 19:00, обе строки Schedule (Facebook и Instagram). Картинки лежат в папке `smm/jan/`.
 
@@ -203,6 +203,31 @@ A 3D map of the island, an aerial view and a fly-through, next to the 44 officia
 All in Madeira Ativa.
 
 https://azenha.ai/ativa/maps/?utm_source=facebook&utm_medium=social&utm_campaign=maps
+
+## ср 20.01 — A safe harbour (bulldozer)
+Картинка: smm/jan/j09-safe.png
+
+**IG:**
+
+Portugal is the 7th most peaceful of 160 countries in the Global Peace Index 2025, with a score of 1.37. Germany 1.53, the United Kingdom 1.63, the United States 2.44. Lower is more peaceful.
+
+Homicides: 0.7 per 100,000 people (2022).
+
+Portugal’s full profile in BullDozer Stats.
+
+Link in bio.
+
+#Portugal #Safety #LivingInPortugal #ExpatsInPortugal #DataViz
+
+**FB:**
+
+Portugal is the 7th most peaceful of 160 countries in the Global Peace Index 2025, with a score of 1.37. Germany 1.53, the United Kingdom 1.63, the United States 2.44. Lower is more peaceful.
+
+Homicides: 0.7 per 100,000 people (2022).
+
+Portugal’s full profile in BullDozer Stats.
+
+https://azenha.ai/bulldozer/country/portugal/?utm_source=facebook&utm_medium=social&utm_campaign=safe
 
 Reels 2.01 (BullDozer): если в тексте «291 indicators», заменить на «300+ indicators».
 
