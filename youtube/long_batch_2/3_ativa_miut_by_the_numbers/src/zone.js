@@ -1,0 +1,7 @@
+// QA: text in the watermark zone (x>1600,y>860), outside the frame, or overlapping other text. Sampled every 0.5 s.
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch(),p=await b.newPage({viewport:{width:1920,height:1080}});await p.goto('file://'+process.argv[2]);await p.evaluate(()=>document.fonts.ready);
+const r=await p.evaluate(()=>{const out={};const op=e=>{let o=1;for(;e&&e.nodeType===1;e=e.parentElement){const c=getComputedStyle(e);if(c.display==='none')return 0;o*=+c.opacity}return o};const end=TL.scenes.at(-1);
+for(let G=.5;G<end.t0+end.dur;G+=.5){seek(G);const L=[];const w=document.createTreeWalker(document.getElementById('stage'),NodeFilter.SHOW_TEXT);let n;while(n=w.nextNode()){if(!n.textContent.trim()||op(n.parentElement)<.5)continue;const g=document.createRange();g.selectNodeContents(n);const q=g.getBoundingClientRect();if(q.width)L.push([n.textContent.trim().slice(0,45),q])}
+const sc=TL.scenes.filter(s=>G>=s.t0).pop().tpl;const add=(k,d)=>{(out[sc+' | '+k]??=[G,G,d])[1]=G};
+L.forEach(([s,q],i)=>{const R=`${q.left|0}..${q.right|0},${q.top|0}..${q.bottom|0}`;if(q.right>1600&&q.bottom>866)add('ZONE '+s,R);if(q.right>1900||q.left<0)add('EDGE '+s,R);for(let j=0;j<i;j++){const z=L[j][1],ox=Math.min(q.right,z.right)-Math.max(q.left,z.left),oy=Math.min(q.bottom,z.bottom)-Math.max(q.top,z.top);if(ox>3&&oy>.3*Math.min(q.height,z.height))add('OVER '+s+' <> '+L[j][0],R)}})}return out});
+for(const k in r)console.log(k,r[k].join(' '));await b.close()})()

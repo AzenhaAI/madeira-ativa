@@ -1,0 +1,5 @@
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1920px;height:1080px;overflow:hidden;background:#0e1a14;font-family:"Inter",sans-serif;color:#f4f5f2;-webkit-font-smoothing:antialiased}
+#bg,#stage,.scene{position:absolute;inset:0;width:1920px;height:1080px;overflow:hidden}
+.d{font-family:"Inter Display","Inter",sans-serif;letter-spacing:-.02em}
+.abs{position:absolute}
