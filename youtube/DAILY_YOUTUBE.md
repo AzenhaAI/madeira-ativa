@@ -43,3 +43,30 @@ Cultural Map вышла 30.11 (на день раньше плана): https://y
 
 ## 2026-12-02
 Прошло 48 часов после Cultural Map: Insights → видео → CTR показов, средний процент просмотра, удержание на 0:30 — прислать в сессию SMM YouTube. Subtitles: проверить, что английские субтитры из .srt опубликованы.
+
+## 2027-01-05
+Длинное видео «Portugal or Brazil? 24 слова», выход 19:00 (Лиссабон). Загрузить и поставить Schedule можно накануне.
+Папка: https://github.com/AzenhaAI/madeira-ativa/tree/youtube-channel-kit/youtube/long_batch_2/1_papagaio_portugal_or_brazil
+1. Create → Upload videos → `papagaio_portugal_or_brazil_quiz_1920x1080.mp4`. Title, Description, Tags: из `UPLOAD.md`. Thumbnail: `thumb_pt_or_br_1280x720.jpg`. Playlist: PapaGaio. Audience: No, it's not made for kids. Altered content: No.
+2. Video elements → Add subtitles → Upload file → With timing → `papagaio_portugal_or_brazil_quiz.en.srt`.
+3. End screen, последние 20 с: Слева видео «One Day on Madeira in European Portuguese», справа плейлист PapaGaio.
+4. Visibility → Schedule → 2027-01-05, 19:00.
+5. После выхода: закрепить комментарий из `UPLOAD.md`.
+
+## 2027-01-08
+Длинное видео «Guess the Madeira Trail», выход 19:00 (Лиссабон). Загрузить и поставить Schedule можно накануне.
+Папка: https://github.com/AzenhaAI/madeira-ativa/tree/youtube-channel-kit/youtube/long_batch_2/2_ativa_guess_the_trail
+1. Create → Upload videos → `ativa_guess_the_madeira_trail_1920x1080.mp4`. Title, Description, Tags: из `UPLOAD.md`. Thumbnail: `thumb_trailquiz_1280x720.jpg`. Playlist: Madeira Ativa. Audience: No, it's not made for kids. Altered content: No.
+2. Video elements → Add subtitles → Upload file → With timing → `ativa_guess_the_madeira_trail.en.srt`.
+3. End screen, последние 20 с: Слева пока плейлист Madeira Ativa, 12.1 заменить на MIUT; справа последнее видео о Мадейре.
+4. Visibility → Schedule → 2027-01-08, 19:00.
+5. После выхода: закрепить комментарий из `UPLOAD.md`.
+
+## 2027-01-12
+Длинное видео «MIUT by the Numbers», выход 19:00 (Лиссабон). Загрузить и поставить Schedule можно накануне.
+Папка: https://github.com/AzenhaAI/madeira-ativa/tree/youtube-channel-kit/youtube/long_batch_2/3_ativa_miut_by_the_numbers
+1. Create → Upload videos → `ativa_miut_by_the_numbers_1920x1080.mp4`. Title, Description, Tags: из `UPLOAD.md`. Thumbnail: `thumb_miut_1280x720.jpg`. Playlist: Madeira Ativa. Audience: No, it's not made for kids. Altered content: No.
+2. Video elements → Add subtitles → Upload file → With timing → `ativa_miut_by_the_numbers.en.srt`.
+3. End screen, последние 20 с: Слева «Guess the Madeira Trail», справа плейлист Madeira Ativa. И в самом «Guess the Madeira Trail» поставить слева MIUT.
+4. Visibility → Schedule → 2027-01-12, 19:00.
+5. После выхода: закрепить комментарий из `UPLOAD.md`.
