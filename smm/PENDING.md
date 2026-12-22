@@ -229,6 +229,31 @@ Portugal’s full profile in BullDozer Stats.
 
 https://azenha.ai/bulldozer/country/portugal/?utm_source=facebook&utm_medium=social&utm_campaign=safe
 
+## чт 21.01 — 35 market terms in plain English (alfacat)
+Картинка: smm/jan/j10-glossary.png. Сверено с сайтом 22.12: 35 терминов в 5 группах.
+
+**IG:**
+
+35 market terms in plain English. RSI, beta, drawdown, Sharpe, VWAP and more, in five groups: basics, fundamentals, technical, risk and trading.
+
+Our favourite line: “RSI… a tendency, not a signal.”
+
+The AlfaCat glossary is free.
+
+Link in bio.
+
+#Investing101 #Markets #Finance #Glossary
+
+**FB:**
+
+35 market terms in plain English. RSI, beta, drawdown, Sharpe, VWAP and more, in five groups: basics, fundamentals, technical, risk and trading.
+
+Our favourite line: “RSI… a tendency, not a signal.”
+
+The AlfaCat glossary is free.
+
+https://azenha.ai/alfacat/glossary/?utm_source=facebook&utm_medium=social&utm_campaign=glossary
+
 Reels 2.01 (BullDozer): если в тексте «291 indicators», заменить на «300+ indicators».
 
 Цифры AlfaCat сверены с сайтом 12–13.12, их ещё раз проверим 11.01.
