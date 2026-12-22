@@ -102,10 +102,13 @@
 | Сб 2.1, 12:30 | Short (сериал) | `characters/levadas_series/levadas_6_today_en_1080x1920.mp4` | **да** | «How the levadas were made» 6/6: тропа levadeiro сегодня. Утром проверить, что приложение показывает статус троп. Отдельный пост в 12:30 |
 | Вс 3.1 | Short | `ativa_levada_walk/pr10_closed_quiz_en_1080x1920.mp4` | нет | Квиз «Почему здесь лента?». **Утром проверить, что PR 10 всё ещё закрыта**; если открыта, не публиковать |
 | Пн 4.1 | Short | `ativa_pr23_levada_da_azenha/micro/quest_tf_rain_in_south_en_1080x1920.mp4` | нет | Квест: где на Мадейре больше дождей |
+| **Вт 5.1, 19:00** | Длинный | `long_batch_2/1_papagaio_portugal_or_brazil/papagaio_portugal_or_brazil_quiz_1920x1080.mp4` (ветка `youtube-channel-kit`) | нет | Portugal or Brazil? 24 слова. Всё для загрузки: `UPLOAD.md` в той же папке |
 | Ср 6.1 | Short | `ativa_pr23_levada_da_azenha/micro/fact_first_mill_of_madeira_en_1080x1920.mp4` | нет | Микро-факт: первая мельница острова |
 | Чт 7.1 | Short | `ativa_pr23_levada_da_azenha/micro/fact_twenty_minute_trail_en_1080x1920.mp4` | нет | Микро-факт: тропа за 20 минут. Проверить статус PR 23 |
+| **Пт 8.1, 19:00** | Длинный | `long_batch_2/2_ativa_guess_the_trail/ativa_guess_the_madeira_trail_1920x1080.mp4` (ветка `youtube-channel-kit`) | нет | Guess the Madeira Trail. Всё для загрузки: `UPLOAD.md` в той же папке |
 | Сб 9.1 | Short | `ativa_pr23_levada_da_azenha/micro/quest_tf_levadas_by_hand_en_1080x1920.mp4` | нет | Квест: левады вручную |
 | Пн 11.1 | Short | `ativa_pr23_levada_da_azenha/micro/fact_stream_between_captaincies_en_1080x1920.mp4` | нет | Микро-факт: ручей-граница капитаний |
+| **Вт 12.1, 19:00** | Длинный | `long_batch_2/3_ativa_miut_by_the_numbers/ativa_miut_by_the_numbers_1920x1080.mp4` (ветка `youtube-channel-kit`) | нет | MIUT by the Numbers. Всё для загрузки: `UPLOAD.md` в той же папке |
 | Ср 13.1 | Short | `ativa_pr23_levada_da_azenha/micro/fact_stone_washhouse_en_1080x1920.mp4` | нет | Микро-факт: каменная прачечная |
 | Пт 15.1 | Short | `ativa_pr23_levada_da_azenha/micro/fact_why_studio_is_azenha_en_1080x1920.mp4` | нет | Микро-факт студии: почему Azenha |
 | Сб 16.1 | Short | `ativa_pr23_levada_da_azenha/micro/quest_tf_twenty_minutes_en_1080x1920.mp4` | нет | Квест: официальная тропа за 20 минут. Проверить статус PR 23 |

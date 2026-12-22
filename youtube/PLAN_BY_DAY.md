@@ -104,5 +104,13 @@
 |---|---|---|---|---|
 | 18:00 | Short | `ativa_levada_walk/pr10_closed_quiz_en_1080x1920.mp4` | нет | Квиз «Почему здесь лента?». Утром проверить, что PR 10 всё ещё закрыта; если открыта, не публиковать |
 
+## Длинные ролики после 3.1 (вт и пт, 19:00)
+
+| Дата | Файл (ветка `youtube-channel-kit`, папка `youtube/long_batch_2/`) | AI-метка |
+|---|---|---|
+| Вт 5.1 | `1_papagaio_portugal_or_brazil/papagaio_portugal_or_brazil_quiz_1920x1080.mp4`: Portugal or Brazil? 24 слова | нет |
+| Пт 8.1 | `2_ativa_guess_the_trail/ativa_guess_the_madeira_trail_1920x1080.mp4`: Guess the Madeira Trail | нет |
+| Вт 12.1 | `3_ativa_miut_by_the_numbers/ativa_miut_by_the_numbers_1920x1080.mp4`: MIUT by the Numbers | нет |
+
 ## Не входит в публичный план
 - «Ночь на полке» (рождественская открытка из домашних съёмок) — только для личных рассылок, в репозитории её нет.
