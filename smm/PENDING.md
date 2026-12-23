@@ -254,6 +254,31 @@ The AlfaCat glossary is free.
 
 https://azenha.ai/alfacat/glossary/?utm_source=facebook&utm_medium=social&utm_campaign=glossary
 
+## пт 22.01 — Green, long-lived and older (bulldozer)
+Картинка: smm/jan/j11-green.png
+
+**IG:**
+
+Portugal in three numbers.
+
+85.2% of its electricity came from renewables in 2024, up 11 points in a year (Germany: 58.6%). Life expectancy: 82.4 years. Median age: 46.2, one of the oldest populations in the world.
+
+Every indicator, ranked, in BullDozer Stats.
+
+Link in bio.
+
+#Portugal #RenewableEnergy #Demographics #DataViz
+
+**FB:**
+
+Portugal in three numbers.
+
+85.2% of its electricity came from renewables in 2024, up 11 points in a year (Germany: 58.6%). Life expectancy: 82.4 years. Median age: 46.2, one of the oldest populations in the world.
+
+Every indicator, ranked, in BullDozer Stats.
+
+https://azenha.ai/bulldozer/country/portugal/?utm_source=facebook&utm_medium=social&utm_campaign=portugal
+
 Reels 2.01 (BullDozer): если в тексте «291 indicators», заменить на «300+ indicators».
 
 Цифры AlfaCat сверены с сайтом 12–13.12, их ещё раз проверим 11.01.
