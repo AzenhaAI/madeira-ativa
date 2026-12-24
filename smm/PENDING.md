@@ -279,6 +279,27 @@ Every indicator, ranked, in BullDozer Stats.
 
 https://azenha.ai/bulldozer/country/portugal/?utm_source=facebook&utm_medium=social&utm_campaign=portugal
 
+## сб 23.01 — Weather warnings, first (ativa)
+Картинка: smm/jan/j15-ipma.png
+
+**IG:**
+
+Before every levada walk: check the weather warnings.
+
+Madeira Ativa shows IPMA warnings for the island alongside today’s status of the 44 official trails, so wind, rain and closures are in one place.
+
+Link in bio.
+
+#Madeira #Levadas #MadeiraHiking #SafetyFirst #MadeiraIsland
+
+**FB:**
+
+Before every levada walk: check the weather warnings.
+
+Madeira Ativa shows IPMA warnings for the island alongside today’s status of the 44 official trails, so wind, rain and closures are in one place.
+
+https://azenha.ai/ativa/?utm_source=facebook&utm_medium=social&utm_campaign=weather
+
 Reels 2.01 (BullDozer): если в тексте «291 indicators», заменить на «300+ indicators».
 
 Цифры AlfaCat сверены с сайтом 12–13.12, их ещё раз проверим 11.01.
