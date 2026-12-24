@@ -128,9 +128,6 @@
       "location": "Praça do Municipio, Funchal",
       "url": "https://eventsmadeira.com/evento/aldeia-de-natal/",
       "event_type": "festival",
-      "time": "17:30",
-      "price": "Free",
-      "organizer": "Município da Ponta do Sol",
       "category": "family",
       "date_end": "2027-01-06",
       "about": "A Praça do Município fica inteiramente dedicada aos mais novos e às famílias e desenvolve uma panóplia de atividades, onde se proporcionam momentos de diversão e alegria, recriando todo o espírito e a envolvência natalícia. A Aldeia Natal…"
@@ -271,12 +268,20 @@
       "location": "Placa central Av. Arriaga, Funchal",
       "url": "https://eventsmadeira.com/evento/mercadinho-de-natal/",
       "event_type": "festival",
-      "time": "16:30",
-      "price": "Free",
-      "organizer": "Câmara Municipal da Ribeira Brava",
       "category": "market",
       "date_end": "2027-01-10",
       "about": "No coração do Funchal, o Mercadinho de Natal reúne alguns dos sabores e produtos mais emblemáticos da Madeira. Frutas frescas, plantas, bolo do caco, poncha, Vinho Madeira, mel de cana e seus derivados, bem como iguarias da gastronomia…"
+    },
+    {
+      "mode": "festivals",
+      "name": "Mercadinho de Natal de Machico 2026",
+      "date": "2026-12-24",
+      "location": "Praça do Fórum Machico",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/outros-eventos/mercadinho-de-natal-de-machico-2026",
+      "event_type": "festival",
+      "category": "market",
+      "date_end": "2027-01-10",
+      "about": "O Mercadinho de Natal de Machico está de regresso à Praça do Fórum, de 7 de dezembro de 2026 a 10 de janeiro de 2027, com uma edição que aposta no reforço da oferta e em novas propostas para residentes e visitantes."
     },
     {
       "mode": "festivals",
@@ -349,21 +354,10 @@
       "location": "Palco dos Concertos | Placa Central da Avenida Arriaga",
       "url": "https://eventsmadeira.com/evento/oficinas-de-natal/",
       "event_type": "festival",
-      "time": "10:30",
       "price": "Free",
-      "organizer": "Município De Santa Cruz",
       "category": "workshop",
       "date_end": "2027-01-08",
       "about": "As oficinas de Natal promovem a confeção e partilha de produtos tradicionais, valorizando as mais genuínas tradições madeirenses desta época festiva. Em dias e horários definidos, junto ao palco da Avenida Arriaga, poderá participar…"
-    },
-    {
-      "mode": "festivals",
-      "name": "Religioso · Feirasegastronomia",
-      "date": "2026-12-24",
-      "location": "Feirasegastronomia",
-      "url": "https://t.me/festas_madeira/2861",
-      "event_type": "festival",
-      "category": "religious"
     },
     {
       "mode": "festivals",
@@ -391,7 +385,6 @@
       "url": "",
       "event_type": "festival",
       "time": "20:00",
-      "price": "Free",
       "organizer": "Beanup Specialty Coffee - Brunch - Dinner",
       "category": "concert"
     },
@@ -503,7 +496,6 @@
       "url": "",
       "event_type": "",
       "time": "09:00",
-      "price": "Free",
       "organizer": "Jaclyn Brazier",
       "category": "sport"
     },
@@ -522,6 +514,18 @@
     },
     {
       "mode": "festivals",
+      "name": "Christmas Village in Ponta do Sol",
+      "date": "2026-12-26",
+      "location": "Streets of the Village, Ponta do Sol",
+      "url": "",
+      "event_type": "festival",
+      "time": "17:30",
+      "price": "Free",
+      "organizer": "Município da Ponta do Sol",
+      "category": "festival"
+    },
+    {
+      "mode": "festivals",
       "name": "JASSOCIAÇÃO CULTURAL E ARTÍSTICA IMPERATRIZ SISSI",
       "date": "2026-12-26",
       "location": "Sé",
@@ -537,7 +541,6 @@
       "url": "",
       "event_type": "festival",
       "time": "21:00",
-      "price": "Free",
       "organizer": "Screenings Funchal",
       "category": "cinema"
     },
@@ -564,15 +567,6 @@
       "price": "Free",
       "organizer": "Município do Porto Moniz",
       "category": "concert"
-    },
-    {
-      "mode": "festivals",
-      "name": "COM GRAVAÇÃO AO VIVO DO. ETE NATE SHOW: COM BANDA",
-      "date": "2026-12-27",
-      "location": "Prazeres",
-      "url": "https://t.me/festas_madeira/2964",
-      "event_type": "festival",
-      "category": "folklore"
     },
     {
       "mode": "festivals",
@@ -617,7 +611,6 @@
       "url": "",
       "event_type": "festival",
       "time": "17:00",
-      "price": "Free",
       "organizer": "Associação Cultural e Recreativa Rodopio Pitoresco",
       "category": "dance"
     },
@@ -645,6 +638,18 @@
     },
     {
       "mode": "festivals",
+      "name": "Ribeira Brava Christmas Market & Festivities",
+      "date": "2026-12-27",
+      "location": "Frente Mar Christmas Market and Igreja de São Bento, Ribeira Brava",
+      "url": "",
+      "event_type": "festival",
+      "time": "16:30",
+      "price": "Free",
+      "organizer": "Câmara Municipal da Ribeira Brava",
+      "category": "festival"
+    },
+    {
+      "mode": "festivals",
       "name": "Rota dos Presépios 2026",
       "date": "2026-12-27",
       "location": "Madeira",
@@ -666,6 +671,18 @@
       "price": "Free",
       "organizer": "Casa do Povo da Camacha",
       "category": "festival"
+    },
+    {
+      "mode": "festivals",
+      "name": "Natal na Casa, Creative Christmas Workshop for Children",
+      "date": "2026-12-28",
+      "location": "Biblioteca Municipal de Santa Cruz",
+      "url": "",
+      "event_type": "festival",
+      "time": "10:30",
+      "price": "Free",
+      "organizer": "Município De Santa Cruz",
+      "category": "family"
     },
     {
       "mode": "festivals",
@@ -710,7 +727,6 @@
       "url": "",
       "event_type": "",
       "time": "18:00",
-      "price": "Free",
       "organizer": "Liga Portugal",
       "category": "sport"
     },
@@ -871,7 +887,6 @@
       "url": "",
       "event_type": "festival",
       "time": "18:30",
-      "price": "Free",
       "organizer": "Level Up Dance Studio",
       "category": "dance"
     },
@@ -898,13 +913,24 @@
     },
     {
       "mode": "festivals",
+      "name": "Natal na Casa, Creative Christmas Workshop for Children",
+      "date": "2026-12-30",
+      "location": "Biblioteca Municipal de Santa Cruz",
+      "url": "",
+      "event_type": "festival",
+      "time": "10:30",
+      "price": "Free",
+      "organizer": "Município De Santa Cruz",
+      "category": "family"
+    },
+    {
+      "mode": "festivals",
       "name": "Casino da Madeira NYE",
       "date": "2026-12-31",
       "location": "Casino da Madeira, Funchal",
       "url": "",
       "event_type": "festival",
       "time": "19:30",
-      "price": "Free",
       "organizer": "Casino da Madeira",
       "category": "concert"
     },
@@ -947,6 +973,18 @@
     },
     {
       "mode": "festivals",
+      "name": "Christmas Village in Ponta do Sol",
+      "date": "2027-01-01",
+      "location": "Streets of the Village, Ponta do Sol",
+      "url": "",
+      "event_type": "festival",
+      "time": "17:00",
+      "price": "Free",
+      "organizer": "Município da Ponta do Sol",
+      "category": "festival"
+    },
+    {
+      "mode": "festivals",
       "name": "Christmas in Santana",
       "date": "2027-01-01",
       "location": "Praça da Cidade, Santana",
@@ -971,6 +1009,18 @@
       "about": "Maestro: Luís Andrade Solista: Victor Teixeira [Machete ] ESGOTADO | SOLD OUT"
     },
     {
+      "mode": "festivals",
+      "name": "New Year Fireworks",
+      "date": "2027-01-01",
+      "location": "Miradouro do Porto de Abrigo, Porto Moniz",
+      "url": "",
+      "event_type": "festival",
+      "time": "00:00",
+      "price": "Free",
+      "organizer": "Município do Porto Moniz",
+      "category": "festival"
+    },
+    {
       "mode": "other",
       "name": "Madeira Plunge 2027, New Year’s Day Charity Sea Dip",
       "date": "2027-01-01",
@@ -978,7 +1028,6 @@
       "url": "",
       "event_type": "",
       "time": "10:00",
-      "price": "Free",
       "organizer": "Madeira Plunge",
       "category": "sport"
     },
@@ -1030,6 +1079,18 @@
       "organizer": "Funchal Municipality",
       "category": "concert",
       "about": "A Orquestra de Jazz do Funchal convida a celebrar a chegada de 2027 com um tributo a Glenn Miller, uma das figuras mais emblemáticas da época dourada das big bands."
+    },
+    {
+      "mode": "festivals",
+      "name": "Christmas Village in Ponta do Sol",
+      "date": "2027-01-03",
+      "location": "Streets of the Village, Ponta do Sol",
+      "url": "",
+      "event_type": "festival",
+      "time": "17:00",
+      "price": "Free",
+      "organizer": "Município da Ponta do Sol",
+      "category": "festival"
     },
     {
       "mode": "festivals",
@@ -1099,6 +1160,18 @@
       "price": "Free",
       "organizer": "Município do Porto Moniz",
       "category": "folklore"
+    },
+    {
+      "mode": "festivals",
+      "name": "Christmas Village in Ponta do Sol",
+      "date": "2027-01-05",
+      "location": "Avenida 1º de Maio, Ponta do Sol",
+      "url": "",
+      "event_type": "festival",
+      "time": "21:30",
+      "price": "Free",
+      "organizer": "Município da Ponta do Sol",
+      "category": "festival"
     },
     {
       "mode": "festivals",
@@ -1289,7 +1362,6 @@
       "url": "",
       "event_type": "",
       "time": "15:30",
-      "price": "Free",
       "organizer": "Liga Portugal",
       "category": "sport"
     },
@@ -1877,7 +1949,7 @@
       "event_type": "running"
     },
     {
-      "mode": "road",
+      "mode": "trail",
       "name": "MIUT 2027 — Madeira Island Ultra Trail (Legend 110 km · Advanced · Discover 56 km · Marathon 42 km · Starter)",
       "date": "2027-04-24",
       "location": "Porto Moniz → Machico",
