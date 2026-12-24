@@ -71,23 +71,125 @@
     if (!when && e.date_end && e.date_end > e.date) { var u = MA.day(e.date_end); when = fmt(t('until {0} {1}', 'até {0} {1}'), u.d, u.m); }
     return [when, e.location, price].filter(Boolean).join(' · ');
   }
-  function aboutLine(e) { return e.about ? '<span class="ab">' + esc(e.about) + '</span>' : ''; }
+  // Descriptions in the reader's language (scripts/translate_event_about.py);
+  // one not translated yet stays as the organiser wrote it.
+  var ABOUT = {};
+  function aboutText(e) { return (ABOUT[e.about] || {})[MA.lang()] || e.about || ''; }
+  function aboutLine(e) { return e.about ? '<span class="ab">' + esc(aboutText(e)) + '</span>' : ''; }
+  function getEvents() {
+    return Promise.all([MA.get('/ativa/events.json'), MA.get('/ativa/event_about.json')]).then(function (r) { ABOUT = r[1] || {}; return r[0]; });
+  }
+
+  // ---- favourites: kept in this browser only, nothing is sent.
+  var FAV = {}; try { (JSON.parse(localStorage.getItem('ma-fav')) || []).forEach(function (k) { FAV[k] = 1; }); } catch (e) {}
+  // The feed moves a running event's date on every build; its last day stays put.
+  function evKey(e) { return 'event:' + e.name + '|' + (e.date_end || e.date); }
+  function trKey(l) { return 'trail:' + l.code + (l.island === 'Porto Santo' ? '|ps' : ''); }
+  function star(key) {
+    var on = !!FAV[key];
+    return '<button type="button" class="fav' + (on ? ' on' : '') + '" data-fav="' + esc(key) + '" aria-pressed="' + on + '" aria-label="' + esc(t('Favourite', 'Favorito')) + '">' + (on ? '★' : '☆') + '</button>';
+  }
+  document.addEventListener('click', function (ev) {
+    var b = ev.target.closest('[data-fav]'); if (!b) return;
+    var k = b.dataset.fav; if (FAV[k]) delete FAV[k]; else FAV[k] = 1;
+    try { localStorage.setItem('ma-fav', JSON.stringify(Object.keys(FAV))); } catch (e) {}
+    document.querySelectorAll('[data-fav]').forEach(function (x) {
+      if (x.dataset.fav !== k) return;
+      x.classList.toggle('on', !!FAV[k]); x.setAttribute('aria-pressed', !!FAV[k]); x.textContent = FAV[k] ? '★' : '☆';
+    });
+  });
+
+  // ---- the event card, as in the app: what it is, calendar, share, the page.
+  var EVS = {}, sheet = null;
+  var GENERIC = /\.pdf(\?|$)|\/calendario|\/calendar|\/eventos\/?$|fpacompeticoes\.pt\/?$|visitmadeira\.com\/[a-z]{2}(\/[a-z-]+)?\/?$/i;
+  function longDate(iso) { var d = MA.day(iso); return d.w + ', ' + d.d + ' ' + d.m + ' ' + iso.slice(0, 4); }
+  function openEvent(e) {
+    if (!sheet) {
+      sheet = document.createElement('dialog'); sheet.className = 'sheet';
+      document.body.appendChild(sheet);
+      sheet.addEventListener('click', function (ev) {
+        if (ev.target === sheet || ev.target.closest('[data-x]')) { sheet.close(); return; }
+        if (ev.target.closest('[data-ics]')) ics(sheet._e);
+        var sb = ev.target.closest('[data-share]'); if (sb) share(sheet._e, sb);
+        if (ev.target.closest('[data-orig]')) { sheet._orig = !sheet._orig; paintSheet(); }
+      });
+    }
+    sheet._e = e; sheet._orig = false; paintSheet();
+    if (sheet.showModal) { if (!sheet.open) sheet.showModal(); } else sheet.setAttribute('open', '');
+    sheet.scrollTop = 0;
+  }
+  MA.onLang(function () { if (sheet && sheet.open) paintSheet(); });
+  function paintSheet() {
+    var e = sheet._e, r = e.registration, until = e.date_end && e.date_end > e.date ? MA.day(e.date_end) : null;
+    var own = aboutText(e), moved = own !== (e.about || '');
+    var price = /^(free|grátis|gratuito|entrada livre)$/i.test(e.price || '') ? t('Free', 'Grátis') : e.price || (e.mode === 'festivals' ? t('Price not listed', 'Preço não indicado') : '');
+    var line = function (ico, x) { return x ? '<p class="sh-l"><span aria-hidden="true">' + ico + '</span><span>' + x + '</span></p>' : ''; };
+    var gen = GENERIC.test(e.url || '');
+    sheet.setAttribute('aria-label', e.name);
+    sheet.innerHTML = '<div class="sh-h"><b>' + esc(e.name) + '</b>' + star(evKey(e)) + '<button type="button" class="icon-btn" data-x aria-label="' + esc(t('Close', 'Fechar')) + '">✕</button></div>' +
+      line('🗓', esc(longDate(e.date) + (e.time ? ' · ' + e.time : '') + (until ? ' · ' + fmt(t('until {0} {1}', 'até {0} {1}'), until.d, until.m) : ''))) +
+      line('📍', e.location ? '<a href="https://www.openstreetmap.org/search?query=' + encodeURIComponent(e.location + (/madeira|porto santo/i.test(e.location) ? '' : ', Madeira')) + '" target="_blank" rel="noopener">' + esc(e.location) + '</a>' : '') +
+      line('💶', esc(price)) + line('🏷', esc(kindLabel(e))) +
+      (e.about ? '<p class="sh-a">' + esc(sheet._orig ? e.about : own) + '</p>' + (moved ? '<p class="sub"><button type="button" class="linkish" data-orig>' + (sheet._orig ? t('Show the translation', 'Ver a tradução') : t('Translated automatically · show the original', 'Tradução automática · ver o original')) + '</button></p>' : '') : '') +
+      (e.organizer ? '<p class="sub">' + t('Organised by', 'Organização:') + ' ' + esc(e.organizer) + '</p>' : '') +
+      (r ? '<p class="sh-r">' + regLine(e) + ((r.prices || []).length ? '<small class="sub">' + r.prices.map(function (p) { return esc((p.distance ? p.distance + ' ' : '') + '€' + String(p.eur).replace(/\.0$/, '')); }).join(' · ') + '</small>' : '') + '</p>' : '') +
+      '<div class="sh-b">' +
+      (r && r.url && r.status !== 'closed' ? '<a class="btn" href="' + esc(r.url) + '" target="_blank" rel="noopener">' + t('Registration', 'Inscrição') + ' ↗</a>' : '') +
+      (e.url ? '<a class="btn' + (r && r.status !== 'closed' ? ' ghost' : '') + '" href="' + esc(e.url) + '" target="_blank" rel="noopener">' + (gen ? t('Season calendar', 'Calendário da época') : t('Event page', 'Página do evento')) + ' ↗</a>' : '') +
+      '<button type="button" class="btn ghost" data-ics>' + t('Add to calendar', 'Adicionar ao calendário') + '</button>' +
+      '<button type="button" class="btn ghost" data-share>' + t('Share', 'Partilhar') + '</button>' +
+      (kindOf(e) === 'orienteering' ? '<a class="btn ghost" href="/ativa/orienteering">🧭 ' + t('Orienteering basics', 'Orientação: o básico') + '</a>' : '') + '</div>';
+  }
+  // A calendar entry at the event's own hour; all day where no hour is known.
+  function ics(e) {
+    var x = function (s) { return String(s || '').replace(/\\/g, '\\\\').replace(/([,;])/g, '\\$1').replace(/\r?\n/g, '\\n'); };
+    var hm = /^(\d{1,2}):(\d{2})/.exec(e.time || ''), d = e.date.replace(/-/g, ''), when;
+    if (hm) {
+      // Madeira time to UTC, so the entry is right in any time zone.
+      var u = new Date(e.date + 'T' + hm[1].padStart(2, '0') + ':' + hm[2] + ':00Z');
+      var off = +new Intl.DateTimeFormat('en-GB', { timeZone: 'Atlantic/Madeira', hour: '2-digit', hour12: false }).format(new Date(e.date + 'T12:00:00Z')) - 12;
+      u = new Date(u.getTime() - off * 36e5);
+      var z = function (q) { return q.toISOString().replace(/[-:]/g, '').replace(/\.\d+/, ''); };
+      when = 'DTSTART:' + z(u) + '\r\nDTEND:' + z(new Date(u.getTime() + 72e5));
+    } else when = 'DTSTART;VALUE=DATE:' + d + '\r\nDTEND;VALUE=DATE:' + MA.addDays(e.date, 1).replace(/-/g, '');
+    var body = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Azenha AI//Madeira Ativa//EN', 'BEGIN:VEVENT',
+      'UID:' + encodeURIComponent(evKey(e)).replace(/%/g, '') + '@azenha.ai', 'DTSTAMP:' + new Date().toISOString().replace(/[-:]/g, '').replace(/\.\d+/, ''), when,
+      'SUMMARY:' + x(e.name), 'LOCATION:' + x(e.location), 'DESCRIPTION:' + x([aboutText(e), e.url].filter(Boolean).join('\n')), 'END:VEVENT', 'END:VCALENDAR'].join('\r\n');
+    var a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([body], { type: 'text/calendar;charset=utf-8' })); a.download = 'event.ics';
+    document.body.appendChild(a); a.click(); a.remove(); setTimeout(function () { URL.revokeObjectURL(a.href); }, 5000);
+  }
+  function share(e, btn) {
+    var url = e.url || 'https://azenha.ai/ativa/events?p=year&q=' + encodeURIComponent(e.name);
+    var text = [e.name, longDate(e.date) + (e.time ? ' · ' + e.time : '') + (e.location ? ' · ' + e.location : '')].join('\n');
+    if (navigator.share) { navigator.share({ title: e.name, text: text, url: url }).catch(function () {}); return; }
+    if (navigator.clipboard) navigator.clipboard.writeText(text + '\n' + url).then(function () { btn.textContent = t('Copied', 'Copiado'); });
+  }
+  // A plain click opens the card; Cmd/Ctrl-click still opens the event's page.
+  function rowClick(ev) {
+    var r = ev.target.closest('.row[data-ev]'); if (!r || ev.metaKey || ev.ctrlKey || ev.shiftKey || !EVS[r.dataset.ev]) return;
+    ev.preventDefault(); openEvent(EVS[r.dataset.ev]);
+  }
+  document.addEventListener('click', rowClick);
+  document.addEventListener('keydown', function (ev) { if ((ev.key === 'Enter' || ev.key === ' ') && ev.target.matches && ev.target.matches('.row[role=button]')) rowClick(ev); });
+
   function eventRow(e) {
-    var d = MA.day(e.date);
+    var d = MA.day(e.date), key = evKey(e);
     var meta = evMeta(e);
-    // Some organisers give no page: such a row is a plain block, not a dead link.
-    return (e.url ? '<a class="row ev" href="' + esc(e.url) + '" target="_blank" rel="noopener">' : '<div class="row ev">') +
+    EVS[key] = e;
+    // Some organisers give no page: such a row only opens the card.
+    return '<div class="rw">' + (e.url ? '<a class="row ev" data-ev="' + esc(key) + '" href="' + esc(e.url) + '" target="_blank" rel="noopener">' : '<div class="row ev" role="button" tabindex="0" data-ev="' + esc(key) + '">') +
       '<div class="d"><b>' + d.d + '</b><span>' + d.m + '</span></div>' +
       '<div class="t"><b>' + esc(e.name) + '</b><span>' + esc(d.w + (meta ? ' · ' + meta : '')) + '</span>' + aboutLine(e) + regLine(e) + '</div>' +
-      '<div class="k">' + esc(kindLabel(e)) + '</div>' + (e.url ? '</a>' : '</div>');
+      '<div class="k">' + esc(kindLabel(e)) + '</div>' + (e.url ? '</a>' : '</div>') + star(key) + '</div>';
   }
   function trailRow(l, extra) {
     var code = l.code.replace(/^PR\s*/, '');
-    var bits = [l.distance_km ? l.distance_km + ' km' : '', time(l), diff(l)].filter(Boolean).join(' · ');
-    return '<a class="row" href="' + MA.trailUrl(l) + '">' +
+    var bits = [l.distance_km ? dec1(l.distance_km).replace(/[.,]0$/, '') + (MA.lang() === 'ru' ? ' км' : ' km') : '', time(l), diff(l)].filter(Boolean).join(' · ');
+    return '<div class="rw"><a class="row" href="' + MA.trailUrl(l) + '">' +
       '<div class="d"><b>' + esc(code) + '</b><span>' + (l.island === 'Porto Santo' ? 'PS' : 'PR') + '</span></div>' +
       '<div class="t"><b>' + esc(l.name) + '</b><span>' + esc(extra || bits) + '</span></div>' +
-      '<div class="k">' + statusPill(l.status) + '</div></a>';
+      '<div class="k">' + statusPill(l.status) + '</div></a>' + star(trKey(l)) + '</div>';
   }
   // A ranked pick: the weather on the trail leads (icon, temperature at the
   // trail's height, rain, wind); code and name follow, so "23" is never read as 23°.
@@ -158,7 +260,7 @@
       MA.get('/ativa/api/om/marine?latitude=32.63&longitude=-16.92&current=wave_height,sea_surface_temperature&timezone=Atlantic%2FMadeira'),
       MA.get('/ativa/trails_status.json'), MA.get('/ativa/cruise_calls.json'),
       MA.get('https://api.ipma.pt/open-data/forecast/warnings/warnings_www.json'),
-      MA.get('/ativa/events.json'), MA.get('/ativa/levadas.json'), MA.get('/ativa/island.json'), MA.get('/ativa/ship_capacity.json'),
+      getEvents(), MA.get('/ativa/levadas.json'), MA.get('/ativa/island.json'), MA.get('/ativa/ship_capacity.json'),
     ]).then(function (r) {
       data = { wx: r[0] || [], sea: r[1] && r[1].current, st: r[2], ships: r[3], warn: r[4] || [], ev: r[5], lev: r[6], isl: r[7], cap: (r[8] && r[8].ships) || {} };
       rerender(paint);
@@ -433,6 +535,8 @@
       ['cycling', 'Bike', 'Bike'], ['swim', 'Swim', 'Natação'], ['kids', 'Kids', 'Crianças'], ['pro', 'Pro', 'Pro'], ['festivals', 'Festas', 'Festas'], ['other', 'Other', 'Outros']];
     var q = new URLSearchParams(location.search);
     var per = q.get('p') || '3mo', kind = q.get('k') || 'all', E = [], W = [];
+    var day = /^\d{4}-\d{2}-\d{2}$/.test(q.get('d') || '') && q.get('d') >= MA.today() ? q.get('d') : '', sub = q.get('c') || '', favs = q.get('f') === '1';
+    if (sub && !CATS[sub] && sub !== 'other') sub = '';
     if (!P.some(function (x) { return x[0] === per; })) per = '3mo';
     if (!K.some(function (x) { return x[0] === kind; })) kind = 'all';
     var fold = function (x) { return String(x || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); };
@@ -441,24 +545,46 @@
     // The filters live in the address, so Back and a language change keep them.
     function keep() {
       var u = new URL(location.href), set = function (k, v, dflt) { if (v && v !== dflt) u.searchParams.set(k, v); else u.searchParams.delete(k); };
-      set('p', per, '3mo'); set('k', kind, 'all'); set('q', $('#q').value.trim(), '');
+      set('p', per, '3mo'); set('k', kind, 'all'); set('q', $('#q').value.trim(), ''); set('d', day, ''); set('c', kind === 'festivals' ? sub : '', ''); set('f', favs ? '1' : '', '');
       history.replaceState(history.state, '', u);
     }
-    function hit(e) { return (kind === 'all' || kindOf(e) === kind) && (!text || fold(e.name + ' ' + (e.location || '')).indexOf(text) >= 0); }
-    Promise.all([MA.get('/ativa/events.json'), MA.get('/ativa/watchlist.json')]).then(function (r) {
+    function catOf(e) { return CATS[e.category] ? e.category : 'other'; }
+    function hit(e) { return (kind === 'all' || kindOf(e) === kind) && (kind !== 'festivals' || !sub || catOf(e) === sub) && (!favs || FAV[evKey(e)]) && (!text || fold(e.name + ' ' + (e.location || '')).indexOf(text) >= 0); }
+    Promise.all([getEvents(), MA.get('/ativa/watchlist.json')]).then(function (r) {
       E = dedupe(upcoming((r[0] && r[0].events) || []));
       W = (r[1] && r[1].items) || [];
       rerender(paint);
     });
     $('#q').addEventListener('input', function (e) { text = fold(e.target.value.trim()); keep(); paint(); });
+    // One day at a time, as in the app: a dot marks a day something starts on.
+    function strip() {
+      var el = $('#days'), today = MA.today(), has = {}, out = '', at = el.scrollLeft;
+      E.forEach(function (e) { if (hit(e)) has[e.date] = 1; });
+      for (var i = 0; i < 120; i++) {
+        var iso = MA.addDays(today, i), d = MA.day(iso), we = /^[06]$/.test(new Date(iso + 'T00:00:00Z').getUTCDay());
+        out += '<button type="button" class="dy' + (iso === day ? ' on' : '') + (we ? ' we' : '') + (has[iso] ? ' has' : '') + '" aria-pressed="' + (iso === day) + '" aria-label="' + esc(longDate(iso)) + '" data-d="' + iso + '"><span>' + esc(d.d === 1 ? d.m : d.w) + '</span><b>' + d.d + '</b><i></i></button>';
+      }
+      el.innerHTML = out;
+      var on = el.querySelector('.on');
+      if (on && !el.dataset.set) at = on.offsetLeft - el.clientWidth / 2;
+      el.dataset.set = 1; el.scrollLeft = at;
+      el.onclick = function (ev) { var b = ev.target.closest('.dy'); if (b) { day = day === b.dataset.d ? '' : b.dataset.d; keep(); paint(); } };
+    }
     function range() {
+      if (day) return [day, day];
       var today = MA.today(), p = P.find(function (x) { return x[0] === per; });
       if (p[3] === -1) { var d = new Date(today + 'T00:00:00Z').getUTCDay(), sat = (6 - d + 7) % 7; return [MA.addDays(today, d === 0 ? 0 : sat), MA.addDays(today, d === 0 ? 0 : sat + 1)]; }
       return [today, MA.addDays(today, p[3])];
     }
     function paint() {
-      chips($('#periods'), P.map(function (p) { return [p[0], t(p[1], p[2])]; }), per, function (v) { per = v; keep(); paint(); });
-      chips($('#kinds'), K.map(function (k) { return [k[0], t(k[1], k[2])]; }), kind, function (v) { kind = v; keep(); paint(); });
+      chips($('#periods'), P.map(function (p) { return [p[0], t(p[1], p[2])]; }), day ? '' : per, function (v) { per = v; day = ''; keep(); paint(); });
+      strip();
+      chips($('#kinds'), [['fav', '★ ' + t('Favourites', 'Favoritos')]].concat(K.map(function (k) { return [k[0], t(k[1], k[2])]; })), kind, function (v) { if (v === 'fav') favs = !favs; else { kind = v; sub = ''; } keep(); paint(); });
+      var fb = $('#kinds').querySelector('[data-v=fav]'); fb.classList.toggle('on', favs); fb.setAttribute('aria-pressed', favs);
+      // Under Festas, the kinds of culture that have something coming.
+      var n = {}; E.forEach(function (e) { if (kindOf(e) === 'festivals') n[catOf(e)] = (n[catOf(e)] || 0) + 1; });
+      $('#subs').hidden = kind !== 'festivals';
+      if (kind === 'festivals') chips($('#subs'), [['', t('All', 'Tudo')]].concat(Object.keys(CATS).filter(function (c) { return n[c]; }).map(function (c) { return [c, t(CATS[c][0], CATS[c][1]) + ' ' + n[c]]; }), n.other ? [['other', t('Other', 'Outros') + ' ' + n.other]] : []), sub, function (v) { sub = v; keep(); paint(); });
       // Under Orient, the shelf leads to the basics, as in the app.
       var os = $('#orientShelf'); if (os) os.hidden = kind !== 'orienteering';
       var r = range();
@@ -467,7 +593,7 @@
       var list = E.filter(hit).map(function (e) {
         return e.date < r[0] && (e.date_end || '') >= r[0] ? Object.assign({}, e, { date: r[0] }) : e;
       }).filter(function (e) { return e.date >= r[0] && e.date <= r[1]; }).sort(byTime);
-      var later = E.filter(function (e) { return e.date > r[1] && hit(e); }).length;
+      var later = day ? 0 : E.filter(function (e) { return e.date > r[1] && hit(e); }).length;
       $('#count').textContent = MA.n(list.length, 'events', 'eventos') + (later ? ' · ' + later + ' ' + t('later', 'mais tarde') : '');
       var out = '', month = '';
       list.forEach(function (e) {
@@ -482,16 +608,24 @@
         return '<a class="row" href="' + esc(x.url) + '" target="_blank" rel="noopener"><div class="d"><b>?</b><span>' + esc(ex.mon) + '</span></div>' +
           '<div class="t"><b>' + esc(x.name) + '</b><span>' + esc(ex.text + ' · ' + x.location) + '</span></div><div class="k">' + esc(KINDS[x.mode] ? t(KINDS[x.mode][0], KINDS[x.mode][1]) : '') + '</div></a>';
       }).join('');
-      $('#watchWrap').hidden = !w.length;
+      $('#watchWrap').hidden = !w.length || !!day || favs;
     }
   }
 
   // ------------------------------------------------------------ levadas
   function levadas() {
     var q = new URLSearchParams(location.search);
-    var F = [['all', 'All', 'Todos'], ['open', 'Open', 'Abertos'], ['partial', 'Partly open', 'Parciais'], ['closed', 'Closed', 'Encerrados'], ['bus', 'By bus', 'De autocarro'], ['ps', 'Porto Santo', 'Porto Santo']];
+    var F = [['all', 'All', 'Todos'], ['fav', '★ Favourites', '★ Favoritos'], ['open', 'Open', 'Abertos'], ['partial', 'Partly open', 'Parciais'], ['closed', 'Closed', 'Encerrados'], ['bus', 'By bus', 'De autocarro'], ['ps', 'Porto Santo', 'Porto Santo']];
     var S = [['code', 'Number', 'Número'], ['dist', 'Distance', 'Distância'], ['climb', 'Climb', 'Subida'], ['time', 'Time', 'Duração']];
-    var f = q.get('f') || 'all', sort = 'code', text = '', L = [], picks = null;
+    var f = q.get('f') || 'all', sort = q.get('s') || 'code', text = '', L = [], picks = null;
+    if (!F.some(function (x) { return x[0] === f; })) f = 'all';
+    if (!S.some(function (x) { return x[0] === sort; })) sort = 'code';
+    // Filters live in the address, so Back from a trail finds them again.
+    function keep() {
+      var u = new URL(location.href), set = function (k, v, d) { if (v && v !== d) u.searchParams.set(k, v); else u.searchParams.delete(k); };
+      set('f', f, 'all'); set('s', sort, 'code'); set('q', $('#q').value.trim(), ''); set('x', ['tunnels', 'edges'].filter(function (k) { return xon[k]; }).join(','), '');
+      history.replaceState(history.state, '', u);
+    }
     // Two toggles from the OpenStreetMap exposure data (scripts/build_trail_exposure.py),
     // combined (AND) with the filter above. The same rules as the app's trail list:
     // a trail without exposure data never passes either one.
@@ -502,12 +636,13 @@
     // over drops (Kirill, 15.11.2026) — kept out by hand; the app does the same.
     var EDGES_OUT = { 'PR 10': 1 };
     function noEdges(l) { var x = l.exposure; return !!x && !EDGES_OUT[l.code] && x.mapped_pct >= 50 && x.no_railing_pct <= 2 && x.narrow_pct <= 2 && x.demanding_pct <= 2; }
+    if (q.get('q')) { $('#q').value = q.get('q'); text = norm(q.get('q').trim()); }
     MA.get('/ativa/levadas.json').then(function (j) {
       L = (j && j.levadas) || [];
       rerender(paint);
       if (window.rankToday) rankToday(L).then(function (p) { picks = p; paintToday(); }).catch(function () {});
     });
-    $('#q').addEventListener('input', function (e) { text = e.target.value.trim().toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''); paint(); });
+    $('#q').addEventListener('input', function (e) { text = e.target.value.trim().toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''); keep(); paint(); });
     function norm(s) { return String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''); }
     function paintToday() {
       if (!picks || !picks.length) { $('#todayWrap').hidden = true; return; }
@@ -515,18 +650,19 @@
       $('#today').innerHTML = picks.map(pickRow).join('');
     }
     function paint() {
-      chips($('#filters'), F.map(function (x) { return [x[0], t(x[1], x[2])]; }), f, function (v) { f = v; paint(); });
-      chips($('#sorts'), S.map(function (x) { return [x[0], t(x[1], x[2])]; }), sort, function (v) { sort = v; paint(); });
+      chips($('#filters'), F.map(function (x) { return [x[0], t(x[1], x[2])]; }), f, function (v) { f = v; keep(); paint(); });
+      chips($('#sorts'), S.map(function (x) { return [x[0], t(x[1], x[2])]; }), sort, function (v) { sort = v; keep(); paint(); });
       var xf = $('#xfilters');
       xf.innerHTML = X.map(function (x) {
         return '<button type="button" class="chip' + (xon[x[0]] ? ' on' : '') + '" aria-pressed="' + xon[x[0]] + '" data-v="' + x[0] + '">' + (xon[x[0]] ? '✓ ' : '') + esc(t(x[1], x[2])) + '</button>';
       }).join('');
-      xf.onclick = function (e) { var b = e.target.closest('.chip'); if (b) { xon[b.dataset.v] = !xon[b.dataset.v]; paint(); } };
+      xf.onclick = function (e) { var b = e.target.closest('.chip'); if (b) { xon[b.dataset.v] = !xon[b.dataset.v]; keep(); paint(); } };
       $('#xnote').hidden = !(xon.tunnels || xon.edges);
       var list = L.filter(function (l) {
         if (xon.tunnels && !noTunnels(l)) return false;
         if (xon.edges && !noEdges(l)) return false;
         if (f === 'ps') { if (l.island !== 'Porto Santo') return false; }
+        else if (f === 'fav') { if (!FAV[trKey(l)]) return false; }
         else if (f === 'bus') { if (!(window.reachableByBus && reachableByBus(l))) return false; }
         else if (f !== 'all' && l.status !== f) return false;
         return !text || norm(l.code + ' ' + l.name + ' ' + (l.from || '') + ' ' + (l.to || '') + ' ' + l.code.replace(/\s+/g, '')).indexOf(text) >= 0;

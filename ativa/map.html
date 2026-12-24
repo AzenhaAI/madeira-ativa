@@ -4,7 +4,7 @@
 <!-- shell: framed by /ativa-next, which brings its own header -->
 <script>if(/[?&]shell=1/.test(location.search))document.documentElement.classList.add('shell')</script><style>html.shell .header-bar,html.shell .back-link,html.shell .topbar,html.shell .lang-toggle{display:none!important}html.shell #map{top:0!important}</style>
 <!-- Language: ?lang= (en/pt/de/ru) when a page embeds the map, else the embedding page's own, else the saved choice (en/pt). -->
-<script>(function(){var ok=/^(en|pt|de|ru)$/,q=new URLSearchParams(location.search).get("lang"),l=null;if(!ok.test(q||"")){try{q=window.parent!==window?window.parent.document.documentElement.lang:null}catch(e){q=null}}if(ok.test(q||""))l=q;else{try{l=localStorage.getItem("lang")}catch(e){}if(l!=="pt")l="en"}document.documentElement.lang=l;})();</script>
+<script>(function(){var ok=/^(en|pt|de|ru)$/,q=new URLSearchParams(location.search).get("lang"),l=null;if(!ok.test(q||"")){try{q=window.parent!==window?window.parent.document.documentElement.lang:null}catch(e){q=null}}if(ok.test(q||""))l=q;else{try{l=localStorage.getItem("lang")}catch(e){}if(!ok.test(l||""))l="en"}document.documentElement.lang=l;})();</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Madeira Trails Map — Interactive · Madeira Ativa</title>
@@ -106,7 +106,7 @@ body {
 .btn-closed.off .dot { background: #666 !important; }
 .btn-ovl { background: rgba(120,120,120,0.15); color: #888; }
 .btn-ovl:hover { background: rgba(120,120,120,0.25); }
-.btn-ovl.active { background: rgba(31,77,50,0.22); color: #1F4D32; }
+.btn-ovl.active { background: #1F4D32 !important; color: #fff !important; }
 
 /* A key for the lines themselves. The buttons below the map switch layers and
    carry a coloured dot, but nothing said what a red line on the map MEANS — a
@@ -258,6 +258,8 @@ body {
 .race-popup h3 { font-size: 14px; color: #ff6b35; margin-bottom: 4px; }
 .race-popup p { font-size: 12px; color: #aaa; }
 
+html:not(.shell):not(.embed) .leaflet-top.leaflet-right { top: 88px; }
+html:not(.shell):not(.embed) #legend { top: 96px; }
 .embed-title {
   position: fixed;
   top: 16px;
@@ -408,6 +410,9 @@ html.light #near .nr-ev .km { color: #1a73e8; }
   <button class="btn-ovl" onclick="toggleOverlay('buses', this)">
     <span class="dot" style="background:#0B5241"></span> <span data-lang="en">Buses</span><span data-lang="pt">Autocarros</span>
   </button>
+  <button class="btn-ovl" id="btn-events" onclick="toggleOverlay('events', this)">
+    <span class="dot" style="background:#C2542D"></span> <span data-lang="en">Events</span><span data-lang="pt">Eventos</span>
+  </button>
   <button class="btn-ovl" onclick="toggleOverlay('cities', this)">
     <span class="dot" style="background:#3b6ea5"></span> <span data-lang="en">Cities</span><span data-lang="pt">Cidades</span>
   </button>
@@ -482,7 +487,7 @@ const I18N = {
     'Legend': 'Legende', 'Trail status': 'Wegstatus', 'Open': 'Offen', 'Partially open': 'Teilweise offen', 'Closed': 'Gesperrt',
     'Other layers': 'Weitere Ebenen', 'Race course': 'Rennstrecke', 'Popularity': 'Beliebtheit', 'All levadas': 'Alle Levadas',
     'Base layers': 'Grundebenen', 'Roads': 'Straßen', 'Tunnels': 'Tunnel', 'Cities': 'Orte', 'Race': 'Rennen',
-    'Walking trails': 'Wanderwege', 'Closures': 'Sperrungen', 'Buses': 'Busse', 'Plan a ride here': 'Fahrt hierher planen', 'Bus stop for': 'Haltestelle für', '(longest route)': '(längste Strecke)', 'Also:': 'Außerdem:',
+    'Walking trails': 'Wanderwege', 'Closures': 'Sperrungen', 'Buses': 'Busse', 'Events': 'Events', 'Plan a ride here': 'Fahrt hierher planen', 'Bus stop for': 'Haltestelle für', '(longest route)': '(längste Strecke)', 'Also:': 'Außerdem:',
     'Tap the map to move it': 'Tippen, um die Karte zu bewegen',
     'Show my location': 'Meinen Standort zeigen', 'Finding you…': 'Standort wird gesucht…', 'You are here': 'Du bist hier',
     'Location is off, so the map cannot show where you are.': 'Der Standort ist aus, die Karte kann dich nicht zeigen.',
@@ -496,7 +501,7 @@ const I18N = {
     'Legend': 'Легенда', 'Trail status': 'Состояние маршрута', 'Open': 'Открыт', 'Partially open': 'Частично открыт', 'Closed': 'Закрыт',
     'Other layers': 'Другие слои', 'Race course': 'Трасса забега', 'Popularity': 'Популярность', 'All levadas': 'Все левады',
     'Base layers': 'Базовые слои', 'Roads': 'Дороги', 'Tunnels': 'Туннели', 'Cities': 'Города', 'Race': 'Забеги',
-    'Walking trails': 'Пешие маршруты', 'Closures': 'Закрытия', 'Buses': 'Автобусы', 'Plan a ride here': 'Спланировать поездку сюда', 'Bus stop for': 'Остановка у маршрута', '(longest route)': '(самый длинный вариант)', 'Also:': 'Также:',
+    'Walking trails': 'Пешие маршруты', 'Closures': 'Закрытия', 'Buses': 'Автобусы', 'Events': 'События', 'Plan a ride here': 'Спланировать поездку сюда', 'Bus stop for': 'Остановка у маршрута', '(longest route)': '(самый длинный вариант)', 'Also:': 'Также:',
     'Tap the map to move it': 'Нажмите на карту, чтобы двигать её',
     'Show my location': 'Показать моё местоположение', 'Finding you…': 'Ищем вас…', 'You are here': 'Вы здесь',
     'Location is off, so the map cannot show where you are.': 'Геопозиция выключена, карта не может показать, где вы.',
@@ -624,6 +629,8 @@ function toggleOverlay(name, btn) {
   else if (name === 'all') {
     if (on) { allLevadasLayer ? allLevadasLayer.addTo(map) : loadOverpassLayer('all', btn); }
     else if (allLevadasLayer) map.removeLayer(allLevadasLayer);
+  } else if (name === 'events') {
+    if (window.eventsOnMap) window.eventsOnMap(on);
   } else if (name === 'buses') {
     if (on) { busLayer ? busLayer.addTo(map) : loadBusLayer(btn); }
     else if (busLayer) map.removeLayer(busLayer);
@@ -650,7 +657,7 @@ const reqLayer = params.get('layer');
 
 // Full map: per-layer on/off state.
 const sel = { race: false, heat: false, walk: false, closures: false };
-if (VALID_LAYERS.includes(reqLayer)) sel[reqLayer] = true; else sel.race = true;
+if (VALID_LAYERS.includes(reqLayer)) sel[reqLayer] = true; else if (reqLayer !== 'events') sel.race = true;
 
 // Embed (homepage preview): keep the original additive Race + Popularity look,
 // unless an explicit ?layer= is requested (e.g. the levada guide embeds walk).
@@ -830,7 +837,7 @@ function estimateKm(pts) {
 // have a known place. The position is used only in this page: nothing is
 // fetched with it and nothing about it goes to analytics.
 (function () {
-  if (isEmbed || !navigator.geolocation) return;
+  if (isEmbed) return;
   // Event places are free text; the app places them with the same small
   // gazetteer (lib/gazetteer.dart): lowercase, accents off, longest key wins.
   const PLACES = {
@@ -910,7 +917,7 @@ function estimateKm(pts) {
       return box;
     },
   });
-  new Locate().addTo(map);
+  if (navigator.geolocation) new Locate().addTo(map);
 
   function paint() {
     if (btn) { btn.setAttribute('aria-label', T('Show my location')); btn.title = T('Show my location'); }
@@ -943,8 +950,7 @@ function estimateKm(pts) {
 
   // Upcoming (today or later; a running exhibition or festival until its
   // last day), with a place the gazetteer knows, one per name, nearest first.
-  function nearest() {
-    if (!events || !here) return null;
+  function upcoming() {
     const t0 = today(), seen = {};
     // A timed event that began over two hours ago today is over (same rule
     // as the app's Coming up); multi-day runs stay, their time is opening hours.
@@ -965,6 +971,12 @@ function estimateKm(pts) {
         const k = x.e.date + '|' + fold(x.e.name).replace(/20\d\d/g, '').replace(/[^a-z]/g, '');
         return x.p && !seen[k] && (seen[k] = 1);
       })
+      ;
+  }
+  function nearest() {
+    if (!events || !here) return null;
+    const key = e => e.date + ' ' + (e.time || '99');
+    return upcoming()
       .map(x => Object.assign(x, { d: km(here, x.p) }))
       .sort((a, b) => Math.round(a.d * 2) - Math.round(b.d * 2) || (key(a.e) < key(b.e) ? -1 : key(a.e) > key(b.e) ? 1 : 0))
       .slice(0, 3);
@@ -979,6 +991,32 @@ function estimateKm(pts) {
     map.setView(x.p, Math.max(map.getZoom(), 13));
     evPopup = L.popup({ className: 'race-popup', maxWidth: 260 }).setLatLng(x.p).setContent(html).openOn(map);
   }
+
+  // Every upcoming event on the map: one pin per place with how many are there,
+  // as in the app. Events whose place the gazetteer does not know have no pin.
+  let evLayer = null, evOn = false;
+  window.eventsOnMap = on => {
+    evOn = on;
+    if (!on) { if (evLayer) map.removeLayer(evLayer); return; }
+    if (events) { drawEvents(); return; }
+    fetch('/ativa/events.json').then(r => r.json()).then(d => { events = (d && d.events) || []; if (evOn) drawEvents(); }).catch(() => {});
+  };
+  function drawEvents() {
+    if (evLayer) map.removeLayer(evLayer);
+    evLayer = L.layerGroup();
+    const at = {};
+    upcoming().forEach(x => { const k = x.p.join(); (at[k] = at[k] || { p: x.p, list: [] }).list.push(x.e); });
+    Object.keys(at).forEach(k => {
+      const g = at[k], icon = L.divIcon({ className: '', iconSize: [30, 30], iconAnchor: [15, 15],
+        html: '<div style="width:30px;height:30px;box-sizing:border-box;border-radius:50%;background:#C2542D;border:2px solid #fff;display:flex;align-items:center;justify-content:center;color:#fff;font:700 13px Inter,sans-serif;box-shadow:0 1px 5px rgba(0,0,0,.4)">' + g.list.length + '</div>' });
+      const html = () => '<div style="max-height:240px;overflow:auto">' + g.list.sort((a, b) => a.date + (a.time || '~') < b.date + (b.time || '~') ? -1 : 1).map(e =>
+        '<div style="margin:0 0 9px"><h3 style="margin:0">' + (e.url ? '<a href="' + esc(e.url) + '" target="_blank" rel="noopener" style="color:inherit">' + esc(e.name) + '</a>' : esc(e.name)) + '</h3><p style="margin:2px 0 0">' + esc(whenLabel(e) + (e.location ? ' · ' + e.location : '')) + '</p></div>').join('') + '</div>';
+      L.marker(g.p, { icon, title: String(g.list.length) }).bindPopup(html, { className: 'race-popup', maxWidth: 270 }).addTo(evLayer);
+    });
+    evLayer.addTo(map);
+  }
+  if (reqLayer === 'events') toggleOverlay('events', document.getElementById('btn-events'));
+  if (reqLayer === 'events') { const c = document.querySelector('.controls'), b = document.getElementById('btn-events'); c.scrollLeft = b.offsetLeft - 20; }
 
   function locate() {
     state = 'busy'; paint(); btn.classList.add('busy');
@@ -1011,28 +1049,16 @@ function estimateKm(pts) {
 })();
 
 function getLang() { return document.documentElement.lang || 'en'; }
+const NEXT = { en: 'pt', pt: 'de', de: 'ru', ru: 'en' };
 function toggleLang() {
-  const html = document.documentElement;
-  const btn = document.querySelector('.lang-toggle');
-  if (html.lang === 'en') {
-    html.lang = 'pt';
-    btn.textContent = 'EN';
-    localStorage.setItem('lang', 'pt');
-  } else {
-    html.lang = 'en';
-    btn.textContent = 'PT';
-    localStorage.setItem('lang', 'en');
-  }
-  paintLang();
+  document.documentElement.lang = NEXT[getLang()] || 'en';
+  try { localStorage.setItem('lang', getLang()); } catch (e) {}
+  paintToggle(); paintLang();
 }
-(function() {
-  // The language itself is set in <head>; the toggle offers the other one.
-  if (document.documentElement.lang === 'pt') {
-    const btn = document.querySelector('.lang-toggle');
-    if (btn) btn.textContent = 'EN';
-  }
-})();
+// The button names the language it switches to.
+function paintToggle() { const b = document.querySelector('.lang-toggle'); if (b) b.textContent = (NEXT[getLang()] || 'pt').toUpperCase(); }
+paintToggle();
 </script>
-<script src="/ativa/tabbar.js?v=20261009g" defer></script>
+<script src="/ativa/tabbar.js?v=20261224f" defer></script>
 </body>
 </html>

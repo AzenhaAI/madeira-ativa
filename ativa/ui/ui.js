@@ -126,11 +126,16 @@
   function paintLangNext() {
     document.querySelectorAll('[data-lang-next]').forEach(function (b) { b.textContent = '🌐 ' + LANG_NAME[NEXT_LANG[MA.lang()]]; });
   }
+  var menuFrom = null;
   function openMenu(open) {
     var d = document.getElementById('drawer'), s = document.getElementById('scrim');
     if (!d) return;
     d.hidden = !open; s.hidden = !open;
     document.body.style.overflow = open ? 'hidden' : '';
+    // While the menu is open the page behind takes no focus; closing gives it back.
+    Array.prototype.forEach.call(document.body.children, function (x) { if (x !== d && x !== s && x.tagName !== 'SCRIPT') x.inert = open; });
+    if (open) { menuFrom = document.activeElement; var c = d.querySelector('[data-close]') || d.querySelector('a,button'); if (c) c.focus(); }
+    else if (menuFrom) { menuFrom.focus(); menuFrom = null; }
   }
 
   document.addEventListener('click', function (e) {
