@@ -487,7 +487,7 @@
         return;
       }
       var search = function (iso, from) {
-        var day = dayTable(T, iso), found = [], seen = {};
+        var day = dayTable(T, iso), found = [], seen = {}, asked = from;
         for (var n = 0; n < 6 && found.length < 4; n++) {
           var js = raptor(day, SA, SB, from);
           if (!js.length) break;
@@ -497,18 +497,21 @@
             if (!seen[k]) { seen[k] = 1; found.push(j); }
           });
           from = Math.min.apply(null, js.map(function (j) { return j.legs[0].dep; })) - js[0].legs[0].walkBefore + 1;
+          // Taking off the first walk could step back before the asked time.
+          from = Math.max(from, asked + n + 1);
         }
         return found;
       };
       var found = search(iso, t0), late = false;
       // The last bus has gone: the first ones of the next day instead of a
       // dead end in the evening.
-      if (!found.length) {
+      // Up to three days on: most lines do not run at all on 25 December.
+      for (var ahead = 1; ahead <= 3 && !found.length; ahead++) {
         var nx = new Date(iso + 'T12:00:00Z');
-        nx.setUTCDate(nx.getUTCDate() + 1);
+        nx.setUTCDate(nx.getUTCDate() + ahead);
         var iso2 = nx.toISOString().slice(0, 10);
         found = search(iso2, 0);
-        if (found.length) { late = true; iso = iso2; t0 = 0; }
+        if (found.length) { late = true; iso = iso2; t0 = 0; break; }
       }
       // Earliest arrival first; among equal ones, fewer buses.
       found.sort(function (a, b) { return a.arr - b.arr || a.buses - b.buses; });
@@ -527,7 +530,7 @@
       }
       var hhmm2 = function (m, est) { return (est ? '≈' : '') + hhmm(m) + (m >= 1440 ? ' (+1)' : ''); };
       var destName = (document.getElementById('bnTo').value || '').replace(/^📍\s*/, '').trim();
-      el.innerHTML = '<h3 class="bn-h">' + (late ? t('No more buses after that time — the first ones next morning', 'Sem autocarros depois dessa hora — os primeiros na manhã seguinte') + ', ' + MA.day(iso).w + ' ' + MA.day(iso).d + ' ' + MA.day(iso).m : iso === now.date && !(ti && ti.value) ? t('Next connections', 'Próximas ligações') : fmt(t('Connections from {0}', 'Ligações a partir das {0}'), hhmm(t0) + (iso !== now.date ? ', ' + MA.day(iso).w + ' ' + MA.day(iso).d + ' ' + MA.day(iso).m : ''))) + '</h3>' +
+      el.innerHTML = '<h3 class="bn-h">' + (late ? (ahead > 1 ? t('No connection until', 'Sem ligação até') + ' ' : t('No more buses after that time — the first ones next morning', 'Sem autocarros depois dessa hora — os primeiros na manhã seguinte') + ', ') + MA.day(iso).w + ' ' + MA.day(iso).d + ' ' + MA.day(iso).m : iso === now.date && !(ti && ti.value) ? t('Next connections', 'Próximas ligações') : fmt(t('Connections from {0}', 'Ligações a partir das {0}'), hhmm(t0) + (iso !== now.date ? ', ' + MA.day(iso).w + ' ' + MA.day(iso).d + ' ' + MA.day(iso).m : ''))) + '</h3>' +
         found.map(function (j, n) {
           var changes = j.legs.length - 1, lastLeg = j.legs[j.legs.length - 1];
           // The last change of stops and the walk from there are one walk to where you are going.
@@ -911,6 +914,11 @@
       // and when no card serves the town on every trip (the Aerobus to the
       // airport would be missing from a list of footnoted buses).
       if (day !== 'wd') return;
+      // Nor on a public holiday, nor when another day was asked for: the list
+      // is today's ordinary weekday (24 and 31 December run as a Saturday).
+      var today = MA.today(), asked = (document.getElementById('bnDate') || {}).value;
+      if (asked && asked !== today) return;
+      if (['01-01', '04-25', '05-01', '06-10', '07-01', '08-15', '10-05', '11-01', '12-01', '12-08', '12-24', '12-25', '12-26', '12-31'].indexOf(today.slice(5)) >= 0) return;
       if (res.some(function (r) { return !r.part || !r.part.length; })) return;
       if (res.some(function (r) { return r.pat && r.pat.vt && r.pat.stops && r.from !== r.pat.stops[0]; })) return;
       all.sort(function (a, b) { return a[0] < b[0] ? -1 : 1; });

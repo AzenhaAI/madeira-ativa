@@ -10,11 +10,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/ativa/ui/ui.css?v=20261224a">
-<script src="/ativa/ui/de.js?v=20261224a"></script>
-<script src="/ativa/ui/ru.js?v=20261224a"></script>
-<script src="/ativa/ui/ui.js?v=20261224a"></script>
-<script src="/ativa/track.js?v=20261224a" defer></script>
+<link rel="stylesheet" href="/ativa/ui/ui.css?v=20261224c">
+<script src="/ativa/ui/de.js?v=20261224c"></script>
+<script src="/ativa/ui/ru.js?v=20261224c"></script>
+<script src="/ativa/ui/ui.js?v=20261224c"></script>
+<script src="/ativa/track.js?v=20261224c" defer></script>
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
 <link rel="canonical" href="https://azenha.ai/ativa/maps/3d">
 <meta property="og:type" content="website">
@@ -51,6 +51,18 @@ if (!new URLSearchParams(location.search).has('app')) {
 (function () {
   var f = document.getElementById('mapframe'), q = new URLSearchParams(location.search);
   q.set('app', '1'); q.set('shell', '1'); q.set('lang', MA.lang());
+  // The flat map follows the site's theme (it was always dark). A theme switch
+  // reloads it, as a language switch does.
+  var flat = f.dataset.src === '/ativa/map', h = document.documentElement;
+  function light() { return !(h.classList.contains('dark') || (!h.classList.contains('light') && matchMedia('(prefers-color-scheme: dark)').matches)); }
+  function theme() { if (light()) q.set('theme', 'light'); else q.delete('theme'); }
+  if (flat) {
+    theme();
+    new MutationObserver(function () {
+      var was = q.get('theme'); theme();
+      if (q.get('theme') !== was) f.src = f.dataset.src + '?' + q.toString();
+    }).observe(h, { attributes: true, attributeFilter: ['class'] });
+  }
   f.src = f.dataset.src + '?' + q.toString();
   // The framed page reads the language once; a switch here reloads it.
   MA.onLang(function (l) { q.set('lang', l); f.src = f.dataset.src + '?' + q.toString(); });

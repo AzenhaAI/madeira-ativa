@@ -52,7 +52,7 @@
     ':root{--tabbar:64px}' +
     'body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}' +
     '.ma-tabbar{position:fixed;left:0;right:0;bottom:0;z-index:1200;display:flex;justify-content:space-around;align-items:stretch;height:calc(64px + env(safe-area-inset-bottom));padding-bottom:env(safe-area-inset-bottom);background:#FBF9F4;border-top:1px solid #DAD3C5;box-shadow:0 -4px 16px rgba(0,0,0,.08)}' +
-    '.ma-tabbar a{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;text-decoration:none;color:#6B8763;font:600 11px/1 Inter,system-ui,sans-serif;letter-spacing:.02em}' +
+    '.ma-tabbar a{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;text-decoration:none;color:#5F6F62;font:600 11px/1 Inter,system-ui,sans-serif;letter-spacing:.02em}' +
     '.ma-tabbar a svg{width:24px;height:24px;fill:currentColor}' +
     '.ma-tabbar a.on{color:#1F4D32}' +
     '.ma-tabbar a.on svg{background:rgba(31,77,50,.12);border-radius:14px;padding:3px 10px;width:44px;box-sizing:content-box}' +

@@ -6,6 +6,7 @@
   var esc = MA.esc, t = MA.t;
   var page = document.body.dataset.page;
 
+  function KMH() { return MA.lang() === 'ru' ? ' км/ч' : ' km/h'; }
   var KINDS = {
     trail: ['Trail', 'Trail'], road: ['Road', 'Estrada'], orienteering: ['Orient', 'Orientação'], cycling: ['Bike', 'Bike'],
     kids: ['Kids', 'Crianças'], pro: ['Pro', 'Pro'], swim: ['Swim', 'Natação'], festivals: ['Festa', 'Festa'], other: ['Other', 'Outros'],
@@ -75,7 +76,7 @@
     var d = MA.day(e.date);
     var meta = evMeta(e);
     // Some organisers give no page: such a row is a plain block, not a dead link.
-    return (e.url ? '<a class="row" href="' + esc(e.url) + '" target="_blank" rel="noopener">' : '<div class="row">') +
+    return (e.url ? '<a class="row ev" href="' + esc(e.url) + '" target="_blank" rel="noopener">' : '<div class="row ev">') +
       '<div class="d"><b>' + d.d + '</b><span>' + d.m + '</span></div>' +
       '<div class="t"><b>' + esc(e.name) + '</b><span>' + esc(d.w + (meta ? ' · ' + meta : '')) + '</span>' + aboutLine(e) + regLine(e) + '</div>' +
       '<div class="k">' + esc(kindLabel(e)) + '</div>' + (e.url ? '</a>' : '</div>');
@@ -92,7 +93,7 @@
   // trail's height, rain, wind); code and name follow, so "23" is never read as 23°.
   function pickRow(q) {
     var l = q.l;
-    var bits = [q.rain + '% ' + t('rain', 'chuva'), Math.round(q.wind) + ' km/h', time(l), diff(l)].filter(Boolean).join(' · ');
+    var bits = [q.rain + '% ' + t('rain', 'chuva'), Math.round(q.wind) + KMH(), time(l), diff(l)].filter(Boolean).join(' · ');
     return '<a class="row pick" href="' + MA.trailUrl(l) + '">' +
       '<div class="d wx"><b>' + MA.emo(q.code) + '</b><span class="tp ' + (q.temp < 10 ? 't0' : q.temp < 15 ? 't1' : q.temp < 20 ? 't2' : q.temp < 25 ? 't3' : 't4') + '">' + Math.round(q.temp) + '°</span></div>' +
       '<div class="t"><b>' + esc(l.code + ' · ' + l.name) + '</b><span>' + esc(bits) + '</span></div>' +
@@ -281,7 +282,7 @@
       var dot = function (q, col, r) { r = r || 24; return '<circle cx="' + q[0] + '" cy="' + q[1] + '" r="' + (r + 14) + '" fill="' + col + '" opacity=".18"/><circle cx="' + q[0] + '" cy="' + q[1] + '" r="' + r + '" fill="' + col + '" stroke="' + (dark ? '#171E19' : '#fff') + '" stroke-width="7"/>'; };
       var lab = function (x, y, big, sub, anchor, col, act) { anchor = anchor || 'start'; var da = act ? ' data-act="' + act + '" style="cursor:pointer' + (col ? ';fill:' + col : '') + '"' : (col ? ' style="fill:' + col + '"' : ''); return '<text x="' + x + '" y="' + y + '" class="big" text-anchor="' + anchor + '"' + da + '>' + esc(big) + '</text><text x="' + x + '" y="' + (y + 31) + '" class="sub" text-anchor="' + anchor + '"' + (act ? ' data-act="' + act + '" style="cursor:pointer"' : '') + '>' + esc(sub) + '</text>'; };
       var f = P.funchal, ap = P.airport, pm = P.portomoniz, ar = P.arieiro;
-      s += dot(f, green) + lab(f[0], f[1] + 74, Math.round(c.temperature_2m) + '°', 'Funchal · ' + Math.round(c.wind_speed_10m) + ' km/h', 'middle', null, 'day');
+      s += dot(f, green) + lab(f[0], f[1] + 74, Math.round(c.temperature_2m) + '°', 'Funchal · ' + Math.round(c.wind_speed_10m) + KMH(), 'middle', null, 'day');
       if (p) s += dot(ar, ink, 20) + lab(ar[0] + 36, ar[1] + 4, Math.round(p.temperature_2m) + '°', 'Pico do Arieiro · ' + sky(p.weather_code), null, null, 'arieiro');
       if (a && a.wind_gusts_10m != null) { var cross = a.wind_gusts_10m * Math.abs(Math.sin((a.wind_direction_10m - 50) * Math.PI / 180)); s += dot(ap, terra) + lab(ap[0] + 44, ap[1] + 18, '✈ ' + Math.round(a.wind_speed_10m) + ' / ' + Math.round(a.wind_gusts_10m), cross >= 28 ? t('diversions likely', 'desvios prováveis') : cross >= 20 ? t('gusty', 'rajadas') + ' · ' + t('delays', 'atrasos') : t('calm for landings', 'calmo para aterrar'), null, null, 'air'); }
       if (nn) s += dot(pm, seaC, 20) + lab(pm[0] + 36, pm[1] + 54, Math.round(nn.temperature_2m) + '°', 'Porto Moniz · ' + sky(nn.weather_code));
@@ -331,7 +332,7 @@
         var cross = Math.round(a.wind_gusts_10m * Math.abs(Math.sin((a.wind_direction_10m - 50) * Math.PI / 180)));
         var k = cross >= 28 ? 'k-bad' : cross >= 20 ? 'k-warn' : 'k-ok';
         h += cell('✈️', t('Airport', 'Aeroporto'), '<div class="val ' + k + '">' + (cross >= 28 ? t('diversions likely', 'desvios prováveis') : cross >= 20 ? t('gusty', 'rajadas') : t('calm', 'calmo')) +
-          '</div><small class="sub2">' + t('crosswind', 'vento cruzado') + ' ' + cross + ' km/h</small>', '', 'https://www.aeroportomadeira.pt/en/fnc/flights-destinations/find-flights/real-time-arrivals', true);
+          '</div><small class="sub2">' + t('crosswind', 'vento cruzado') + ' ' + cross + KMH() + '</small>', '', 'https://www.aeroportomadeira.pt/en/fnc/flights-destinations/find-flights/real-time-arrivals', true);
       }
       if (data.st) {
         // Levadas by status, each number a link to that list; under it today's best open ones.
@@ -528,7 +529,7 @@
         if (f === 'ps') { if (l.island !== 'Porto Santo') return false; }
         else if (f === 'bus') { if (!(window.reachableByBus && reachableByBus(l))) return false; }
         else if (f !== 'all' && l.status !== f) return false;
-        return !text || norm(l.code + ' ' + l.name + ' ' + (l.from || '') + ' ' + (l.to || '')).indexOf(text) >= 0;
+        return !text || norm(l.code + ' ' + l.name + ' ' + (l.from || '') + ' ' + (l.to || '') + ' ' + l.code.replace(/\s+/g, '')).indexOf(text) >= 0;
       });
       list.sort(function (a, b) {
         if (sort === 'dist') return (b.distance_km || 0) - (a.distance_km || 0);
@@ -566,7 +567,7 @@
       if (wx && wx.current) {
         var hp = ((wx.hourly && wx.hourly.precipitation_probability) || []).slice(9, 18).filter(function (v) { return v != null; });
         var rain = hp.length ? Math.max.apply(null, hp) : null;
-        parts.push(MA.emo(wx.current.weather_code) + ' ' + Math.round(wx.current.temperature_2m) + '° ' + t('on the trail now', 'no percurso agora') + ' · ' + Math.round(wx.current.wind_speed_10m) + ' km/h' + (rain != null ? ' · ' + rain + '% ' + t('rain 9–17', 'chuva 9–17') : ''));
+        parts.push(MA.emo(wx.current.weather_code) + ' ' + Math.round(wx.current.temperature_2m) + '° ' + t('on the trail now', 'no percurso agora') + ' · ' + Math.round(wx.current.wind_speed_10m) + KMH() + (rain != null ? ' · ' + rain + '% ' + t('rain 9–17', 'chuva 9–17') : ''));
       }
       $('#wx').innerHTML = parts.map(esc).join('');
       $('#wx').hidden = !parts.length;
