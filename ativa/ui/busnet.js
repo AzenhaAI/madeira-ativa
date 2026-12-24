@@ -500,6 +500,19 @@
           // Taking off the first walk could step back before the asked time.
           from = Math.max(from, asked + n + 1);
         }
+        // A journey that waits an hour or more for its second bus: find the
+        // latest start that still catches it, instead of a morning at a stop.
+        found.slice().forEach(function (j) {
+          var wait = j.legs.reduce(function (a, l, i) { return i ? Math.max(a, l.dep - j.legs[i - 1].arr - (j.legs[i - 1].walkAfter || 0)) : 0; }, 0);
+          if (wait < 60) return;
+          var lo = j.dep, hi = j.arr, best = null;
+          while (hi - lo > 1) {
+            var mid = (lo + hi) >> 1;
+            var ok = raptor(day, SA, SB, mid).filter(function (x) { return x.arr <= j.arr; })[0];
+            if (ok) { best = ok; lo = mid; } else hi = mid;
+          }
+          if (best && best.dep > j.dep) found.push(best);
+        });
         return found;
       };
       var found = search(iso, t0), late = false;
