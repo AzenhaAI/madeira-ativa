@@ -526,6 +526,18 @@
     },
     {
       "mode": "festivals",
+      "name": "Christmas in Santana",
+      "date": "2026-12-26",
+      "location": "Praça da Cidade, Santana",
+      "url": "",
+      "event_type": "festival",
+      "time": "10:00",
+      "price": "Free",
+      "organizer": "Município de Santana",
+      "category": "festival"
+    },
+    {
+      "mode": "festivals",
       "name": "JASSOCIAÇÃO CULTURAL E ARTÍSTICA IMPERATRIZ SISSI",
       "date": "2026-12-26",
       "location": "Sé",
@@ -567,6 +579,18 @@
       "price": "Free",
       "organizer": "Município do Porto Moniz",
       "category": "concert"
+    },
+    {
+      "mode": "festivals",
+      "name": "Christmas Village in Ponta do Sol",
+      "date": "2026-12-27",
+      "location": "Streets of the Village, Ponta do Sol",
+      "url": "",
+      "event_type": "festival",
+      "time": "18:00",
+      "price": "Free",
+      "organizer": "Município da Ponta do Sol",
+      "category": "festival"
     },
     {
       "mode": "festivals",
@@ -659,6 +683,18 @@
       "price": "Free",
       "category": "workshop",
       "about": "A Junta de Freguesia do Seixal convida toda a população a juntar-se a mais uma edição desta iniciativa, dedicada à magia do Natal, e à descoberta das tradições. Dia 27 de dezembro | 14h00 Saída Junto à Igreja do Seixal."
+    },
+    {
+      "mode": "festivals",
+      "name": "Christmas Street Entertainment",
+      "date": "2026-12-28",
+      "location": "Piscinas Naturais do Porto Moniz",
+      "url": "",
+      "event_type": "festival",
+      "time": "12:00",
+      "price": "Free",
+      "organizer": "Município do Porto Moniz",
+      "category": "festival"
     },
     {
       "mode": "festivals",
@@ -810,6 +846,18 @@
     },
     {
       "mode": "festivals",
+      "name": "Christmas in Camacha",
+      "date": "2026-12-29",
+      "location": "Igreja Matriz da Camacha, Santa Cruz",
+      "url": "",
+      "event_type": "festival",
+      "time": "19:00",
+      "price": "Free",
+      "organizer": "Casa do Povo da Camacha",
+      "category": "festival"
+    },
+    {
+      "mode": "festivals",
       "name": "Concerto com Carlota Correia",
       "date": "2026-12-29",
       "location": "Museu Etnográfico da Madeira",
@@ -853,6 +901,42 @@
       "url": "https://t.me/festas_madeira/2970",
       "event_type": "festival",
       "category": "folklore"
+    },
+    {
+      "mode": "festivals",
+      "name": "Natal na Casa, Creative Christmas Workshop for Children",
+      "date": "2026-12-29",
+      "location": "Biblioteca Municipal de Santa Cruz",
+      "url": "",
+      "event_type": "festival",
+      "time": "10:30",
+      "price": "Free",
+      "organizer": "Município De Santa Cruz",
+      "category": "family"
+    },
+    {
+      "mode": "festivals",
+      "name": "29th Christmas Choir Festival",
+      "date": "2026-12-30",
+      "location": "Igreja do Carmo, Funchal",
+      "url": "",
+      "event_type": "festival",
+      "time": "21:30",
+      "price": "Free",
+      "organizer": "Orfeão Madeirense",
+      "category": "concert"
+    },
+    {
+      "mode": "festivals",
+      "name": "Christmas Street Entertainment",
+      "date": "2026-12-30",
+      "location": "Piscinas Naturais do Porto Moniz",
+      "url": "",
+      "event_type": "festival",
+      "time": "12:00",
+      "price": "Free",
+      "organizer": "Município do Porto Moniz",
+      "category": "festival"
     },
     {
       "mode": "festivals",
@@ -900,6 +984,18 @@
       "time": "18:00",
       "price": "€25",
       "organizer": "MAMMA - Museum of Art and Music of Madeira",
+      "category": "concert"
+    },
+    {
+      "mode": "festivals",
+      "name": "Madeira Guitar Nights: Funchal Guitar Quartet in concert",
+      "date": "2026-12-30",
+      "location": "The St. Andrew's Presbyterian Church of Funchal - R. Conselheiro José Silvestre Ribeiro 47, 9000-045 Funchal",
+      "url": "",
+      "event_type": "festival",
+      "time": "21:00",
+      "price": "€25",
+      "organizer": "Madeira Guitar Nights: Funchal Guitar Quartet in Concert",
       "category": "concert"
     },
     {
@@ -969,6 +1065,18 @@
       "time": "21:00",
       "price": "€25",
       "organizer": "Madeira Guitar Nights: Funchal Guitar Quartet in Concert",
+      "category": "concert"
+    },
+    {
+      "mode": "festivals",
+      "name": "CONCERTO ESPECIAL  ANO NOVO - Madeira Mandolin Orchestra",
+      "date": "2027-01-01",
+      "location": "Assembleia Legislativa da Madeira, Funchal",
+      "url": "",
+      "event_type": "festival",
+      "time": "18:00",
+      "price": "€30",
+      "organizer": "Madeira Mandolin Orchestra",
       "category": "concert"
     },
     {
@@ -1057,6 +1165,18 @@
     },
     {
       "mode": "festivals",
+      "name": "Christmas Village in Ponta do Sol",
+      "date": "2027-01-02",
+      "location": "Largo do Pelourinho, Largo do Tribunal, Streets of the Village, Ponta do Sol",
+      "url": "",
+      "event_type": "festival",
+      "time": "17:00",
+      "price": "Free",
+      "organizer": "Município da Ponta do Sol",
+      "category": "festival"
+    },
+    {
+      "mode": "festivals",
       "name": "Christmas in Câmara de Lobos",
       "date": "2027-01-02",
       "location": "PC da Autonomia, Câmara de Lobos",
@@ -1065,6 +1185,18 @@
       "time": "17:00",
       "price": "Free",
       "organizer": "Câmara Municipal de Câmara de Lobos",
+      "category": "festival"
+    },
+    {
+      "mode": "festivals",
+      "name": "Christmas in Santana",
+      "date": "2027-01-02",
+      "location": "Praça da Cidade, Santana",
+      "url": "",
+      "event_type": "festival",
+      "time": "10:00",
+      "price": "Free",
+      "organizer": "Município de Santana",
       "category": "festival"
     },
     {
@@ -1106,6 +1238,18 @@
     },
     {
       "mode": "festivals",
+      "name": "Christmas in Câmara de Lobos",
+      "date": "2027-01-03",
+      "location": "Municipal Market, Curral das Freiras, Praça da Autonomia, Câmara de Lobos",
+      "url": "",
+      "event_type": "festival",
+      "time": "11:00",
+      "price": "Free",
+      "organizer": "Câmara Municipal de Câmara de Lobos",
+      "category": "festival"
+    },
+    {
+      "mode": "festivals",
       "name": "Christmas in Santana",
       "date": "2027-01-03",
       "location": "Praça da Cidade, Santana",
@@ -1115,6 +1259,17 @@
       "price": "Free",
       "organizer": "Município de Santana",
       "category": "festival"
+    },
+    {
+      "mode": "festivals",
+      "name": "Concerto de Ano Novo",
+      "date": "2027-01-03",
+      "location": "Sé do Funchal",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/concerto-de-ano-novo",
+      "event_type": "festival",
+      "time": "20:00",
+      "category": "concert",
+      "about": "Celebre a chegada de 2027 na Sé Catedral do Funchal, com um novo programa festivo para soprano, violino, piano e oboé. Obras de Prokofiev, novos excertos e arranjos de \"O Quebra-Nozes\" de Tchaikovsky e grandes clássicos de Bach e Vivaldi."
     },
     {
       "mode": "festivals",
@@ -1195,6 +1350,18 @@
       "time": "20:00",
       "price": "Free",
       "organizer": "Município de Santana",
+      "category": "festival"
+    },
+    {
+      "mode": "festivals",
+      "name": "Christmas in Câmara de Lobos",
+      "date": "2027-01-06",
+      "location": "PC da Autonomia, Câmara de Lobos",
+      "url": "",
+      "event_type": "festival",
+      "time": "17:00",
+      "price": "Free",
+      "organizer": "Câmara Municipal de Câmara de Lobos",
       "category": "festival"
     },
     {
@@ -1295,6 +1462,18 @@
     },
     {
       "mode": "festivals",
+      "name": "Christmas in Câmara de Lobos",
+      "date": "2027-01-09",
+      "location": "Praça da Autonomia, Estreito Market, Câmara de Lobos",
+      "url": "",
+      "event_type": "festival",
+      "time": "18:30",
+      "price": "Free",
+      "organizer": "Câmara Municipal de Câmara de Lobos",
+      "category": "festival"
+    },
+    {
+      "mode": "festivals",
       "name": "OCM Música de Câmara | Quinteto de Sopros \"Atlântida\"",
       "date": "2027-01-09",
       "location": "Assembleia Legislativa da Madeira",
@@ -1387,6 +1566,16 @@
     },
     {
       "mode": "festivals",
+      "name": "Festas de Santo Amaro",
+      "date": "2027-01-14",
+      "location": "Santa Cruz",
+      "url": "https://www.visitportugal.com/pt-pt/node/525819",
+      "event_type": "festival",
+      "category": "arraial",
+      "date_end": "2027-01-17"
+    },
+    {
+      "mode": "festivals",
       "name": "Christmas in Câmara de Lobos",
       "date": "2027-01-16",
       "location": "São Sebastião parish church, Praça da Autonomia, Câmara de Lobos",
@@ -1441,6 +1630,18 @@
       "location": "Madeira",
       "url": "https://atletismodamadeira.pt/wp-content/uploads/2026/11/MC-27_Quadro.pdf",
       "event_type": "running"
+    },
+    {
+      "mode": "festivals",
+      "name": "Christmas in Câmara de Lobos",
+      "date": "2027-01-17",
+      "location": "São Sebastião parish church, Praça da Autonomia, Câmara de Lobos",
+      "url": "",
+      "event_type": "festival",
+      "time": "18:30",
+      "price": "Free",
+      "organizer": "Câmara Municipal de Câmara de Lobos",
+      "category": "festival"
     },
     {
       "mode": "trail",
@@ -1773,6 +1974,15 @@
     },
     {
       "mode": "festivals",
+      "name": "Cortejo Trapalhão, Carnaval da Madeira",
+      "date": "2027-02-09",
+      "location": "Funchal",
+      "url": "https://madeirainfo.com/events/madeira-carnival",
+      "event_type": "festival",
+      "category": "festival"
+    },
+    {
+      "mode": "festivals",
       "name": "Cardação Criativa: preparação da fibra para projectos de feltragem e fiação",
       "date": "2027-02-13",
       "location": "Jardins do Palheiro, Funchal",
@@ -2009,7 +2219,7 @@
     },
     {
       "mode": "festivals",
-      "name": "Grande Cortejo Alegórico",
+      "name": "Grande Cortejo Alegórico da Festa da Flor",
       "date": "2027-05-02",
       "location": "Itinerário: Partida da Praça da Autonomia, Avenida do Mar e das Comunidades Madeirenses (faixa sul) até à Rotunda Francisco Sá Carneiro e Avenida Francisco Sá Carneiro, Funchal",
       "url": "https://eventsmadeira.com/evento/grande-cortejo-alegorico/",
@@ -2087,7 +2297,7 @@
     },
     {
       "mode": "festivals",
-      "name": "Grande Cortejo Alegórico",
+      "name": "Grande Cortejo Alegórico da Festa da Flor",
       "date": "2027-05-16",
       "location": "Itinerário: Partida da Praça da Autonomia, Avenida do Mar e das Comunidades Madeirenses (faixa sul) até à Rotunda Francisco Sá Carneiro e Avenida Francisco Sá Carneiro, Funchal",
       "url": "https://eventsmadeira.com/evento/grande-cortejo-alegorico/",
@@ -2422,6 +2632,18 @@
       "location": "Camacha, Madeira",
       "url": "https://atletismodamadeira.pt/event/camacha-trail-3/",
       "event_type": "trail"
+    },
+    {
+      "mode": "festivals",
+      "name": "Rali da Madeira",
+      "date": "2027-08-05",
+      "location": "Madeira",
+      "url": "https://eventsmadeira.com/evento/rali-da-madeira/",
+      "event_type": "festival",
+      "time": "08:00",
+      "category": "sport",
+      "date_end": "2027-08-07",
+      "about": "Desde 1959 que o Rali da Madeira atrai muitos entusiastas do mundo automóvel à nossa Região. Ano após ano, a prova que seduz os nomes mais sonantes do panorama europeu e mundial do automobilismo tem consegui­do manter a qualidade e."
     },
     {
       "mode": "road",

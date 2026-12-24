@@ -1,5 +1,5 @@
 {
-  "note": "Annual races not yet announced by their organisers. Rebuilt daily.",
+  "note": "Annual races and fairs not yet announced by their organisers. Rebuilt daily.",
   "generated_at": "2026-12-24",
   "items": [
     {
@@ -23,6 +23,17 @@
       "location": "Funchal, Madeira",
       "status": "watching for a confirmed 2027 date (known schedule)",
       "url": "https://fcmportugal.com/modalidades/skyrunning/"
+    },
+    {
+      "name": "Feira do Livro do Funchal",
+      "mode": "festivals",
+      "expected": "Expected in March 2027",
+      "watch_dates": [
+        "2027-03-01"
+      ],
+      "location": "Avenida Arriaga, Funchal",
+      "status": "watching for a confirmed 2027 date (known schedule)",
+      "url": "https://cultura.funchal.pt/feira-do-livro/"
     },
     {
       "name": "Km Vertical de Câmara de Lobos",
