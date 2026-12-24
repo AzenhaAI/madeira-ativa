@@ -84,7 +84,8 @@
   // below. Porto Santo's codes are written differently in the feed ("PR 1")
   // and in our data ("PR1", "PR 2 VE"): compared without spaces and variants.
   function key(code, island) { return String(code).replace(/\s+V[EO]$/, '').replace(/\s+/g, '') + '|' + (island || 'Madeira'); }
-  var status = fetch('/ativa/trails_status.json').then(function (r) { return r.json(); }).then(function (st) {
+  var feed = fetch('/ativa/trails_status.json').then(function (r) { return r.json(); });
+  var status = feed.then(function (st) {
     var by = {};
     (st.trails || []).forEach(function (x) { by[key(x.code, x.island)] = x.status; });
     return by;
@@ -169,5 +170,49 @@
         }).join('');
       alt.hidden = false;
     });
+  }
+
+  // What "partly open" or "closed" means here, from IFCN's own notice. Our
+  // plain-language text is used only while the notice it was written from
+  // still stands; otherwise a partial closure shows IFCN's words as they are.
+  Promise.all([feed, fetch('/ativa/ifcn_notes.json').then(function (r) { return r.json(); }).catch(function () { return {}; })]).then(function (r) {
+    var cur = (r[0].trails || []).filter(function (x) { return key(x.code, x.island) === key(t.code, t.island); })[0];
+    if (!cur || (cur.status !== 'closed' && cur.status !== 'partial')) return;
+    var n = ((r[1] || {}).trails || {})[t.code];
+    var txt = n && n.src === cur.name && (t.island || 'Madeira') === 'Madeira' ? (n[lang] || n.en) : cur.status === 'partial' ? cur.name : '';
+    if (!txt) return;
+    var p = document.createElement('p'), lead = document.querySelector('.lead');
+    p.style.cssText = 'margin:0 0 14px;font-weight:600';
+    p.innerHTML = '⚠️ ' + esc(txt) + ' <a href="' + esc(r[0].source || 'https://ifcn.madeira.gov.pt/') + '" target="_blank" rel="noopener" style="color:var(--accent)">IFCN ↗</a>';
+    if (lead) lead.parentNode.insertBefore(p, lead);
+  }).catch(function () {});
+
+  // The route on a small map, loaded only when the reader gets near it.
+  var after = document.querySelector('.getapp');
+  if (after && t.code) {
+    var box2 = document.createElement('div'), started = false;
+    box2.style.cssText = 'height:260px;margin:0 0 18px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--card);position:relative;z-index:0';
+    after.parentNode.insertBefore(box2, after);
+    var drawMap = function () {
+      if (started) return; started = true;
+      var css = document.createElement('link'); css.rel = 'stylesheet'; css.href = '/ativa/vendor/leaflet.css'; document.head.appendChild(css);
+      var lib = new Promise(function (ok, no) { var s = document.createElement('script'); s.src = '/ativa/vendor/leaflet.js'; s.onload = ok; s.onerror = no; document.head.appendChild(s); });
+      Promise.all([fetch('/ativa/trails_geo.json').then(function (r) { return r.json(); }), status, lib]).then(function (r) {
+        var ps = t.island === 'Porto Santo';
+        var tr = (r[0].trails || []).filter(function (q) {
+          var f = q.lines && q.lines[0] && q.lines[0][0];
+          return q.code === t.code && f && (f[0] > 32.95) === ps;
+        })[0];
+        if (!tr) { box2.remove(); return; }
+        var st = r[1][key(t.code, t.island)];
+        var m = window.L.map(box2, { scrollWheelZoom: false, dragging: !window.L.Browser.mobile });
+        m.attributionControl.setPrefix(false);
+        window.L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 17, attribution: '© OpenStreetMap' }).addTo(m);
+        var g = window.L.featureGroup(tr.lines.map(function (ln) { return window.L.polyline(ln, { color: st === 'closed' ? '#C0392B' : st === 'partial' ? '#D68910' : '#0F6E56', weight: 4 }); })).addTo(m);
+        m.fitBounds(g.getBounds(), { padding: [14, 14] });
+      }).catch(function () { box2.remove(); });
+    };
+    if ('IntersectionObserver' in window) new IntersectionObserver(function (e, o) { if (e.some(function (x) { return x.isIntersecting; })) { o.disconnect(); drawMap(); } }, { rootMargin: '300px' }).observe(box2);
+    else drawMap();
   }
 })();

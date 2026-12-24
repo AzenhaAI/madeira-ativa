@@ -10,6 +10,14 @@
   var NEXT_LANG = { en: 'pt', pt: 'de', de: 'ru', ru: 'en' };
   var LANG_NAME = { en: 'English', pt: 'Português', de: 'Deutsch', ru: 'Русский' };
 
+  // "1 event", not "1 events" (Russian has its own table, MA_RU_N).
+  var ONE = {
+    'events': { en: 'event', pt: 'evento', de: 'Event' },
+    'events today': { en: 'event today', pt: 'evento hoje', de: 'Event heute' },
+    'trails': { en: 'trail', pt: 'percurso', de: 'Weg' },
+    'levadas open': { en: 'levada open', pt: 'levada aberta' },
+    'trails with a bus at one end or both': { en: 'trail with a bus at one end or both', pt: 'percurso com autocarro num extremo ou em ambos' },
+  };
   function store(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
 
   // Home, Levadas, Events and Bus also live at /ativa/pt/, /ativa/de/ and
@@ -48,7 +56,10 @@
     // Elsewhere: the number and the translated word.
     n: function (num, en, pt) {
       var f = MA.lang() === 'ru' && (window.MA_RU_N || {})[en];
-      if (!f) return num + ' ' + MA.t(en, pt);
+      if (!f) {
+        var one = num === 1 && ONE[en] && ONE[en][MA.lang()];
+        return num + ' ' + (one || MA.t(en, pt));
+      }
       var a = Math.abs(num) % 100, b = a % 10;
       return num + ' ' + (a > 10 && a < 20 ? f[2] : b === 1 ? f[0] : b >= 2 && b <= 4 ? f[1] : f[2]);
     },
@@ -73,7 +84,15 @@
       return { d: d.getUTCDate(), w: W[d.getUTCDay()], m: M[d.getUTCMonth()] };
     },
     emo: function (c) { return c >= 95 ? '⛈' : c >= 80 ? '🌧' : c >= 61 ? '🌧' : c >= 51 ? '🌦' : c >= 45 ? '🌫' : c === 3 ? '☁️' : c >= 1 ? '🌤' : '☀️'; },
-    trailUrl: function (code) { return '/ativa/route?code=' + encodeURIComponent(code); },
+    // A trail's own page, in the reader's language: last buses, fee, open
+    // alternatives and events live there. The slug is slugify() of
+    // scripts/gen_trail_pages.py. Inside the app (?app=1) the light page stays.
+    trailUrl: function (l) {
+      if (html.classList.contains('app')) return '/ativa/route?code=' + encodeURIComponent(l.code) + (l.island === 'Porto Santo' ? '&island=ps' : '');
+      var slug = (l.code + ' ' + l.name).normalize('NFKD').replace(/[^\x00-\x7f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+      var g = MA.lang();
+      return '/ativa/' + (g === 'en' ? '' : g + '/') + 'trail/' + slug;
+    },
     // PR 2 before PR 10, PR 6.1 after PR 6.
     codeSort: function (a, b) { return String(a).localeCompare(String(b), undefined, { numeric: true }); },
   };

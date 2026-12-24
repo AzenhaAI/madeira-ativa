@@ -74,15 +74,16 @@
   function eventRow(e) {
     var d = MA.day(e.date);
     var meta = evMeta(e);
-    return '<a class="row" href="' + esc(e.url || '#') + '"' + (e.url ? ' target="_blank" rel="noopener"' : '') + '>' +
+    // Some organisers give no page: such a row is a plain block, not a dead link.
+    return (e.url ? '<a class="row" href="' + esc(e.url) + '" target="_blank" rel="noopener">' : '<div class="row">') +
       '<div class="d"><b>' + d.d + '</b><span>' + d.m + '</span></div>' +
       '<div class="t"><b>' + esc(e.name) + '</b><span>' + esc(d.w + (meta ? ' · ' + meta : '')) + '</span>' + aboutLine(e) + regLine(e) + '</div>' +
-      '<div class="k">' + esc(kindLabel(e)) + '</div></a>';
+      '<div class="k">' + esc(kindLabel(e)) + '</div>' + (e.url ? '</a>' : '</div>');
   }
   function trailRow(l, extra) {
     var code = l.code.replace(/^PR\s*/, '');
     var bits = [l.distance_km ? l.distance_km + ' km' : '', time(l), diff(l)].filter(Boolean).join(' · ');
-    return '<a class="row" href="' + MA.trailUrl(l.code) + (l.island === 'Porto Santo' ? '&island=ps' : '') + '">' +
+    return '<a class="row" href="' + MA.trailUrl(l) + '">' +
       '<div class="d"><b>' + esc(code) + '</b><span>' + (l.island === 'Porto Santo' ? 'PS' : 'PR') + '</span></div>' +
       '<div class="t"><b>' + esc(l.name) + '</b><span>' + esc(extra || bits) + '</span></div>' +
       '<div class="k">' + statusPill(l.status) + '</div></a>';
@@ -92,7 +93,7 @@
   function pickRow(q) {
     var l = q.l;
     var bits = [q.rain + '% ' + t('rain', 'chuva'), Math.round(q.wind) + ' km/h', time(l), diff(l)].filter(Boolean).join(' · ');
-    return '<a class="row pick" href="' + MA.trailUrl(l.code) + '">' +
+    return '<a class="row pick" href="' + MA.trailUrl(l) + '">' +
       '<div class="d wx"><b>' + MA.emo(q.code) + '</b><span class="tp ' + (q.temp < 10 ? 't0' : q.temp < 15 ? 't1' : q.temp < 20 ? 't2' : q.temp < 25 ? 't3' : 't4') + '">' + Math.round(q.temp) + '°</span></div>' +
       '<div class="t"><b>' + esc(l.code + ' · ' + l.name) + '</b><span>' + esc(bits) + '</span></div>' +
       '<div class="k">' + statusPill(l.status) + '</div></a>';
@@ -105,7 +106,36 @@
     return list.map(function (e) {
       if (e.date < today && (e.date_end || '') >= today) { var c = Object.assign({}, e); c.date = today; return c; }
       return e;
-    }).filter(function (e) { return e.date >= today; });
+    }).filter(function (e) { return e.date >= today; }).sort(byTime);
+  }
+  // Within a day, timed events first: an exhibition running for weeks goes
+  // below the concert a reader can plan tonight around (the app's order).
+  function byTime(a, b) {
+    var x = a.date + (a.time || '~'), y = b.date + (b.time || '~');
+    return x < y ? -1 : x > y ? 1 : 0;
+  }
+  function running(e) { return (e.date_end || '') > e.date; }
+  // Still worth going to: not a timed event that began over two hours ago
+  // today. Runs of several days stay, their time is opening hours.
+  function eventAhead(e) {
+    var today = MA.today(), m = /(\d{1,2})\s*[:hH]\s*(\d{2})/.exec(e.time || '');
+    if (e.date !== today || (e.date_end || '') > today || !m) return true;
+    var now = new Intl.DateTimeFormat('en-GB', { timeZone: 'Atlantic/Madeira', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).format(new Date()).split(':');
+    return +m[1] * 60 + +m[2] + 120 >= +now[0] * 60 + +now[1];
+  }
+  // "Expected in January 2027" comes from the pipeline in English.
+  var MONTHS = {
+    en: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'],
+    pt: ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro'],
+    de: ['Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August', 'September', 'Oktober', 'November', 'Dezember'],
+    ru: ['январе', 'феврале', 'марте', 'апреле', 'мае', 'июне', 'июле', 'августе', 'сентябре', 'октябре', 'ноябре', 'декабре'],
+  };
+  function expected(s) {
+    var m = /^Expected in (\w+) (\d{4})$/.exec(s || ''), i = m ? MONTHS.en.indexOf(m[1]) : -1, l = MA.lang();
+    if (i < 0) return { text: s || '', mon: '' };
+    var mo = MONTHS[l][i], y = m[2];
+    return { mon: l === 'ru' && i === 4 ? 'май' : MA.day(y + '-' + ('0' + (i + 1)).slice(-2) + '-01').m,
+      text: l === 'pt' ? 'Previsto para ' + mo + ' de ' + y : l === 'de' ? 'Erwartet im ' + mo + ' ' + y : l === 'ru' ? 'Ожидается в ' + mo + ' ' + y : s };
   }
   function dedupe(list) {
     var seen = {};
@@ -366,11 +396,15 @@
         al.hidden = false;
       } else al.hidden = true;
       var E = dedupe(upcoming((data.ev && data.ev.events) || []));
-      // Sport first, the way the app's home mixes it: a Saturday with six
-      // village festas would otherwise push every race off the list.
-      var sport = E.filter(function (e) { return kindOf(e) !== 'festivals'; }).slice(0, 4);
-      var fest = E.filter(function (e) { return kindOf(e) === 'festivals'; }).slice(0, 6 - sport.length);
-      E = sport.concat(fest).sort(function (a, b) { return a.date < b.date ? -1 : a.date > b.date ? 1 : 0; });
+      // The app's mix: two sport events first, or a Saturday with six village
+      // festas pushes every race off; then what is on next, tonight's concerts
+      // included, plus one thing running for days.
+      E = E.filter(eventAhead);
+      var sport = E.filter(function (e) { return e.mode !== 'festivals'; }).slice(0, 2);
+      var fest = E.filter(function (e) { return e.mode === 'festivals'; });
+      var mix = fest.filter(function (e) { return !running(e); }).slice(0, 5 - sport.length).concat(fest.filter(running).slice(0, 1));
+      fest.forEach(function (e) { if (mix.length < 6 - sport.length && mix.indexOf(e) < 0) mix.push(e); });
+      E = sport.concat(mix).sort(byTime);
       $('#events').innerHTML = E.slice(0, 6).map(eventRow).join('') || '<p class="empty">' + t('Nothing in the calendar yet.', 'Ainda nada no calendário.') + '</p>';
       paintTrails();
     }
@@ -397,29 +431,42 @@
     var K = [['all', 'All', 'Todos'], ['trail', 'Trail', 'Trail'], ['road', 'Road', 'Estrada'], ['orienteering', 'Orient', 'Orientação'],
       ['cycling', 'Bike', 'Bike'], ['swim', 'Swim', 'Natação'], ['kids', 'Kids', 'Crianças'], ['pro', 'Pro', 'Pro'], ['festivals', 'Festas', 'Festas'], ['other', 'Other', 'Outros']];
     var q = new URLSearchParams(location.search);
-    var per = q.get('p') || '3mo', kind = q.get('k') || 'all', text = '', E = [], W = [];
+    var per = q.get('p') || '3mo', kind = q.get('k') || 'all', E = [], W = [];
+    if (!P.some(function (x) { return x[0] === per; })) per = '3mo';
+    if (!K.some(function (x) { return x[0] === kind; })) kind = 'all';
+    var fold = function (x) { return String(x || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); };
+    var text = fold((q.get('q') || '').trim());
+    if (text) $('#q').value = q.get('q');
+    // The filters live in the address, so Back and a language change keep them.
+    function keep() {
+      var u = new URL(location.href), set = function (k, v, dflt) { if (v && v !== dflt) u.searchParams.set(k, v); else u.searchParams.delete(k); };
+      set('p', per, '3mo'); set('k', kind, 'all'); set('q', $('#q').value.trim(), '');
+      history.replaceState(history.state, '', u);
+    }
+    function hit(e) { return (kind === 'all' || kindOf(e) === kind) && (!text || fold(e.name + ' ' + (e.location || '')).indexOf(text) >= 0); }
     Promise.all([MA.get('/ativa/events.json'), MA.get('/ativa/watchlist.json')]).then(function (r) {
       E = dedupe(upcoming((r[0] && r[0].events) || []));
       W = (r[1] && r[1].items) || [];
       rerender(paint);
     });
-    $('#q').addEventListener('input', function (e) { text = e.target.value.trim().toLowerCase(); paint(); });
+    $('#q').addEventListener('input', function (e) { text = fold(e.target.value.trim()); keep(); paint(); });
     function range() {
       var today = MA.today(), p = P.find(function (x) { return x[0] === per; });
       if (p[3] === -1) { var d = new Date(today + 'T00:00:00Z').getUTCDay(), sat = (6 - d + 7) % 7; return [MA.addDays(today, d === 0 ? 0 : sat), MA.addDays(today, d === 0 ? 0 : sat + 1)]; }
       return [today, MA.addDays(today, p[3])];
     }
     function paint() {
-      chips($('#periods'), P.map(function (p) { return [p[0], t(p[1], p[2])]; }), per, function (v) { per = v; paint(); });
-      chips($('#kinds'), K.map(function (k) { return [k[0], t(k[1], k[2])]; }), kind, function (v) { kind = v; paint(); });
+      chips($('#periods'), P.map(function (p) { return [p[0], t(p[1], p[2])]; }), per, function (v) { per = v; keep(); paint(); });
+      chips($('#kinds'), K.map(function (k) { return [k[0], t(k[1], k[2])]; }), kind, function (v) { kind = v; keep(); paint(); });
       // Under Orient, the shelf leads to the basics, as in the app.
       var os = $('#orientShelf'); if (os) os.hidden = kind !== 'orienteering';
       var r = range();
-      var list = E.filter(function (e) {
-        return e.date >= r[0] && e.date <= r[1] && (kind === 'all' || kindOf(e) === kind) &&
-          (!text || (e.name + ' ' + (e.location || '')).toLowerCase().indexOf(text) >= 0);
-      });
-      var later = E.filter(function (e) { return e.date > r[1] && (kind === 'all' || kindOf(e) === kind); }).length;
+      // A run that began before the period but is still on belongs to it, dated
+      // to the period's first day: an exhibition is there on Saturday too.
+      var list = E.filter(hit).map(function (e) {
+        return e.date < r[0] && (e.date_end || '') >= r[0] ? Object.assign({}, e, { date: r[0] }) : e;
+      }).filter(function (e) { return e.date >= r[0] && e.date <= r[1]; }).sort(byTime);
+      var later = E.filter(function (e) { return e.date > r[1] && hit(e); }).length;
       $('#count').textContent = MA.n(list.length, 'events', 'eventos') + (later ? ' · ' + later + ' ' + t('later', 'mais tarde') : '');
       var out = '', month = '';
       list.forEach(function (e) {
@@ -428,10 +475,11 @@
         out += eventRow(e);
       });
       $('#list').innerHTML = out || '<p class="empty">' + t('Nothing in this period. Try a longer one.', 'Nada neste período. Experimente um mais longo.') + '</p>';
-      var w = W.filter(function (x) { return kind === 'all' || x.mode === kind; });
+      var w = W.filter(function (x) { return (kind === 'all' || x.mode === kind) && (!text || fold(x.name + ' ' + (x.location || '')).indexOf(text) >= 0); });
       $('#watch').innerHTML = w.map(function (x) {
-        return '<a class="row" href="' + esc(x.url) + '" target="_blank" rel="noopener"><div class="d"><b>?</b><span>' + esc(x.expected.replace(/^Expected in /, '').slice(0, 3)) + '</span></div>' +
-          '<div class="t"><b>' + esc(x.name) + '</b><span>' + esc(x.expected + ' · ' + x.location) + '</span></div><div class="k">' + esc((KINDS[x.mode] || ['', ''])[MA.lang() === 'pt' ? 1 : 0]) + '</div></a>';
+        var ex = expected(x.expected);
+        return '<a class="row" href="' + esc(x.url) + '" target="_blank" rel="noopener"><div class="d"><b>?</b><span>' + esc(ex.mon) + '</span></div>' +
+          '<div class="t"><b>' + esc(x.name) + '</b><span>' + esc(ex.text + ' · ' + x.location) + '</span></div><div class="k">' + esc(KINDS[x.mode] ? t(KINDS[x.mode][0], KINDS[x.mode][1]) : '') + '</div></a>';
       }).join('');
       $('#watchWrap').hidden = !w.length;
     }
@@ -501,6 +549,8 @@
       var L = (j && j.levadas) || [];
       T = L.find(function (x) { return x.code === code && (ps ? x.island === 'Porto Santo' : x.island !== 'Porto Santo'); }) || L.find(function (x) { return x.code === code; });
       if (!T) { $('#name').textContent = t('Trail not found', 'Percurso não encontrado'); return; }
+      // This address is still linked from outside; the trail's own page has more.
+      if (!document.documentElement.classList.contains('app')) { location.replace(MA.trailUrl(T)); return; }
       // Next to a closed or partly open trail, only open ones are an alternative.
       // Same island only: Porto Santo's nearest Madeira trail is 50 km of sea away.
       T._near = L.filter(function (o) { return o !== T && o.center && T.center && (o.island || 'Madeira') === (T.island || 'Madeira') && (T.status === 'open' || o.status === 'open'); }).map(function (o) {
@@ -712,7 +762,7 @@
             (c[2] ? ' <small class="sub2">' + c[2] + (MA.lang() === 'ru' ? ' м' : ' m') + '</small>' : '') + '</span>' +
             '<a class="btn" href="https://www.netmadeira.com/webcams-madeira/' + c[1] + '" target="_blank" rel="noopener">' + t('Watch live', 'Ver em direto') + ' ↗</a></div>' +
             (tl.length ? '<div class="chips" style="margin-top:10px">' + tl.map(function (l) {
-              return '<a class="chip" href="' + MA.trailUrl(l.code) + '">' + esc(l.code + ' ' + l.name) + '</a>'; }).join('') + '</div>' : '') + '</div>';
+              return '<a class="chip" href="' + MA.trailUrl(l) + '">' + esc(l.code + ' ' + l.name) + '</a>'; }).join('') + '</div>' : '') + '</div>';
         }).join('');
       }).join('');
     }
@@ -800,7 +850,7 @@
           }
           rows += '<dt>' + e.elev + ' m</dt><dd>' + s.join('<br>') + '</dd>';
         });
-        return '<div class="card"><a href="' + MA.trailUrl(l.code) + '"><b>' + esc(l.code + ' ' + l.name) + '</b></a> ' + statusPill(l.status) +
+        return '<div class="card"><a href="' + MA.trailUrl(l) + '"><b>' + esc(l.code + ' ' + l.name) + '</b></a> ' + statusPill(l.status) +
           '<p class="sub" style="margin:2px 0 8px">' + esc(l.from && l.to ? l.from + ' → ' + l.to : '') + '</p><dl class="kv">' + rows + '</dl></div>';
       }).join('');
     }
