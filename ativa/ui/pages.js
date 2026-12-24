@@ -44,6 +44,18 @@
     if (MA.lang() === 'ru') return String(x).replace(/\bhours?\b/g, 'ч').replace(/\bminutes\b/g, 'мин')
     return x;
   }
+  // Trails walked there and back: the board's own figure, both ways. The map
+  // data has the path once ("PR 8: 3 km" is a walk of 8).
+  function backKm(l) {
+    var d = (l.official || {}).distance || '', m = /^([\d.,]+)\s*km\s*\(([\d.,]+)\s*km (round trip|return)/.exec(d);
+    if (!m) return 0;
+    var a = +m[1].replace(',', '.'), b = +m[2].replace(',', '.');
+    return m[3] === 'return' ? a + b : b;
+  }
+  function kmText(l) {
+    var b = backKm(l), k = b || l.distance_km;
+    return k ? dec1(k).replace(/[.,]0$/, '') + (MA.lang() === 'ru' ? ' км' : ' km') + (b ? ' ' + t('there and back', 'ida e volta') : '') : '';
+  }
   function time(l) { var o = l.official || {}; return dur(o.duration); }
 
   // The registration window a race publishes (lap2go): one short line, only
@@ -69,8 +81,11 @@
     if (!price && e.mode === 'festivals') price = t('Price not listed', 'Preço não indicado');
     var when = e.time;
     if (!when && e.date_end && e.date_end > e.date) { var u = MA.day(e.date_end); when = fmt(t('until {0} {1}', 'até {0} {1}'), u.d, u.m); }
-    return [when, e.location, price].filter(Boolean).join(' · ');
+    if (soldOut(e)) price = t('Sold out', 'Esgotado') + (price ? ' (' + price + ')' : '');
+    // Price before the place: a long venue is cut at the end, the price is not.
+    return [when, price, e.location].filter(Boolean).join(' · ');
   }
+  function soldOut(e) { return /esgotad|sold out/i.test(e.about || ''); }
   // Descriptions in the reader's language (scripts/translate_event_about.py);
   // one not translated yet stays as the organiser wrote it.
   var ABOUT = {};
@@ -107,15 +122,21 @@
     if (!sheet) {
       sheet = document.createElement('dialog'); sheet.className = 'sheet';
       document.body.appendChild(sheet);
+      // Back closes the card and leaves the reader on the list.
+      window.addEventListener('popstate', function () { if (sheet.open) sheet.close(); });
+      sheet.addEventListener('close', function () { document.documentElement.style.overflow = ''; if (history.state && history.state.card) history.back(); });
       sheet.addEventListener('click', function (ev) {
-        if (ev.target === sheet || ev.target.closest('[data-x]')) { sheet.close(); return; }
+        // The dialog's own padding is the card, not the backdrop.
+        var q = sheet.getBoundingClientRect();
+        var out = ev.target === sheet && (ev.clientX < q.left || ev.clientX > q.right || ev.clientY < q.top || ev.clientY > q.bottom);
+        if (out || ev.target.closest('[data-x]')) { sheet.close(); return; }
         if (ev.target.closest('[data-ics]')) ics(sheet._e);
         var sb = ev.target.closest('[data-share]'); if (sb) share(sheet._e, sb);
         if (ev.target.closest('[data-orig]')) { sheet._orig = !sheet._orig; paintSheet(); }
       });
     }
     sheet._e = e; sheet._orig = false; paintSheet();
-    if (sheet.showModal) { if (!sheet.open) sheet.showModal(); } else sheet.setAttribute('open', '');
+    if (sheet.showModal) { if (!sheet.open) { history.pushState({ card: 1 }, ''); sheet.showModal(); document.documentElement.style.overflow = 'hidden'; } } else sheet.setAttribute('open', '');
     sheet.scrollTop = 0;
   }
   MA.onLang(function () { if (sheet && sheet.open) paintSheet(); });
@@ -129,7 +150,7 @@
     sheet.innerHTML = '<div class="sh-h"><b>' + esc(e.name) + '</b>' + star(evKey(e)) + '<button type="button" class="icon-btn" data-x aria-label="' + esc(t('Close', 'Fechar')) + '">✕</button></div>' +
       line('🗓', esc(longDate(e.date) + (e.time ? ' · ' + e.time : '') + (until ? ' · ' + fmt(t('until {0} {1}', 'até {0} {1}'), until.d, until.m) : ''))) +
       line('📍', e.location ? '<a href="https://www.openstreetmap.org/search?query=' + encodeURIComponent(e.location + (/madeira|porto santo/i.test(e.location) ? '' : ', Madeira')) + '" target="_blank" rel="noopener">' + esc(e.location) + '</a>' : '') +
-      line('💶', esc(price)) + line('🏷', esc(kindLabel(e))) +
+      line('💶', esc(soldOut(e) ? t('Sold out', 'Esgotado') + (price ? ' · ' + price : '') : price)) + line('🏷', esc(kindLabel(e))) +
       (e.about ? '<p class="sh-a">' + esc(sheet._orig ? e.about : own) + '</p>' + (moved ? '<p class="sub"><button type="button" class="linkish" data-orig>' + (sheet._orig ? t('Show the translation', 'Ver a tradução') : t('Translated automatically · show the original', 'Tradução automática · ver o original')) + '</button></p>' : '') : '') +
       (e.organizer ? '<p class="sub">' + t('Organised by', 'Organização:') + ' ' + esc(e.organizer) + '</p>' : '') +
       (r ? '<p class="sh-r">' + regLine(e) + ((r.prices || []).length ? '<small class="sub">' + r.prices.map(function (p) { return esc((p.distance ? p.distance + ' ' : '') + '€' + String(p.eur).replace(/\.0$/, '')); }).join(' · ') + '</small>' : '') + '</p>' : '') +
@@ -144,17 +165,19 @@
   function ics(e) {
     var x = function (s) { return String(s || '').replace(/\\/g, '\\\\').replace(/([,;])/g, '\\$1').replace(/\r?\n/g, '\\n'); };
     var hm = /^(\d{1,2}):(\d{2})/.exec(e.time || ''), d = e.date.replace(/-/g, ''), when;
-    if (hm) {
+    // Several days: an all-day span to the last one, with the hour in the note.
+    var many = e.date_end && e.date_end > e.date;
+    if (hm && !many) {
       // Madeira time to UTC, so the entry is right in any time zone.
       var u = new Date(e.date + 'T' + hm[1].padStart(2, '0') + ':' + hm[2] + ':00Z');
       var off = +new Intl.DateTimeFormat('en-GB', { timeZone: 'Atlantic/Madeira', hour: '2-digit', hour12: false }).format(new Date(e.date + 'T12:00:00Z')) - 12;
       u = new Date(u.getTime() - off * 36e5);
       var z = function (q) { return q.toISOString().replace(/[-:]/g, '').replace(/\.\d+/, ''); };
       when = 'DTSTART:' + z(u) + '\r\nDTEND:' + z(new Date(u.getTime() + 72e5));
-    } else when = 'DTSTART;VALUE=DATE:' + d + '\r\nDTEND;VALUE=DATE:' + MA.addDays(e.date, 1).replace(/-/g, '');
+    } else when = 'DTSTART;VALUE=DATE:' + d + '\r\nDTEND;VALUE=DATE:' + MA.addDays(many ? e.date_end : e.date, 1).replace(/-/g, '');
     var body = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Azenha AI//Madeira Ativa//EN', 'BEGIN:VEVENT',
       'UID:' + encodeURIComponent(evKey(e)).replace(/%/g, '') + '@azenha.ai', 'DTSTAMP:' + new Date().toISOString().replace(/[-:]/g, '').replace(/\.\d+/, ''), when,
-      'SUMMARY:' + x(e.name), 'LOCATION:' + x(e.location), 'DESCRIPTION:' + x([aboutText(e), e.url].filter(Boolean).join('\n')), 'END:VEVENT', 'END:VCALENDAR'].join('\r\n');
+      'SUMMARY:' + x(e.name), 'LOCATION:' + x(e.location), 'DESCRIPTION:' + x([many ? e.time : '', aboutText(e), e.url].filter(Boolean).join('\n')), 'END:VEVENT', 'END:VCALENDAR'].join('\r\n');
     var a = document.createElement('a');
     a.href = URL.createObjectURL(new Blob([body], { type: 'text/calendar;charset=utf-8' })); a.download = 'event.ics';
     document.body.appendChild(a); a.click(); a.remove(); setTimeout(function () { URL.revokeObjectURL(a.href); }, 5000);
@@ -185,7 +208,7 @@
   }
   function trailRow(l, extra) {
     var code = l.code.replace(/^PR\s*/, '');
-    var bits = [l.distance_km ? dec1(l.distance_km).replace(/[.,]0$/, '') + (MA.lang() === 'ru' ? ' км' : ' km') : '', time(l), diff(l)].filter(Boolean).join(' · ');
+    var bits = [kmText(l), time(l), diff(l)].filter(Boolean).join(' · ');
     return '<div class="rw"><a class="row" href="' + MA.trailUrl(l) + '">' +
       '<div class="d"><b>' + esc(code) + '</b><span>' + (l.island === 'Porto Santo' ? 'PS' : 'PR') + '</span></div>' +
       '<div class="t"><b>' + esc(l.name) + '</b><span>' + esc(extra || bits) + '</span></div>' +
@@ -244,11 +267,23 @@
     var seen = {};
     return list.filter(function (e) { var k = e.date + '|' + e.name; if (seen[k]) return false; seen[k] = 1; return true; });
   }
+  // A row rebuilt after a press keeps the keyboard where it was.
+  function refocus(el, attr, fill) {
+    var f = el.contains(document.activeElement) ? document.activeElement.getAttribute(attr) : null;
+    fill();
+    if (f != null) { var b = el.querySelector('[' + attr + '="' + f + '"]'); if (b) b.focus({ preventScroll: true }); }
+  }
   function chips(el, items, current, onPick) {
-    el.innerHTML = items.map(function (it) {
+    refocus(el, 'data-v', function () { el.innerHTML = items.map(function (it) {
       return '<button type="button" class="chip' + (it[0] === current ? ' on' : '') + '" data-v="' + esc(it[0]) + '">' + esc(it[1]) + '</button>';
-    }).join('');
+    }).join(''); });
     el.onclick = function (e) { var b = e.target.closest('.chip'); if (b) onPick(b.dataset.v); };
+    // On a phone the strip scrolls: bring the chosen chip into view.
+    var on = el.querySelector('.chip.on');
+    if (on && el.scrollWidth > el.clientWidth) {
+      var a = on.getBoundingClientRect(), b = el.getBoundingClientRect();
+      if (a.left < b.left || a.right > b.right) el.scrollLeft += a.left - b.left - (b.width - a.width) / 2;
+    }
   }
   function rerender(fn) { fn(); MA.onLang(fn); }
 
@@ -278,7 +313,7 @@
 
     // ---- the face: a photo by the hour, the island with the weather on it,
     // and what today is good for. Same rules as the app.
-    function sky(code) { if (code == null) return ''; return code >= 61 ? t('rain', 'chuva') : code >= 51 ? t('showers', 'aguaceiros') : code >= 45 ? t('fog', 'nevoeiro') : code === 3 ? t('cloud', 'nublado') : code >= 1 ? t('clear', 'limpo') : t('sunny', 'sol'); }
+    function sky(code) { if (code == null) return ''; return code >= 61 ? t('rain', 'chuva') : code >= 51 ? t('showers', 'aguaceiros') : code >= 45 ? t('fog', 'nevoeiro') : code === 3 ? t('cloud', 'nublado') : code >= 1 || dayPart() === 'night' ? t('clear', 'limpo') : t('sunny', 'sol'); }
     function hm(iso) { return iso && iso.length >= 16 ? iso.slice(11, 16) : ''; }
     function hours(iso) { return iso ? +iso.slice(11, 13) + (+iso.slice(14, 16)) / 60 : null; }
     function dayPart() {
@@ -535,7 +570,7 @@
       ['cycling', 'Bike', 'Bike'], ['swim', 'Swim', 'Natação'], ['kids', 'Kids', 'Crianças'], ['pro', 'Pro', 'Pro'], ['festivals', 'Festas', 'Festas'], ['other', 'Other', 'Outros']];
     var q = new URLSearchParams(location.search);
     var per = q.get('p') || '3mo', kind = q.get('k') || 'all', E = [], W = [];
-    var day = /^\d{4}-\d{2}-\d{2}$/.test(q.get('d') || '') && q.get('d') >= MA.today() ? q.get('d') : '', sub = q.get('c') || '', favs = q.get('f') === '1';
+    var day = /^\d{4}-\d{2}-\d{2}$/.test(q.get('d') || '') && !isNaN(new Date(q.get('d'))) && q.get('d') >= MA.today() ? q.get('d') : '', sub = q.get('c') || '', favs = q.get('f') === '1';
     if (sub && !CATS[sub] && sub !== 'other') sub = '';
     if (!P.some(function (x) { return x[0] === per; })) per = '3mo';
     if (!K.some(function (x) { return x[0] === kind; })) kind = 'all';
@@ -549,7 +584,7 @@
       history.replaceState(history.state, '', u);
     }
     function catOf(e) { return CATS[e.category] ? e.category : 'other'; }
-    function hit(e) { return (kind === 'all' || kindOf(e) === kind) && (kind !== 'festivals' || !sub || catOf(e) === sub) && (!favs || FAV[evKey(e)]) && (!text || fold(e.name + ' ' + (e.location || '')).indexOf(text) >= 0); }
+    function hit(e) { return (kind === 'all' || kindOf(e) === kind) && (kind !== 'festivals' || !sub || catOf(e) === sub) && (!favs || FAV[evKey(e)]) && (!text || fold([e.name, e.location, e.about, aboutText(e), kindLabel(e)].join(' ')).indexOf(text) >= 0); }
     Promise.all([getEvents(), MA.get('/ativa/watchlist.json')]).then(function (r) {
       E = dedupe(upcoming((r[0] && r[0].events) || []));
       W = (r[1] && r[1].items) || [];
@@ -564,7 +599,7 @@
         var iso = MA.addDays(today, i), d = MA.day(iso), we = /^[06]$/.test(new Date(iso + 'T00:00:00Z').getUTCDay());
         out += '<button type="button" class="dy' + (iso === day ? ' on' : '') + (we ? ' we' : '') + (has[iso] ? ' has' : '') + '" aria-pressed="' + (iso === day) + '" aria-label="' + esc(longDate(iso)) + '" data-d="' + iso + '"><span>' + esc(d.d === 1 ? d.m : d.w) + '</span><b>' + d.d + '</b><i></i></button>';
       }
-      el.innerHTML = out;
+      refocus(el, 'data-d', function () { el.innerHTML = out; });
       var on = el.querySelector('.on');
       if (on && !el.dataset.set) at = on.offsetLeft - el.clientWidth / 2;
       el.dataset.set = 1; el.scrollLeft = at;
@@ -579,15 +614,15 @@
     function paint() {
       chips($('#periods'), P.map(function (p) { return [p[0], t(p[1], p[2])]; }), day ? '' : per, function (v) { per = v; day = ''; keep(); paint(); });
       strip();
-      chips($('#kinds'), [['fav', '★ ' + t('Favourites', 'Favoritos')]].concat(K.map(function (k) { return [k[0], t(k[1], k[2])]; })), kind, function (v) { if (v === 'fav') favs = !favs; else { kind = v; sub = ''; } keep(); paint(); });
+      chips($('#kinds'), [['fav', '★ ' + t('Favourites', 'Favoritos')]].concat(K.map(function (k) { return [k[0], t(k[1], k[2])]; })), kind, function (v) { if (v === 'fav') { favs = !favs; if (favs) { day = ''; per = 'year'; } } else { kind = v; sub = ''; } keep(); paint(); });
       var fb = $('#kinds').querySelector('[data-v=fav]'); fb.classList.toggle('on', favs); fb.setAttribute('aria-pressed', favs);
       // Under Festas, the kinds of culture that have something coming.
-      var n = {}; E.forEach(function (e) { if (kindOf(e) === 'festivals') n[catOf(e)] = (n[catOf(e)] || 0) + 1; });
+      var r = range(), n = {}; E.forEach(function (e) { if (kindOf(e) === 'festivals' && e.date <= r[1] && (e.date >= r[0] || (e.date_end || '') >= r[0])) n[catOf(e)] = (n[catOf(e)] || 0) + 1; });
       $('#subs').hidden = kind !== 'festivals';
-      if (kind === 'festivals') chips($('#subs'), [['', t('All', 'Tudo')]].concat(Object.keys(CATS).filter(function (c) { return n[c]; }).map(function (c) { return [c, t(CATS[c][0], CATS[c][1]) + ' ' + n[c]]; }), n.other ? [['other', t('Other', 'Outros') + ' ' + n.other]] : []), sub, function (v) { sub = v; keep(); paint(); });
+      if (kind === 'festivals') chips($('#subs'), [['', t('All', 'Tudo')]].concat(Object.keys(CATS).filter(function (c) { return n[c] || c === sub; }).map(function (c) { return [c, t(CATS[c][0], CATS[c][1]) + ' ' + (n[c] || 0)]; }), n.other ? [['other', t('Other', 'Outros') + ' ' + n.other]] : []), sub, function (v) { sub = v; keep(); paint(); });
       // Under Orient, the shelf leads to the basics, as in the app.
       var os = $('#orientShelf'); if (os) os.hidden = kind !== 'orienteering';
-      var r = range();
+      var ml = $('#mapLink'); if (ml) ml.href = '/ativa/maps/?layer=events' + (day ? '&d=' + day : '') + (kind !== 'all' ? '&k=' + kind : '');
       // A run that began before the period but is still on belongs to it, dated
       // to the period's first day: an exhibition is there on Saturday too.
       var list = E.filter(hit).map(function (e) {
@@ -598,10 +633,11 @@
       var out = '', month = '';
       list.forEach(function (e) {
         var m = e.date.slice(0, 7);
-        if (m !== month) { month = m; var d = MA.day(e.date); out += '<h2 style="margin:16px 0 4px">' + d.m.charAt(0).toUpperCase() + d.m.slice(1) + ' ' + e.date.slice(0, 4) + '</h2>'; }
+        if (m !== month) { month = m; var d = MA.day(e.date); out += '<h2 style="margin:16px 0 4px">' + (d.m === 'мая' ? 'Май' : d.m.charAt(0).toUpperCase() + d.m.slice(1)) + ' ' + e.date.slice(0, 4) + '</h2>'; }
         out += eventRow(e);
       });
-      $('#list').innerHTML = out || '<p class="empty">' + t('Nothing in this period. Try a longer one.', 'Nada neste período. Experimente um mais longo.') + '</p>';
+      $('#list').innerHTML = out || '<p class="empty">' + (favs && !E.some(function (e) { return FAV[evKey(e)]; }) ? t('No favourites yet. Tap the star on an event to keep it here; favourites stay in this browser.', 'Ainda sem favoritos. Toque na estrela de um evento para o guardar aqui; os favoritos ficam neste navegador.')
+        : text ? t('Nothing found.', 'Nada encontrado.') : t('Nothing in this period. Try a longer one.', 'Nada neste período. Experimente um mais longo.')) + '</p>';
       var w = W.filter(function (x) { return (kind === 'all' || x.mode === kind) && (!text || fold(x.name + ' ' + (x.location || '')).indexOf(text) >= 0); });
       $('#watch').innerHTML = w.map(function (x) {
         var ex = expected(x.expected);
@@ -668,7 +704,7 @@
         return !text || norm(l.code + ' ' + l.name + ' ' + (l.from || '') + ' ' + (l.to || '') + ' ' + l.code.replace(/\s+/g, '')).indexOf(text) >= 0;
       });
       list.sort(function (a, b) {
-        if (sort === 'dist') return (b.distance_km || 0) - (a.distance_km || 0);
+        if (sort === 'dist') return (backKm(b) || b.distance_km || 0) - (backKm(a) || a.distance_km || 0);
         if (sort === 'climb') return (b.ascent_m || 0) - (a.ascent_m || 0);
         if (sort === 'time') return ((b.official || {}).duration_min || 0) - ((a.official || {}).duration_min || 0);
         return (a.island === 'Porto Santo') - (b.island === 'Porto Santo') || MA.codeSort(a.code, b.code);

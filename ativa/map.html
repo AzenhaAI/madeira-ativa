@@ -96,13 +96,13 @@ body {
 .btn-walk { background: rgba(46,158,91,0.15); color: #2e9e5b; }
 .btn-walk:hover { background: rgba(46,158,91,0.25); }
 .btn-walk.active { background: rgba(46,158,91,0.3); }
-.btn-walk.off { background: rgba(100,100,100,0.15); color: #666; }
+.btn-walk.off { background: rgba(100,100,100,0.15); color: #a3a3a3; }
 .btn-walk.off .dot { background: #666 !important; }
 .dot-closed { background: #e23b2e; }
 .btn-closed { background: rgba(226,59,46,0.15); color: #e23b2e; }
 .btn-closed:hover { background: rgba(226,59,46,0.25); }
 .btn-closed.active { background: rgba(226,59,46,0.3); }
-.btn-closed.off { background: rgba(100,100,100,0.15); color: #666; }
+.btn-closed.off { background: rgba(100,100,100,0.15); color: #a3a3a3; }
 .btn-closed.off .dot { background: #666 !important; }
 .btn-ovl { background: rgba(120,120,120,0.15); color: #888; }
 .btn-ovl:hover { background: rgba(120,120,120,0.25); }
@@ -174,19 +174,19 @@ body {
 .btn-personal { background: rgba(0,212,255,0.15); color: #00d4ff; }
 .btn-personal:hover { background: rgba(0,212,255,0.25); }
 .btn-personal.active { background: rgba(0,212,255,0.3); }
-.btn-personal.off { background: rgba(100,100,100,0.15); color: #666; }
+.btn-personal.off { background: rgba(100,100,100,0.15); color: #a3a3a3; }
 .btn-personal.off .dot { background: #666 !important; }
 
 .btn-race { background: rgba(255,107,53,0.15); color: #ff6b35; }
 .btn-race:hover { background: rgba(255,107,53,0.25); }
 .btn-race.active { background: rgba(255,107,53,0.3); }
-.btn-race.off { background: rgba(100,100,100,0.15); color: #666; }
+.btn-race.off { background: rgba(100,100,100,0.15); color: #a3a3a3; }
 .btn-race.off .dot { background: #666 !important; }
 
 .btn-heat { background: rgba(255,221,0,0.15); color: #ffdd00; }
 .btn-heat:hover { background: rgba(255,221,0,0.25); }
 .btn-heat.active { background: rgba(255,221,0,0.3); }
-.btn-heat.off { background: rgba(100,100,100,0.15); color: #666; }
+.btn-heat.off { background: rgba(100,100,100,0.15); color: #a3a3a3; }
 .btn-heat.off .dot { background: #666 !important; }
 
 .back-link {
@@ -448,7 +448,7 @@ if (isLight) {
     .race-popup .leaflet-popup-content-wrapper { background: rgba(255,255,255,0.97); color: #333; border: 1px solid rgba(255,107,53,0.25); }
     .race-popup .leaflet-popup-tip { background: rgba(255,255,255,0.97); }
     .race-popup p { color: #666; }
-    .controls button.off { background: rgba(0,0,0,0.05) !important; color: #aaa !important; }
+    .controls button.off { background: rgba(0,0,0,0.05) !important; color: #5f6b63 !important; }
   `;
   document.head.appendChild(style);
 }
@@ -483,7 +483,7 @@ const map = L.map('map', {
 // hidden. Russian and German reach the map only from a page that embeds it.
 const I18N = {
   de: {
-    'Madeira Trails': 'Madeiras Wanderwege', 'trails': 'Wege', 'Main': 'Start', 'Popular Trails on Madeira': 'Beliebte Trails auf Madeira',
+    'Madeira Trails': 'Madeiras Wanderwege', 'trails': 'Wege', 'Main': 'Start', 'Popular Trails on Madeira': 'Beliebte Trails auf Madeira', 'Events on Madeira': 'Veranstaltungen auf Madeira',
     'Legend': 'Legende', 'Trail status': 'Wegstatus', 'Open': 'Offen', 'Partially open': 'Teilweise offen', 'Closed': 'Gesperrt',
     'Other layers': 'Weitere Ebenen', 'Race course': 'Rennstrecke', 'Popularity': 'Beliebtheit', 'All levadas': 'Alle Levadas',
     'Base layers': 'Grundebenen', 'Roads': 'Straßen', 'Tunnels': 'Tunnel', 'Cities': 'Orte', 'Race': 'Rennen',
@@ -497,7 +497,7 @@ const I18N = {
     'Your position stays on this device.': 'Dein Standort bleibt auf diesem Gerät.', 'in {p}': 'in {p}', 'until': 'bis', 'today': 'heute', 'Details': 'Details', 'Close': 'Schließen',
   },
   ru: {
-    'Madeira Trails': 'Маршруты Мадейры', 'trails': 'маршрутов', 'Main': 'Главная', 'Popular Trails on Madeira': 'Популярные маршруты Мадейры',
+    'Madeira Trails': 'Маршруты Мадейры', 'trails': 'маршрутов', 'Main': 'Главная', 'Popular Trails on Madeira': 'Популярные маршруты Мадейры', 'Events on Madeira': 'События на Мадейре',
     'Legend': 'Легенда', 'Trail status': 'Состояние маршрута', 'Open': 'Открыт', 'Partially open': 'Частично открыт', 'Closed': 'Закрыт',
     'Other layers': 'Другие слои', 'Race course': 'Трасса забега', 'Popularity': 'Популярность', 'All levadas': 'Все левады',
     'Base layers': 'Базовые слои', 'Roads': 'Дороги', 'Tunnels': 'Туннели', 'Cities': 'Города', 'Race': 'Забеги',
@@ -1005,9 +1005,20 @@ function estimateKm(pts) {
     if (evLayer) map.removeLayer(evLayer);
     evLayer = L.layerGroup();
     const at = {};
-    upcoming().forEach(x => { const k = x.p.join(); (at[k] = at[k] || { p: x.p, list: [] }).list.push(x.e); });
-    Object.keys(at).forEach(k => {
-      const g = at[k], icon = L.divIcon({ className: '', iconSize: [30, 30], iconAnchor: [15, 15],
+    // From the Events page with a day or a kind chosen: only those here too.
+    const qs = new URLSearchParams(location.search), d = qs.get('d') || '', kd = qs.get('k') || '';
+    const wanted = e => (!d || e.date === d || (e.date < d && (e.date_end || '') >= d)) &&
+      (!kd || (kd === 'orienteering' ? e.event_type === kd : e.mode === kd && e.event_type !== 'orienteering'));
+    upcoming().filter(x => wanted(x.e)).forEach(x => { const k = x.p.join(); (at[k] = at[k] || { p: x.p, list: [] }).list.push(x.e); });
+    // Places whose pins would cover each other at this zoom share one pin, on
+    // the place with most events: 74 events in Funchal sat under a pin of 3.
+    const pins = [];
+    Object.keys(at).map(k => at[k]).sort((a, b) => b.list.length - a.list.length).forEach(g => {
+      const xy = map.project(g.p, map.getZoom()), near = pins.find(q => Math.hypot(q.xy.x - xy.x, q.xy.y - xy.y) < 30);
+      if (near) near.list = near.list.concat(g.list); else pins.push({ p: g.p, xy, list: g.list.slice() });
+    });
+    pins.forEach(g => {
+      const icon = L.divIcon({ className: '', iconSize: [30, 30], iconAnchor: [15, 15],
         html: '<div style="width:30px;height:30px;box-sizing:border-box;border-radius:50%;background:#C2542D;border:2px solid #fff;display:flex;align-items:center;justify-content:center;color:#fff;font:700 13px Inter,sans-serif;box-shadow:0 1px 5px rgba(0,0,0,.4)">' + g.list.length + '</div>' });
       const html = () => '<div style="max-height:240px;overflow:auto">' + g.list.sort((a, b) => a.date + (a.time || '~') < b.date + (b.time || '~') ? -1 : 1).map(e =>
         '<div style="margin:0 0 9px"><h3 style="margin:0">' + (e.url ? '<a href="' + esc(e.url) + '" target="_blank" rel="noopener" style="color:inherit">' + esc(e.name) + '</a>' : esc(e.name)) + '</h3><p style="margin:2px 0 0">' + esc(whenLabel(e) + (e.location ? ' · ' + e.location : '')) + '</p></div>').join('') + '</div>';
@@ -1015,8 +1026,22 @@ function estimateKm(pts) {
     });
     evLayer.addTo(map);
   }
+  map.on('zoomend', () => { if (evOn && events) drawEvents(); });
   if (reqLayer === 'events') toggleOverlay('events', document.getElementById('btn-events'));
-  if (reqLayer === 'events') { const c = document.querySelector('.controls'), b = document.getElementById('btn-events'); c.scrollLeft = b.offsetLeft - 20; }
+  if (reqLayer === 'events') {
+    document.querySelectorAll('.embed-title span').forEach(x => {
+      x.textContent = x.dataset.lang === 'pt' ? 'Eventos na Madeira' : 'Events on Madeira';
+      if (x.dataset.lang === 'en') x.dataset.en = x.textContent;
+    });
+    paintLang();
+    // The chosen layer in view. More buttons appear as their data loads and
+    // push it off the edge, so follow that until the reader takes over.
+    const c = document.querySelector('.controls'), b = document.getElementById('btn-events');
+    const show = () => { const r = b.getBoundingClientRect(), q = c.getBoundingClientRect(); c.scrollLeft += r.left - q.left - (q.width - r.width) / 2; };
+    const mo = new MutationObserver(show); mo.observe(c, { subtree: true, attributes: true, attributeFilter: ['style', 'hidden', 'class'] });
+    ['pointerdown', 'touchstart', 'wheel'].forEach(t => c.addEventListener(t, () => mo.disconnect(), { once: true, passive: true }));
+    setTimeout(show, 100);
+  }
 
   function locate() {
     state = 'busy'; paint(); btn.classList.add('busy');

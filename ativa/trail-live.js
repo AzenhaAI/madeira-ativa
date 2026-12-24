@@ -64,7 +64,13 @@
   }
 
   // Next buses at each end that has a Funchal urban stop.
-  (t.departures || []).forEach(function (dep, i) {
+  // From the daily file; the timetable embedded at build time is the fallback.
+  var buses = !(t.departures || []).some(Boolean) ? Promise.resolve([]) :
+    fetch('/ativa/trail_departures.json').then(function (r) { return r.json(); }).then(function (all) {
+      var d = all[t.code + '|' + (t.island || 'Madeira')];
+      return d && d.length === t.departures.length ? d : t.departures;
+    }).catch(function () { return t.departures; });
+  buses.then(function (deps) { deps.forEach(function (dep, i) {
     var el = document.querySelector('.gt-next[data-end="' + i + '"]');
     if (!el || !dep) return;
     var nb = nextBuses(dep, 4);
@@ -73,9 +79,9 @@
     var tomorrow = d0.toISOString().slice(0, 10);
     if (!nb.length) return;
     el.innerHTML = L('🕒 Next bus: ', '🕒 Próximo autocarro: ', '🕒 Nächster Bus: ', '🕒 Ближайший автобус: ') + nb.map(function (b) {
-      return '<b>' + (b.today ? '' : b.day === tomorrow ? L('tomorrow ', 'amanhã ', 'morgen ', 'завтра ') : b.day.slice(8, 10) + '.' + b.day.slice(5, 7) + ' ') + b.time + '</b> ' + b.line + ' → ' + b.to;
+      return '<b>' + (b.today ? '' : b.day === tomorrow ? L('tomorrow ', 'amanhã ', 'morgen ', 'завтра ') : b.day.slice(8, 10) + '.' + b.day.slice(5, 7) + ' ') + b.time + '</b> ' + esc(b.line) + ' → ' + esc(b.to);
     }).join(' · ');
-  });
+  }); });
 
   function esc(x) { return String(x == null ? '' : x).replace(/[&<>"']/g, function (c) { return '&#' + c.charCodeAt(0) + ';'; }); }
   function mins(hm) { var m = /^(\d\d):(\d\d)$/.exec(hm); return m ? +m[1] * 60 + +m[2] : null; }
@@ -96,9 +102,9 @@
   // need, and often not the last to leave the stop. The set-off time is only
   // given where the official walking time ends at this stop (TRAIL.claims, from
   // the build), with 20 minutes in hand, and never for a trail closed today.
-  status.then(function (by) {
-    var closed = by[key(t.code, t.island)] === 'closed';
-    (t.departures || []).forEach(function (dep, i) {
+  Promise.all([status, buses]).then(function (r) {
+    var by = r[0], closed = by[key(t.code, t.island)] === 'closed';
+    r[1].forEach(function (dep, i) {
       var el = document.querySelector('.gt-last[data-end="' + i + '"]');
       var claim = (t.claims || [])[i] || 0;
       var now = madeiraClock(), day = dep && dep[now.date], nowM = mins(now.time);

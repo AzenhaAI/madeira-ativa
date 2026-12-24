@@ -270,6 +270,12 @@
   // walking between stops a few minutes apart in between.
   var TIMED = null, TDAY = {};
   var WALK = 75, DETOUR = 1.3, CHANGE_M = 450, LONG_CHANGE_M = 1600, MAX_ROUNDS = 3;
+  function easter(y) {
+    var a = y % 19, b = Math.floor(y / 100), c = y % 100, d = b >> 2, e = b % 4, g = Math.floor((8 * b + 13) / 25);
+    var h = (19 * a + b - d - g + 15) % 30, i = c >> 2, k = c % 4, l = (32 + 2 * e + 2 * i - h - k) % 7, m = Math.floor((a + 11 * h + 22 * l) / 451);
+    var x = h + l - 7 * m + 114;
+    return y + '-' + String(Math.floor(x / 31)).padStart(2, '0') + '-' + String(x % 31 + 1).padStart(2, '0');
+  }
   function loadTimed() {
     if (!TIMED) TIMED = MA.get('/ativa/bus/timed.json');
     return TIMED;
@@ -338,6 +344,8 @@
     inter.forEach(function (i) {
       inter.forEach(function (j) {
         if (i === j) return;
+        // Most of the 1.7 million pairs are far apart: a cheap look first.
+        if (Math.abs(NET.stops[i][2] - NET.stops[j][2]) * 110000 > LONG_CHANGE_M || Math.abs(NET.stops[i][3] - NET.stops[j][3]) * 92000 > LONG_CHANGE_M) return;
         var d = dist([NET.stops[i][2], NET.stops[i][3]], [NET.stops[j][2], NET.stops[j][3]]);
         if (d > CHANGE_M && d <= LONG_CHANGE_M) NEAR[i].push([j, walkMin(d)]);
       });
@@ -502,18 +510,23 @@
         }
         // A journey that waits an hour or more for its second bus: find the
         // latest start that still catches it, instead of a morning at a stop.
+        // Several early starts often end on the same last bus: one search for it.
+        var doneArr = {};
         found.slice().forEach(function (j) {
           var wait = j.legs.reduce(function (a, l, i) { return i ? Math.max(a, l.dep - j.legs[i - 1].arr - (j.legs[i - 1].walkAfter || 0)) : 0; }, 0);
-          if (wait < 60) return;
+          if (wait < 60 || doneArr[j.arr]) return;
+          doneArr[j.arr] = 1;
           var lo = j.dep, hi = j.arr, best = null;
-          while (hi - lo > 1) {
+          while (hi - lo > 4) {
             var mid = (lo + hi) >> 1;
             var ok = raptor(day, SA, SB, mid).filter(function (x) { return x.arr <= j.arr; })[0];
             if (ok) { best = ok; lo = mid; } else hi = mid;
           }
           if (best && best.dep > j.dep) found.push(best);
         });
-        return found;
+        // Over an hour on foot at the end is a hike, not a connection
+        // (Pico do Arieiro "by bus": 200 minutes uphill from Ribeiro Frio).
+        return found.filter(function (j) { return (j.legs[j.legs.length - 1].walkAfter || 0) + (j.walkEnd || 0) <= 60; });
       };
       var found = search(iso, t0), late = false;
       // The last bus has gone: the first ones of the next day instead of a
@@ -543,7 +556,7 @@
       }
       var hhmm2 = function (m, est) { return (est ? '≈' : '') + hhmm(m) + (m >= 1440 ? ' (+1)' : ''); };
       var destName = (document.getElementById('bnTo').value || '').replace(/^📍\s*/, '').trim();
-      el.innerHTML = '<h3 class="bn-h">' + (late ? (ahead > 1 ? t('No connection until', 'Sem ligação até') + ' ' : t('No more buses after that time — the first ones next morning', 'Sem autocarros depois dessa hora — os primeiros na manhã seguinte') + ', ') + MA.day(iso).w + ' ' + MA.day(iso).d + ' ' + MA.day(iso).m : iso === now.date && !(ti && ti.value) ? t('Next connections', 'Próximas ligações') : fmt(t('Connections from {0}', 'Ligações a partir das {0}'), hhmm(t0) + (iso !== now.date ? ', ' + MA.day(iso).w + ' ' + MA.day(iso).d + ' ' + MA.day(iso).m : ''))) + '</h3>' +
+      el.innerHTML = '<h3 class="bn-h">' + (late ? (ahead > 1 ? t('No connection until', 'Sem ligação até') + ' ' : t('No connection later that day — the first ones next morning', 'Sem ligação mais tarde nesse dia — as primeiras na manhã seguinte') + ', ') + MA.day(iso).w + ' ' + MA.day(iso).d + ' ' + MA.day(iso).m : iso === now.date && !(ti && ti.value) ? t('Next connections', 'Próximas ligações') : fmt(t('Connections from {0}', 'Ligações a partir das {0}'), hhmm(t0) + (iso !== now.date ? ', ' + MA.day(iso).w + ' ' + MA.day(iso).d + ' ' + MA.day(iso).m : ''))) + '</h3>' +
         found.map(function (j, n) {
           var changes = j.legs.length - 1, lastLeg = j.legs[j.legs.length - 1];
           // The last change of stops and the walk from there are one walk to where you are going.
@@ -564,7 +577,7 @@
             '<button type="button" class="btn ghost bn-show" data-tt="' + n + '">' + t('Show on map', 'Ver no mapa') + '</button></div>';
         }).join('') +
         '<p class="bn-soft">' + t('Timetables as the operators publish them; buses can run late, and on the day the operator’s sheet wins.', 'Horários como os operadores os publicam; os autocarros podem atrasar-se e, no dia, vale o horário do operador.') + '</p>';
-      if (TLEGS_T[0]) showRoute(TLEGS_T[0]);
+      if (TLEGS_T[0]) routeSoon(TLEGS_T[0]);
     });
   }
   var TLEGS_T = [];
@@ -768,10 +781,25 @@
     for (var x = i + 1; x <= k; x++) { var nm = NET.stops[p.stops[x]][1]; if (!seen[nm]) { seen[nm] = 1; n++; } }
     return n;
   }
+  // The whole question in the address, so a shared or reopened link asks the same.
+  function remember() {
+    var u = new URL(location.href), p = u.searchParams;
+    ['From', 'To'].forEach(function (n) {
+      var el = document.getElementById('bn' + n), k = n.toLowerCase(), v = el.value.replace(/^📍\s*/, '').trim();
+      var ll = el.dataset.ll && (el.dataset.label || '').replace(/^📍\s*/, '').trim() === v ? el.dataset.ll : '';
+      p.delete(k + 'Name');
+      // The reader's own position is not written into a link.
+      if (!v || (ll && k === 'from' && p.get('from') !== ll)) { p.delete(k); return; }
+      p.set(k, ll || v); if (ll) p.set(k + 'Name', v);
+    });
+    [['at', 'bnTime'], ['date', 'bnDate']].forEach(function (x) { var v = (document.getElementById(x[1]) || {}).value; if (v) p.set(x[0], v); else p.delete(x[0]); });
+    history.replaceState(history.state, '', u);
+  }
   function search() {
     var sug = document.getElementById('bnSug');
     if (sug) sug.hidden = true;
     searchCore();
+    remember();
     var box = document.getElementById('bnRes');
     if (box && box.getBoundingClientRect().top > window.innerHeight * 0.7) box.scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
@@ -934,6 +962,8 @@
       var today = MA.today(), asked = (document.getElementById('bnDate') || {}).value;
       if (asked && asked !== today) return;
       if (['01-01', '04-25', '05-01', '06-10', '07-01', '08-15', '10-05', '11-01', '12-01', '12-08', '12-24', '12-25', '12-26', '12-31'].indexOf(today.slice(5)) >= 0) return;
+      // Carnival Tuesday, Good Friday and Corpus Christi move with Easter.
+      if ([-47, -2, 60].some(function (n) { return MA.addDays(easter(+today.slice(0, 4)), n) === today; })) return;
       if (res.some(function (r) { return !r.part || !r.part.length; })) return;
       if (res.some(function (r) { return r.pat && r.pat.vt && r.pat.stops && r.from !== r.pat.stops[0]; })) return;
       all.sort(function (a, b) { return a[0] < b[0] ? -1 : 1; });
@@ -964,7 +994,7 @@
       departures(r.from, r.line, r.heads, 4).then(function (list) { var el = document.getElementById('bnR' + n); if (el && token === SEARCH) el.innerHTML = depHtml(list); });
     });
     // The best answer goes on the map at once; the button brings the map into view.
-    showRoute([res[0]]);
+    routeSoon([res[0]]);
     timedPlan(SA, SB);
     if (slog) {
       var more = document.createElement('div'); more.id = 'bnMore'; box.appendChild(more);
@@ -982,7 +1012,11 @@
   // to board, change and get off. Same renderer as the stops: a layer without
   // one made Leaflet add a second canvas on top, and nothing underneath could
   // be tapped again.
+  // The route a search picks by itself: drawn once, after the answer is on screen.
+  var soon = null;
+  function routeSoon(legs) { clearTimeout(soon); soon = setTimeout(function () { showRoute(legs); }, 200); }
   function showRoute(legs) {
+    clearTimeout(soon);
     if (hl) map.removeLayer(hl);
     map.closePopup();  // a stop's popup from the last route would sit on the new one
     var parts = [], pts = [], fitPts = [];
@@ -1028,6 +1062,7 @@
     setBadge();
   }
   function clearRoute() {
+    clearTimeout(soon);
     if (!hl) return;
     map.removeLayer(hl); hl = null;
     drawLines();
@@ -1141,7 +1176,7 @@
         leg(r.b, r.b.to) + '<div id="bnT' + (base + n) + '"></div><button type="button" class="btn ghost bn-show" data-t="' + (base + n) + '">' + t('Show on map', 'Ver no mapa') + '</button></div>';
     }).join('');
     if (!extra) {
-      showRoute(TLEGS[base]);
+      routeSoon(TLEGS[base]);
       box.onclick = function (e) { var btn = e.target.closest('.bn-show'); if (!btn) return; showRoute(btn.dataset.tt != null ? TLEGS_T[+btn.dataset.tt] : TLEGS[+btn.dataset.t]); mapIntoView(); };
     }
     res.forEach(function (r, n) {
@@ -1290,8 +1325,14 @@
       L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 18, attribution: '© OpenStreetMap' }).addTo(map);
       // Fit the whole network, whatever the screen: a fixed centre cut off the west on phones.
       map.fitBounds(L.latLngBounds(NET.stops.filter(function (s) { return s[2] < 32.9; }).map(function (s) { return [s[2], s[3]]; })), { padding: [4, 4] });  // Madeira; Porto Santo is a pan away
-      map.on('zoomend moveend', drawStops);
-      drawLines();
+      // A zoom ends with a move: one redraw of 3,000 stops, not two.
+      var again = null;
+      map.on('moveend', function () { clearTimeout(again); again = setTimeout(drawStops, 60); });
+      // A link that asks for a journey gets its departures first; drawing the
+      // whole network took the page several seconds and held them back.
+      var asked = new URLSearchParams(location.search);
+      if (asked.get('from') && asked.get('to')) loadTimed().then(function () { setTimeout(drawLines, 400); });
+      else setTimeout(drawLines, 0);
       document.getElementById('bnFind').disabled = false;
       if (pending) search();
       document.getElementById('bnMode').onclick = function (e) {

@@ -711,6 +711,18 @@
    "kind": "sail",
    "src": "https://pt.wikipedia.org/wiki/Santa_Maria_Manuela",
    "note": "Portuguese four-masted schooner used for sail training and charters; berths at Terminal Norte; passenger count not published"
+  },
+  "CELEBRITY INFINITY": {
+   "pax": 2170,
+   "max": 2362,
+   "kind": "cruise",
+   "src": "https://www.vacationstogo.com/cruise_ship/Celebrity_Infinity.cfm"
+  },
+  "AIDALUNA": {
+   "pax": 2050,
+   "max": 2100,
+   "kind": "cruise",
+   "src": "https://www.travelweekly.com/Cruise/AIDA-Cruises/AIDAluna"
   }
  },
  "missing": [
