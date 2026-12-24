@@ -98,7 +98,16 @@
   a.gt-line:hover{text-decoration:underline}
   .gt-line a{color:var(--accent);font-weight:700;text-decoration:none;border:1px solid var(--line);border-radius:7px;padding:1px 7px}
   .soft{color:var(--soft);font-weight:400}
-  .gt-next:empty{display:none}
+  .gt-next:empty,.gt-last:empty{display:none}
+  .gt-last{padding-top:4px}
+  .gt-last.late{color:#993C1D;font-weight:700}
+  .alt{margin:0 0 16px;padding:12px 14px 4px;border:1px solid var(--line);border-radius:12px;background:var(--card);font-size:14px}
+  .alt b{color:#993C1D}
+  .alt a{display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:44px;padding:6px 0;border-top:1px solid var(--line);font-weight:600;color:var(--accent);text-decoration:none}
+  .alt a:first-of-type{margin-top:8px}
+  .alt a .m{font-weight:400;color:var(--soft);white-space:nowrap}
+  html.dark .gt-last.late,html.dark .alt b{color:#E8A58A}
+  @media (prefers-color-scheme:dark){html:not(.light) .gt-last.late,html:not(.light) .alt b{color:#E8A58A}}
   .gt-sig{font-size:13px;color:var(--soft)}
   .ask{display:inline-block;background:var(--accent);color:var(--bg);font-weight:700;text-decoration:none;border-radius:12px;padding:11px 18px;margin:6px 0 4px}
   .ask:hover{opacity:.9}
@@ -145,6 +154,7 @@
   </div>
   <p class="crumb"><a href="/ativa/ru/">Madeira Ativa</a> › <a href="/ativa/ru/levada">Левады и маршруты</a> › PR 6.2</p>
   <h1><span class="code">PR 6.2</span><br>Levada do Alecrim<span class="badge open">открыта</span></h1>
+  <div class="alt" id="alt" hidden></div>
   <p class="lead">Levada do Alecrim (PR 6.2) — пешеходный маршрут на Мадейре длиной 3,5 км, от Rabaçal (ER 105) до Nascente da Levada. Сложность: лёгкая. По пути — около 50 м подъёма. Большая часть пути почти ровная, около 14 м набора высоты на километр. Маршрут проходит на высоте от 1268 до 1328 м над уровнем моря. На средней высоте на Мадейре облака обычны даже в ясный день у моря. Маршрут линейный: старт и финиш в разных местах. Официальное время в пути — 2 ч 30 мин. Сейчас тропа открыта. Вход платный. Маркировка тропы: жёлтая.</p>
   <div class="live" id="live" hidden></div>
   <div class="facts">
@@ -184,10 +194,10 @@ function paint(){if(b)b.textContent=eff()?'☀️':'🌙';}
 function flip(){var dk=eff();h.classList.remove('dark','light');h.classList.add(dk?'light':'dark');localStorage.setItem('ma-theme',dk?'light':'dark');paint();}
 if(b)b.addEventListener('click',flip);paint();})();</script>
 <script>document.querySelectorAll('.lseg a[data-set]').forEach(function(a){a.addEventListener('click',function(){try{localStorage.setItem('lang',a.getAttribute('data-set'))}catch(e){}});});</script>
-<script>window.TRAIL={"island":"Madeira","center":[32.7560891,-17.1302357],"profile":[1328],"ascent_m":50,"departures":[null,null]};</script>
+<script>window.TRAIL={"code":"PR 6.2","minutes":150,"claims":[1,1],"near":[{"code":"PR 6.1","island":"Madeira","name":"Levada do Risco","href":"/ativa/ru/trail/pr-6-1-levada-do-risco","km":0.2},{"code":"PR 6.8","island":"Madeira","name":"Levada do Paul II","href":"/ativa/ru/trail/pr-6-8-levada-do-paul-ii","km":0.6},{"code":"PR 6","island":"Madeira","name":"Levada das 25 Fontes","href":"/ativa/ru/trail/pr-6-levada-das-25-fontes","km":0.6},{"code":"PR 6.3","island":"Madeira","name":"Vereda da Lagoa do Vento","href":"/ativa/ru/trail/pr-6-3-vereda-da-lagoa-do-vento","km":0.6},{"code":"PR 6.7","island":"Madeira","name":"Vereda da Câmara Carga","href":"/ativa/ru/trail/pr-6-7-vereda-da-camara-carga","km":1.0},{"code":"PR 6.6","island":"Madeira","name":"Vereda do Túnel do Cavalo","href":"/ativa/ru/trail/pr-6-6-vereda-do-tunel-do-cavalo","km":1.1},{"code":"PR 6.5","island":"Madeira","name":"Vereda do Pico Fernandes","href":"/ativa/ru/trail/pr-6-5-vereda-do-pico-fernandes","km":1.5},{"code":"PR 13.1","island":"Madeira","name":"Vereda da Palha Carga","href":"/ativa/ru/trail/pr-13-1-vereda-da-palha-carga","km":1.6},{"code":"PR 6.4","island":"Madeira","name":"Levada Velha do Rabaçal","href":"/ativa/ru/trail/pr-6-4-levada-velha-do-rabacal","km":1.9},{"code":"PR 28","island":"Madeira","name":"Levada da Rocha Vermelha","href":"/ativa/ru/trail/pr-28-levada-da-rocha-vermelha","km":2.4}],"island":"Madeira","center":[32.7560891,-17.1302357],"profile":[1328],"ascent_m":50,"departures":[null,null]};</script>
 <script src="/ativa/trail-core.js?v=20261001"></script>
 <script src="/ativa/ipma.js?v=20261001" defer></script>
-<script src="/ativa/trail-live.js?v=20261116b" defer></script>
+<script src="/ativa/trail-live.js?v=20261224d" defer></script>
 <script src="/ativa/tabbar.js?v=20261116a" defer></script>
 <script src="/ativa/track.js?v=20261117a" defer></script>
 <script src="/ativa/near-events.js?v=20261117a" defer></script>

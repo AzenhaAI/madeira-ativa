@@ -1,7 +1,7 @@
 {
-  "fetched": "2026-12-08T02:44:32",
-  "source_updated": "2026-12-07",
-  "source_stale_days": 1,
+  "fetched": "2026-12-24T12:54:12",
+  "source_updated": null,
+  "source_stale_days": null,
   "source": "https://ifcn.madeira.gov.pt/pt/atividades-de-natureza/percursos-pedestres-recomendados/percursos-pedestres-recomendados.html",
   "notice": "https://ifcn.madeira.gov.pt/pt/atividades-de-natureza/percursos-pedestres-recomendados/percursos-pedestres-recomendados.html",
   "announcement": {
@@ -10,9 +10,9 @@
     "kind": "note"
   },
   "counts": {
-    "open": 26,
+    "open": 27,
     "partial": 1,
-    "closed": 17
+    "closed": 16
   },
   "total": 44,
   "alerts": [
@@ -97,12 +97,6 @@
     {
       "code": "PR 7",
       "name": "Levada do Moinho",
-      "status": "closed",
-      "island": "Madeira"
-    },
-    {
-      "code": "PR 9",
-      "name": "Levada do Caldeirão Verde",
       "status": "closed",
       "island": "Madeira"
     },
@@ -201,12 +195,6 @@
     {
       "code": "PR 7",
       "name": "Levada do Moinho",
-      "status": "closed",
-      "island": "Madeira"
-    },
-    {
-      "code": "PR 9",
-      "name": "Levada do Caldeirão Verde",
       "status": "closed",
       "island": "Madeira"
     },
@@ -351,6 +339,12 @@
     {
       "code": "PR 8",
       "name": "Vereda da Ponta de S. Lourenço",
+      "status": "open",
+      "island": "Madeira"
+    },
+    {
+      "code": "PR 9",
+      "name": "Levada do Caldeirão Verde",
       "status": "open",
       "island": "Madeira"
     },

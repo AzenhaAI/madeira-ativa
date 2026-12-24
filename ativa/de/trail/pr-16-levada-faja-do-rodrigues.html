@@ -98,7 +98,16 @@
   a.gt-line:hover{text-decoration:underline}
   .gt-line a{color:var(--accent);font-weight:700;text-decoration:none;border:1px solid var(--line);border-radius:7px;padding:1px 7px}
   .soft{color:var(--soft);font-weight:400}
-  .gt-next:empty{display:none}
+  .gt-next:empty,.gt-last:empty{display:none}
+  .gt-last{padding-top:4px}
+  .gt-last.late{color:#993C1D;font-weight:700}
+  .alt{margin:0 0 16px;padding:12px 14px 4px;border:1px solid var(--line);border-radius:12px;background:var(--card);font-size:14px}
+  .alt b{color:#993C1D}
+  .alt a{display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:44px;padding:6px 0;border-top:1px solid var(--line);font-weight:600;color:var(--accent);text-decoration:none}
+  .alt a:first-of-type{margin-top:8px}
+  .alt a .m{font-weight:400;color:var(--soft);white-space:nowrap}
+  html.dark .gt-last.late,html.dark .alt b{color:#E8A58A}
+  @media (prefers-color-scheme:dark){html:not(.light) .gt-last.late,html:not(.light) .alt b{color:#E8A58A}}
   .gt-sig{font-size:13px;color:var(--soft)}
   .ask{display:inline-block;background:var(--accent);color:var(--bg);font-weight:700;text-decoration:none;border-radius:12px;padding:11px 18px;margin:6px 0 4px}
   .ask:hover{opacity:.9}
@@ -145,6 +154,7 @@
   </div>
   <p class="crumb"><a href="/ativa/de/">Madeira Ativa</a> › <a href="/ativa/de/levada">Levadas und Wanderwege</a> › PR 16</p>
   <h1><span class="code">PR 16</span><br>Levada Fajã do Rodrigues<span class="badge closed">gesperrt</span></h1>
+  <div class="alt" id="alt" hidden></div>
   <p class="lead">Levada Fajã do Rodrigues (PR 16) ist ein mittelschwerer, 3,9 km langer Wanderweg auf Madeira; Start: Ginjas, Ziel: Ribeira do Inferno. Unterwegs geht es rund 338 m bergauf und rund 259 m bergab. Im Schnitt ist das ein anhaltender Anstieg, etwa 87 m Anstieg pro Kilometer. Die Route verläuft zwischen 608 m und 910 m über dem Meer. Mittlere Höhe heißt auf Madeira: Wolken sind häufig, auch wenn es am Meer klar ist. Es ist eine Streckenwanderung, kein Rundweg. Die offizielle Gehzeit beträgt 3:30 h. Der Weg ist derzeit gesperrt. Es wird eine Gebühr erhoben. Der Weg ist gelb markiert.</p>
   <div class="live" id="live" hidden></div>
   <div class="facts">
@@ -184,10 +194,10 @@ function paint(){if(b)b.textContent=eff()?'☀️':'🌙';}
 function flip(){var dk=eff();h.classList.remove('dark','light');h.classList.add(dk?'light':'dark');localStorage.setItem('ma-theme',dk?'light':'dark');paint();}
 if(b)b.addEventListener('click',flip);paint();})();</script>
 <script>document.querySelectorAll('.lseg a[data-set]').forEach(function(a){a.addEventListener('click',function(){try{localStorage.setItem('lang',a.getAttribute('data-set'))}catch(e){}});});</script>
-<script>window.TRAIL={"island":"Madeira","center":[32.7794422,-17.0588051],"profile":[910],"ascent_m":338,"departures":[null,null]};</script>
+<script>window.TRAIL={"code":"PR 16","minutes":210,"claims":[1,1],"near":[{"code":"PR 17","island":"Madeira","name":"Caminho do Pináculo e Folhadal","href":"/ativa/de/trail/pr-17-caminho-do-pinaculo-e-folhadal","km":1.2},{"code":"PR 27","island":"Madeira","name":"Glaciar de Planalto","href":"/ativa/de/trail/pr-27-glaciar-de-planalto","km":3.9},{"code":"PR 21","island":"Madeira","name":"Caminho do Norte","href":"/ativa/de/trail/pr-21-caminho-do-norte","km":4.1},{"code":"PR 21 <-> PR 22","island":"Madeira","name":"Ligação PR 21-PR 22","href":"/ativa/de/trail/pr-21-pr-22-ligacao-pr-21-pr-22","km":4.3},{"code":"PR 22","island":"Madeira","name":"Vereda do Chão dos Louros","href":"/ativa/de/trail/pr-22-vereda-do-chao-dos-louros","km":4.5},{"code":"PR 6.5","island":"Madeira","name":"Vereda do Pico Fernandes","href":"/ativa/de/trail/pr-6-5-vereda-do-pico-fernandes","km":5.7},{"code":"PR 13.1","island":"Madeira","name":"Vereda da Palha Carga","href":"/ativa/de/trail/pr-13-1-vereda-da-palha-carga","km":6.2},{"code":"PR 6.3","island":"Madeira","name":"Vereda da Lagoa do Vento","href":"/ativa/de/trail/pr-6-3-vereda-da-lagoa-do-vento","km":6.6},{"code":"PR 13","island":"Madeira","name":"Vereda do Fanal","href":"/ativa/de/trail/pr-13-vereda-do-fanal","km":6.8},{"code":"PR 6.2","island":"Madeira","name":"Levada do Alecrim","href":"/ativa/de/trail/pr-6-2-levada-do-alecrim","km":7.2}],"island":"Madeira","center":[32.7794422,-17.0588051],"profile":[910],"ascent_m":338,"departures":[null,null]};</script>
 <script src="/ativa/trail-core.js?v=20261001"></script>
 <script src="/ativa/ipma.js?v=20261001" defer></script>
-<script src="/ativa/trail-live.js?v=20261116b" defer></script>
+<script src="/ativa/trail-live.js?v=20261224d" defer></script>
 <script src="/ativa/tabbar.js?v=20261116a" defer></script>
 <script src="/ativa/track.js?v=20261117a" defer></script>
 <script src="/ativa/near-events.js?v=20261117a" defer></script>

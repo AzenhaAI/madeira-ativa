@@ -68,9 +68,106 @@
     var el = document.querySelector('.gt-next[data-end="' + i + '"]');
     if (!el || !dep) return;
     var nb = nextBuses(dep, 4);
+    // Not every stop is served every day: a departure two days off is dated, not called tomorrow.
+    var d0 = new Date(madeiraClock().date + 'T12:00:00Z'); d0.setUTCDate(d0.getUTCDate() + 1);
+    var tomorrow = d0.toISOString().slice(0, 10);
     if (!nb.length) return;
     el.innerHTML = L('🕒 Next bus: ', '🕒 Próximo autocarro: ', '🕒 Nächster Bus: ', '🕒 Ближайший автобус: ') + nb.map(function (b) {
-      return '<b>' + (b.today ? '' : L('tomorrow ', 'amanhã ', 'morgen ', 'завтра ')) + b.time + '</b> ' + b.line + ' → ' + b.to;
+      return '<b>' + (b.today ? '' : b.day === tomorrow ? L('tomorrow ', 'amanhã ', 'morgen ', 'завтра ') : b.day.slice(8, 10) + '.' + b.day.slice(5, 7) + ' ') + b.time + '</b> ' + b.line + ' → ' + b.to;
     }).join(' · ');
   });
+
+  function esc(x) { return String(x == null ? '' : x).replace(/[&<>"']/g, function (c) { return '&#' + c.charCodeAt(0) + ';'; }); }
+  function mins(hm) { var m = /^(\d\d):(\d\d)$/.exec(hm); return m ? +m[1] * 60 + +m[2] : null; }
+  function hm(m) { return ('0' + Math.floor(m / 60)).slice(-2) + ':' + ('0' + (m % 60)).slice(-2); }
+  // The official feed's word on this trail today, shared by the two blocks
+  // below. Porto Santo's codes are written differently in the feed ("PR 1")
+  // and in our data ("PR1", "PR 2 VE"): compared without spaces and variants.
+  function key(code, island) { return String(code).replace(/\s+V[EO]$/, '').replace(/\s+/g, '') + '|' + (island || 'Madeira'); }
+  var status = fetch('/ativa/trails_status.json').then(function (r) { return r.json(); }).then(function (st) {
+    var by = {};
+    (st.trails || []).forEach(function (x) { by[key(x.code, x.island)] = x.status; });
+    return by;
+  }).catch(function () { return {}; });
+
+  // The last buses of the day from each end with a timetable, one per
+  // direction, and when to set off for the one to Funchal: the bus most readers
+  // need, and often not the last to leave the stop. The set-off time is only
+  // given where the official walking time ends at this stop (TRAIL.claims, from
+  // the build), with 20 minutes in hand, and never for a trail closed today.
+  status.then(function (by) {
+    var closed = by[key(t.code, t.island)] === 'closed';
+    (t.departures || []).forEach(function (dep, i) {
+      var el = document.querySelector('.gt-last[data-end="' + i + '"]');
+      var claim = (t.claims || [])[i] || 0;
+      var now = madeiraClock(), day = dep && dep[now.date], nowM = mins(now.time);
+      if (!el || !day || claim < 0) return;
+      var last = {};
+      day.forEach(function (x) {
+        var at = mins(x[0]); if (at == null || x.length < 2) return;
+        // "São Vicente · 📍 Túnel da Encumeada": the pin names the stop, which the block above already does.
+        var to = (x[2] || '').split(' · 📍')[0], k = to.split(/ via | · |,/)[0].trim();
+        if (!last[k] || at > last[k].at) last[k] = { at: at, time: x[0], line: x[1], to: to };
+      });
+      var all = Object.keys(last).map(function (k) { return last[k]; }).sort(function (a, b) { return a.at - b.at; });
+      if (!all.length) return;
+      var left = all.filter(function (b) { return b.at >= nowM; });
+      if (!left.length) {
+        var g = all[all.length - 1].time;
+        el.className += ' late';
+        el.innerHTML = L('⚠️ The last bus today has left (' + g + ').', '⚠️ O último autocarro de hoje já partiu (' + g + ').',
+          '⚠️ Der letzte Bus heute ist bereits abgefahren (' + g + ').', '⚠️ Последний автобус сегодня уже ушёл (' + g + ').');
+        return;
+      }
+      var many = left.length > 1, late = false;
+      var html = '🏁 ' + (many ? L('Last buses today', 'Últimos autocarros de hoje', 'Letzte Busse heute', 'Последние автобусы сегодня')
+        : L('Last bus today', 'Último autocarro de hoje', 'Letzter Bus heute', 'Последний автобус сегодня')) + ': ' +
+        left.map(function (b) { return '<b>' + b.time + '</b> ' + esc(b.line) + (b.to ? ' → ' + esc(b.to) : ''); }).join(' · ');
+      var home = last.Funchal;
+      if (home && home.at < nowM) {
+        late = true;
+        html += ' — ' + L('the last one to Funchal left at ' + home.time, 'o último para o Funchal partiu às ' + home.time,
+          'der letzte nach Funchal fuhr um ' + home.time, 'последний на Фуншал ушёл в ' + home.time);
+      } else if (claim > 0 && t.minutes > 0 && !closed) {
+        var target = home || left[left.length - 1], by2 = target.at - t.minutes - 20, b = target.time;
+        if (by2 < nowM) {
+          late = true;
+          html += ' — ' + L('too late today to walk the trail and catch the ' + b, 'hoje já é tarde para fazer o percurso e apanhar o das ' + b,
+            'heute zu spät, um den Weg zu gehen und den Bus um ' + b + ' zu erreichen', 'сегодня уже поздно: пройти тропу и успеть на рейс в ' + b + ' не получится');
+        } else if (claim === 2) {
+          html += ' — ' + L('to finish here in time for the ' + b + ', set off from the other end by <b>' + hm(by2) + '</b>',
+            'para terminar aqui a tempo do das ' + b + ', parta da outra ponta até às <b>' + hm(by2) + '</b>',
+            'um hier den Bus um ' + b + ' zu erreichen, am anderen Ende spätestens um <b>' + hm(by2) + '</b> losgehen',
+            'чтобы успеть сюда к рейсу в ' + b + ', выходите с другого конца не позже <b>' + hm(by2) + '</b>');
+        } else {
+          html += ' — ' + L('to catch the ' + b + ', set off by <b>' + hm(by2) + '</b> at the latest', 'para apanhar o das ' + b + ', comece o mais tardar às <b>' + hm(by2) + '</b>',
+            'für den Bus um ' + b + ' spätestens um <b>' + hm(by2) + '</b> losgehen', 'чтобы успеть на рейс в ' + b + ', выходите не позже <b>' + hm(by2) + '</b>');
+        }
+      }
+      if (late) el.className += ' late';
+      el.innerHTML = html + '.';
+    });
+  });
+
+  // Closed today: the nearest trails the official feed calls open, right under
+  // the title, so the reader leaves with a plan and not only a "closed" badge.
+  var alt = document.getElementById('alt');
+  if (alt && t.code && t.near && t.near.length) {
+    status.then(function (by) {
+      var mine = by[key(t.code, t.island)];
+      if (mine !== 'closed' && mine !== 'partial') return;
+      var open = t.near.filter(function (n) { return by[key(n.code, n.island)] === 'open'; }).slice(0, 3);
+      if (!open.length) return;
+      alt.innerHTML = '<span><b>' + (mine === 'closed'
+        ? L('This trail is closed today.', 'Este percurso está fechado hoje.', 'Dieser Weg ist heute gesperrt.', 'Сегодня эта тропа закрыта.')
+        : L('Part of this trail is closed today.', 'Parte deste percurso está fechada hoje.', 'Ein Teil dieses Weges ist heute gesperrt.', 'Сегодня часть этой тропы закрыта.')) +
+        '</b> ' + L('Open nearby:', 'Abertos por perto:', 'Geöffnet in der Nähe:', 'Рядом открыты:') + '</span>' +
+        open.map(function (n) {
+          var km = Number(n.km).toFixed(1).replace('.', lang === 'en' ? '.' : ',');
+          return '<a href="' + esc(n.href) + '"><span>' + esc(n.code) + ' — ' + esc(n.name) + '</span><span class="m">' +
+            L(km + ' km away', 'a ' + km + ' km', km + ' km entfernt', 'в ' + km + ' км') + ' →</span></a>';
+        }).join('');
+      alt.hidden = false;
+    });
+  }
 })();

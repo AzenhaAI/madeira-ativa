@@ -98,7 +98,16 @@
   a.gt-line:hover{text-decoration:underline}
   .gt-line a{color:var(--accent);font-weight:700;text-decoration:none;border:1px solid var(--line);border-radius:7px;padding:1px 7px}
   .soft{color:var(--soft);font-weight:400}
-  .gt-next:empty{display:none}
+  .gt-next:empty,.gt-last:empty{display:none}
+  .gt-last{padding-top:4px}
+  .gt-last.late{color:#993C1D;font-weight:700}
+  .alt{margin:0 0 16px;padding:12px 14px 4px;border:1px solid var(--line);border-radius:12px;background:var(--card);font-size:14px}
+  .alt b{color:#993C1D}
+  .alt a{display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:44px;padding:6px 0;border-top:1px solid var(--line);font-weight:600;color:var(--accent);text-decoration:none}
+  .alt a:first-of-type{margin-top:8px}
+  .alt a .m{font-weight:400;color:var(--soft);white-space:nowrap}
+  html.dark .gt-last.late,html.dark .alt b{color:#E8A58A}
+  @media (prefers-color-scheme:dark){html:not(.light) .gt-last.late,html:not(.light) .alt b{color:#E8A58A}}
   .gt-sig{font-size:13px;color:var(--soft)}
   .ask{display:inline-block;background:var(--accent);color:var(--bg);font-weight:700;text-decoration:none;border-radius:12px;padding:11px 18px;margin:6px 0 4px}
   .ask:hover{opacity:.9}
@@ -145,6 +154,7 @@
   </div>
   <p class="crumb"><a href="/ativa/de/">Madeira Ativa</a> › <a href="/ativa/de/levada">Levadas und Wanderwege</a> › PR 7</p>
   <h1><span class="code">PR 7</span><br>Levada do Moinho<span class="badge closed">gesperrt</span></h1>
+  <div class="alt" id="alt" hidden></div>
   <p class="lead">Levada do Moinho (PR 7) ist ein mittelschwerer, 10,3 km langer Wanderweg auf Madeira; Start: Ribeira da Cruz (ER 101), Ziel: Junqueira. Unterwegs geht es rund 510 m bergauf. Im Schnitt ist das eine sanfte, aber stetige Steigung, etwa 50 m Anstieg pro Kilometer. Die Route führt nur bergauf (510 m), es ist also ein durchgehender Anstieg. Die Route verläuft zwischen 409 m und 930 m über dem Meer. Mittlere Höhe heißt auf Madeira: Wolken sind häufig, auch wenn es am Meer klar ist. Es ist eine Streckenwanderung, kein Rundweg. Die offizielle Gehzeit beträgt 3:30 h. Der Weg ist derzeit gesperrt. Es wird eine Gebühr erhoben. Der Weg ist gelb markiert.</p>
   <div class="live" id="live" hidden></div>
   <div class="facts">
@@ -184,10 +194,10 @@ function paint(){if(b)b.textContent=eff()?'☀️':'🌙';}
 function flip(){var dk=eff();h.classList.remove('dark','light');h.classList.add(dk?'light':'dark');localStorage.setItem('ma-theme',dk?'light':'dark');paint();}
 if(b)b.addEventListener('click',flip);paint();})();</script>
 <script>document.querySelectorAll('.lseg a[data-set]').forEach(function(a){a.addEventListener('click',function(){try{localStorage.setItem('lang',a.getAttribute('data-set'))}catch(e){}});});</script>
-<script>window.TRAIL={"island":"Madeira","center":[32.8399531,-17.1925582],"profile":[930],"ascent_m":510,"departures":[null,null]};</script>
+<script>window.TRAIL={"code":"PR 7","minutes":210,"claims":[0,2],"near":[{"code":"PR 15","island":"Madeira","name":"Vereda da Ribeira da Janela","href":"/ativa/de/trail/pr-15-vereda-da-ribeira-da-janela","km":3.2},{"code":"PR 14","island":"Madeira","name":"Levada dos Cedros","href":"/ativa/de/trail/pr-14-levada-dos-cedros","km":4.7},{"code":"PR 13","island":"Madeira","name":"Vereda do Fanal","href":"/ativa/de/trail/pr-13-vereda-do-fanal","km":8.0},{"code":"PR 28","island":"Madeira","name":"Levada da Rocha Vermelha","href":"/ativa/de/trail/pr-28-levada-da-rocha-vermelha","km":8.7},{"code":"PR 6.4","island":"Madeira","name":"Levada Velha do Rabaçal","href":"/ativa/de/trail/pr-6-4-levada-velha-do-rabacal","km":9.1},{"code":"PR 19","island":"Madeira","name":"Caminho Real do Paúl do Mar","href":"/ativa/de/trail/pr-19-caminho-real-do-paul-do-mar","km":9.9},{"code":"PR 13.1","island":"Madeira","name":"Vereda da Palha Carga","href":"/ativa/de/trail/pr-13-1-vereda-da-palha-carga","km":10.1},{"code":"PR 6","island":"Madeira","name":"Levada das 25 Fontes","href":"/ativa/de/trail/pr-6-levada-das-25-fontes","km":10.4},{"code":"PR 6.6","island":"Madeira","name":"Vereda do Túnel do Cavalo","href":"/ativa/de/trail/pr-6-6-vereda-do-tunel-do-cavalo","km":10.5},{"code":"PR 6.7","island":"Madeira","name":"Vereda da Câmara Carga","href":"/ativa/de/trail/pr-6-7-vereda-da-camara-carga","km":10.7}],"island":"Madeira","center":[32.8399531,-17.1925582],"profile":[930],"ascent_m":510,"departures":[null,null]};</script>
 <script src="/ativa/trail-core.js?v=20261001"></script>
 <script src="/ativa/ipma.js?v=20261001" defer></script>
-<script src="/ativa/trail-live.js?v=20261116b" defer></script>
+<script src="/ativa/trail-live.js?v=20261224d" defer></script>
 <script src="/ativa/tabbar.js?v=20261116a" defer></script>
 <script src="/ativa/track.js?v=20261117a" defer></script>
 <script src="/ativa/near-events.js?v=20261117a" defer></script>

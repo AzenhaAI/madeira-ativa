@@ -98,7 +98,16 @@
   a.gt-line:hover{text-decoration:underline}
   .gt-line a{color:var(--accent);font-weight:700;text-decoration:none;border:1px solid var(--line);border-radius:7px;padding:1px 7px}
   .soft{color:var(--soft);font-weight:400}
-  .gt-next:empty{display:none}
+  .gt-next:empty,.gt-last:empty{display:none}
+  .gt-last{padding-top:4px}
+  .gt-last.late{color:#993C1D;font-weight:700}
+  .alt{margin:0 0 16px;padding:12px 14px 4px;border:1px solid var(--line);border-radius:12px;background:var(--card);font-size:14px}
+  .alt b{color:#993C1D}
+  .alt a{display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:44px;padding:6px 0;border-top:1px solid var(--line);font-weight:600;color:var(--accent);text-decoration:none}
+  .alt a:first-of-type{margin-top:8px}
+  .alt a .m{font-weight:400;color:var(--soft);white-space:nowrap}
+  html.dark .gt-last.late,html.dark .alt b{color:#E8A58A}
+  @media (prefers-color-scheme:dark){html:not(.light) .gt-last.late,html:not(.light) .alt b{color:#E8A58A}}
   .gt-sig{font-size:13px;color:var(--soft)}
   .ask{display:inline-block;background:var(--accent);color:var(--bg);font-weight:700;text-decoration:none;border-radius:12px;padding:11px 18px;margin:6px 0 4px}
   .ask:hover{opacity:.9}
@@ -145,6 +154,7 @@
   </div>
   <p class="crumb"><a href="/ativa/de/">Madeira Ativa</a> › <a href="/ativa/de/levada">Levadas und Wanderwege</a> › PR 2 VO</p>
   <h1><span class="code">PR 2 VO</span><br>Vereda do Pico do Castelo (Oeste)<span class="badge open">offen</span></h1>
+  <div class="alt" id="alt" hidden></div>
   <p class="lead">Vereda do Pico do Castelo (Oeste) (PR 2 VO) ist ein leichter, 3,2 km langer Wanderweg auf Porto Santo; Start: Moledo, Ziel: Miradouro do Canhão. Unterwegs geht es rund 34 m bergauf und rund 81 m bergab. Im Schnitt ist das ein sanftes, aber stetiges Gefälle, etwa 25 m Abstieg pro Kilometer. Die Route verläuft zwischen 241 m und 363 m über dem Meer. Es ist eine Streckenwanderung, kein Rundweg. Die offizielle Gehzeit beträgt 2:15 h. Der Weg ist derzeit offen. Es wird eine Gebühr erhoben. Der Weg ist gelb markiert.</p>
   <div class="live" id="live" hidden></div>
   <div class="facts">
@@ -181,10 +191,10 @@ function paint(){if(b)b.textContent=eff()?'☀️':'🌙';}
 function flip(){var dk=eff();h.classList.remove('dark','light');h.classList.add(dk?'light':'dark');localStorage.setItem('ma-theme',dk?'light':'dark');paint();}
 if(b)b.addEventListener('click',flip);paint();})();</script>
 <script>document.querySelectorAll('.lseg a[data-set]').forEach(function(a){a.addEventListener('click',function(){try{localStorage.setItem('lang',a.getAttribute('data-set'))}catch(e){}});});</script>
-<script>window.TRAIL={"island":"Porto Santo","center":[33.08392,-16.328973],"profile":[363],"ascent_m":34,"departures":[null,null]};</script>
+<script>window.TRAIL={"code":"PR 2 VO","minutes":135,"claims":[0,2],"near":[{"code":"PR 2 VE","island":"Porto Santo","name":"Vereda do Pico do Castelo (Este)","href":"/ativa/de/trail/pr-2-ve-vereda-do-pico-do-castelo-este","km":0.8},{"code":"PR 3","island":"Porto Santo","name":"Levada do Pico do Castelo","href":"/ativa/de/trail/pr-3-levada-do-pico-do-castelo","km":0.9},{"code":"PR1","island":"Porto Santo","name":"Vereda do Pico Branco e Terra Chã","href":"/ativa/de/trail/pr1-vereda-do-pico-branco-e-terra-cha","km":2.1}],"island":"Porto Santo","center":[33.08392,-16.328973],"profile":[363],"ascent_m":34,"departures":[null,null]};</script>
 <script src="/ativa/trail-core.js?v=20261001"></script>
 <script src="/ativa/ipma.js?v=20261001" defer></script>
-<script src="/ativa/trail-live.js?v=20261116b" defer></script>
+<script src="/ativa/trail-live.js?v=20261224d" defer></script>
 <script src="/ativa/tabbar.js?v=20261116a" defer></script>
 <script src="/ativa/track.js?v=20261117a" defer></script>
 <script src="/ativa/near-events.js?v=20261117a" defer></script>

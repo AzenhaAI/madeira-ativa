@@ -1,8 +1,8 @@
 {
   "note": "Cultural agenda of the Regional Directorate for Culture. Accumulates: the site lists only what is current. Dates carry no year on the page and are derived from the printed weekday, which identifies the year uniquely.",
   "source": "https://cultura.madeira.gov.pt/index.php/agenda-cultural",
-  "fetched": "2026-12-08T12:07:41",
-  "count": 234,
+  "fetched": "2026-12-24T06:42:02",
+  "count": 267,
   "items": [
     {
       "id": "114",
@@ -2265,6 +2265,46 @@
       "category": "Music"
     },
     {
+      "id": "501",
+      "title": "\"O Caminho até ao Natal\"",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/o-caminho-ate-ao-natal",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "time": "18:00",
+      "place": "Igreja Matriz do Porto da Cruz",
+      "category": "Music"
+    },
+    {
+      "id": "503",
+      "title": "Concerto de Natal no Convento de São Bernardino",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/concerto-de-natal-no-convento-de-sao-bernardino",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "time": "19:00",
+      "place": "Convento de São Bernardino",
+      "category": "Music"
+    },
+    {
+      "id": "499",
+      "title": "Mostra de Iguarias Tradicionais de Natal",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/outros-eventos/mostra-de-iguarias-tradicionais-de-natal",
+      "start": "2026-12-12",
+      "end": "2026-12-13",
+      "time": "18:00",
+      "place": "Fajã do Penedo - Boaventura",
+      "category": "Other"
+    },
+    {
+      "id": "507",
+      "title": "Oficina criativa “plastic fusing”",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/atividades/oficina-criativa-plastic-fusing",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "time": "10:00",
+      "place": "MUDAS.Museu de Arte Contemporânea da Madeira",
+      "category": "Activity"
+    },
+    {
       "id": "490",
       "title": "Concerto de Natal com as \"Ninfas do Atlântico\"",
       "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/concerto-de-natal-com-as-ninfas-do-atlantico",
@@ -2273,6 +2313,66 @@
       "time": "14:00",
       "place": "Capela da Santa Santa Casa da Misericórdia de Santa cruz",
       "category": "Music"
+    },
+    {
+      "id": "518",
+      "title": "3.ª Mostra da Batata-Pimpinela - Iguaria de Natal",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/festas-tradicionais/3-a-mostra-da-batata-pimpinela-iguaria-de-natal",
+      "start": "2026-12-13",
+      "end": "2026-12-13",
+      "time": "",
+      "place": "Praça Central do Curral das Freiras",
+      "category": "Traditional feast"
+    },
+    {
+      "id": "506",
+      "title": "Concerto de Natal pela Associação Eleutherius Chorus",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/concerto-de-natal-pela-associacao-eleutherius-chorus",
+      "start": "2026-12-13",
+      "end": "2026-12-13",
+      "time": "16:00",
+      "place": "Igreja Paroquial de Santa Cecília",
+      "category": "Music"
+    },
+    {
+      "id": "517",
+      "title": "3.º Encontro de Romarias de Natal",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/outros-eventos/3-o-encontro-de-romarias-de-natal",
+      "start": "2026-12-13",
+      "end": "2026-12-13",
+      "time": "15:00",
+      "place": "Praça Central do Curral das Freiras",
+      "category": "Other"
+    },
+    {
+      "id": "514",
+      "title": "“O Novo Repertório de Natal (1934 – 1994)” | Vítor Sardinha",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/conferencias/o-novo-repertorio-de-natal-1934-1994-vitor-sardinha",
+      "start": "2026-12-16",
+      "end": "2026-12-16",
+      "time": "15:00",
+      "place": "Museu da Quinta das Cruzes",
+      "category": "Conference"
+    },
+    {
+      "id": "508",
+      "title": "\"Vinho Madeira & Iguarias de Natal\"",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/outros-eventos/vinho-madeira-iguarias-de-natal",
+      "start": "2026-12-16",
+      "end": "2026-12-17",
+      "time": "19:00",
+      "place": "Instituto do Vinho da Madeira",
+      "category": "Other"
+    },
+    {
+      "id": "520",
+      "title": "Mini Cadernos de Campo | \"O que se tem em casa\"",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/outros-eventos/apresentacao-publica-do-n-1-da-nova-colecao-infantojuvenil-mini-cadernos-de-campo-o-que-se-tem-em-casa",
+      "start": "2026-12-16",
+      "end": "2026-12-16",
+      "time": "16:30",
+      "place": "Museu Etnográfico da Madeira",
+      "category": "Other"
     },
     {
       "id": "445",
@@ -2285,14 +2385,164 @@
       "category": "Music"
     },
     {
+      "id": "504",
+      "title": "Concerto de Natal “Há Música no Solar”",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/concerto-de-natal-ha-musica-no-solar",
+      "start": "2026-12-17",
+      "end": "2026-12-17",
+      "time": "20:30",
+      "place": "Solar de São Cristóvão",
+      "category": "Music"
+    },
+    {
+      "id": "532",
+      "title": "XXIX Festival de Coros de Natal \"Natal no Funchal\"",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/xxix-festival-de-coros-de-natal-natal-no-funchal",
+      "start": "2026-12-17",
+      "end": "2026-12-30",
+      "time": "",
+      "place": "",
+      "category": "Music"
+    },
+    {
+      "id": "533",
+      "title": "Espetáculo \"Natal em Corpo e Alma\"",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/espetaculo-natal-em-corpo-e-alma",
+      "start": "2026-12-17",
+      "end": "2026-12-17",
+      "time": "19:30",
+      "place": "Centro Cívico do Estreito de Câmara de Lobos",
+      "category": "Music"
+    },
+    {
+      "id": "519",
+      "title": "Recital de Flauta de Bisel \"Virtuoso Recorder\"",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/recital-de-flauta-de-bisel-virtuoso-recorder",
+      "start": "2026-12-18",
+      "end": "2026-12-18",
+      "time": "18:00",
+      "place": "Palácio de São Lourenço",
+      "category": "Music"
+    },
+    {
+      "id": "511",
+      "title": "Viagem Musical à Madeira",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/viagem-musical-a-madeira",
+      "start": "2026-12-18",
+      "end": "2026-12-18",
+      "time": "20:00",
+      "place": "Igreja de São João Evangelista",
+      "category": "Music"
+    },
+    {
+      "id": "526",
+      "title": "Concerto \" Miminho de Natal\"",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/concerto-miminho-de-natal",
+      "start": "2026-12-18",
+      "end": "2026-12-18",
+      "time": "15:00",
+      "place": "Igreja Matriz da Ribeira Brava",
+      "category": "Music"
+    },
+    {
+      "id": "527",
+      "title": "Comédia \"Pizza Man\"",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/teatro/comedia-pizza-man",
+      "start": "2026-12-18",
+      "end": "2026-12-19",
+      "time": "21:00",
+      "place": "Auditório do Centro de Congressos da Madeira",
+      "category": "Theatre"
+    },
+    {
+      "id": "516",
+      "title": "Concerto de Natal Solidário",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/concerto-de-natal-solidario",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "time": "21:00",
+      "place": "Sé do Funchal",
+      "category": "Music"
+    },
+    {
+      "id": "522",
+      "title": "O Natal no Museu Quinta das Cruzes 2026",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/atividades/o-natal-no-museu-quinta-das-cruzes-2026",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "time": "10:30",
+      "place": "Museu da Quinta das Cruzes",
+      "category": "Activity"
+    },
+    {
+      "id": "523",
+      "title": "Concerto de Natal - Coro do Estreito",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/concerto-de-natal-coro-do-estreito",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "time": "19:00",
+      "place": "Igreja Matriz do Estreito de Câmara de Lobos",
+      "category": "Music"
+    },
+    {
+      "id": "535",
+      "title": "Oficina criativa para famílias “vidrados e formas suspensas”",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/atividades/oficina-criativa-para-familias-vidrados-e-formas-suspensas",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "time": "10:00",
+      "place": "MUDAS.Museu de Arte Contemporânea da Madeira",
+      "category": "Activity"
+    },
+    {
+      "id": "512",
+      "title": "Concerto de Natal com Órgão",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/concerto-de-natal-com-orgao",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "time": "17:30",
+      "place": "Igreja de São João Evangelista",
+      "category": "Music"
+    },
+    {
+      "id": "509",
+      "title": "Grupo de Folclore do Rochão - 40 Anos",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/outros-eventos/grupo-de-folclore-do-rochao-40-anos",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "time": "",
+      "place": "Igreja Paroquial do Rochão",
+      "category": "Other"
+    },
+    {
       "id": "419",
-      "title": "Oficina de Natal \"Lapinha-Luminária\", inspirada na exposição \"Dear Lourdes,\"",
+      "title": "Oficina de Natal \"Lapinha-Luminária\"",
       "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/atividades/oficina-de-natal-lapinha-luminaria-inspirada-na-exposicao-dear-lourdes-de-leah-singer-e-lee-ranaldo",
       "start": "2026-12-21",
       "end": "2026-12-22",
       "time": "10:00",
       "place": "Galeria Tratuário",
       "category": "Activity"
+    },
+    {
+      "id": "515",
+      "title": "ATL \" Vamos guardar o nosso Natal\"",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/atividades/atl-vamos-guardar-o-nosso-natal",
+      "start": "2026-12-21",
+      "end": "2026-12-22",
+      "time": "14:00",
+      "place": "Casa - Museu Frederico de Freitas",
+      "category": "Activity"
+    },
+    {
+      "id": "500",
+      "title": "\"Romantic Winter Wonderland\"",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/a-associacao-cultural-e-artistica-imperatriz-sissi-apresenta-romantic-winter-wonderland",
+      "start": "2026-12-26",
+      "end": "2026-12-26",
+      "time": "19:00",
+      "place": "Auditório do Centro de Congressos da Madeira",
+      "category": "Music"
     },
     {
       "id": "481",
@@ -2303,6 +2553,36 @@
       "time": "14:00",
       "place": "",
       "category": "Activity"
+    },
+    {
+      "id": "524",
+      "title": "Especial 20 Anos - 4LITRO",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/teatro/especial-20-anos-4litro",
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "time": "20:00",
+      "place": "Pavilhão Gimnodesportivo dos Prazeres",
+      "category": "Theatre"
+    },
+    {
+      "id": "538",
+      "title": "Concerto \"Light Christmas Songs\"",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/concerto-light-christmas-songs",
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "time": "18:00",
+      "place": "Igreja Inglesa",
+      "category": "Music"
+    },
+    {
+      "id": "537",
+      "title": "Concerto com Carlota Correia",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/concerto-com-carlota-correia",
+      "start": "2026-12-29",
+      "end": "2026-12-29",
+      "time": "18:00",
+      "place": "Museu Etnográfico da Madeira",
+      "category": "Music"
     },
     {
       "id": "455",
@@ -2325,14 +2605,64 @@
       "category": "Music"
     },
     {
+      "id": "534",
+      "title": "SWING INTO THE NEW YEAR — Concerto de Ano Novo 2027",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/swing-into-the-new-year-concerto-de-ano-novo-2027",
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "time": "17:00",
+      "place": "Centro Cultural e de Investigação do Funchal",
+      "category": "Music"
+    },
+    {
+      "id": "513",
+      "title": "Concerto de Ano Novo",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/concerto-de-ano-novo",
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "time": "20:00",
+      "place": "Sé do Funchal",
+      "category": "Music"
+    },
+    {
       "id": "491",
       "title": "\"Vamos Cantar os Reis\"",
-      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/festas-tradicionais/vamos-cantar-os-reis",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/vamos-cantar-os-reis",
       "start": "2027-01-05",
       "end": "2027-01-05",
       "time": "19:00",
       "place": "Jardim Municipal do Funchal",
-      "category": "Traditional feast"
+      "category": "Music"
+    },
+    {
+      "id": "541",
+      "title": "\"Mãos Minhas\"",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/teatro/maos-minhas",
+      "start": "2027-01-08",
+      "end": "2027-01-09",
+      "time": "15:00",
+      "place": "Teatro Municipal Baltazar Dias",
+      "category": "Theatre"
+    },
+    {
+      "id": "536",
+      "title": "Festival \"Calheta a Rir\"",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/teatro/festival-calheta-a-rir",
+      "start": "2027-01-21",
+      "end": "2027-01-30",
+      "time": "21:00",
+      "place": "MUDAS.Museu de Arte Contemporânea da Madeira",
+      "category": "Theatre"
+    },
+    {
+      "id": "505",
+      "title": "A Orquestra Clássica da Madeira celebra 63 anos de história com concerto de exceção",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/a-orquestra-classica-da-madeira-celebra-63-anos-de-historia-com-concerto-de-excecao",
+      "start": "2027-01-30",
+      "end": "2027-01-30",
+      "time": "18:00",
+      "place": "Hotel VidaMar",
+      "category": "Music"
     },
     {
       "id": "444",

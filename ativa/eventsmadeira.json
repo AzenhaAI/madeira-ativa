@@ -1,8 +1,8 @@
 {
  "note": "eventsmadeira.com events with dates read off each page, from scripts/fetch_eventsmadeira.py. Past editions accumulate.",
  "source": "https://eventsmadeira.com/wp-json/wp/v2/event",
- "fetched": "2026-12-08T12:08:40+00:00",
- "count": 245,
+ "fetched": "2026-12-23T14:18:55+00:00",
+ "count": 246,
  "items": [
   {
    "id": 2732,
@@ -21,7 +21,7 @@
    "about": "Organized by the Institute of Wine, Embroidery and Crafts Madeira (IVBAM), in this space the traditional products of the region are promoted through various activities, including showcookings, wine tasting, workshops and exhibitions of…",
    "free": false,
    "modified": "2026-04-29T12:11:29",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 4213,
@@ -40,7 +40,7 @@
    "about": "Next to Praça do Povo, near Pier 8, visit the Allegoric Floats Display of the first parade of the Flower Festival. This display will showcase the floats, that took part in the parade, as true works of art in which.",
    "free": false,
    "modified": "2026-04-29T12:27:02",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 4775,
@@ -59,7 +59,7 @@
    "about": "",
    "free": false,
    "modified": "2020-09-23T15:21:00",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 5786,
@@ -82,7 +82,7 @@
    "about": "É amante do Trail Running? Então não queira perder o Ultra Trail do Porto Moniz. É uma das provas de trail com um dos cenários mais deslumbrantes da ilha da Madeira e acontece na costa norte. Entre o verde da.",
    "free": false,
    "modified": "2021-05-26T15:31:25",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 7375,
@@ -101,7 +101,7 @@
    "about": "",
    "free": false,
    "modified": "2021-06-18T23:48:39",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 7403,
@@ -124,7 +124,7 @@
    "about": "Na véspera da festa de São Pedro, dia 28 de junho há o arraial que integra o leilão do peixe, uma das grandes tradições do Porto Santo e dia 29 dá-se a festa litúrgica na capela de São Pedro. Há.",
    "free": false,
    "modified": "2021-09-27T10:34:41",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 7422,
@@ -148,7 +148,7 @@
    "about": "Esta festa, em honra do Senhor Santíssimo Sacramento, decorre na Capela do Espírito Santo, nos dias 24 e 25 de julho, último fim de semana deste mês. No dia 24, decorre a novena seguida de romagem. No dia 25, o.",
    "free": false,
    "modified": "2021-09-27T10:34:40",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 7445,
@@ -171,7 +171,7 @@
    "about": "As festas em honra do Senhor Santíssimo Sacramento decorrem na capela do Espírito Santo, no Campo de Baixo, Porto Santo. Decorrem sempre no primeiro fim de semana de agosto, que este ano será nos dias 1 e 2 deste mês.",
    "free": false,
    "modified": "2021-09-27T10:34:40",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 7481,
@@ -195,7 +195,7 @@
    "about": "A festa de Nossa Senhora da Piedade decorre nos dias 28 e 29 de agosto, num dos principais templos da ilha do Porto Santo, a paróquia de nossa senhora da piedade, na Vila Baleira.À semelhança dos restantes arraiais do arquipélago.",
    "free": false,
    "modified": "2021-09-27T10:34:40",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 7495,
@@ -218,7 +218,7 @@
    "about": "A festa em honra do Senhor Santíssimo Sacramento decorre na igreja de Nossa Senhora da Piedade nos dias 4 e 5 de setembro. A igreja de Nossa Senhora da Piedade situa-se na Vila Baleira e é um dos principais templos.",
    "free": false,
    "modified": "2021-09-27T10:34:39",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 5929,
@@ -242,7 +242,7 @@
    "about": "Segundo a lenda, vários pescadores, em aflição no mar alto, prometeram erguer uma capela a Nossa Senhora da Piedade, se fossem salvos. A promessa cumpriu-se e desde há muitos anos, no terceiro fim-de-semana de setem­bro, os habitantes do…",
    "free": false,
    "modified": "2021-06-21T02:05:42",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 7432,
@@ -263,7 +263,7 @@
    "about": "É um festival de verão que pretende promover a gastronomia local. Durante cinco dias na Alameda Infante D. Henrique, com uma vista privilegiada sobre o mar e ao som de boa música: as melhores condições para degustar deliciosos petiscos e.",
    "free": false,
    "modified": "2021-09-27T10:34:40",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 7551,
@@ -287,7 +287,7 @@
    "about": "Este evento, organizado pela Câmara Municipal do Funchal honra as raízes do Fado e aposta na sua versatilidade. Decorre em diferentes palcos da cidade e dá visibilidade a diferentes géneros, facetas e artistas deste estilo musical…",
    "free": false,
    "modified": "2021-09-27T21:33:29",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 6887,
@@ -315,7 +315,7 @@
    "about": "As festas tradicionais da Madeira são normalmente uma mistura do religioso com o profano, com as missas e procissões a decorrer em simultâneo com a festa, que acontece em redor da igreja de cada localidade, ao longo de vários dias.Alguns.",
    "free": false,
    "modified": "2022-05-02T11:53:01",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 13355,
@@ -334,7 +334,7 @@
    "about": "",
    "free": false,
    "modified": "2023-02-07T14:19:34",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 15458,
@@ -357,7 +357,7 @@
    "about": "O Museu de História Natural do Funchal acolhe a exposição subordinada ao tema “Waterline” da autoria de Gonçalo Gomes, numa mostra que apresenta imagens inéditas e exclusivas da biodiversidade marinha do arquipélago da Madeira.Esta…",
    "free": false,
    "modified": "2024-08-19T09:50:37",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 16371,
@@ -380,7 +380,7 @@
    "about": "Durante este conjunto de conversas serão abordadas algumas temáticas relevantes para a atividade turística na natureza, na Madeira. O ângulo abordado será numa perspetiva dirigida a profissionais de turismo, como trabalhadores em agências…",
    "free": false,
    "modified": "2023-10-03T10:09:55",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 16390,
@@ -403,7 +403,7 @@
    "about": "O Cine Nature é nada mais que a exibição em ecrã gigante de um documentário regional “Rota do Contrabando” em espaço urbano rural com forte componente natural para que o mesmo possa ser sentido e vivido em simbiose com a.",
    "free": false,
    "modified": "2023-10-03T10:05:02",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 16397,
@@ -427,7 +427,7 @@
    "about": "Esta bucólica caminhada na natureza tem início na serra onde um dia foi a cratera de um vulcão que eclodiu nesta zona, e cuja lava desenhou um caminho que culminou nas águas marítimas do norte da ilha. A caminhada será.",
    "free": false,
    "modified": "2023-10-03T12:17:34",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 16415,
@@ -450,7 +450,7 @@
    "about": "Esta iniciativa que tem início com uma agradável caminhada entre o Pico das Pedras e as Queimadas, proporciona aos participantes uma fabulosa experiência de orientação, cuja prova tem início às 15:45, por entre os trilhos naturais das…",
    "free": false,
    "modified": "2023-10-03T10:22:55",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 16425,
@@ -473,7 +473,7 @@
    "about": "O EcoMusicalis Sol Oriens é um conceito que deriva de um Ciclo de anual de três concertos, em ambiente natural ao nascer-do-sol ou pôr-do-sol, dedicado exclusivamente à área circundante ao Paúl da Serra. Um evento de caraterísticas únicas…",
    "free": false,
    "modified": "2023-10-03T10:27:12",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 16435,
@@ -497,7 +497,7 @@
    "about": "O Silent Yoga Party é uma fusão de yoga e música que abarca o conceito de silent disco. Esta iniciativa traduz-se em 90 minutos de yoga, seguidos de música ao som de um DJ para dançar até ao cair da.",
    "free": false,
    "modified": "2023-10-03T11:12:14",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 16448,
@@ -520,7 +520,7 @@
    "about": "O Festival da Natureza 2023 oferece-lhe a oportunidade de fazer uma viagem numa embarcação tradicional de Câmara de Lobos. A bordo do São João de Deus, além de um aprazível passeio marítimo ao longo da costa sul da Madeira, com.",
    "free": false,
    "modified": "2024-05-07T14:41:52",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 16467,
@@ -543,7 +543,7 @@
    "about": "Madeira Hiking Meeting é o aproveitar e afirmar ao máximo uma das atividades mais procuradas pelos turistas que visitam a Região Autónoma da Madeira, o Pedestrianismo. Resumidamente, esta atividade carateriza-se pela realização de…",
    "free": false,
    "modified": "2023-10-03T11:52:49",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 16456,
@@ -567,7 +567,7 @@
    "about": "Andando & contemplando! é a readaptação da conhecidíssima expressão “vai-se andando e aprendendo”. Esta iniciativa proporciona uma agradável caminhada pela floresta Laurissilva, entre a Calheta e a Casa do Rabaçal, ao som de apontamentos…",
    "free": false,
    "modified": "2023-10-03T11:44:40",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 16528,
@@ -586,7 +586,7 @@
    "about": "",
    "free": false,
    "modified": "2023-10-09T10:58:09",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 17821,
@@ -610,7 +610,7 @@
    "about": "A Orquestra Clássica da Madeira apresenta um Recital de Violino e Piano com as reconhecidas solistas Alissa Margulis, no violino, e Lily Maisky, no piano.O espetáculo musical ocorre na Assembleia Legislativa da Madeira no dia 28 de…",
    "free": false,
    "modified": "2024-01-17T16:26:21",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 18029,
@@ -634,7 +634,7 @@
    "about": "A Orquestra Clássica da Madeira apresenta um Concerto na Assembleia Legislativa da Madeira, dia 24 de Fevereiro, pelas 18.00, com o virtuoso acordeonista João Barradas e maestro Pedro Amaral. Neste programa teremos a oportunidade de ouvir…",
    "free": false,
    "modified": "2024-01-31T16:56:23",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 18724,
@@ -657,7 +657,7 @@
    "about": "A Fortaleza de São João Baptista do Pico, no Funchal, irá acolher a exposição “Siza e Oscar: para além do mar”, do premiado fotógrafo brasileiro José Roberto Bassul. A mostra consiste num diálogo visual entre a arquitetura de Siza Vieira.",
    "free": false,
    "modified": "2024-05-07T10:34:57",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 18419,
@@ -681,7 +681,7 @@
    "about": "A Orquestra Clássica da Madeira apresenta um Concerto com o Clarinetista Carlos Alves sob a direção do maestro Martin André, com palco no Centro de Congressos da Madeira, no dia 13 de abril, pelas 18.00 horas. Neste programa teremos a.",
    "free": false,
    "modified": "2024-04-09T10:25:59",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 18503,
@@ -705,7 +705,7 @@
    "about": "A Orquestra Clássica da Madeira apresenta um Concerto Comemorativo das comemorações 25 de abril, com a pianista Marta Menezes sob a direção do maestro Rui Pinheiro, com palco no Teatro Municipal Baltazar Dias, no dia 25 de abril, pelas…",
    "free": false,
    "modified": "2024-03-20T09:50:55",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 18530,
@@ -729,7 +729,7 @@
    "about": "A Orquestra Clássica da Madeira sobe ao palco do Centro de Congressos da Madeira, no próximo dia 4 de maio, pelas 18 horas, para um belíssimo Concerto da Festa da Flor com a incrível soprano Nika Gorič e o maestro.",
    "free": false,
    "modified": "2024-03-20T11:31:08",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 18831,
@@ -753,7 +753,7 @@
    "about": "Este festival de música reggae realiza-se no Paul do Mar, assinalando, assim, o início da época balnear naquela localidade.Este evento dinamiza o calendário de eventos regionais, com sons que se encaixam perfeitamente no ambiente…",
    "free": false,
    "modified": "2024-04-12T15:17:19",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 19448,
@@ -777,7 +777,7 @@
    "about": "A Orquestra Clássica da Madeira apresenta um concerto solidário/Gala de Ópera, com os solistas o tenor Alberto Sousa e a soprano Tatiana Vizir, sob a direção de Francisco Loreto.Não perca, será um concerto memorável, no dia 9 de maio, pelas.",
    "free": false,
    "modified": "2024-05-06T16:39:24",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 19028,
@@ -801,7 +801,7 @@
    "about": "A Orquestra Clássica da Madeira apresenta um concerto de Música de Câmara com os músicos Daniel Cuchí e Louise Whipman (Oboé), Francisco Loreto e José Manuel Barros (Clarinete) e Tatiana Martins e Manuel Balbino (Fagote), com palco na…",
    "free": false,
    "modified": "2024-05-13T16:04:49",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 19460,
@@ -813,7 +813,7 @@
    "start": "2024-05-25",
    "start_time": "18:00",
    "end": "2024-05-25",
-   "end_time": "03:19",
+   "end_time": "03:20",
    "venue": "Assembleia Legislativa Regional",
    "municipalities": [
     "Funchal"
@@ -825,7 +825,7 @@
    "about": "A Orquestra Clássica da Madeira apresenta no dia 25 de maio, na Assembleia Legislativa da Madeira, um concerto com um repertório francês único e duas gerações de grandes flautistas, a solo, a jovem Sónia Pais e Benoît Fromanger como maestro.",
    "free": false,
    "modified": "2024-05-06T17:47:13",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 19536,
@@ -837,7 +837,7 @@
    "start": "2024-06-01",
    "start_time": "18:00",
    "end": "2024-06-01",
-   "end_time": "02:23",
+   "end_time": "19:49",
    "venue": "Assembleia Legislativa da Madeira",
    "municipalities": [
     "Funchal"
@@ -849,7 +849,7 @@
    "about": "A Orquestra Clássica da Madeira apresenta no dia 1 de junho, na Assembleia Legislativa Regional, um concerto com a Orquestra de Cordas, Madeira Camerata e os Laureados do Concurso Nacional Luiz Peter Clode organizado pelo Conservatório…",
    "free": false,
    "modified": "2024-05-14T17:27:11",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 19693,
@@ -873,7 +873,7 @@
    "about": "Este ano, o Dia Mundial da Bicicleta, que se assinala a 3 de junho, apresenta uma pequena exposição temporária, no Hotel Meliá Madeira Mare, num convite a todos os entusiastas da bicicleta a explorarem a coleção particular de João Gomes.",
    "free": false,
    "modified": "2024-05-16T17:09:52",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 19551,
@@ -885,7 +885,7 @@
    "start": "2024-06-08",
    "start_time": "18:00",
    "end": "2024-06-08",
-   "end_time": "03:19",
+   "end_time": "22:47",
    "venue": "",
    "municipalities": [
     "Funchal"
@@ -897,7 +897,7 @@
    "about": "A Orquestra Clássica da Madeira apresenta no dia 8 de junho, no Teatro Municipal Baltazar Dias, pelas 18 horas, um Concerto inserido no Ciclo Jovens Solistas com os Laureados do Concurso Jovens Talentos 2023, no clarinete André Costa e no.",
    "free": false,
    "modified": "2024-05-14T09:20:07",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 19896,
@@ -921,7 +921,7 @@
    "about": "A Orquestra Clássica da Madeira apresenta no dia 21 de junho, no Centro de Congressos da Madeira, um Concerto com os clarinetistas André Costa e Vladimir Pavtchinskii e o maestro Francisco Loreto. Neste programa teremos oportunidade de…",
    "free": false,
    "modified": "2024-05-29T16:10:44",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 20053,
@@ -945,7 +945,7 @@
    "about": "O III Encontro Nacional de Bandolim e Guitarra “III ENBG” irá realizar-se entre os dias 3 a 7 de julho, numa organização conjunta da Associação de Bandolins da Madeira (anfitriões em 2024), Associação Cultural de Plectro e Associação…",
    "free": true,
    "modified": "2024-06-06T16:27:40",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 20235,
@@ -969,7 +969,7 @@
    "about": "A Madeira acolhe este evento de referência no panorama da pesca desportiva mundial, que decorre, simultaneamente, em vários pontos do globo.Trata-se de uma iniciativa direcionada para os amantes desta prática desportiva, cujo desafio é a…",
    "free": false,
    "modified": "2024-06-20T11:23:11",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 20517,
@@ -993,7 +993,7 @@
    "about": "As “Quintas da Baixa” é um projeto exclusivo da Associação de Desportos e Natureza – Ponta do Sol (ADN Ponta do Sol), que conta com a parceria estratégica da Retoiça – Associação Cultural, Desportiva e Recreativa, numa perspetiva assumida…",
    "free": true,
    "modified": "2024-08-29T10:08:25",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 20599,
@@ -1016,7 +1016,7 @@
    "about": "Lançado no início de 2021, o “Purple Fridays” tem com palco central a Estalagem da Ponta do Sol, um evento eletrónico semanal de vanguarda, programado para as tardes quentes de verão, oferecendo uma fusão única de networking, intercâmbio…",
    "free": false,
    "modified": "2024-09-17T21:32:20",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 20593,
@@ -1040,7 +1040,7 @@
    "about": "É já no próximo domingo, dia 1 de setembro, que a Frente Mar da vila da Ribeira Brava volta a ser palco de mais uma edição do Festival de Folclore FESTIBRAVA.O evento, que se realiza desde 2001, conta, este ano,.",
    "free": false,
    "modified": "2024-08-28T14:25:34",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 20608,
@@ -1065,7 +1065,7 @@
    "about": "O Centro de Estudos e Desenvolvimento, Educação, Cultura e Social da Calheta (CEDECS) promove a 3.ª edição do Encontro de Brincos Tradicionais da Madeira, evento que tem palco no sítio do Loreto, no Arco da Calheta, no dia 7 de.",
    "free": false,
    "modified": "2024-08-28T16:10:22",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 20782,
@@ -1088,7 +1088,7 @@
    "about": "No próximo dia 25 de setembro de 2024, pelas 15:30 horas, a Direção Regional do Arquivo e Biblioteca da Madeira (DRABM), através do Centro de Estudos de História do Atlântico, abre ao público, no Parque Temático da Madeira (Santana), a…",
    "free": false,
    "modified": "2024-09-13T16:56:00",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 18860,
@@ -1111,7 +1111,7 @@
    "about": "Da responsabilidade da Associação Comercial e Industrial do Funchal – Câmara de Comércio e Indústria da Madeira (ACIF-CCIM), realiza-se de 8 a 10 de novembro, o “Funchal Noivos & Festas”, no Pestana Fórum Casino.Este evento apresenta-se…",
    "free": false,
    "modified": "2024-10-15T17:19:45",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 7568,
@@ -1134,7 +1134,7 @@
    "about": "É neste dia que se acendem as luzes da Festa. Residentes e turistas saem à rua para desfrutar desta magia proporcionada pela iluminação natalícia. Há cânticos alusivos à época e um espaço inteiramente dedicado às crianças, que aqui podem…",
    "free": false,
    "modified": "2024-12-02T06:45:24",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 18083,
@@ -1159,7 +1159,7 @@
    "about": "Ao longo de 2024 a exposição “Jazz em Caminhos” celebrou o centenário do Jazz em Portugal, refletindo a sua história na Região, desde os anos 20 do século passado até à atualidade. A exposição, que tem percorrido os vários municípios.",
    "free": false,
    "modified": "2024-11-27T14:33:36",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 5917,
@@ -1182,7 +1182,7 @@
    "about": "A Regata Internacional Transquadra é um evento de vela de duas etapas que liga o continente europeu ao americano. A primeira etapa parte de Lorient e Marselha rumo à Madeira, percursos de 1100 e 1300 milhas náuticas, respetivamente.Numa…",
    "free": false,
    "modified": "2025-01-27T17:00:10",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 18122,
@@ -1206,7 +1206,7 @@
    "about": "A Orquestra Clássica da Madeira apresenta no Centro de Congressos da Madeira, no dia 8 de março, pelas 18 horas, o Concerto Inaugural do “XXXVIII Festival de Música da Madeira”, que conta com a presença do excecional maestro e solista.",
    "free": false,
    "modified": "2025-01-20T10:11:48",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 18239,
@@ -1230,7 +1230,7 @@
    "about": "A Orquestra Clássica da Madeira sobe ao palco da Assembleia Legislativa Regional, no próximo dia 9 de março, pelas 18 horas, para um recital com a reconhecida Suzana Bartal Pianist, que nos traz um programa repleto de cores e desafios…",
    "free": false,
    "modified": "2025-01-14T15:39:49",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 18225,
@@ -1254,7 +1254,7 @@
    "about": "A Orquestra Clássica da Madeira apresenta na Assembleia Legislativa Regional, no dia 14 de março, pelas 21h00, um recital de violino, violoncelo e piano com o Ensemble Dialecticae Piano Trio, vencedor do 1º Prémio de Música de Câmara…",
    "free": false,
    "modified": "2025-01-14T15:35:04",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 18208,
@@ -1278,7 +1278,7 @@
    "about": "A Orquestra Clássica da Madeira sobe ao palco do Centro Cultural e de Congressos do Porto Santo, no dia 15 de março, pelas 18 horas, para um recital com o reconhecido Quarteto Lopes-Graça.A Direção Artística deste Festival é da…",
    "free": false,
    "modified": "2025-01-14T16:32:05",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 18195,
@@ -1302,7 +1302,7 @@
    "about": "A Orquestra Clássica da Madeira apresenta na Igreja de Santa Clara, a 16 de março, pelas 18 horas, um belo concerto de violino e cravo a cargo do Ensemble London Händel Players – “Pérolas do Barroco”. O programa integra uma.",
    "free": false,
    "modified": "2025-01-14T15:10:09",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 18185,
@@ -1326,7 +1326,7 @@
    "about": "A Orquestra Clássica da Madeira sobe ao palco da Assembleia Legislativa Regional, no dia 21 de março, pelas 21 horas, para um recital de violino e piano com duas belíssimas artistas, Maria Marica, natural da Roménia, e Alexandra Segal…",
    "free": false,
    "modified": "2025-01-20T11:54:04",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 18167,
@@ -1350,7 +1350,7 @@
    "about": "A Orquestra Clássica da Madeira sobe ao palco nas Adegas da Blandy´s Lodges, a 22 de março, pelas 18 horas, para um recital de flauta e harpa, que une o virtuosismo italiano do flautista Matteo Armando Sampaolo com a elegância.",
    "free": false,
    "modified": "2025-01-20T10:30:31",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 18156,
@@ -1374,7 +1374,7 @@
    "about": "A Orquestra Clássica da Madeira apresenta um recital de violino, violoncelo e piano, com três grandes nomes da Música Erudita. Michael Guttman, Jing Zhao e José Gallardo, a realizar-se na Assembleia Legislativa Regional, no dia 23 de…",
    "free": false,
    "modified": "2025-01-15T15:49:54",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 18140,
@@ -1398,7 +1398,7 @@
    "about": "A Orquestra Clássica da Madeira apresenta no dia 28 de março, pelas 21 horas, um Recital de Piano Jazz, que terá lugar no Hotel Vila Galé Santa Cruz, com o conceituado músico Mário Laginha, sob a Direção Artística do violinista.",
    "free": false,
    "modified": "2025-01-15T14:12:53",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 18310,
@@ -1422,7 +1422,7 @@
    "about": "A Orquestra Clássica da Madeira sobe ao palco no CCM – Centro Congressos da Madeira, no dia 29 de março, pelas 18 horas, para o concerto de encerramento do XXXVIII Festival de Música da Madeira, com os solistas P.L.I.N.T- Pablo.",
    "free": false,
    "modified": "2025-03-26T14:37:04",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 18842,
@@ -1445,7 +1445,7 @@
    "about": "O Porto Santo Island Open Water Swimming® é uma prova de natação de mar, na disciplina de águas abertas, que classifica para o Circuito Nacional da Federação Portuguesa de Natação. A prova incluí as distâncias 5 Km, 2.5 Km e.",
    "free": false,
    "modified": "2025-03-25T09:39:21",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 23880,
@@ -1491,7 +1491,7 @@
    "about": "Na cidade do Funchal, a Praça do Carmo e as ruas que a circundam são vestidas de cor e tradição com os Altares de São João. Os altares são feitos por vários comerciantes, cada um com motivos associados àquilo que.",
    "free": false,
    "modified": "2025-06-18T16:16:24",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 20227,
@@ -1514,7 +1514,7 @@
    "about": "Esta data marca as comemorações do dia da Autonomia da Madeira, estabelecida na Constituição Portuguesa de 1976, e é assinalada com a realização de algumas celebrações em todos os municípios da Região Autónoma da Madeira, destacando-se a…",
    "free": false,
    "modified": "2026-06-23T10:10:31",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 5901,
@@ -1537,7 +1537,7 @@
    "about": "O Festival de Cinema “Santa Curtas” acontece todas as sextas-feiras de agosto, ao final do dia e é uma mostra de cinema que pretende exibir curtas metragens que não são normalmente exibidas nos circuitos tradicionais de cinema em…",
    "free": false,
    "modified": "2025-03-25T11:17:05",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 24773,
@@ -1560,7 +1560,7 @@
    "about": "A Quintinha de São João Hotel & Spa recebe semanalmente entre as 10h00 e as 13h00, um imperdível workshop de Bordado Madeira, integrado no projeto “Bailha”. Estas oficinas oferecem uma experiência dinâmica conduzida por três bordadeiras…",
    "free": false,
    "modified": "2025-08-25T14:18:41",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 7559,
@@ -1583,7 +1583,7 @@
    "about": "Será a sétima edição deste evento, MARIOFA, coproduzida entre o Aquarela Teatro de Fantoches e a Câmara Municipal do Funchal e irá decorrer no Teatro Municipal Baltazar Dias.As diferentes apresentações nos diversos dias e serão para todas…",
    "free": false,
    "modified": "2025-10-03T09:31:46",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 7774,
@@ -1606,7 +1606,7 @@
    "about": "Nesta quadra tão especial, o espírito natalício invade as ruas de Santa Cruz: quadros e iluminações alusivas ao Natal e inspiradas nas tradições do concelho, espalhadas pelas suas freguesias. Há também, à semelhança de outros concelhos da…",
    "free": false,
    "modified": "2025-11-24T10:25:49",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 17489,
@@ -1655,7 +1655,7 @@
    "about": "Nos jardins da Torre do Capitão acolhem a iniciativa “Vamos enfeitar a árvore de Natal”, onde várias árvores são decoradas com enfeites natalícios executados por crianças de estabelecimentos escolares e utentes de instituições de…",
    "free": false,
    "modified": "2025-11-24T14:53:18",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 21581,
@@ -1678,7 +1678,7 @@
    "about": "A 7ª edição da Maxi Race Madeira, prova de Trail Running internacional, realiza-se nos dias 6 e 7 de dezembro. Organizada pela Madeira Way, em colaboração com o Clube Naval de São Vicente, em parceria com o Município de São.",
    "free": false,
    "modified": "2025-05-07T11:50:08",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 25890,
@@ -1727,7 +1727,7 @@
    "about": "A Secretaria Regional de Educação, Ciência e Tecnologia, em parceria com a Secretaria Regional de Turismo, Ambiente e Cultura, promove o Festival Regional de Coros Escolares, uma iniciativa que reúne vários alunos das escolas da Região.…",
    "free": false,
    "modified": "2025-11-27T14:10:33",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 5015,
@@ -1775,7 +1775,7 @@
    "about": "O Festival de Coros denominado “Natal no Funchal”, percorre várias igrejas apresentando concertos de Música Coral natalícia, cantada por vários coros da Região. Esta iniciativa é organizada pelo Orfeão Madeirense, o grupo coral mais antigo…",
    "free": false,
    "modified": "2025-11-17T11:55:02",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 7608,
@@ -1823,7 +1823,7 @@
    "about": "A Orquestra Clássica da Madeira apresenta no dia de 17 de janeiro, pelas 18 horas, na Assembleia Legislativa Regional, um concerto imperdível com dois solistas de destaque internacional: Natalia Lomeiko (violino) e Yuri Zhislin (viola).…",
    "free": false,
    "modified": "2025-12-16T17:16:11",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 21313,
@@ -1847,7 +1847,7 @@
    "about": "A Orquestra Clássica da Madeira celebra o seu 62.º Aniversário com um concerto de excelência, protagonizado por dois nomes de destaque no panorama internacional: a violinista Alissa Margulis e o maestro Benjamin Hochman. Neste programa…",
    "free": false,
    "modified": "2025-11-06T10:28:16",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 26489,
@@ -1870,7 +1870,7 @@
    "about": "O aCORDE – Festival Internacional de Cordofones Tradicionais regressa ao Funchal, entre os dias 2 e 7 de fevereiro, para celebrar a música, a tradição e o encontro entre culturas. Ao longo do festival, o público poderá assistir a…",
    "free": false,
    "modified": "2026-01-22T16:42:15",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 20826,
@@ -1894,7 +1894,7 @@
    "about": "A Orquestra Clássica da Madeira apresenta, no dia 7 de fevereiro, na Assembleia Legislativa Regional, um concerto de grande relevo artístico, celebrando os laureados do Concurso Nacional Luiz Peter Clode. Sob a direção do maestro Tiago…",
    "free": false,
    "modified": "2026-01-14T10:27:25",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 9156,
@@ -1917,7 +1917,7 @@
    "about": "Com três percursos diferentes, o Trail Ultra, o Trail Longo e o Trail Curto, este evento proporciona uma incursão pela belíssima mancha verde do concelho do Porto Moniz, através de veredas, levadas, caminhos florestais e outros acessos de…",
    "free": false,
    "modified": "2026-01-14T10:07:53",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 21610,
@@ -1941,7 +1941,7 @@
    "about": "A Orquestra Clássica da Madeira apresenta, no dia 21 de fevereiro, na Assembleia Legislativa da Região Autónoma da Madeira, um concerto de grande inspiração com a Orquestra de Cordas Ensemble XXI, tendo como solista convidado o aclamado…",
    "free": false,
    "modified": "2026-02-02T09:43:39",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 13591,
@@ -1968,7 +1968,7 @@
    "about": "The Faial Community Centre and Farmer’s Commission organize the Regional Custard Apple Exhibition, in partnership with the Regional Secretariat for Agriculture and Rural Development and the Santana City Hall.This event celebrates the…",
    "free": false,
    "modified": "2026-03-10T11:47:04",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 26506,
@@ -1994,7 +1994,7 @@
    "about": "O XXXIX Festival de Música da Madeira realiza-se de 7 a 28 de março, em diversos espaços culturais emblemáticos, numa edição que contará com 10 concertos, envolvendo 191 artistas de referência nacional e internacional, com propostas únicas…",
    "free": false,
    "modified": "2026-01-26T10:00:29",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 26524,
@@ -2018,7 +2018,7 @@
    "about": "A Orquestra Clássica da Madeira apresenta, no Centro de Congressos da Madeira, no dia 7 de março, pelas 18h, o Concerto Inaugural do XXXIX Festival de Música da Madeira, com a participação dos solistas Kirill Troussov (violino) e Benedict…",
    "free": false,
    "modified": "2026-01-26T15:13:46",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 26542,
@@ -2042,7 +2042,7 @@
    "about": "O XXXIX Festival de Música da Madeira apresenta, no dia 8 de março, um recital de harpa pela harpista Beatriz Cortesão, com um programa que percorre diferentes épocas e estilos musicais, destacando a versatilidade e expressividade do…",
    "free": false,
    "modified": "2026-01-27T14:54:50",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 22659,
@@ -2065,7 +2065,7 @@
    "about": "No dia 14 de março, a ilha dourada recebe mais uma edição da Meia Maratona do Porto Santo, um evento que promete desafiar atletas em percursos de 21 km e 10 km. Organizada pela Associação de Atletismo da Madeira (AARAM).",
    "free": false,
    "modified": "2026-03-03T17:17:38",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 22668,
@@ -2089,7 +2089,7 @@
    "about": "O Instituto do Vinho, do Bordado e do Artesanato da Madeira (IVBAM) assinala, o “Dia Mundial do Artesão”, celebrado a 19 de março, organizando para o efeito, um programa multidisciplinar, que celebra as Artes e Ofícios Tradicionais da…",
    "free": false,
    "modified": "2026-03-16T11:44:27",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 27095,
@@ -2113,7 +2113,7 @@
    "about": "AMO-TEatro – Madeira Theatre Festival returns in 2026 for its 13th edition, with performances scheduled for 21, 22, 27, 28 and 29 March. Promoted by the Teatro Experimental da Casa do Povo da Camacha (TEC), the festival celebrates theatre…",
    "free": false,
    "modified": "2026-03-16T16:34:11",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 26579,
@@ -2136,7 +2136,7 @@
    "about": "O concelho da Calheta, na ilha da Madeira, acolhe, nos dias 28 e 29 de março, pela primeira vez, a primeira etapa da Taça de Portugal de Enduro BTT, afirmando-se como um palco privilegiado para o desporto de natureza. Com.",
    "free": false,
    "modified": "2026-02-04T16:39:38",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 18551,
@@ -2161,7 +2161,7 @@
    "about": "A freguesia da Ilha, no concelho de Santana acolhe entre os dias 11 e 12 de abril, mais uma edição da Exposição do Limão.O evento que homenageia a produção local do limão é, também, uma festa bastante animada e popular.",
    "free": false,
    "modified": "2026-04-09T16:05:41",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 27399,
@@ -2193,7 +2193,7 @@
    "about": "A ABM Madeira promove o concerto “Fala-me de Música” – Duo Bandonica, no âmbito da temporada 2026, integrando um conjunto de apresentações em diversos municípios da Região Autónoma da Madeira. O projeto reúne a bandolinista Francisca Abreu…",
    "free": true,
    "modified": "2026-04-09T13:44:46",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 3490,
@@ -2217,7 +2217,7 @@
    "about": "No Pavilhão da Flor, o Concurso Florícola Regional será um dos pontos altos da Festa, com o tema “Ornamentos e Flores”, iniciativa organizada pela Secretaria Regional da Agricultura e Pescas (SRAP). Num ambiente onde se cruzam a…",
    "free": false,
    "modified": "2026-04-29T10:52:48",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 5805,
@@ -2240,7 +2240,7 @@
    "about": "O Santo Padroeiro do Funchal, São Tiago Menor, é homenageado anualmente na Zona Velha da Cidade. A Rua de Santa Maria, uma das mais antigas da capital, o Largo do Corpo Santo e o Largo do Socorro, transformam-se com uma.",
    "free": false,
    "modified": "2026-04-24T16:02:05",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 10176,
@@ -2263,7 +2263,7 @@
    "about": "Com uma das vistas mais deslumbrantes sobre a baía do Funchal, o Campo de Golfe do Palheiro será, pela sexta vez, o cenário privilegiado do Palheiro Gardens Golf Classic, uma competição de golfe inserida na Festa da Flor. Esta competição,.",
    "free": false,
    "modified": "2026-04-14T17:24:51",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 27495,
@@ -2286,7 +2286,7 @@
    "about": "",
    "free": false,
    "modified": "2026-04-10T11:47:45",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 27920,
@@ -2310,7 +2310,7 @@
    "about": "The Mercado dos Lavradores will host the 1st edition of the Spring Market from 4 to 6 May.Inspired by springtime, this event celebrates fashion, design and décor, bringing together 12 local entrepreneurial brands distinguished by their…",
    "free": false,
    "modified": "2026-06-18T14:43:48",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 22444,
@@ -2334,7 +2334,7 @@
    "about": "Os concertos “Mandoisland” serão protagonizados pelo talentoso duo Norberto Gonçalves da Cruz (bandolim) e Slobodan Sarcevic (acordeão), proporcionando uma experiência musical inesquecível.Mais do que um concerto, esta é uma celebração da…",
    "free": true,
    "modified": "2026-04-08T11:22:42",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 8444,
@@ -2359,7 +2359,7 @@
    "about": "Quatro concertos musicais terão lugar em espaços emblemáticos da Ilha da Madeira, nos dias 9, 10, 29 e 30 de maio, com o objetivo de descentralizar as festividades e reforçar a oferta de animação integrada no programa da Festa da.",
    "free": false,
    "modified": "2026-05-02T17:13:17",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 10360,
@@ -2384,7 +2384,7 @@
    "about": "O “Madeira Flower Classic Auto Parade 2026” consiste num desfile de aproximadamente 350 viaturas entre automóveis e bicicletas clássicos, complementados com algumas centenas de figurantes trajados com elementos alusivos à flor. Este…",
    "free": false,
    "modified": "2026-05-11T16:35:14",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 5801,
@@ -2407,7 +2407,7 @@
    "about": "Se está no Porto Santo e é apaixonado por trail running, não perca a oportunidade de participar no Porto Santo Nature Trail, um evento que tem vindo a afirmar-se como uma referência entre os amantes desta modalidade.Esta edição integra três.",
    "free": false,
    "modified": "2026-04-08T14:23:36",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 25550,
@@ -2431,7 +2431,7 @@
    "about": "A Orquestra Clássica da Madeira apresenta, no dia 16 de maio, na Assembleia Legislativa Regional, pelas 18 horas, um magnífico concerto com o emblemático Stefan Dohr. Reconhecido pelo seu som distinto, técnica irrepreensível e…",
    "free": false,
    "modified": "2025-12-03T10:24:48",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 8452,
@@ -2455,7 +2455,7 @@
    "about": "A diversidade da flora madeirense contribuiu, em muito, para o estabelecimento destas manifestações artísticas, que aliam a beleza das flores aos elementos caraterísticos da tradição e cultura madeirenses. As esculturas e tapetes florais…",
    "free": false,
    "modified": "2026-03-11T17:14:04",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 22825,
@@ -2479,7 +2479,7 @@
    "about": "A freguesia do Monte é palco da 9.º edição do “Monte do Imperador”, evento evocativo da passagem do Imperador Carlos, último Imperador do Império Austro-húngaro, pela ilha da Madeira, onde viveu os seus últimos dias.Esta iniciativa da…",
    "free": true,
    "modified": "2026-05-22T12:36:41",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 27942,
@@ -2504,7 +2504,7 @@
    "about": "Wine culture has been part of Madeira’s identity for centuries. From the terraced vineyards carved into the island’s slopes to the world-renowned Madeira wine, the region’s connection to viticulture is deeply rooted in authenticity…",
    "free": false,
    "modified": "2026-05-08T16:35:40",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 9939,
@@ -2528,7 +2528,7 @@
    "about": "Organizada pelo Clube de Automóveis Clássicos da Madeira, a Rampa dos Barreiros trata-se de uma prova de regularidade histórica, em estrada fechada, de aproximadamente 2,5 km de extensão, com partida em frente à Assembleia Regional da…",
    "free": false,
    "modified": "2026-05-22T12:28:53",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 28099,
@@ -2552,7 +2552,7 @@
    "about": "",
    "free": false,
    "modified": "2026-05-20T09:34:54",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 23378,
@@ -2576,7 +2576,7 @@
    "about": "No âmbito das Comemorações do 190º aniversário da Zona Militar da Madeira e da temática da Festa da Flor, a Banda da Zona Militar da Madeira apresentar-se-á num espetáculo sob a temática “Canções de Outrora” que levará ao público uma.",
    "free": false,
    "modified": "2026-04-29T14:23:45",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 10422,
@@ -2600,7 +2600,7 @@
    "about": "Na presente edição da Festa da Flor, apresenta-se o espetáculo “Flower Fantasy”, uma celebração do talento madeirense que reúne algumas das grandes vozes da região, como Vânia Fernandes, Alberto Sousa, Cláudia Sousa, João Camacho, Paulo…",
    "free": false,
    "modified": "2026-05-14T11:56:43",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 9337,
@@ -2623,7 +2623,7 @@
    "about": "O ‘Festival Rota do Atum’ está de volta! Chefes de todo o mundo, trazem a sua alegria e paixão e a ‘rota’ passará pela gastronomia, workshops e tertúlias, pela música e dança, visitando as artes da pesca, o tradicional artesanato.",
    "free": false,
    "modified": "2026-05-27T12:26:35",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 15123,
@@ -2648,7 +2648,7 @@
    "about": "Os fins de semana são, por esta altura, mais animados e convidativos a atividades ao ar livre.Justamente por isso, durante o mês de junho, de quinta a domingo, poderá desfrutar de um animado sunset no jardim localizado junto à Praça.",
    "free": false,
    "modified": "2026-05-29T17:35:17",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 15112,
@@ -2660,7 +2660,7 @@
    "start": "2026-06-06",
    "start_time": "22:30",
    "end": "2026-06-28",
-   "end_time": "19:38",
+   "end_time": "03:27",
    "venue": "Funchal | Porto Santo",
    "municipalities": [
     "Funchal",
@@ -2674,7 +2674,7 @@
    "about": "A música e o fogo de artifício conjugam-se de forma harmoniosa, assinalando o início e término do Festival do Atlântico. O espetáculo pirotécnico de abertura realiza-se no dia 6 de junho. Por sua vez, o encerramento das festividades…",
    "free": false,
    "modified": "2026-06-06T13:48:57",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 19683,
@@ -2698,7 +2698,7 @@
    "about": "Descubra uma nova dimensão da cultura na deslumbrante Fortaleza do Pico com o ciclo “Ópera no Pico”. Prepare-se para quatro noites inesquecíveis de música, paixão e espetáculos pirotécnicos sob as estrelas durante o Festival Atlântico.…",
    "free": false,
    "modified": "2026-07-15T17:46:35",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 15322,
@@ -2745,7 +2745,7 @@
    "about": "A Ultra Skyrunning Madeira é uma prova de elevada exigência técnica, disputada em terreno montanhoso com acentuados desníveis. Inserida na vertente mais desafiante do skyrunning, esta competição tem na sua génese a superação em ambientes…",
    "free": false,
    "modified": "2025-12-03T09:45:41",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 7381,
@@ -2768,7 +2768,7 @@
    "about": "As festas de São João são o maior cartaz turístico da Ilha, pois representam as tradições genuínas de um povo com uma cultura muito própria. Integram várias atividades: o programa desportivo abre as festividades, e o programa cultural…",
    "free": false,
    "modified": "2026-06-02T08:50:32",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 7343,
@@ -2791,7 +2791,7 @@
    "about": "As Festas do Concelho de Santa Cruz ocorrem de 19 a 27 de junho, altura em que o Município celebra a elevação a Vila. A celebração ocorre durante vários dias e em vários pontos do centro da cidade de Santa.",
    "free": false,
    "modified": "2026-06-18T09:57:27",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 10554,
@@ -2815,7 +2815,7 @@
    "about": "O Município do Funchal acolhe a primeira edição do “São João na Sé”, uma iniciativa que une, pela primeira vez, duas das mais emblemáticas festividades populares da cidade: as Festas da Sé e os Altares de São João. A iniciativa.",
    "free": false,
    "modified": "2026-06-12T08:56:22",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 26478,
@@ -2839,7 +2839,7 @@
    "about": "O Madeira Underwater Open regressa à Região de 22 a 28 de junho, convidando o mundo a descobrir a Madeira por baixo da superfície. Um evento internacional que celebra a beleza única do oceano, revelando o extraordinário potencial…",
    "free": false,
    "modified": "2026-01-22T16:03:27",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 7397,
@@ -2862,7 +2862,7 @@
    "about": "O evento cabeça de cartaz da Ribeira Brava, que celebra o São Pedro e é uma das maiores festas populares deste concelho. Aqui destacam-se as marchas populares que arrastam centenas de figurantes a este típico arraial. Está garantida a…",
    "free": false,
    "modified": "2026-06-16T09:09:05",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 11058,
@@ -2886,7 +2886,7 @@
    "about": "O Município de Câmara de Lobos pretende realizar mais uma edição das tradicionais Festas de São Pedro, que terão lugar nos dias 26 de junho a 1 de julho. Esta festa tem como principal objetivo a promoção das atividades económicas.",
    "free": false,
    "modified": "2026-06-08T14:25:34",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 15152,
@@ -2909,7 +2909,7 @@
    "about": "“(Al)Mare – Where Life Moves Like Water” leva o público a uma viagem sensorial inspirada na relação entre o oceano Atlântico e a força natural da ilha da Madeira. Através da dança, das artes circenses, da cenografia e da tecnologia,.",
    "free": false,
    "modified": "2026-05-29T12:39:06",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 4923,
@@ -2932,7 +2932,7 @@
    "about": "Este é o maior festival de Verão da ilha e recebe um conjunto extremamente variado de estilos musicais, desde o hip-hop, soul, funk, rock, rap, reggae, rock, entre outros.No cenário perfeito! Uma verdadeira festa de tributo ao Verão e às.",
    "free": false,
    "modified": "2026-06-02T12:33:18",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 18049,
@@ -2956,7 +2956,7 @@
    "about": "A Orquestra Clássica da Madeira apresenta um Concerto de Música de Câmara, com o grupo Madbrass 7, no dia 4 de julho, no hotel Saccharum Resort & Spa, pelas 21h00.O programa conta com obras notáveis de Franz Von Suppé e.",
    "free": false,
    "modified": "2026-06-11T15:27:00",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 20342,
@@ -2979,7 +2979,7 @@
    "about": "De 10 a 12 de julho, a Freguesia do Caniçal irá receber o IX Festival do Atum, do Gaiado e do Marisco.O Festival do Atum, do Gaiado e do Marisco é um festival gastronómico que nasceu em 2016.Decorre no centro.",
    "free": false,
    "modified": "2026-06-23T11:11:51",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 20100,
@@ -2991,7 +2991,7 @@
    "start": "2026-07-18",
    "start_time": "18:00",
    "end": "2026-07-18",
-   "end_time": "20:26",
+   "end_time": "22:44",
    "venue": "Centro Congressos da Madeira",
    "municipalities": [
     "Funchal"
@@ -3003,7 +3003,7 @@
    "about": "A Orquestra Clássica da Madeira apresenta o seu Concerto de Encerramento da Temporada 2025/2026, com a participação do prestigiado violinista Haik Kazazyan, reconhecido internacionalmente pela sua expressividade intensa, técnica refinada e…",
    "free": false,
    "modified": "2026-06-11T15:18:08",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 7477,
@@ -3027,7 +3027,7 @@
    "about": "A Festa Gastronómica do Caniço decorre no centro da cidade do Caniço e realiza-se todos os anos. Conta com a presença de diversas barraquinhas, cada uma representando um restaurante e o objetivo é promover a gastronomia local e regional.…",
    "free": false,
    "modified": "2026-07-16T14:06:08",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 24733,
@@ -3051,7 +3051,7 @@
    "about": "Entre os dias 17 e 21 de agosto, a cidade do Funchal acolhe mais uma edição do Festival Internacional de Folclore Funchal Folk – Arraial do Mundo. Organizado pelo Grupo de Folclore de Monteverde, o evento conta com a participação.",
    "free": false,
    "modified": "2026-08-17T11:46:21",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 20413,
@@ -3074,7 +3074,7 @@
    "about": "A Estalagem da Ponta do Sol, em colaboração a empresa Urbanistas e o Conservatório de Música da Madeira, promove mais uma edição dos “Concertos L”. Esta é uma iniciativa cultural, cuja projeção tem vindo a consolidar-se a nível nacional e.",
    "free": false,
    "modified": "2026-09-30T10:17:52",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 20477,
@@ -3098,7 +3098,7 @@
    "about": "A vila da Ponta do Sol acolhe anualmente este festival, uma iniciativa promovida pelo Grupo de Folclore da Ponta do Sol, em colaboração com a Câmara Municipal local. O Festival Nacional e Internacional de Folclore conta com a participação…",
    "free": false,
    "modified": "2026-08-17T11:03:41",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 5925,
@@ -3121,7 +3121,7 @@
    "about": "A Festa das Vindimas pretende divulgar as castas vinícolas desta Ilha. Decorre todos os anos, no final de agosto ou início de setembro. A festa começa com a apanha da uva e inclui prova do mosto e do vinho do.",
    "free": false,
    "modified": "2026-01-23T16:02:50",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 11771,
@@ -3144,7 +3144,7 @@
    "about": "É um festival de folclore organizado pelo Grupo de Folclore e Etnográfico da Boa Nova, que tem por objetivo promover um convívio intercultural e dar a conhecer realidades etnográficas. Conta com a participação de grupos nacionais e…",
    "free": false,
    "modified": "2026-08-10T11:52:48",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 25256,
@@ -3191,7 +3191,7 @@
    "about": "O Madeira Wine Lounge, na Praça do Povo, é um lugar privilegiado para os visitantes desfrutarem de provas de vinho e gastronomia, ao som de grupos musicais regionais de géneros diversos. Este espaço comporta quatro zonas específicas: zona…",
    "free": false,
    "modified": "2026-09-03T17:39:54",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 15938,
@@ -3215,7 +3215,7 @@
    "about": "No contexto das celebrações da Festa do Vinho na Madeira, a empresa Blandy promove um conjunto de ações recreativas, oferecendo aos turistas e ao público geral a oportunidade de experienciar uma panóplia de atividades, tais como a pisa da…",
    "free": false,
    "modified": "2026-08-06T14:30:27",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 20560,
@@ -3240,7 +3240,7 @@
    "about": "Conjunto de concertos musicais a decorrer em diferentes locais da região, numa envolvência vinícola, em ambiente de sunset, a realizar depois do pico do calor, quando os aromas se intensificam. Inclui atuações musicais ao vivo e degustação…",
    "free": false,
    "modified": "2026-09-03T13:22:50",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 25878,
@@ -3264,7 +3264,7 @@
    "about": "No dia 5 de setembro, pelas 18 horas, a Orquestra Jovem Sinfonia da Madeira sobe ao palco da Assembleia Legislativa da Madeira para o seu Concerto Inaugural da temporada 2026/2027, celebrando o talento das novas gerações de músicos da…",
    "free": false,
    "modified": "2026-09-02T14:26:16",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 11094,
@@ -3288,7 +3288,7 @@
    "about": "A Festa das Vindimas reúne todos os anos, na primeira quinzena de setembro, milhares de forasteiros na vila do Estreito.Na manhã de Sábado, dia 12 de setembro, as atenções viram-se para o Estreito de Câmara de Lobos, onde se realiza.",
    "free": false,
    "modified": "2026-08-07T08:49:39",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 21479,
@@ -3312,7 +3312,7 @@
    "about": "No próximo dia 15 de setembro, a Orquestra Clássica da Madeira terá o prazer de apresentar um concerto imperdível, pelas 21h30, interpretado pela Orquestra de Cordas Ensemble XXI. O evento ocorrerá no Reids Palace – Belmond Hotel, no…",
    "free": false,
    "modified": "2026-09-02T16:37:33",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 14934,
@@ -3337,7 +3337,7 @@
    "about": "De 19 a 20 de setembro, realiza-se a Festa do Pero é um evento anual de caráter rural, organizado pela Casa do Povo da Ponta do Pargo, que reúne muitos agricultores de várias localidades vizinhas. Os agricultores reúnem-se, então, na.",
    "free": false,
    "modified": "2026-09-03T09:20:47",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 22967,
@@ -3361,7 +3361,7 @@
    "about": "A Orquestra Clássica da Madeira apresenta, sob a direção artística do violinista Norberto Gomes, um concerto dedicado ao esplendor da música barroca, sob a direção do maestro Adrian Butterfield, reconhecido internacionalmente pela sua…",
    "free": false,
    "modified": "2026-09-04T18:02:22",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 5814,
@@ -3388,7 +3388,7 @@
    "about": "Esta prova de Enduro combina uma aventura na Madeira com o melhor do BTT!! No ”Bike Camp Experience” os atletas acampam, todos os dias, num sítio diferente, em locais de beleza espetacular.No TransMadeira, o objetivo é percorrer cerca de…",
    "free": false,
    "modified": "2026-06-17T09:00:18",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 12050,
@@ -3435,7 +3435,7 @@
    "about": "Este evento popular pretende valorizar a maçã e os seus derivados. O programa inclui animação, culinária, folclore, provas de degustação e workshops.É, também, possível acompanhar, ao vivo, a tradicional pisa da maçã.",
    "free": false,
    "modified": "2026-09-30T10:22:27",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 21373,
@@ -3461,7 +3461,7 @@
    "about": "Nos dias 2 e 3, 27 e 31 de outubro e 2 de novembro, decorre o ciclo de concertos da 8.ª edição do Festival Internacional de Guitarras da Madeira.Este evento musical é organizado pela Associação Cultural e de Solidariedade Social.",
    "free": true,
    "modified": "2026-10-20T12:15:21",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 22561,
@@ -3486,7 +3486,7 @@
    "about": "O Eco Rally Madeira é uma prova desportiva exclusiva para automóveis 100% elétricos, integrada no Campeonato de Portugal de Novas Energias, no ECO Challenge Ibérico e na FIA ECO Rally Cup (Campeonato do Mundo). A prova internacional…",
    "free": false,
    "modified": "2026-09-30T10:30:17",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 12080,
@@ -3533,7 +3533,7 @@
    "about": "O Clube de Automóveis Clássicos da Madeira organiza a corrida “100 Milhas” – Historic Rally: uma competição de regularidade histórica destinada a viaturas clássicas. Esta corrida percorre as sinuosas estradas do concelho de Santa Cruz e…",
    "free": false,
    "modified": "2026-09-30T10:08:56",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 12067,
@@ -3580,7 +3580,7 @@
    "about": "A Casa do Povo do Caniçal organiza o evento anual que celebra a atividade da pesca e revisita as memórias passadas do seu povo. A Feira do Mar e do Pescador é um evento com um caráter recreativo e gastronómico.",
    "free": false,
    "modified": "2026-10-02T09:13:09",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 5947,
@@ -3603,7 +3603,7 @@
    "about": "A capital madeirense é uma das cidades que acolhe o conceito conhecido por Ecotrail e que tem já uma tradição estabelecida em Paris, ao longo da última década. O Funchal foi a quarta cidade europeia a receber uma prova desta.",
    "free": false,
    "modified": "2026-10-15T13:53:50",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 5820,
@@ -3626,7 +3626,7 @@
    "about": "O Clube Naval do Seixal, freguesia do norte da Madeira, e a Federação de Campismo e Montanhismo de Portugal organizam este evento anual que recebe participantes de várias nacionalidades, todos amantes desta atividade bem radical.Conviver e…",
    "free": false,
    "modified": "2026-03-19T14:46:39",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 21355,
@@ -3650,7 +3650,7 @@
    "about": "O Mercado dos Lavradores recebe 12.ª Edição do Winter Market, que decorre entre os dias 19 e 24 de outubro, no 3.º piso do Mercado dos Lavradores, no espaço de Feiras e Eventos.Organizado pela Câmara Municipal do Funchal, esta iniciativa.",
    "free": false,
    "modified": "2026-10-14T09:15:49",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 12104,
@@ -3675,7 +3675,7 @@
    "about": "Organizado pelo Club Sports da Madeira, irá para a estrada, em outubro, o Rally Madeira Legend.Esta prova automobilística destina-se a viaturas Históricas, Spirit e Legend Show e surge como uma nova variante da “Volta à Ilha da Madeira…",
    "free": false,
    "modified": "2026-10-06T18:54:43",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 20063,
@@ -3698,7 +3698,7 @@
    "about": "A Associação de Bandolins da Madeira promove a 11.ª edição do Festival Internacional de Bandolins da Madeira, que decorrerá nos dias 23, 24 e 25 de outubro, no Teatro Municipal Baltazar Dias, e no dia 14 de novembro, no Museu.",
    "free": false,
    "modified": "2026-11-10T13:20:50",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 30100,
@@ -3724,7 +3724,7 @@
    "about": "De 24 de outubro a 1 de novembro, o Madeira Street Arts Festival regressa às ruas da Região com espetáculos gratuitos que juntam artistas nacionais e internacionais, dança, circo contemporâneo, estátuas vivas e muita animação. A abertura…",
    "free": false,
    "modified": "2026-10-26T10:17:47",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 30075,
@@ -3745,7 +3745,7 @@
    "about": "De 26 de outubro a 1 de novembro, a Madeira recebe o Campeonato do Mundo de Biatle, Triatle e Laser Run, reunindo cerca de 1.400 atletas de mais de 50 países. A competição decorre no Centro Náutico de São Lázaro,.",
    "free": false,
    "modified": "2026-10-26T09:14:57",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 10621,
@@ -3768,7 +3768,7 @@
    "about": "Desde o início do século XIX que a Madeira se tem notabilizado como destino turístico. O clima temperado, a beleza natural da ilha e as suas paisagens luxuriantes fundem-se com a atitude cosmopolita e hospitaleira dos seus habitantes…",
    "free": false,
    "modified": "2026-03-19T15:28:12",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 12165,
@@ -3791,7 +3791,7 @@
    "about": "As Feiras Temáticas são realizadas semanalmente, às Quintas-feiras, sendo divididas em diferentes áreas: Antiguidades e Alfarrabista, Gastronomia, Artesanato e Moda, Bijuteria e Decoração. Estas potenciam aos artesãos regionais uma forma…",
    "free": false,
    "modified": "2026-09-30T07:42:24",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 11111,
@@ -3815,7 +3815,7 @@
    "about": "Organizada pela Casa do Povo do Curral das Freiras, a Festa da Castanha é uma oportunidade para todos os visitantes provarem as deliciosas castanhas madeirenses, e também as iguarias derivadas deste fruto seco, como licores e bolos. A…",
    "free": false,
    "modified": "2026-10-14T17:59:52",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 29876,
@@ -3863,7 +3863,7 @@
    "about": "O projeto “Ilha Secreta – Fachos de Música”, consistiu num ciclo de quatro concertos intimistas, iniciado em julho e com o concerto de encerramento a 31 de outubro, na Casa-Museu Frederico de Freitas, no Funchal.A iniciativa levou a música…",
    "free": false,
    "modified": "2026-10-30T11:31:17",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 14413,
@@ -3911,7 +3911,7 @@
    "about": "No dia 7 de novembro, às 18h00, a Orquestra Clássica da Madeira apresenta, no Centro de Congressos da Madeira, um concerto dedicado a dois dos maiores compositores da história da música: Ludwig van Beethoven e Wolfgang Amadeus Mozart. Sob a.",
    "free": false,
    "modified": "2026-10-14T13:19:31",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 30017,
@@ -3935,7 +3935,7 @@
    "about": "A Associação Amigos do Conservatório de Música da Madeira promove a 11.ª edição do Madeira Piano Fest, de 7 a 15 de novembro, às 18h00, no Teatro Municipal Baltazar Dias, sob a direção artística de Robert Andres. O festival reúne.",
    "free": false,
    "modified": "2026-10-14T17:43:54",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 5933,
@@ -3958,7 +3958,7 @@
    "about": "Este evento tem por objetivo fomentar a prática de BTT e dar a conhecer a Ilha aos participantes. Tendo como base o Porto Moniz, o roteiro de uma semana inclui visitas a várias localidades, desportos aquáticos, workshops temáticos, muita…",
    "free": false,
    "modified": "2026-09-30T10:45:19",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 15872,
@@ -3982,7 +3982,7 @@
    "about": "A Casa do Povo de Santa Cruz, organiza mais uma edição do “Sons e Sabores da Madeira”, que marca o arranque das celebrações de Natal naquele concelho. O certame é dedicado à música, ao folclore, à degustação de petiscos e.",
    "free": false,
    "modified": "2026-10-26T09:52:19",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 21432,
@@ -4005,8 +4005,8 @@
    ],
    "about": "O Conservatório – Escola das Artes da Madeira, Eng.º Luiz Peter Clode, retoma o Ciclo de Concertos para o ano letivo 2026/2027. Este ciclo conta com uma série de atuações protagonizadas pelos alunos dos Cursos Profissionais de…",
    "free": false,
-   "modified": "2026-11-05T15:54:30",
-   "fetched": "2026-11-15"
+   "modified": "2026-12-09T14:29:34",
+   "fetched": "2026-12-10"
   },
   {
    "id": 26252,
@@ -4030,7 +4030,7 @@
    "about": "O Quinteto de Sopros “Solistas” da Orquestra Clássica da Madeira (OCM) sobe ao palco da emblemática Capela da Fundação Princesa Dona Maria Amélia, no dia 14 de novembro, às 18h00, para um concerto especial de música de câmara.Uma tarde…",
    "free": false,
    "modified": "2026-10-14T11:44:35",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 28039,
@@ -4053,7 +4053,7 @@
    "about": "O Madeira Ladies Open – W50 Funchal regressa em 2026 para a sua 7.ª edição, de 15 a 22 de novembro, nos courts de ténis da Quinta Magnólia, no Funchal. Integrado no ITF World Tennis Tour, o torneio contará com.",
    "free": false,
    "modified": "2026-10-22T20:53:55",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 21228,
@@ -4077,7 +4077,7 @@
    "about": "O Quinteto de Sopros “Atlântida” da Orquestra Clássica da Madeira (OCM) sobe ao ‘palco’ do emblemático Savoy Palace Hotel, no dia 18 de novembro, para um espetáculo de música de câmara, com início às 21 horas.Este agrupamento de músicos da.",
    "free": false,
    "modified": "2026-10-14T12:05:18",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 30059,
@@ -4101,7 +4101,7 @@
    "about": "A NOMADIS Dance, companhia internacional de dança contemporânea criada pela coreógrafa madeirense Sara Silva, estreia-se no dia 20 de novembro, pelas 19 horas, no Fórum Machico. O projeto reúne oito bailarinas de cinco nacionalidades…",
    "free": false,
    "modified": "2026-10-21T16:43:24",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 30425,
@@ -4125,7 +4125,7 @@
    "about": "Nos dias 20 e 21 de novembro, o Teatro Municipal Baltazar Dias recebe o espetáculo «As Ilhas Desconhecidas», uma criação teatral inspirada na obra de Raul Brandão, com encenação e versão teatral de Sara Gonçalves e música original de Mário.",
    "free": false,
    "modified": "2026-11-18T10:10:47",
-   "fetched": "2026-11-18"
+   "fetched": "2026-12-19"
   },
   {
    "id": 30438,
@@ -4149,7 +4149,7 @@
    "about": "O Moda Madeira é uma iniciativa organizada em parceria com a Associação de Jovens Empresários da Madeira e que, durante dois dias, coloca o arquipélago no epicentro da Moda Nacional e da Macaronésia. Este evento pretende ser também uma…",
    "free": false,
    "modified": "2026-11-19T09:23:37",
-   "fetched": "2026-11-19"
+   "fetched": "2026-12-20"
   },
   {
    "id": 26349,
@@ -4173,7 +4173,7 @@
    "about": "No dia 21 de novembro, às 18h00, a Orquestra Clássica da Madeira convida-o para uma experiência musical excecional na Assembleia Legislativa Regional. Este concerto especial contará com a participação do Legno Duo, formado pelos distintos…",
    "free": false,
    "modified": "2026-11-11T15:46:02",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 29884,
@@ -4183,7 +4183,7 @@
    "url": "https://eventsmadeira.com/evento/adn-race-ponta-do-sol/",
    "url_en": "https://eventsmadeira.com/en/event/adn-race-ponta-do-sol/",
    "start": "2026-11-22",
-   "start_time": "03:28",
+   "start_time": "03:31",
    "end": "2026-11-22",
    "end_time": "18:00",
    "venue": "Ponta do Sol",
@@ -4196,7 +4196,7 @@
    "about": "A ADN Race Ponta do Sol é uma prova organizada pela ADN Ponta do Sol, em parceria com a Associação de Atletismo da Região Autónoma da Madeira (AARAM), e integra o Campeonato Regional de Trail. A edição deste ano terá.",
    "free": false,
    "modified": "2026-09-30T12:06:01",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 30399,
@@ -4219,7 +4219,7 @@
    "about": "A Sala Funchal do Hotel Pestana Casino Park acolhe, de 26 a 28 de novembro, a principal mostra vinícola da Região – Essência do Vinho – Madeira. Este evento reúne, todos os anos, dezenas de produtores portugueses, incluindo algumas das.",
    "free": false,
    "modified": "2026-11-10T14:51:42",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 4884,
@@ -4317,31 +4317,7 @@
    "about": "Celebre a magia da quadra festiva com uma edição especial do emblemático Chá da Tarde do Reid’s Palace. Num cenário incomparável delicie-se com uma seleção de sanduíches, scones acabados de fazer e pastelaria artesanal criada em…",
    "free": false,
    "modified": "2026-11-03T09:03:56",
-   "fetched": "2026-11-15"
-  },
-  {
-   "id": 5015,
-   "lang": "pt",
-   "title": "Exposição “Mesas de Natal com Bordado Madeira”",
-   "title_en": "Exhibition “Christmas Tables with Madeira Embroidery”",
-   "url": "https://eventsmadeira.com/evento/exposicao-mesas-de-natal-com-bordado-madeira-na-fabrica-de-bordados-bordal/",
-   "url_en": "https://eventsmadeira.com/en/event/exhibition-christmas-dinning-table-with-madeira-embroidery-at-bordal-embroidery-factory/",
-   "start": "2026-12-02",
-   "start_time": "15:00",
-   "end": "2027-01-04",
-   "end_time": "16:00",
-   "venue": "Salão Nobre Teatro Municipal Baltazar Dias",
-   "municipalities": [
-    "Funchal"
-   ],
-   "categories": [
-    "cultura",
-    "natal"
-   ],
-   "about": "A 11.ª edição desta exposição, promovida pela Bordal, volta a inspirar residentes e visitantes para a decoração da mesa de Natal, tendo como elemento central o genuíno Bordado Madeira. No Salão Nobre do Teatro Municipal Baltazar Dias…",
-   "free": false,
-   "modified": "2026-12-02T09:40:55",
-   "fetched": "2026-12-02"
+   "fetched": "2026-12-16"
   },
   {
    "id": 14413,
@@ -4388,7 +4364,7 @@
    "about": "As oficinas de Natal promovem a confeção e partilha de produtos tradicionais, valorizando as mais genuínas tradições madeirenses desta época festiva. Em dias e horários definidos, junto ao palco da Avenida Arriaga, poderá participar…",
    "free": true,
    "modified": "2026-09-01T13:58:53",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 30590,
@@ -4457,7 +4433,7 @@
    "about": "A Praça do Município fica inteiramente dedicada aos mais novos e às famílias e desenvolve uma panóplia de atividades, onde se proporcionam momentos de diversão e alegria, recriando todo o espírito e a envolvência natalícia. A Aldeia Natal…",
    "free": false,
    "modified": "2026-01-19T16:53:50",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 25890,
@@ -4482,7 +4458,7 @@
    "about": "A tradição natalícia regressa à Calheta com mais uma edição do Concerto de Natal, um dos momentos mais aguardados da programação festiva do concelho. Este ano, o espetáculo realiza-se no dia 5 de dezembro, pelas 21h00, no Pavilhão do CDR.",
    "free": false,
    "modified": "2026-11-19T17:16:35",
-   "fetched": "2026-11-19"
+   "fetched": "2026-12-20"
   },
   {
    "id": 17489,
@@ -4506,8 +4482,8 @@
    ],
    "about": "Nesta quadra, os museus tutelados pela Direção Regional da Cultura assinalam o Natal com exposições e atividades que dão a conhecer tradições, memórias e expressões artísticas associadas à época. Dos presépios tradicionais madeirenses à…",
    "free": false,
-   "modified": "2026-11-23T13:39:17",
-   "fetched": "2026-11-24"
+   "modified": "2026-12-11T11:55:53",
+   "fetched": "2026-12-11"
   },
   {
    "id": 5959,
@@ -4537,7 +4513,7 @@
    "about": "Cada vez mais espalhadas pela ilha, estas iniciativas realizam-se em diferentes datas, entre os dias 9 e 23 de dezembro. As noites do Mercado são a melhor forma de experienciar a verdadeira essência do espírito natalício madeirense.O…",
    "free": false,
    "modified": "2026-09-30T10:52:41",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 12080,
@@ -4586,6 +4562,30 @@
    "fetched": "2026-12-03"
   },
   {
+   "id": 5015,
+   "lang": "pt",
+   "title": "Exposição “Mesas de Natal com Bordado Madeira”",
+   "title_en": "Exhibition “Christmas Tables with Madeira Embroidery”",
+   "url": "https://eventsmadeira.com/evento/exposicao-mesas-de-natal-com-bordado-madeira-na-fabrica-de-bordados-bordal/",
+   "url_en": "https://eventsmadeira.com/en/event/exhibition-christmas-dinning-table-with-madeira-embroidery-at-bordal-embroidery-factory/",
+   "start": "2026-12-11",
+   "start_time": "15:00",
+   "end": "2027-01-06",
+   "end_time": "16:00",
+   "venue": "Salão Nobre Teatro Municipal Baltazar Dias",
+   "municipalities": [
+    "Funchal"
+   ],
+   "categories": [
+    "cultura",
+    "natal"
+   ],
+   "about": "A 11.ª edição desta exposição, promovida pela Bordal, volta a inspirar residentes e visitantes para a decoração da mesa de Natal, tendo como elemento central o genuíno Bordado Madeira. No Salão Nobre do Teatro Municipal Baltazar Dias…",
+   "free": false,
+   "modified": "2026-12-09T15:57:48",
+   "fetched": "2026-12-10"
+  },
+  {
    "id": 15879,
    "lang": "pt",
    "title": "Mostra de Iguarias Tradicionais de Natal",
@@ -4607,7 +4607,7 @@
    "about": "A Casa do Povo de Boaventura organiza a Mostra das Iguarias Tradicionais de Natal, com o objetivo de promover e dinamizar os produtos da época.",
    "free": false,
    "modified": "2026-01-19T16:45:01",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 16984,
@@ -4631,7 +4631,7 @@
    "about": "O Concerto de Natal, organizado pelo Diário de Notícias da Madeira em parceria com a Orquestra Clássica da Madeira, tornou-se já um marco no calendário das festividades de Natal para muitas famílias. Este ano, o espetáculo celebra o…",
    "free": false,
    "modified": "2026-11-11T16:46:34",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 5968,
@@ -4684,7 +4684,7 @@
    "about": "A Madeira Camerata apresenta-se no dia 15 de dezembro, pelas 21h30, no Reid’s Palace, no âmbito da temporada 2026/2027 da Orquestra Clássica da Madeira. Sob a direção artística de Norberto Gomes, o ensemble reúne um conjunto de músicos…",
    "free": false,
    "modified": "2026-11-02T13:38:20",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 17400,
@@ -4708,7 +4708,30 @@
    "about": "O Quarteto de Cordas «Atlântico», da Orquestra Clássica da Madeira (OCM), apresenta-se no dia 16 de dezembro, pelas 21h00, no Royal Savoy Hotel, num concerto integrado na temporada 2026/2027. O quarteto, constituído pelos músicos Natacha…",
    "free": false,
    "modified": "2026-11-02T12:40:38",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
+  },
+  {
+   "id": 30640,
+   "lang": "pt",
+   "title": "Vinho Madeira & Iguarias de Natal",
+   "title_en": "Madeira Wine & Christmas Delicacies",
+   "url": "https://eventsmadeira.com/evento/vinho-madeira-iguarias-de-natal/",
+   "url_en": "https://eventsmadeira.com/en/event/madeira-wine-christmas-delicacies/",
+   "start": "2026-12-16",
+   "start_time": "19:00",
+   "end": "2026-12-17",
+   "end_time": "21:00",
+   "venue": "IVBAM - Rua 5 de Outubro, 78",
+   "municipalities": [
+    "Funchal"
+   ],
+   "categories": [
+    "gastronomia"
+   ],
+   "about": "Nos dias 16 e 17 de dezembro, celebre os sabores e aromas da época natalícia numa experiência que combina a tradição do Vinho Madeira com deliciosas iguarias de Natal. Uma oportunidade para descobrir, saborear e brindar ao melhor da…",
+   "free": false,
+   "modified": "2026-12-09T17:26:55",
+   "fetched": "2026-12-10"
   },
   {
    "id": 12067,
@@ -4755,7 +4778,7 @@
    "about": "No próximo dia 17 de dezembro, às 21h30, o Barceló Hotel abre as portas ao Quarteto de Inverno da Orquestra Clássica da Madeira (OCM), para um concerto de música de câmara que promete encantar os amantes da música clássica e.",
    "free": false,
    "modified": "2026-11-19T10:36:24",
-   "fetched": "2026-11-19"
+   "fetched": "2026-12-20"
   },
   {
    "id": 30306,
@@ -4779,7 +4802,7 @@
    "about": "Celebre a Véspera de Natal no ambiente intemporal do Reid’s Palace com uma noite dedicada à elegância, à gastronomia e à tradição. A experiência começa com um cocktail de boas-vindas acompanhado por cânticos de Natal, seguindo-se um…",
    "free": false,
    "modified": "2026-11-03T09:06:03",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 30318,
@@ -4802,7 +4825,7 @@
    "about": "Celebre o Dia de Natal no Reid’s Palace com um brunch buffet especial, servido no Pool Terrace, num ambiente descontraído e festivo com vista para os jardins e piscinas do hotel. Desfrute de uma seleção de sabores portugueses e…",
    "free": false,
    "modified": "2026-11-03T12:05:19",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 12471,
@@ -4825,7 +4848,7 @@
    "about": "No dia 28 de dezembro, as ruas da cidade do Funchal transformam-se numa verdadeira pista de atletismo. Trata-se da 67ª edição da Volta à Cidade do Funchal, comummente conhecida por Corrida de S. Silvestre. Este evento conta com a…",
    "free": false,
    "modified": "2026-10-30T12:02:23",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 16992,
@@ -4850,7 +4873,7 @@
    "about": "A Associação Notas e Sinfonias Atlânticas apresenta pelas 18h00, no Teatro Municipal Baltazar Dias, o concerto de “Fim de Ano” com o solista convidado o pianista Rafael Kyrychenko, laureado pelo Concurso Jovens Talentos do Conservatório…",
    "free": false,
    "modified": "2026-11-02T11:32:26",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 30327,
@@ -4874,7 +4897,7 @@
    "about": "Dê início às celebrações de Ano Novo com uma noite de elegância, gastronomia e animação no Reid’s Palace Hotel. A experiência começa com um aperitivo de boas-vindas no lobby, seguido de um requintado Jantar Buffet de Gala no The Dining.",
    "free": false,
    "modified": "2026-11-03T14:43:44",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 7601,
@@ -4922,7 +4945,7 @@
    "about": "Receba 2027 com uma celebração inesquecível no Reid’s Palace Hotel, inspirada na magia de uma floresta encantada. A noite tem início com um cocktail de boas-vindas e entretenimento ao vivo, seguido de um requintado jantar de cinco pratos…",
    "free": false,
    "modified": "2026-11-05T13:49:21",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 7608,
@@ -4946,7 +4969,7 @@
    "about": "A Orquestra Clássica da Madeira dá as boas-vindas a 2027 com o emblemático e festivo Concerto de Ano Novo que, tal como acontece nas principais cidades do Mundo, será ao som das populares valsas e polcas. Este concerto terá lugar.",
    "free": false,
    "modified": "2026-11-19T17:37:36",
-   "fetched": "2026-11-19"
+   "fetched": "2026-12-20"
   },
   {
    "id": 30346,
@@ -4969,7 +4992,7 @@
    "about": "Comece o novo ano da melhor forma no Reid’s Palace com um elegante brunch no Pool Terrace. Com vista para as icónicas piscinas do hotel, desfrute de um ambiente descontraído, música ao vivo e uma seleção de especialidades da gastronomia.",
    "free": false,
    "modified": "2026-11-04T10:08:20",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 30559,
@@ -5039,7 +5062,7 @@
    "about": "A Festa dos Compadres marca a abertura da época de Carnaval na Madeira, uma tradição com mais de 50 anos celebrada com grande entusiasmo no município de Santana, iniciativa agendada entre os dias 28, 30 e 31 de janeiro e.",
    "free": false,
    "modified": "2026-02-23T10:31:41",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 21384,
@@ -5063,7 +5086,7 @@
    "about": "A décima primeira edição da Mostra da Poncha e do Mel é organizada pela Casa do Povo da Serra de Água e realiza-se de 30 a 31 de janeiro.Esta festa homenageia a famosa bebida regional e os produtos necessários à.",
    "free": false,
    "modified": "2026-11-02T09:30:34",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 9219,
@@ -5086,7 +5109,7 @@
    "about": "A Maratona do Funchal é uma das maiores provas de atletismo da cidade, atraindo várias centenas de atletas, alguns deles referências mundiais da modalidade. A competição divide-se em três distâncias: Maratona (42.195 m), Meia Maratona…",
    "free": false,
    "modified": "2026-04-17T09:31:09",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 17751,
@@ -5110,7 +5133,7 @@
    "about": "A Orquestra Clássica da Madeira convida-o a festejar o Entrudo com o “Concerto de Carnaval”. Este divertido momento musical acontece sob a batuta do Maestro Luís Andrade e realiza-se no dia 2 de fevereiro, às 18 horas, no Centro de.",
    "free": false,
    "modified": "2026-10-30T14:02:50",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 4902,
@@ -5144,7 +5167,7 @@
    "about": "O Carnaval é o primeiro grande cartaz do do calendário de eventos turísticos da Madeira. Por todo o arquipélago, os festejos dão vida às ruas com cortejos e festas temáticas, com destaque para a criatividade dos disfarces. A folia…",
    "free": false,
    "modified": "2026-10-30T10:40:24",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 13146,
@@ -5167,7 +5190,7 @@
    "about": "Descubra o encanto do Mercadinho de Carnaval, onde poderá encontrar uma seleção de produtos regionais como frutas frescas, plantas exuberantes, o emblemático Vinho Madeira, mel de cana e os seus derivados, assim como iguarias típicas da…",
    "free": false,
    "modified": "2026-09-01T10:11:27",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 12668,
@@ -5190,7 +5213,7 @@
    "about": "A baixa da cidade é novamente brindada com mais uma iniciativa de animação que prima pela originalidade e criatividade. Com uma energia contagiante, centenas de foliões da Associação de Desenvolvimento Comunitário do Funchal desfilam pela…",
    "free": false,
    "modified": "2026-10-07T17:47:55",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 13104,
@@ -5213,7 +5236,7 @@
    "about": "Na manhã de quinta-feira que antecede o dia de Carnaval, cerca de um milhar de pequenos foliões, provenientes de diversos estabelecimentos de ensino do Funchal, desfilam ao longo da Praça Central da Avenida Arriaga, exibindo os seus…",
    "free": false,
    "modified": "2026-10-07T15:59:25",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 13086,
@@ -5236,7 +5259,7 @@
    "about": "Nos dias 5 e 6 de fevereiro, pela primeira vez, as ruas da baixa funchalense voltam a encher-se de música, cor e animação, com a realização de dois desfiles alegóricos à noite que, harmoniosamente, conjugam exuberantes carros alegóricos…",
    "free": false,
    "modified": "2026-10-29T11:51:11",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 14306,
@@ -5260,7 +5283,7 @@
    "about": "Sendo a prova rainha do Trail Running na Madeira, o MIUT tem conseguido, ano após ano, juntar um conjunto de atletas da elite do ITRA – International Trail-Running Association, acompanhados por várias centenas de outros atletas, que a cada…",
    "free": false,
    "modified": "2026-07-02T14:04:15",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 4910,
@@ -5284,7 +5307,7 @@
    "about": "É, sem dúvida alguma, o evento mais emblemático do arquipélago da Madeira e é também o que tem mais cor. Durante várias semanas, o Funchal tem o aroma das flores e a alegria dos milhares de turistas que aqui chegam.",
    "free": false,
    "modified": "2026-06-01T17:14:28",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 26994,
@@ -5307,7 +5330,7 @@
    "about": "Descubra o autêntico sabor da Madeira no nosso Mercadinho das Flores e Produtos Regionais durante a Festa da Flor 2027.Entre flores exuberantes, delicie-se com a doçaria regional, o bolo do caco, a sidra, a cerveja artesanal e a poncha com.",
    "free": false,
    "modified": "2026-09-01T10:15:02",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 14252,
@@ -5330,7 +5353,7 @@
    "about": "Construção simbólica do Muro da Esperança. Na manhã de sábado, as crianças são convidadas a depositar uma flor no “Muro da Esperança”, num apelo simbólico à Paz. Acompanhados pelos familiares, os petizes deslocam-se carregando a sua flor…",
    "free": false,
    "modified": "2026-10-15T14:02:06",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 8440,
@@ -5353,7 +5376,7 @@
    "about": "Nos dias 2 e 16 de maio, as ruas da baixa funchalense voltam a invadir-se de música, de cor e de suaves perfumes com o sumptuoso desfile de carros alegóricos que, harmoniosamente, conjugam múltiplas espécies florais com decorações repletas…",
    "free": false,
    "modified": "2026-08-31T16:36:47",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 23356,
@@ -5376,7 +5399,7 @@
    "about": "Na Placa Central da Avenida Arriaga ergue-se o “Muro da Solidariedade”- uma cerimónia simbólica, onde utentes de diversas instituições de solidariedade social se unem para construir um muro feito de flores. Esta iniciativa não só adiciona…",
    "free": false,
    "modified": "2026-06-01T11:14:24",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 8448,
@@ -5400,7 +5423,7 @@
    "about": "Os grupos participantes no cortejo alegórico da Festa da Flor ganham vida, exibindo trajes e coreografias deslumbrantes. Esta atuação é uma celebração efervescente das flores, da beleza e da alegria, envolvendo o público num ambiente…",
    "free": false,
    "modified": "2026-06-01T11:31:20",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 14268,
@@ -5424,7 +5447,7 @@
    "about": "Este evento pretende promover o sector da moda regional, envolvendo um número alargado de criadores sob a inspiração das flores, conferindo assim um toque de contemporaneidade e “glamour” a um dos maiores cartazes turísticos da Madeira…",
    "free": false,
    "modified": "2026-06-01T11:33:26",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 10524,
@@ -5457,7 +5480,7 @@
    "about": "Este ano, o Dia Internacional dos Museus, que se celebra no dia 18 de maio, numa alusão à relação que se pode criar entre o visitante de um determinado museu e as coleções expostas. Os museus são gratuitos neste dia, sendo possível.",
    "free": false,
    "modified": "2026-11-18T17:01:01",
-   "fetched": "2026-11-18"
+   "fetched": "2026-12-19"
   },
   {
    "id": 10367,
@@ -5480,7 +5503,7 @@
    "about": "Esta iniciativa, que decorre na Praça do Povo, entre os dias 28 e 30 de maio, é organizada pelo Clube de Automóveis Clássicos da Madeira com o propósito de mostrar e premiar os melhores e mais elegantes veículos antigos e.",
    "free": false,
    "modified": "2026-06-01T11:52:58",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 19827,
@@ -5503,7 +5526,7 @@
    "about": "O concurso “Vestir à Época” regressa nesta edição do Madeira Classic Car Revival 2027, com o objetivo de criar uma atmosfera histórica durante o evento que decorrerá na Praça do Povo. Este concurso terá lugar no dia 29 de maio,.",
    "free": false,
    "modified": "2026-06-01T12:03:42",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 4919,
@@ -5527,7 +5550,7 @@
    "about": "Já com 20 de anos de existência, este é o evento que abre as portas ao verão na Madeira. Todos os sábados do mês de junho, o desafio é procurar o lugar com melhor vista para a baía da cidade,.",
    "free": false,
    "modified": "2026-11-19T13:26:21",
-   "fetched": "2026-11-19"
+   "fetched": "2026-12-20"
   },
   {
    "id": 10714,
@@ -5551,7 +5574,7 @@
    "about": "A cidade de Machico recebe, entre os dias 4 e 6 de junho, o Mercado Quinhentista, um dos eventos culturais mais emblemáticos da região, que recria o período da descoberta do arquipélago e celebra as suas raízes históricas. Organizado pela.",
    "free": false,
    "modified": "2026-11-19T13:10:05",
-   "fetched": "2026-11-19"
+   "fetched": "2026-12-20"
   },
   {
    "id": 28465,
@@ -5578,7 +5601,7 @@
    "about": "Iniciativa de cinema documental dedicada à valorização do património natural, científico e paisagístico da Região Autónoma da Madeira. O projeto divulga obras de naturalistas e documentaristas que contribuíram para o estudo e conhecimento…",
    "free": false,
    "modified": "2026-06-29T14:26:51",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 15118,
@@ -5601,7 +5624,7 @@
    "about": "O Concurso Internacional de Fogo de Artifício da Madeira engloba a realização de três espetáculos piromusicais, que acontecem nos três primeiros sábados de junho e podem ser apreciados ao longo de toda a baía do Funchal, durante 20…",
    "free": false,
    "modified": "2026-06-29T14:15:52",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 15137,
@@ -5625,7 +5648,7 @@
    "about": "Esta é uma semana dedicada à criatividade e à educação artística, que transforma a cidade do Funchal num espaço de expressão cultural através da música, dança, canto, movimento, teatro, cinema e expressão plástica. A iniciativa é promovida…",
    "free": false,
    "modified": "2026-06-29T14:19:47",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 5855,
@@ -5648,7 +5671,7 @@
    "about": "Desde o ano 2000 que o Funchal Jazz Festival acolhe os maiores nomes do panorama musical nacional e tem recebido alguns dos maiores vultos do jazz mundial. No Jardim Municipal e no jardim do Parque de Santa Catarina, com a.",
    "free": false,
    "modified": "2026-10-02T09:22:10",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 25575,
@@ -5671,7 +5694,7 @@
    "about": "Entre os dias 9 a 18 de julho, a Madeira acolhe o Festival Gastronómico da Madeira – SAL, um evento gastronómico que celebra a cultura e o património gastronómico da Região, combinando tradição e inovação.Este festival constitui uma…",
    "free": false,
    "modified": "2026-08-14T10:25:45",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 11135,
@@ -5695,7 +5718,7 @@
    "about": "Com data marcada para 17 e 18 de julho, os jardins da Quinta Magnólia voltam, assim, a apresentar, além do seu encanto natural, todo o glamour e atmosfera única, naquele fim-de-semana, com a presença de automóveis, motas e bicicletas da.",
    "free": false,
    "modified": "2026-11-19T13:16:16",
-   "fetched": "2026-11-19"
+   "fetched": "2026-12-20"
   },
   {
    "id": 5897,
@@ -5724,7 +5747,7 @@
    "about": "Desde 1959 que o Rali da Madeira atrai muitos entusiastas do mundo automóvel à nossa Região. Ano após ano, a prova que seduz os nomes mais sonantes do panorama europeu e mundial do automobilismo tem consegui­do manter a qualidade e.",
    "free": false,
    "modified": "2026-10-06T10:14:12",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 25256,
@@ -5748,7 +5771,7 @@
    "about": "A Festa do Vinho da Madeira é sobretudo um acontecimento cultural e etnográfico.Esta festa presta homenagem a este sector que é, e sempre foi, de extrema importância para a Região, atraindo muitos turistas e locais aos diversos pontos onde…",
    "free": false,
    "modified": "2026-11-19T13:35:21",
-   "fetched": "2026-11-19"
+   "fetched": "2026-12-20"
   },
   {
    "id": 4930,
@@ -5772,7 +5795,7 @@
    "about": "Recordar os Descobrimentos é o principal mote que atrai, todos os anos, centenas de visitantes, que procuram assistir ao festival Colombo, no Porto Santo. Com a participação de alunos e professores das escolas locais, o festival começa com…",
    "free": false,
    "modified": "2026-09-23T09:55:50",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 28985,
@@ -5795,7 +5818,7 @@
    "about": "Nos dias 24 e 25 de setembro, o Porto Santo Golfe recebe a X edição do Torneio “Colombo’s Golf Trophy”, integrado no programa oficial do Festival Colombo, na ilha do Porto Santo. Num cenário único, entre a beleza natural da ilha e um campo…",
    "free": false,
    "modified": "2026-09-23T10:09:55",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 29707,
@@ -5822,7 +5845,7 @@
    "about": "A Madeira, enquanto destino turístico de excelência, associa-se às comemorações do Dia Mundial do Turismo, que se assinala no dia 27 de setembro. No âmbito das comemorações, estão previstas diversas atividades socioculturais e iniciativas…",
    "free": false,
    "modified": "2026-09-30T08:45:16",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   },
   {
    "id": 4932,
@@ -5844,7 +5867,7 @@
    "about": "O Festival da Natureza que tem por objetivo, promover a animação turística no âmbito da natureza incentivando a prática de atividades que permitem o contacto direto com o riquíssimo património natural do Destino Madeira, associando o…",
    "free": false,
    "modified": "2026-10-12T13:12:24",
-   "fetched": "2026-11-15"
+   "fetched": "2026-12-16"
   }
  ]
 }
