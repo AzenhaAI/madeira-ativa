@@ -543,7 +543,9 @@
               return (w > 0 ? '<li class="bn-walk">' + walkTxt(w) + ' → ' + esc(legStop(l.from)) + '</li>' : '') +
                 '<li>' + chip(l.line) + ' <b>' + hhmm2(l.dep, l.estDep) + '</b> ' + esc(legStop(l.from)) + ' → <b>' + hhmm2(l.arr, l.estArr) + '</b> ' + esc(legStop(l.to)) +
                 ' <span class="bn-soft">' + t('towards', 'sentido') + ' ' + esc(l.head || NET.lines[l.line].name) + '</span></li>' +
-                (l.walkAfter && l !== lastLeg ? '<li class="bn-walk">' + walkTxt(l.walkAfter) + ' → ' + esc(legStop(j.legs[i + 1].from)) + '</li>' : '');
+                (l.walkAfter && l !== lastLeg ? '<li class="bn-walk">' + walkTxt(l.walkAfter) + ' → ' + esc(legStop(j.legs[i + 1].from)) + '</li>' : '') +
+                // A long wait between two buses is said out loud, not left to be worked out.
+                (l !== lastLeg && j.legs[i + 1].dep - l.arr - (l.walkAfter || 0) >= 30 ? '<li class="bn-walk"><b>⏳ ' + t('Wait', 'Espera') + ' ' + dur(j.legs[i + 1].dep - l.arr - (l.walkAfter || 0)) + '</b></li>' : '');
             }).join('') + (endWalk > 0 ? '<li class="bn-walk">' + walkTxt(endWalk) + (destName ? ' → ' + esc(destName) : '') + '</li>' : '') + '</ol>' +
             (j.legs.some(function (l) { return l.estDep || l.estArr; }) ? '<div class="bn-soft">' + t('≈ estimated: the timetable prints no time for this stop.', '≈ estimado: o horário não indica hora para esta paragem.') + '</div>' : '') +
             '<button type="button" class="btn ghost bn-show" data-tt="' + n + '">' + t('Show on map', 'Ver no mapa') + '</button></div>';

@@ -700,7 +700,7 @@
       $('#list').innerHTML = list.map(function (n) {
         var d = MA.day(n.date);
         return '<a class="row wrap-text" href="' + esc(n.link) + '" target="_blank" rel="noopener"><div class="d"><b>' + d.d + '</b><span>' + d.m + '</span></div>' +
-          '<div class="t"><b>' + esc(title(n)) + '</b><span>' + esc(n.source) + '</span></div><div class="k">↗</div></a>';
+          '<div class="t"><b>' + esc(title(n)) + '</b><span>' + esc(n.source) + '</span>' + (pick(n, 'snippet', 'snippets') ? '<span class="ab">' + esc(pick(n, 'snippet', 'snippets')) + '</span>' : '') + '</div><div class="k">↗</div></a>';
       }).join('') || '<p class="empty">' + t('No news in this topic today.', 'Sem notícias neste tema hoje.') + '</p>';
     }
   }
