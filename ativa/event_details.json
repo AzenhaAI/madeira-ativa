@@ -1307,6 +1307,12 @@
   "time": "",
   "fetched": "2026-11-16"
  },
+ "https://eventsmadeira.com/evento/rali-da-madeira/": {
+  "about": "",
+  "price": "",
+  "time": "",
+  "fetched": "2026-12-24"
+ },
  "https://eventsmadeira.com/evento/semana-regional-das-artes/": {
   "about": "Esta é uma semana dedicada à criatividade e à educação artística, que transforma a cidade do Funchal num espaço de expressão cultural através da música, dança, canto, movimento, teatro, cinema e expressão plástica.",
   "price": "",
@@ -1318,6 +1324,12 @@
   "price": "",
   "time": "",
   "fetched": "2026-12-10"
+ },
+ "https://madeirainfo.com/events/madeira-carnival": {
+  "about": "Madeira / Events / Madeira Carnival Events Review Madeira Carnival: event in Madeira Carnaval da Madeira Madeira Carnival takes place 3 February 2027 to 14 February 2027 at Funchal, Madeira.",
+  "price": "Free",
+  "time": "",
+  "fetched": "2026-12-24"
  },
  "https://www.madeira-web.com/en/whats-on/madeira-events.html": {
   "about": "",
@@ -1450,5 +1462,11 @@
   "price": "",
   "time": "18:00",
   "fetched": "2026-11-01"
+ },
+ "https://www.visitportugal.com/pt-pt/node/525819": {
+  "about": "",
+  "price": "",
+  "time": "",
+  "fetched": "2026-12-24"
  }
 }
