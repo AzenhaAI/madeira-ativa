@@ -14,7 +14,7 @@
 <meta property="og:image" content="https://azenha.ai/ativa/og-card.png">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Madeira Ativa", "item": "https://azenha.ai/ativa/"}, {"@type": "ListItem", "position": 2, "name": "Levada trails", "item": "https://azenha.ai/ativa/levada"}, {"@type": "ListItem", "position": 3, "name": "Which Madeira trails can I reach by bus?", "item": "https://azenha.ai/ativa/trails/by-bus"}]}</script>
 <style>
-  :root{--bg:#F5F2EA;--accent:#1F4D32;--soft:#6B8763;--line:#DAD3C5;--ink:#15201A;--card:#fff}
+  :root{--bg:#F5F2EA;--accent:#1F4D32;--soft:#5F6F62;--line:#DAD3C5;--ink:#15201A;--card:#fff}
   @media (prefers-color-scheme:dark){html:not(.light){--bg:#141b16;--ink:#e7ded0;--accent:#8fbf9a;--soft:#93a892;--line:#2c352c;--card:#1b241d}}
   html.dark{--bg:#141b16;--ink:#e7ded0;--accent:#8fbf9a;--soft:#93a892;--line:#2c352c;--card:#1b241d}
   *{box-sizing:border-box}
@@ -59,7 +59,8 @@
   .ga-pwa{font:inherit;color:var(--accent);background:none;border:1px solid var(--line);border-radius:999px;padding:4px 10px;cursor:pointer}
   .near a{display:flex;justify-content:space-between;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:11px 13px;text-decoration:none;color:var(--ink)}
   .near a:hover{border-color:var(--accent)}
-  .near .m{color:var(--soft);font-size:13px;white-space:nowrap}
+  .near a>span:first-child{min-width:0;overflow-wrap:anywhere}
+  .near .m{color:var(--soft);font-size:13px;text-align:right;max-width:50%}
   .pn{display:flex;justify-content:space-between;gap:10px;margin:24px 0 0}
   .pn a{color:var(--accent);text-decoration:none;font-weight:600;font-size:14px;max-width:48%}
   .pn a:hover{text-decoration:underline}

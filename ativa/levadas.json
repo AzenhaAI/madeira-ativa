@@ -830,34 +830,34 @@
       "status": "open",
       "island": "Madeira",
       "distance_km": 1.5,
-      "ascent_m": 315,
-      "descent_m": 0,
+      "ascent_m": 0,
+      "descent_m": 315,
       "profile": [
-        977,
-        993,
-        993,
-        993,
-        998,
-        1066,
-        1096,
-        1138,
-        1174,
-        1233,
-        1282,
         1308,
-        1308
+        1308,
+        1282,
+        1233,
+        1174,
+        1138,
+        1096,
+        1066,
+        998,
+        993,
+        993,
+        993,
+        977
       ],
       "profile_breaks": [],
       "roundtrip": false,
       "from": "Louro da Gota",
       "to": "25 Fontes",
-      "fee": false,
-      "charge": "",
+      "fee": true,
+      "charge": "4.50 EUR",
       "marking": "yellow",
       "desc_en": "",
       "desc_pt": "",
-      "url_en": "",
-      "url_pt": "",
+      "url_en": "https://visitmadeira.com/en/what-to-do/nature-seekers/activities/hiking/pr-131-vereda-da-palha-carga/",
+      "url_pt": "https://visitmadeira.com/pt/o-que-fazer/exploradores-da-natureza/atividades/caminhadas/pr-131-vereda-da-palha-carga/",
       "center": [
         32.7693372,
         -17.1241922
@@ -892,6 +892,15 @@
         "demanding_pct": 2,
         "tunnels": 0,
         "tunnel_m": 0
+      },
+      "official": {
+        "distance": "1.8 km",
+        "duration": "45 minutes",
+        "start_end": "Louro da Gota (ER209) / 25 Fontes",
+        "altitude": "1328 m / 970m",
+        "duration_min": 45,
+        "alt_max": 1328,
+        "alt_min": 970
       }
     },
     {
@@ -1369,12 +1378,12 @@
       "from": "Moledo",
       "to": "Miradouro do Canhão",
       "fee": true,
-      "charge": "",
+      "charge": "4.50 EUR",
       "marking": "yellow",
       "desc_en": "",
       "desc_pt": "",
-      "url_en": "",
-      "url_pt": "",
+      "url_en": "https://visitmadeira.com/en/what-to-do/nature-seekers/activities/hiking/ps-pr-2-vereda-do-pico-do-castelo/",
+      "url_pt": "https://visitmadeira.com/pt/o-que-fazer/exploradores-da-natureza/atividades/caminhadas/ps-pr-2-vereda-do-pico-do-castelo/",
       "center": [
         33.085963,
         -16.320711
@@ -1397,6 +1406,16 @@
             "bus": null
           }
         ]
+      },
+      "official": {
+        "distance": "4.6 km",
+        "difficulty": "Easy",
+        "duration": "2:15 hours",
+        "start_end": "Moledo / Canhão Viewpoint",
+        "altitude": "435 m / 225 m",
+        "duration_min": 135,
+        "alt_max": 435,
+        "alt_min": 225
       }
     },
     {
@@ -1444,18 +1463,16 @@
       "desc_en": "",
       "desc_pt": "",
       "url_en": "https://visitmadeira.com/en/what-to-do/nature-seekers/activities/hiking/ps-pr-2-vereda-do-pico-do-castelo/",
-      "url_pt": "",
+      "url_pt": "https://visitmadeira.com/pt/o-que-fazer/exploradores-da-natureza/atividades/caminhadas/ps-pr-2-vereda-do-pico-do-castelo/",
       "center": [
         33.08392,
         -16.328973
       ],
       "official": {
-        "distance": "4.6 km",
+        "distance": "3.2 km",
         "difficulty": "Easy",
-        "duration": "2:15 hours",
         "start_end": "Moledo / Canhão Viewpoint",
         "altitude": "435 m / 225 m",
-        "duration_min": 135,
         "alt_max": 435,
         "alt_min": 225
       },
@@ -2210,7 +2227,7 @@
       "roundtrip": false,
       "from": "Pico do Areeiro",
       "to": "Ribeira das Cales",
-      "fee": true,
+      "fee": false,
       "charge": "",
       "marking": "yellow",
       "desc_en": "",
@@ -2627,7 +2644,7 @@
         -17.1315505
       ],
       "official": {
-        "distance": "1.5 km (3 km round trip)",
+        "distance": "3 km (6 km round trip)",
         "difficulty": "Easy",
         "duration": "2 hours",
         "start_end": "Rabaçal (E.R. 105) / Risco",
@@ -2935,12 +2952,12 @@
       "from": "Casa do Rabaçal",
       "to": "Pico Gordo (ER105)",
       "fee": true,
-      "charge": "",
+      "charge": "4.50 EUR",
       "marking": "yellow",
       "desc_en": "",
       "desc_pt": "",
-      "url_en": "",
-      "url_pt": "",
+      "url_en": "https://visitmadeira.com/en/what-to-do/nature-seekers/activities/hiking/pr-64-levada-velha-do-rabacal/",
+      "url_pt": "https://visitmadeira.com/pt/o-que-fazer/exploradores-da-natureza/atividades/caminhadas/pr-64-levada-velha-do-rabacal/",
       "center": [
         32.7686576,
         -17.1444446
@@ -2993,6 +3010,15 @@
         "demanding_pct": 0,
         "tunnels": 0,
         "tunnel_m": 0
+      },
+      "official": {
+        "distance": "5km",
+        "duration": "2 hours",
+        "start_end": "Pico Gordo (ER105) / Casa do Rabaçal",
+        "altitude": "1190m / 1038 metres",
+        "duration_min": 120,
+        "alt_max": 1190,
+        "alt_min": 1038
       }
     },
     {
@@ -3041,7 +3067,7 @@
       "desc_en": "",
       "desc_pt": "",
       "url_en": "https://visitmadeira.com/en/what-to-do/nature-seekers/activities/hiking/pr-65-vereda-do-pico-fernandes/",
-      "url_pt": "",
+      "url_pt": "https://visitmadeira.com/pt/o-que-fazer/exploradores-da-natureza/atividades/caminhadas/pr-65-vereda-do-pico-fernandes/",
       "center": [
         32.7604664,
         -17.1149562
@@ -3126,13 +3152,13 @@
       "roundtrip": false,
       "from": "Est. Dr. Roberto Monteiro (ER 211)",
       "to": "Casa do Rabaçal",
-      "fee": false,
-      "charge": "",
+      "fee": true,
+      "charge": "4.50 EUR",
       "marking": "yellow",
       "desc_en": "",
       "desc_pt": "",
-      "url_en": "https://ifcn.madeira.gov.pt/images/FotosArtigos/ActivNatureza/PercPedRecom/paineis/pr6.6.jpg",
-      "url_pt": "https://ifcn.madeira.gov.pt/images/FotosArtigos/ActivNatureza/PercPedRecom/paineis/pr6.6.jpg",
+      "url_en": "https://visitmadeira.com/en/what-to-do/nature-seekers/activities/hiking/pr-66-vereda-do-tunel-do-cavalo/",
+      "url_pt": "https://visitmadeira.com/pt/o-que-fazer/exploradores-da-natureza/atividades/caminhadas/pr-66-vereda-do-tunel-do-cavalo/",
       "center": [
         32.755878,
         -17.1423732
@@ -3179,6 +3205,15 @@
         "demanding_pct": 0,
         "tunnels": 1,
         "tunnel_m": 807
+      },
+      "official": {
+        "distance": "2.3 km",
+        "duration": "45 minutes",
+        "start_end": "Estrada Roberto Monteiro (Caldeira leisure area) / Casa do Rabaçal",
+        "altitude": "1055 m / 988 m",
+        "duration_min": 45,
+        "alt_max": 1055,
+        "alt_min": 988
       }
     },
     {
@@ -3211,7 +3246,7 @@
       "from": "Rabaçal (ER105)",
       "to": "PR 6.6 (Tunel)",
       "fee": true,
-      "charge": "",
+      "charge": "4.50 EUR",
       "marking": "yellow",
       "desc_en": "",
       "desc_pt": "",
@@ -3291,12 +3326,12 @@
       "from": "",
       "to": "",
       "fee": true,
-      "charge": "",
+      "charge": "4.50 EUR",
       "marking": "yellow",
       "desc_en": "",
       "desc_pt": "",
-      "url_en": "",
-      "url_pt": "",
+      "url_en": "https://visitmadeira.com/en/what-to-do/nature-seekers/activities/hiking/pr-68-levada-do-paul-ii-um-caminho-para-todos/",
+      "url_pt": "https://visitmadeira.com/pt/o-que-fazer/exploradores-da-natureza/atividades/caminhadas/pr-68-levada-do-paul-ii-um-caminho-para-todos/",
       "center": [
         32.750833,
         -17.1293331
@@ -3343,6 +3378,15 @@
         "demanding_pct": 0,
         "tunnels": 0,
         "tunnel_m": 0
+      },
+      "official": {
+        "distance": "1.2 km",
+        "duration": "30 minutes",
+        "start_end": "Rabaçal (ER105)/ Estrada do Rochão",
+        "altitude": "1280 m / 1279 m",
+        "duration_min": 30,
+        "alt_max": 1280,
+        "alt_min": 1279
       }
     },
     {
@@ -3938,7 +3982,7 @@
       "desc_en": "The thematic \"A walk for all\" offers people with physical disabilities the possibility to enjoy direct contact with nature and in particular with pedestrianism.",
       "desc_pt": "",
       "url_en": "https://visitmadeira.com/en/what-to-do/nature-seekers/activities/hiking/pr-91-levada-do-caldeirao-verde-um-caminho-para-todos/",
-      "url_pt": "https://visitmadeira.com/pt/o-que-fazer/exploradores-da-natureza/atividades/caminhadas/queimadas/",
+      "url_pt": "https://visitmadeira.com/pt/o-que-fazer/exploradores-da-natureza/atividades/caminhadas/pr-91-levada-do-caldeirao-verde-um-caminho-para-todos/",
       "center": [
         32.7813521,
         -16.902472
@@ -4045,13 +4089,13 @@
       "desc_en": "",
       "desc_pt": "",
       "url_en": "https://visitmadeira.com/en/what-to-do/nature-seekers/activities/hiking/ps-pr-1-vereda-do-pico-branco-e-terra-cha/",
-      "url_pt": "https://www.visitmadeira.pt/pt-pt/o-que-fazer/atividades/pesquisa/ps-pr1-vereda-do-pico-branco-e-terra-cha--1",
+      "url_pt": "https://visitmadeira.com/pt/o-que-fazer/exploradores-da-natureza/atividades/caminhadas/ps-pr-1-vereda-do-pico-branco-e-terra-cha/",
       "center": [
         33.0946277,
         -16.3107595
       ],
       "official": {
-        "distance": "2.7 km",
+        "distance": "2.7 km (5.4 km round trip)",
         "difficulty": "Moderate",
         "duration": "1:30 hours",
         "start_end": "ER 120 / Terra Chã",
@@ -8020,12 +8064,12 @@
       "from": "Bica da Cana",
       "to": "ER 105",
       "fee": true,
-      "charge": "",
+      "charge": "4.50 EUR",
       "marking": "yellow",
       "desc_en": "",
       "desc_pt": "",
-      "url_en": "",
-      "url_pt": "",
+      "url_en": "https://visitmadeira.com/en/what-to-do/nature-seekers/activities/hiking/pr-27-glaciar-de-planalto/",
+      "url_pt": "https://visitmadeira.com/pt/o-que-fazer/exploradores-da-natureza/atividades/caminhadas/pr-27-glaciar-de-planalto/",
       "center": [
         32.7451857,
         -17.0674214
@@ -8066,6 +8110,15 @@
         "demanding_pct": 0,
         "tunnels": 0,
         "tunnel_m": 0
+      },
+      "official": {
+        "distance": "4.6 km (VW)",
+        "duration": "1:30 hours",
+        "start_end": "Bica da Cana / ER105",
+        "altitude": "1588 m / 1457 m",
+        "duration_min": 90,
+        "alt_max": 1588,
+        "alt_min": 1457
       }
     },
     {
@@ -8151,12 +8204,12 @@
       "from": "Fanal (ER 209)",
       "to": "Lombo do Atouguia",
       "fee": true,
-      "charge": "",
+      "charge": "4.50 EUR",
       "marking": "yellow",
       "desc_en": "",
       "desc_pt": "",
-      "url_en": "https://ifcn.madeira.gov.pt/images/FotosArtigos/ActivNatureza/PercPedRecom/paineis/pr28.jpg",
-      "url_pt": "https://ifcn.madeira.gov.pt/images/FotosArtigos/ActivNatureza/PercPedRecom/paineis/pr28.jpg",
+      "url_en": "https://visitmadeira.com/en/what-to-do/nature-seekers/activities/hiking/pr-28-levada-da-rocha-vermelha/",
+      "url_pt": "https://visitmadeira.com/pt/o-que-fazer/exploradores-da-natureza/atividades/caminhadas/pr-28-levada-da-rocha-vermelha/",
       "center": [
         32.7760895,
         -17.1388993
@@ -8197,6 +8250,15 @@
         "demanding_pct": 0,
         "tunnels": 1,
         "tunnel_m": 1660
+      },
+      "official": {
+        "distance": "10.8 km",
+        "duration": "4 hours",
+        "start_end": "Fanal (ER209) / Casa dos Guardas de Canal",
+        "altitude": "1297m / 837m",
+        "duration_min": 240,
+        "alt_max": 1297,
+        "alt_min": 837
       }
     },
     {
@@ -12617,7 +12679,7 @@
       "roundtrip": false,
       "from": "Poço da Neve",
       "to": "Casa do Barreiro",
-      "fee": true,
+      "fee": false,
       "charge": "",
       "marking": "yellow",
       "desc_en": "",
