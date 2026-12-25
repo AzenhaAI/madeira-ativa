@@ -15,6 +15,7 @@
     concert: ['Concerts', 'Concertos'], festival: ['Festivals', 'Festivais'], arraial: ['Arraiais', 'Arraiais'], theatre: ['Theatre', 'Teatro'],
     exhibition: ['Exhibitions', 'Exposições'], cinema: ['Cinema', 'Cinema'], dance: ['Dance', 'Dança'], folklore: ['Folklore', 'Folclore'],
     family: ['Family', 'Família'], workshop: ['Workshops', 'Oficinas'], religious: ['Religious', 'Religioso'], talk: ['Talks', 'Palestras'],
+    market: ['Markets', 'Mercados'], food: ['Food & wine', 'Gastronomia'], show: ['Shows', 'Espetáculos'], sport: ['Sport', 'Desporto'], culture: ['Culture', 'Cultura'],
   };
   function kindOf(e) { return e.event_type === 'orienteering' ? 'orienteering' : e.mode; }
   // A culture event shows what it is (Concert, Exhibition…), not just "Festa";
@@ -22,7 +23,7 @@
   var CAT1 = { concert: ['Concert', 'Concerto'], festival: ['Festival', 'Festival'], arraial: ['Arraial', 'Arraial'], theatre: ['Theatre', 'Teatro'],
     exhibition: ['Exhibition', 'Exposição'], cinema: ['Cinema', 'Cinema'], dance: ['Dance', 'Dança'], folklore: ['Folklore', 'Folclore'],
     family: ['Family', 'Família'], workshop: ['Workshop', 'Oficina'], religious: ['Religious', 'Religioso'], talk: ['Talk', 'Palestra'],
-    market: ['Market', 'Mercado'], show: ['Show', 'Espetáculo'], sport: ['Sport', 'Desporto'], culture: ['Culture', 'Cultura'] };
+    market: ['Market', 'Mercado'], food: ['Food & wine', 'Gastronomia'], show: ['Show', 'Espetáculo'], sport: ['Sport', 'Desporto'], culture: ['Culture', 'Cultura'] };
   function kindLabel(e) {
     if (e.mode === 'festivals' && CAT1[e.category]) return t(CAT1[e.category][0], CAT1[e.category][1]);
     var k = KINDS[kindOf(e)]; return k ? t(k[0], k[1]) : '';
@@ -66,18 +67,32 @@
     return '<span class="' + cls + '">' + esc(txt) + '</span>';
   }
   function fmt(s) { var a = arguments; return s.replace(/\{(\d)\}/g, function (_, i) { return a[+i + 1]; }); }
+  // A run under way: the feed dates it the day it was built and gives its first
+  // day as "since".
+  function began(e) { return !!e.since && e.since < e.date; }
+  // A run shown on a later day of it.
+  function onDay(e, iso) { return Object.assign({}, e, { date: iso, since: e.since || e.date }); }
+  // "10 Jan", with the year where the reader would take another one: the
+  // Waterline sculptures have stood since June 2023 and stay until June 2028.
+  function dayFar(iso) {
+    var d = MA.day(iso), far = Math.abs(Date.parse(iso) - Date.parse(MA.today())) > 330 * 864e5;
+    return d.d + ' ' + d.m + (far ? ' ' + iso.slice(0, 4) : '');
+  }
+  function runDays(e) { return dayFar(e.since) + ' – ' + dayFar(e.date_end); }
+  function untilText(e) { return e.date_end && e.date_end > e.date ? fmt(t('until {0}', 'até {0}'), dayFar(e.date_end)) : ''; }
   // Time, or "until 30 Nov" for a run with no start time; place; price, or an
   // honest "price not listed" on a cultural event (Kirill, 24.10.2026: it
   // was not clear when, where and whether it is free).
   function evMeta(e) {
     var price = /^(free|grátis|gratuito|entrada livre)$/i.test(e.price || '') ? t('Free', 'Grátis') : e.price;
     if (!price && e.mode === 'festivals') price = t('Price not listed', 'Preço não indicado');
-    var when = e.time;
-    if (!when && e.date_end && e.date_end > e.date) { var u = MA.day(e.date_end); when = fmt(t('until {0} {1}', 'até {0} {1}'), u.d, u.m); }
+    var when = began(e) ? [runDays(e), e.time].filter(Boolean).join(' · ') : e.time || untilText(e);
     if (soldOut(e)) price = t('Sold out', 'Esgotado') + (price ? ' (' + price + ')' : '');
     // Price before the place: a long venue is cut at the end, the price is not.
     return [when, price, e.location].filter(Boolean).join(' · ');
   }
+  // The line under a name: the weekday goes where the row is about one day.
+  function rowMeta(e) { return [began(e) ? '' : MA.day(e.date).w, evMeta(e)].filter(Boolean).join(' · '); }
   function soldOut(e) { return /esgotad|sold out/i.test(e.about || ''); }
   // Descriptions in the reader's language (scripts/translate_event_about.py);
   // one not translated yet stays as the organiser wrote it.
@@ -111,6 +126,7 @@
   var EVS = {}, sheet = null;
   var GENERIC = /\.pdf(\?|$)|\/calendario|\/calendar|\/eventos\/?$|fpacompeticoes\.pt\/?$|visitmadeira\.com\/[a-z]{2}(\/[a-z-]+)?\/?$/i;
   function longDate(iso) { var d = MA.day(iso); return d.w + ', ' + d.d + ' ' + d.m + ' ' + iso.slice(0, 4); }
+  function whenText(e) { return [began(e) ? runDays(e) : longDate(e.date), e.time, began(e) ? '' : untilText(e)].filter(Boolean).join(' · '); }
   function openEvent(e) {
     if (!sheet) {
       sheet = document.createElement('dialog'); sheet.className = 'sheet';
@@ -134,14 +150,14 @@
   }
   MA.onLang(function () { if (sheet && sheet.open) paintSheet(); });
   function paintSheet() {
-    var e = sheet._e, r = e.registration, until = e.date_end && e.date_end > e.date ? MA.day(e.date_end) : null;
+    var e = sheet._e, r = e.registration;
     var own = aboutText(e), moved = own !== (e.about || '');
     var price = /^(free|grátis|gratuito|entrada livre)$/i.test(e.price || '') ? t('Free', 'Grátis') : e.price || (e.mode === 'festivals' ? t('Price not listed', 'Preço não indicado') : '');
     var line = function (ico, x) { return x ? '<p class="sh-l"><span aria-hidden="true">' + ico + '</span><span>' + x + '</span></p>' : ''; };
     var gen = GENERIC.test(e.url || '');
     sheet.setAttribute('aria-label', e.name);
     sheet.innerHTML = '<div class="sh-h"><b>' + esc(e.name) + '</b>' + star(evKey(e)) + '<button type="button" class="icon-btn" data-x aria-label="' + esc(t('Close', 'Fechar')) + '">✕</button></div>' +
-      line('🗓', esc(longDate(e.date) + (e.time ? ' · ' + e.time : '') + (until ? ' · ' + fmt(t('until {0} {1}', 'até {0} {1}'), until.d, until.m) : ''))) +
+      line('🗓', esc(whenText(e))) +
       line('📍', e.location ? '<a href="https://www.openstreetmap.org/search?query=' + encodeURIComponent(e.location + (/madeira|porto santo/i.test(e.location) ? '' : ', Madeira')) + '" target="_blank" rel="noopener">' + esc(e.location) + '</a>' : '') +
       line('💶', esc(soldOut(e) ? t('Sold out', 'Esgotado') + (price ? ' · ' + price : '') : price)) + line('🏷', esc(kindLabel(e))) +
       (e.about ? '<p class="sh-a">' + esc(sheet._orig ? e.about : own) + '</p>' + (moved ? '<p class="sub"><button type="button" class="linkish" data-orig>' + (sheet._orig ? t('Show the translation', 'Ver a tradução') : t('Translated automatically · show the original', 'Tradução automática · ver o original')) + '</button></p>' : '') : '') +
@@ -177,7 +193,7 @@
   }
   function share(e, btn) {
     var url = e.url || 'https://azenha.ai/ativa/events?p=year&q=' + encodeURIComponent(e.name);
-    var text = [e.name, longDate(e.date) + (e.time ? ' · ' + e.time : '') + (e.location ? ' · ' + e.location : '')].join('\n');
+    var text = [e.name, whenText(e) + (e.location ? ' · ' + e.location : '')].join('\n');
     if (navigator.share) { navigator.share({ title: e.name, text: text, url: url }).catch(function () {}); return; }
     if (navigator.clipboard) navigator.clipboard.writeText(text + '\n' + url).then(function () { btn.textContent = t('Copied', 'Copiado'); });
   }
@@ -191,12 +207,11 @@
 
   function eventRow(e) {
     var d = MA.day(e.date), key = evKey(e);
-    var meta = evMeta(e);
     EVS[key] = e;
     // Some organisers give no page: such a row only opens the card.
     return '<div class="rw">' + (e.url ? '<a class="row ev" data-ev="' + esc(key) + '" href="' + esc(e.url) + '" target="_blank" rel="noopener">' : '<div class="row ev" role="button" tabindex="0" data-ev="' + esc(key) + '">') +
       '<div class="d"><b>' + d.d + '</b><span>' + d.m + '</span></div>' +
-      '<div class="t"><b>' + esc(e.name) + '</b><span>' + esc(d.w + (meta ? ' · ' + meta : '')) + '</span>' + aboutLine(e) + regLine(e) + '</div>' +
+      '<div class="t"><b>' + esc(e.name) + '</b><span>' + esc(rowMeta(e)) + '</span>' + aboutLine(e) + regLine(e) + '</div>' +
       '<div class="k">' + esc(kindLabel(e)) + '</div>' + (e.url ? '</a>' : '</div>') + star(key) + '</div>';
   }
   function trailRow(l, extra) {
@@ -220,21 +235,23 @@
   }
   // The feed dates a running exhibition or festival to the day it was built,
   // so a feed built yesterday still says yesterday. Keep such an event, as
-  // today's, until its last day — the app does the same (fetchEvents).
+  // today's, until its last day — the app does the same (fetchEvents). Its hour
+  // goes, as in the feed: it was the opening's.
   function upcoming(list) {
     var today = MA.today();
     return list.map(function (e) {
-      if (e.date < today && (e.date_end || '') >= today) { var c = Object.assign({}, e); c.date = today; return c; }
-      return e;
+      return e.date < today && (e.date_end || '') >= today ? Object.assign(onDay(e, today), { time: '' }) : e;
     }).filter(function (e) { return e.date >= today; }).sort(byTime);
   }
-  // Within a day, timed events first: an exhibition running for weeks goes
-  // below the concert a reader can plan tonight around (the app's order).
+  // Within a day by the hour, then the rows with no hour, and last what has been
+  // on since an earlier day, the soonest to end first (the app's order): on 31
+  // December the markets that run for weeks stood among that night's concerts.
   function byTime(a, b) {
-    var x = a.date + (a.time || '~'), y = b.date + (b.time || '~');
+    var key = function (e) { return e.date + (began(e) ? '~~' + e.date_end : e.time ? e.time.padStart(5, '0') : '~'); };
+    var x = key(a), y = key(b);
     return x < y ? -1 : x > y ? 1 : 0;
   }
-  function running(e) { return (e.date_end || '') > e.date; }
+  function running(e) { return began(e) || (e.date_end || '') > e.date; }
   // Still worth going to: not a timed event that began over two hours ago
   // today. Runs of several days stay, their time is opening hours.
   function eventAhead(e) {
@@ -534,7 +551,9 @@
       E = E.filter(eventAhead);
       var sport = E.filter(function (e) { return e.mode !== 'festivals'; }).slice(0, 2);
       var fest = E.filter(function (e) { return e.mode === 'festivals'; });
-      var mix = fest.filter(function (e) { return !running(e); }).slice(0, 5 - sport.length).concat(fest.filter(running).slice(0, 1));
+      // That one thing is a festival or a market before a course or an exhibition.
+      var runs = fest.filter(running), draw = runs.filter(function (e) { return /^(festival|market|arraial)$/.test(e.category || ''); });
+      var mix = fest.filter(function (e) { return !running(e); }).slice(0, 5 - sport.length).concat(draw.concat(runs).slice(0, 1));
       fest.forEach(function (e) { if (mix.length < 6 - sport.length && mix.indexOf(e) < 0) mix.push(e); });
       E = sport.concat(mix).sort(byTime);
       $('#events').innerHTML = E.slice(0, 6).map(eventRow).join('') || '<p class="empty">' + t('Nothing in the calendar yet.', 'Ainda nada no calendário.') + '</p>';
@@ -589,9 +608,12 @@
     function strip() {
       var el = $('#days'), today = MA.today(), has = {}, out = '', at = el.scrollLeft;
       E.forEach(function (e) { if (hit(e)) has[e.date] = 1; });
+      // A narrowed list marks every day of a run: the starred market is there on
+      // the 28th too. All of them would mark each day until June.
+      var runs = favs || (kind === 'festivals' && sub) ? E.filter(function (e) { return hit(e) && (e.date_end || '') > e.date; }) : [];
       for (var i = 0; i < 120; i++) {
         var iso = MA.addDays(today, i), d = MA.day(iso), we = /^[06]$/.test(new Date(iso + 'T00:00:00Z').getUTCDay());
-        out += '<button type="button" class="dy' + (iso === day ? ' on' : '') + (we ? ' we' : '') + (has[iso] ? ' has' : '') + '" aria-pressed="' + (iso === day) + '" aria-label="' + esc(longDate(iso)) + '" data-d="' + iso + '"><span>' + esc(d.d === 1 ? d.m : d.w) + '</span><b>' + d.d + '</b><i></i></button>';
+        out += '<button type="button" class="dy' + (iso === day ? ' on' : '') + (we ? ' we' : '') + (has[iso] || runs.some(function (e) { return e.date < iso && e.date_end >= iso; }) ? ' has' : '') + '" aria-pressed="' + (iso === day) + '" aria-label="' + esc(longDate(iso)) + '" data-d="' + iso + '"><span>' + esc(d.d === 1 ? d.m : d.w) + '</span><b>' + d.d + '</b><i></i></button>';
       }
       refocus(el, 'data-d', function () { el.innerHTML = out; });
       var on = el.querySelector('.on');
@@ -620,7 +642,7 @@
       // A run that began before the period but is still on belongs to it, dated
       // to the period's first day: an exhibition is there on Saturday too.
       var list = E.filter(hit).map(function (e) {
-        return e.date < r[0] && (e.date_end || '') >= r[0] ? Object.assign({}, e, { date: r[0] }) : e;
+        return e.date < r[0] && (e.date_end || '') >= r[0] ? onDay(e, r[0]) : e;
       }).filter(function (e) { return e.date >= r[0] && e.date <= r[1]; }).sort(byTime);
       var later = day ? 0 : E.filter(function (e) { return e.date > r[1] && hit(e); }).length;
       $('#count').textContent = MA.n(list.length, 'events', 'eventos') + (later ? ' · ' + later + ' ' + t('later', 'mais tarde') : '');
@@ -888,10 +910,10 @@
       chips($('#cats'), items, cat, function (v) { cat = v; paint(); });
       var list = E.filter(function (e) { var c = CATS[e.category] ? e.category : 'other'; return cat === 'all' || c === cat; }).slice(0, 120);
       $('#list').innerHTML = list.map(function (e) {
-        var d = MA.day(e.date), meta = evMeta(e);
+        var d = MA.day(e.date);
         var c = CATS[e.category];
         return '<a class="row" href="' + esc(e.url || '#') + '"' + (e.url ? ' target="_blank" rel="noopener"' : '') + '><div class="d"><b>' + d.d + '</b><span>' + d.m + '</span></div>' +
-          '<div class="t"><b>' + esc(e.name) + '</b><span>' + esc(d.w + (meta ? ' · ' + meta : '')) + '</span>' + aboutLine(e) + regLine(e) + '</div><div class="k">' + esc(c ? t(c[0], c[1]) : '') + '</div></a>';
+          '<div class="t"><b>' + esc(e.name) + '</b><span>' + esc(rowMeta(e)) + '</span>' + aboutLine(e) + regLine(e) + '</div><div class="k">' + esc(c ? t(c[0], c[1]) : '') + '</div></a>';
       }).join('') || '<p class="empty">' + t('Nothing in this category.', 'Nada nesta categoria.') + '</p>';
     }
   }

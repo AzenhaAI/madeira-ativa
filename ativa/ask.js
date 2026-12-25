@@ -126,6 +126,11 @@
   }
   function addDays(iso, n) { var d = new Date(iso + 'T00:00:00Z'); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); }
   function dayLabel(iso) { var d = new Date(iso + 'T00:00:00Z'); return DAYS[ru ? 'ru' : de ? 'de' : lang][d.getUTCDay()] + ' ' + d.getUTCDate(); }
+  // "10 Jan", with the year for a day about a year away or more.
+  function lastDay(iso) {
+    var far = Date.parse(iso) - Date.now() > 330 * 864e5;
+    return new Date(iso + 'T12:00:00Z').toLocaleDateString(tri('en-GB', 'pt-PT', 'de-DE', 'ru-RU'), { day: 'numeric', month: 'short', year: far ? 'numeric' : undefined, timeZone: 'UTC' });
+  }
   function emo(c) { return c >= 95 ? '⛈' : c >= 80 ? '🌧' : c >= 61 ? '🌧' : c >= 51 ? '🌦' : c >= 45 ? '🌫' : c === 3 ? '☁️' : c >= 1 ? '🌤' : '☀️'; }
 
   function load(name, url) {
@@ -378,10 +383,13 @@
         var end = e.date_end || e.date;
         return end >= from && e.date <= to && (!want || want.indexOf(e.mode) >= 0 || want.indexOf(e.event_type) >= 0);
       }).map(function (e) {
-        // On since before the days asked about: dated to the first of them,
-        // and after what starts then.
-        return e.date < from ? Object.assign({}, e, { date: from, time: '', on: 1 }) : e;
-      }).sort(function (a, b) { return (a.on || 0) - (b.on || 0) || (a.date + (a.time || '')).localeCompare(b.date + (b.time || '')); });
+        // On since before the days asked about ("since": the feed itself dates
+        // such a run the day it was built): after what starts then.
+        return e.date < from || e.since ? Object.assign({}, e, { date: from, time: '', on: 1 }) : e;
+      }).sort(function (a, b) {
+        var key = function (e) { return e.on ? '~' + e.date_end : e.date + (e.time || '~'); };
+        return key(a) < key(b) ? -1 : key(a) > key(b) ? 1 : 0;
+      });
       if (!list.length) return '<p class="a-sum">' + t('noEvents') + '</p><p class="a-links"><a href="/ativa/">' + t('allEvents') + ' →</a></p>';
       var shown = list.slice(0, 8);
       var html = '<p class="a-sum">' + list.length + ' ' + (list.length === 1 ? tri('event', 'evento', 'Event', 'событие') :
@@ -390,7 +398,7 @@
       shown.forEach(function (e) {
         var name = String(e.name || '').replace(/^"([^"]*)"$/, '$1');
         html += '<li>' + (e.url ? '<a href="' + esc(e.url) + '" target="_blank" rel="noopener"><b>' + esc(name) + '</b></a>' : '<b>' + esc(name) + '</b>') +
-          '<span>' + dayLabel(e.date) + (e.time ? ', ' + esc(e.time) : '') + (e.location ? ' · ' + esc(e.location) : '') +
+          '<span>' + (e.on ? tri('until', 'até', 'bis', 'до') + ' ' + lastDay(e.date_end) : dayLabel(e.date)) + (e.time ? ', ' + esc(e.time) : '') + (e.location ? ' · ' + esc(e.location) : '') +
           (e.price ? ' · ' + esc(e.price === 'Free' ? tri('Free', 'Grátis', 'Kostenlos', 'Бесплатно') : e.price) : '') + '</span></li>';
       });
       html += '</ul>';

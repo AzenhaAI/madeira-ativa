@@ -900,7 +900,8 @@ function estimateKm(pts) {
   }
   function whenLabel(e) {
     const t0 = today();
-    if (e.date < t0) return T('until') + ' ' + dayLabel(e.date_end);
+    // On since an earlier day: the feed dates it the day it was built.
+    if (e.date < t0 || e.since) return T('until') + ' ' + dayLabel(e.date_end || e.date);
     return (e.date === t0 ? T('today') + ' · ' : '') + dayLabel(e.date) + (e.time ? ' · ' + e.time : '');
   }
 

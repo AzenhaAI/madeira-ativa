@@ -66,7 +66,8 @@
     var root = lang === 'en' ? '/ativa/' : '/ativa/' + lang + '/';
     box.innerHTML = '<h2>' + L('Events nearby', 'Eventos perto', 'Veranstaltungen in der Nähe', 'События рядом') + '</h2><ul class="near">' +
       list.map(function (e) {
-        var when = e.date < today && e.date_end ? L('until ', 'até ', 'bis ', 'до ') + day(e.date_end) : day(e.date);
+        // On since an earlier day: the feed dates it the day it was built.
+        var when = (e.date < today || e.since) && e.date_end ? L('until ', 'até ', 'bis ', 'до ') + day(e.date_end) : day(e.date);
         return '<li><a href="' + root + 'events"><span>' + esc(e.name.replace(/^"|"$/g, '')) + '</span><span class="m">' + esc(when) + ' · ' +
           esc(String(e.location).split(',')[0]) + '</span></a></li>';
       }).join('') + '</ul>';

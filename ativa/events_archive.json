@@ -1,7 +1,7 @@
 {
   "note": "Past events — preserved so history is never lost on rebuild",
-  "generated_at": "2026-12-24",
-  "count": 4942,
+  "generated_at": "2026-12-25",
+  "count": 4956,
   "events": [
     {
       "mode": "trail",
@@ -49070,6 +49070,133 @@
       "category": "exhibition",
       "date_end": "2027-02-28",
       "about": "No dia 5 de novembro, a Torre do Capitão - Núcleo Histórico e Museológico de Santo Amaro, acolhe a abertura da exposição itinerante “Che Cosa Sono le Nuvole?”, do artista plástico madeirense Nuno Henrique Este projeto integra o ciclo…"
+    },
+    {
+      "mode": "festivals",
+      "name": "A Lapinha Caseiro Nativity Scenes",
+      "date": "2026-12-24",
+      "location": "Ribeira Brava",
+      "url": "https://t.me/festas_madeira/2945",
+      "event_type": "festival",
+      "category": "exhibition"
+    },
+    {
+      "mode": "festivals",
+      "name": "Arraial · Faial",
+      "date": "2026-12-24",
+      "location": "Faial",
+      "url": "https://t.me/festas_madeira/2887",
+      "event_type": "festival",
+      "category": "arraial"
+    },
+    {
+      "mode": "festivals",
+      "name": "Arraial · São Martinho",
+      "date": "2026-12-24",
+      "location": "São Martinho",
+      "url": "https://t.me/festas_madeira/2906",
+      "event_type": "festival",
+      "category": "arraial"
+    },
+    {
+      "mode": "festivals",
+      "name": "Arraial · São Pedro",
+      "date": "2026-12-24",
+      "location": "São Pedro",
+      "url": "https://t.me/festas_madeira/2973",
+      "event_type": "festival",
+      "category": "arraial"
+    },
+    {
+      "mode": "festivals",
+      "name": "Festival · Ribeira Brava",
+      "date": "2026-12-24",
+      "location": "Ribeira Brava",
+      "url": "https://t.me/festas_madeira/2965",
+      "event_type": "festival",
+      "category": "festival"
+    },
+    {
+      "mode": "festivals",
+      "name": "Festival · Sé",
+      "date": "2026-12-24",
+      "location": "Sé",
+      "url": "https://t.me/festas_madeira/2978",
+      "event_type": "festival",
+      "category": "festival"
+    },
+    {
+      "mode": "festivals",
+      "name": "Intenções e Colaboradores das MISSAS DO PARTO",
+      "date": "2026-12-24",
+      "location": "Santa Maria Maior",
+      "url": "https://t.me/festas_madeira/2867",
+      "event_type": "festival",
+      "category": "religious"
+    },
+    {
+      "mode": "festivals",
+      "name": "LARGO PADRE LOMELINO",
+      "date": "2026-12-24",
+      "location": "Feirasegastronomia",
+      "url": "https://t.me/festas_madeira/2862",
+      "event_type": "festival",
+      "category": "arraial"
+    },
+    {
+      "mode": "festivals",
+      "name": "Neste Natal, unimo-nos em oração à Mãe que nos traz Jesus!",
+      "date": "2026-12-24",
+      "location": "Machico",
+      "url": "https://t.me/festas_madeira/2871",
+      "event_type": "festival",
+      "category": "arraial"
+    },
+    {
+      "mode": "festivals",
+      "name": "Religioso · Feirasegastronomia",
+      "date": "2026-12-24",
+      "location": "Feirasegastronomia",
+      "url": "https://t.me/festas_madeira/2861",
+      "event_type": "festival"
+    },
+    {
+      "mode": "festivals",
+      "name": "Religioso · Ponta Delgada",
+      "date": "2026-12-24",
+      "location": "Ponta Delgada",
+      "url": "https://t.me/festas_madeira/2869",
+      "event_type": "festival",
+      "category": "religious"
+    },
+    {
+      "mode": "festivals",
+      "name": "Ribeira no parto",
+      "date": "2026-12-24",
+      "location": "Ribeira Brava",
+      "url": "https://t.me/festas_madeira/2974",
+      "event_type": "festival",
+      "category": "arraial"
+    },
+    {
+      "mode": "festivals",
+      "name": "Rocky Shore Melodies Live at Beanup",
+      "date": "2026-12-24",
+      "location": "Beanup Specialty Coffee & Brunch, Funchal",
+      "url": "",
+      "event_type": "festival",
+      "time": "20:00",
+      "organizer": "Beanup Specialty Coffee - Brunch - Dinner",
+      "category": "concert"
+    },
+    {
+      "mode": "festivals",
+      "name": "São Vicente; Seixal; Ribeira da Janela",
+      "date": "2026-12-24",
+      "location": "São Vicente",
+      "url": "https://t.me/festas_madeira/2983",
+      "event_type": "festival",
+      "category": "religious"
     }
   ]
 }
