@@ -45,6 +45,7 @@
     carParksBoth: { en: 'car parks at both ends', pt: 'parques nos dois extremos' , de: 'Parkplätze an beiden Enden', ru: 'парковки на обоих концах' },
     and:       { en: 'and', pt: 'e' , de: 'und', ru: 'и' },
     away:      { en: 'away', pt: 'de distância' , de: 'entfernt', ru: 'от тропы' },
+    thereBack: { en: 'there and back', pt: 'ida e volta', de: 'hin und zurück', ru: 'туда и обратно' },
     oneWay:    { en: 'one way', pt: 'só ida' , de: 'Streckenwanderung', ru: 'в одну сторону' },
     loop:      { en: 'loop', pt: 'circular' , de: 'Rundweg', ru: 'кольцевой' },
     climb:     { en: 'climb', pt: 'subida' , de: 'Aufstieg', ru: 'набор высоты' },
@@ -208,15 +209,15 @@
         s.push(Math.round(w.current.temperature_2m) + '° ' + tri('on the trail now', 'no percurso agora', 'jetzt am Weg', 'сейчас на тропе') +
           (rain != null ? ', ' + rain + '% ' + tri('max chance of rain today', 'de chuva máx. hoje', 'max. Regenrisiko heute', 'макс. вероятность дождя сегодня') : '') + '.');
       }
-      s.push((time ? time + ', ' : '') + L(df).toLowerCase() + ', ' + num(l.distance_km || '?') + ' ' + U('km') + '.');
+      s.push((time ? time + ', ' : '') + L(df).toLowerCase() + ', ' + num(walkKm(l) || '?') + ' ' + U('km') + (backKm(l) ? ' ' + t('thereBack') : '') + '.');
       var reach = reachSentence(ends);
       if (reach) s.push(reach);
 
       var html = '<p class="a-sum">' + s.join(' ') + '</p><dl class="a-facts">';
       var badge = l.status === 'closed' ? t('stClosed') : l.status === 'partial' ? t('stPartial') : t('stOpen');
       html += '<dt>' + tri('Status', 'Estado', 'Status', 'Статус') + '</dt><dd><span class="a-badge ' + esc(l.status) + '">' + badge + '</span></dd>';
-      html += '<dt>' + t('walk') + '</dt><dd>' + num(l.distance_km || '?') + ' ' + U('km') + ' · ↑' + (l.ascent_m || 0) + ' ' + U('m') + ' ' + t('climb') +
-        (time ? ' · ⏱ ' + time : '') + ' · ' + L(df) + ' · ' + (l.roundtrip ? t('loop') : t('oneWay')) + '</dd>';
+      html += '<dt>' + t('walk') + '</dt><dd>' + num(walkKm(l) || '?') + ' ' + U('km') + ' · ↑' + walkClimb(l) + ' ' + U('m') + ' ' + t('climb') +
+        (time ? ' · ⏱ ' + time : '') + ' · ' + L(df) + ' · ' + t(l.roundtrip ? 'loop' : backKm(l) ? 'thereBack' : 'oneWay') + '</dd>';
       if (w && w.current) {
         html += '<dt>' + t('nowAt') + '</dt><dd>' + emo(w.current.weather_code) + ' ' + Math.round(w.current.temperature_2m) + '° · ' +
           Math.round(w.current.wind_speed_10m) + ' ' + U('km/h') + ' ' + t('wind') + (rain != null ? ' · ' + rain + '% ' + t('rainToday') : '') + '</dd>';
@@ -418,7 +419,7 @@
   function trailLine(l) {
     var x = l.exposure || {};
     return l.code + ' ' + l.name + (l.island === 'Porto Santo' ? ' (Porto Santo)' : '') + ': ' + (l.status || 'open') +
-      '; ' + difficulty(l).en.toLowerCase() + (walkTime(l) ? '; ' + walkTime(l) : '') + (l.distance_km ? '; ' + l.distance_km + ' km' : '') +
+      '; ' + difficulty(l).en.toLowerCase() + (walkTime(l) ? '; ' + walkTime(l) : '') + (walkKm(l) ? '; ' + walkKm(l) + ' km' + (backKm(l) ? ' there and back' : '') : '') +
       (l.from || l.to ? '; ' + (l.from || '?') + ' to ' + (l.to || '?') : '') + (l.roundtrip ? ' (loop)' : '') +
       (x.railing_pct != null ? '; railings on ' + x.railing_pct + '% of mapped path' : '') + (x.tunnels ? '; ' + x.tunnels + ' tunnels' : '') +
       '; by bus: ' + (reachableByBus(l) ? 'yes' : 'no') + (l.access && l.access.webcams && l.access.webcams.length ? '; webcam nearby' : '');

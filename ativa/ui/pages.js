@@ -44,16 +44,9 @@
     if (MA.lang() === 'ru') return String(x).replace(/\bhours?\b/g, 'ч').replace(/\bminutes\b/g, 'мин')
     return x;
   }
-  // Trails walked there and back: the board's own figure, both ways. The map
-  // data has the path once ("PR 8: 3 km" is a walk of 8).
-  function backKm(l) {
-    var d = (l.official || {}).distance || '', m = /^([\d.,]+)\s*km\s*\(([\d.,]+)\s*km (round trip|return)/.exec(d);
-    if (!m) return 0;
-    var a = +m[1].replace(',', '.'), b = +m[2].replace(',', '.');
-    return m[3] === 'return' ? a + b : b;
-  }
+  // backKm, walkKm and walkClimb are trail-core.js's: the walk, not the path.
   function kmText(l) {
-    var b = backKm(l), k = b || l.distance_km;
+    var b = backKm(l), k = walkKm(l);
     return k ? dec1(k).replace(/[.,]0$/, '') + (MA.lang() === 'ru' ? ' км' : ' km') + (b ? ' ' + t('there and back', 'ida e volta') : '') : '';
   }
   function time(l) { var o = l.official || {}; return dur(o.duration); }
@@ -704,8 +697,8 @@
         return !text || norm(l.code + ' ' + l.name + ' ' + (l.from || '') + ' ' + (l.to || '') + ' ' + l.code.replace(/\s+/g, '')).indexOf(text) >= 0;
       });
       list.sort(function (a, b) {
-        if (sort === 'dist') return (backKm(b) || b.distance_km || 0) - (backKm(a) || a.distance_km || 0);
-        if (sort === 'climb') return (b.ascent_m || 0) - (a.ascent_m || 0);
+        if (sort === 'dist') return walkKm(b) - walkKm(a);
+        if (sort === 'climb') return walkClimb(b) - walkClimb(a);
         if (sort === 'time') return ((b.official || {}).duration_min || 0) - ((a.official || {}).duration_min || 0);
         return (a.island === 'Porto Santo') - (b.island === 'Porto Santo') || MA.codeSort(a.code, b.code);
       });
@@ -771,8 +764,8 @@
         paint(); MA.onLang(paint);
       });
       $('#route').textContent = T.from && T.to ? (T.from === T.to ? T.from : T.from + ' → ' + T.to) : '';
-      $('#facts').innerHTML = [[t('Distance', 'Distância'), (T.distance_km || '—') + ' km'], [t('Time', 'Duração'), dur(o.duration) || '—'],
-        [t('Climb', 'Subida'), '↑' + (T.ascent_m || 0) + ' m ↓' + (T.descent_m || 0) + ' m'], [t('Grade', 'Dificuldade'), diff(T) || '—']]
+      $('#facts').innerHTML = [[t('Distance', 'Distância'), kmText(T) || '—'], [t('Time', 'Duração'), dur(o.duration) || '—'],
+        [t('Climb', 'Subida'), '↑' + walkClimb(T) + ' m ↓' + (backKm(T) ? walkClimb(T) : T.descent_m || 0) + ' m'], [t('Grade', 'Dificuldade'), diff(T) || '—']]
         .map(function (f) { return '<div><div class="lbl">' + f[0] + '</div><div class="val">' + esc(f[1]) + '</div></div>'; }).join('');
       // profile, cut at breaks in the mapped route instead of drawing a cliff
       var p = T.profile || [], br = T.profile_breaks || [];

@@ -12,7 +12,18 @@ var DIFF = [
   { max: 24,  level: 3, en: 'Difficult', pt: 'Difícil', de: 'Schwer', ru: 'Сложный',  color: '#d2691e' },
   { max: 1e9, level: 4, en: 'Severe',   pt: 'Severo', de: 'Sehr schwer', ru: 'Очень сложный',   color: '#b23a2e' },
 ];
-function effort(l) { return (l.distance_km || 0) + (l.ascent_m || 0) / 100; }
+// Trails walked there and back: the board's own figure, both ways. The map data
+// has the path once ("PR 8: 3 km" is a walk of 8), and on the way back every
+// descent is a climb: PR 6 drops 275 m to the waterfalls and read "↑0 m".
+function backKm(l) {
+  var d = (l.official || {}).distance || '', m = /^([\d.,]+)\s*km\s*\(([\d.,]+)\s*km (round trip|return)/.exec(d);
+  if (!m) return 0;
+  var a = +m[1].replace(',', '.'), b = +m[2].replace(',', '.');
+  return m[3] === 'return' ? a + b : b;
+}
+function walkKm(l) { return backKm(l) || l.distance_km || 0; }
+function walkClimb(l) { return (l.ascent_m || 0) + (backKm(l) ? l.descent_m || 0 : 0); }
+function effort(l) { return walkKm(l) + walkClimb(l) / 100; }
 // Official difficulty first — Visit Madeira's, the one on the trailhead board.
 // Ours is computed from distance and climb, and the climb is only as good as the
 // direction OSM happens to draw the route in: PR 1.3 is drawn uphill, runs
@@ -76,7 +87,7 @@ function warnFor(l, warnings) {
   types.forEach(function (t) {
     var weights = WARN_WEIGHT[t] || { yellow: 20, orange: 60, red: 300 };
     var w = weights[best[t]] || 0;
-    if (t === 'Tempo Quente') w += Math.min(l.ascent_m || 0, 1200) / 40;
+    if (t === 'Tempo Quente') w += Math.min(walkClimb(l), 1200) / 40;
     penalty += w;
     if (rank[best[t]] < rank[top]) top = best[t];
   });
