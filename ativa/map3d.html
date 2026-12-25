@@ -3,7 +3,6 @@
 <head>
 <!-- shell: framed by /ativa-next, which brings its own header -->
 <script>if(/[?&]shell=1/.test(location.search))document.documentElement.classList.add('shell')</script><style>html.shell .header-bar,html.shell .back-link,html.shell .topbar{display:none!important}html.shell #map{top:0!important}</style>
-<script>(function(){var l=null;try{l=localStorage.getItem("lang");if(l!=="pt"&&l!=="en"){l="en"}}catch(e){l="en"}document.documentElement.lang=l;})();</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Madeira Levadas 3D Map · Madeira Ativa</title>
@@ -107,6 +106,7 @@
   <span><i style="background:#e23b2e"></i> Closed</span>
 </div>
 
+<script src="/ativa/map-words.js?v=20261225a"></script>
 <script>
 const STATUS_COLOR = { open: '#2e9e5b', partial: '#e0902a', closed: '#e23b2e' };
 
@@ -181,7 +181,7 @@ function buildMap(trailFeatures) {
 
   map.on('click', 'levadas-line', e => {
     const p = e.features[0].properties;
-    const label = p.status === 'closed' ? 'Closed' : p.status === 'partial' ? 'Partially open' : 'Open';
+    const label = W(p.status === 'closed' ? 'Closed' : p.status === 'partial' ? 'Partially open' : 'Open');
     new maplibregl.Popup({ closeButton: false })
       .setLngLat(e.lngLat)
       .setHTML(`<h3>${p.code} — ${p.name}</h3><div style="color:${p.color};font-weight:700">${label}</div>`)

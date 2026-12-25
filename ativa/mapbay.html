@@ -3,7 +3,6 @@
 <head>
 <!-- shell: framed by /ativa-next, which brings its own header -->
 <script>if(/[?&]shell=1/.test(location.search))document.documentElement.classList.add('shell')</script><style>html.shell .header-bar,html.shell .back-link,html.shell .topbar{display:none!important}html.shell #map{top:0!important}</style>
-<script>(function(){var l=null;try{l=localStorage.getItem("lang");if(l!=="pt"&&l!=="en"){l="en"}}catch(e){l="en"}document.documentElement.lang=l;})();</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Madeira Levadas — Aerial View Map · Madeira Ativa</title>
@@ -87,10 +86,11 @@
 </div>
 <div class="legend">
   <span><i style="background:#3ee07f"></i> Open</span>
-  <span><i style="background:#ffb24d"></i> Restricted</span>
+  <span><i style="background:#ffb24d"></i> Partially open</span>
   <span><i style="background:#ff5a4d"></i> Closed</span>
 </div>
 
+<script src="/ativa/map-words.js?v=20261225a"></script>
 <script>
 const STATUS_COLOR = { open: '#3ee07f', partial: '#ffb24d', closed: '#ff5a4d' };
 const CENTER = [-16.95, 32.74];
@@ -161,7 +161,7 @@ function build(features) {
 
   map.on('click', 'levadas-line', e => {
     const p = e.features[0].properties;
-    const label = p.status === 'closed' ? 'Closed' : p.status === 'partial' ? 'Partially open' : 'Open';
+    const label = W(p.status === 'closed' ? 'Closed' : p.status === 'partial' ? 'Partially open' : 'Open');
     new maplibregl.Popup({ closeButton: true })
       .setLngLat(e.lngLat)
       .setHTML(`<h3 style="margin:0 0 4px">${p.code} — ${p.name}</h3><div style="color:${p.color};font-weight:700">${label}</div>`)
@@ -186,11 +186,11 @@ function build(features) {
   const btn = document.getElementById('orbit');
   btn.onclick = () => {
     orbiting = !orbiting;
-    btn.textContent = orbiting ? '⏸ Pause orbit' : '▶ Resume orbit';
+    btn.textContent = W(orbiting ? '⏸ Pause orbit' : '▶ Resume orbit');
     if (orbiting) orbit(); else if (raf) cancelAnimationFrame(raf);
   };
   // Pause orbit while the user is dragging.
-  map.on('dragstart', () => { if (orbiting) { orbiting = false; btn.textContent = '▶ Resume orbit'; } });
+  map.on('dragstart', () => { if (orbiting) { orbiting = false; btn.textContent = W('▶ Resume orbit'); } });
 
   // Layer toggles
   const LAYER_IDS = {
