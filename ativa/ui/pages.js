@@ -201,7 +201,8 @@
   }
   function trailRow(l, extra) {
     var code = l.code.replace(/^PR\s*/, '');
-    var bits = [kmText(l), time(l), diff(l)].filter(Boolean).join(' · ');
+    // The other island, a ferry away, is named: "PS" in the badge told nobody.
+    var bits = [l.island === 'Porto Santo' && t('Porto Santo', 'Porto Santo'), kmText(l), time(l), diff(l)].filter(Boolean).join(' · ');
     return '<div class="rw"><a class="row" href="' + MA.trailUrl(l) + '">' +
       '<div class="d"><b>' + esc(code) + '</b><span>' + (l.island === 'Porto Santo' ? 'PS' : 'PR') + '</span></div>' +
       '<div class="t"><b>' + esc(l.name) + '</b><span>' + esc(extra || bits) + '</span></div>' +
@@ -694,7 +695,8 @@
         else if (f === 'fav') { if (!FAV[trKey(l)]) return false; }
         else if (f === 'bus') { if (!(window.reachableByBus && reachableByBus(l))) return false; }
         else if (f !== 'all' && l.status !== f) return false;
-        return !text || norm(l.code + ' ' + l.name + ' ' + (l.from || '') + ' ' + (l.to || '') + ' ' + l.code.replace(/\s+/g, '')).indexOf(text) >= 0;
+        return !text || norm(l.code + ' ' + l.name + ' ' + (l.from || '') + ' ' + (l.to || '') + ' ' + l.code.replace(/\s+/g, '') +
+          (l.island === 'Porto Santo' ? ' Porto Santo Порту-Санту' : '')).indexOf(text) >= 0;
       });
       list.sort(function (a, b) {
         if (sort === 'dist') return walkKm(b) - walkKm(a);
