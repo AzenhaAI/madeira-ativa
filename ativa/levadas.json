@@ -115,14 +115,16 @@
                 "operator": "Horários do Funchal",
                 "dist": 269,
                 "timetable": "https://siga.madeira.gov.pt/horarios/5004",
-                "siga_name": "Arco São Jorge"
+                "siga_name": "Arco São Jorge",
+                "new": "850"
               },
               {
                 "line": "138",
                 "operator": "Horários do Funchal",
                 "dist": 269,
                 "timetable": "https://siga.madeira.gov.pt/horarios/5011",
-                "siga_name": "São Jorge"
+                "siga_name": "São Jorge",
+                "new": "875"
               }
             ]
           }
@@ -595,6 +597,14 @@
                 "pt": "O horário numera estes autocarros de 801 a 885 (CAM); o SIGA lista a mesma rede como linhas 56, 103 e 138.",
                 "de": "Der Fahrplan nummeriert diese Busse 801–885 (CAM); SIGA führt dasselbe Netz als Linien 56, 103 und 138.",
                 "ru": "В расписании эти автобусы пронумерованы 801–885 (CAM); SIGA ведёт ту же сеть как линии 56, 103 и 138."
+              },
+              "new": {
+                "CAM 801": "801",
+                "CAM 802": "802",
+                "CAM 850": "850",
+                "CAM 860": "860",
+                "CAM 875": "875",
+                "CAM 885": "885"
               }
             },
             "lines": [
@@ -603,21 +613,24 @@
                 "operator": "Horários do Funchal",
                 "dist": 0,
                 "timetable": "https://siga.madeira.gov.pt/horarios/5000",
-                "siga_name": "Santana"
+                "siga_name": "Santana",
+                "new": "801"
               },
               {
                 "line": "103",
                 "operator": "Horários do Funchal",
                 "dist": 0,
                 "timetable": "https://siga.madeira.gov.pt/horarios/5004",
-                "siga_name": "Arco São Jorge"
+                "siga_name": "Arco São Jorge",
+                "new": "850"
               },
               {
                 "line": "138",
                 "operator": "Horários do Funchal",
                 "dist": 0,
                 "timetable": "https://siga.madeira.gov.pt/horarios/5011",
-                "siga_name": "São Jorge"
+                "siga_name": "São Jorge",
+                "new": "875"
               }
             ]
           },
@@ -1195,7 +1208,10 @@
                   ]
                 ]
               },
-              "source": "hand-read timetable"
+              "source": "hand-read timetable",
+              "new": {
+                "80": "380"
+              }
             },
             "lines": [
               {
@@ -1203,7 +1219,8 @@
                 "operator": "Rodoeste",
                 "dist": 196,
                 "timetable": "https://siga.madeira.gov.pt/horarios/2009",
-                "siga_name": "Porto Moniz Via Calheta"
+                "siga_name": "Porto Moniz Via Calheta",
+                "new": "380"
               }
             ]
           },
@@ -1278,7 +1295,10 @@
                   ]
                 ]
               },
-              "source": "hand-read timetable"
+              "source": "hand-read timetable",
+              "new": {
+                "80": "380"
+              }
             },
             "lines": [
               {
@@ -1286,7 +1306,8 @@
                 "operator": "Rodoeste",
                 "dist": 48,
                 "timetable": "https://siga.madeira.gov.pt/horarios/2009",
-                "siga_name": "Porto Moniz Via Calheta"
+                "siga_name": "Porto Moniz Via Calheta",
+                "new": "380"
               }
             ]
           }
@@ -1744,7 +1765,10 @@
                   ]
                 ]
               },
-              "source": "hand-read timetable"
+              "source": "hand-read timetable",
+              "new": {
+                "6": "300"
+              }
             },
             "lines": [
               {
@@ -1752,7 +1776,8 @@
                 "operator": "Rodoeste",
                 "dist": 49,
                 "timetable": "https://siga.madeira.gov.pt/horarios/2004",
-                "siga_name": "Arco De São Jorge"
+                "siga_name": "Arco De São Jorge",
+                "new": "300"
               }
             ]
           },
@@ -1987,7 +2012,10 @@
                   ]
                 ]
               },
-              "source": "hand-read timetable"
+              "source": "hand-read timetable",
+              "new": {
+                "6": "300"
+              }
             },
             "lines": []
           }
@@ -2073,21 +2101,24 @@
                 "operator": "HF - Urbano",
                 "dist": 141,
                 "timetable": "https://siga.madeira.gov.pt/horarios/79",
-                "siga_name": "Funchal - Boqueirão (via Caniço)"
+                "siga_name": "Funchal - Boqueirão (via Caniço)",
+                "new": "503"
               },
               {
                 "line": "113",
                 "operator": "CAM",
                 "dist": 1,
                 "timetable": "https://siga.madeira.gov.pt/horarios/4007",
-                "siga_name": "Caniçal - Baía D'abra"
+                "siga_name": "Caniçal - Baía D'abra",
+                "new": "702"
               },
               {
                 "line": "155",
                 "operator": "CAM",
                 "dist": 140,
                 "timetable": "https://siga.madeira.gov.pt/horarios/3006",
-                "siga_name": "Ponta Da Oliveira"
+                "siga_name": "Ponta Da Oliveira",
+                "new": "555"
               }
             ]
           }
@@ -2235,21 +2266,24 @@
                 "operator": "Horários do Funchal",
                 "dist": 43,
                 "timetable": "https://siga.madeira.gov.pt/horarios/5000",
-                "siga_name": "Santana"
+                "siga_name": "Santana",
+                "new": "801"
               },
               {
                 "line": "103",
                 "operator": "Horários do Funchal",
                 "dist": 43,
                 "timetable": "https://siga.madeira.gov.pt/horarios/5004",
-                "siga_name": "Arco São Jorge"
+                "siga_name": "Arco São Jorge",
+                "new": "850"
               },
               {
                 "line": "138",
                 "operator": "Horários do Funchal",
                 "dist": 43,
                 "timetable": "https://siga.madeira.gov.pt/horarios/5011",
-                "siga_name": "São Jorge"
+                "siga_name": "São Jorge",
+                "new": "875"
               }
             ]
           }
@@ -2391,7 +2425,8 @@
                 "operator": "SAM",
                 "dist": 29,
                 "timetable": "https://siga.madeira.gov.pt/horarios/4003",
-                "siga_name": "Porto Da Cruz - Faial"
+                "siga_name": "Porto Da Cruz - Faial",
+                "new": "826"
               }
             ]
           },
@@ -3689,11 +3724,8 @@
                 ]
               },
               "source": "hand-read timetable",
-              "note": {
-                "en": "The timetable numbers these buses 801–885 (CAM); SIGA lists the same network as lines 56, 103 and 138.",
-                "pt": "O horário numera estes autocarros de 801 a 885 (CAM); o SIGA lista a mesma rede como linhas 56, 103 e 138.",
-                "de": "Der Fahrplan nummeriert diese Busse 801–885 (CAM); SIGA führt dasselbe Netz als Linien 56, 103 und 138.",
-                "ru": "В расписании эти автобусы пронумерованы 801–885 (CAM); SIGA ведёт ту же сеть как линии 56, 103 и 138."
+              "new": {
+                "113": "702"
               }
             },
             "lines": [
@@ -3702,7 +3734,8 @@
                 "operator": "CAM",
                 "dist": 0,
                 "timetable": "https://siga.madeira.gov.pt/horarios/4007",
-                "siga_name": "Caniçal - Baía D'abra"
+                "siga_name": "Caniçal - Baía D'abra",
+                "new": "702"
               }
             ]
           },
@@ -4526,7 +4559,10 @@
                   ]
                 ]
               },
-              "source": "hand-read timetable"
+              "source": "hand-read timetable",
+              "new": {
+                "6": "300"
+              }
             },
             "lines": [
               {
@@ -4534,7 +4570,8 @@
                 "operator": "Rodoeste",
                 "dist": 0,
                 "timetable": "https://siga.madeira.gov.pt/horarios/2004",
-                "siga_name": "Arco De São Jorge"
+                "siga_name": "Arco De São Jorge",
+                "new": "300"
               }
             ]
           }
@@ -4964,6 +5001,14 @@
                 "pt": "O horário numera estes autocarros de 801 a 885 (CAM); o SIGA lista a mesma rede como linhas 56, 103 e 138.",
                 "de": "Der Fahrplan nummeriert diese Busse 801–885 (CAM); SIGA führt dasselbe Netz als Linien 56, 103 und 138.",
                 "ru": "В расписании эти автобусы пронумерованы 801–885 (CAM); SIGA ведёт ту же сеть как линии 56, 103 и 138."
+              },
+              "new": {
+                "CAM 801": "801",
+                "CAM 802": "802",
+                "CAM 850": "850",
+                "CAM 860": "860",
+                "CAM 875": "875",
+                "CAM 885": "885"
               }
             },
             "lines": [
@@ -4972,21 +5017,24 @@
                 "operator": "Horários do Funchal",
                 "dist": 1,
                 "timetable": "https://siga.madeira.gov.pt/horarios/5000",
-                "siga_name": "Santana"
+                "siga_name": "Santana",
+                "new": "801"
               },
               {
                 "line": "103",
                 "operator": "Horários do Funchal",
                 "dist": 1,
                 "timetable": "https://siga.madeira.gov.pt/horarios/5004",
-                "siga_name": "Arco São Jorge"
+                "siga_name": "Arco São Jorge",
+                "new": "850"
               },
               {
                 "line": "138",
                 "operator": "Horários do Funchal",
                 "dist": 1,
                 "timetable": "https://siga.madeira.gov.pt/horarios/5011",
-                "siga_name": "São Jorge"
+                "siga_name": "São Jorge",
+                "new": "875"
               }
             ]
           },
@@ -5008,7 +5056,8 @@
                 "operator": "SAM",
                 "dist": 59,
                 "timetable": "https://siga.madeira.gov.pt/horarios/4003",
-                "siga_name": "Porto Da Cruz - Faial"
+                "siga_name": "Porto Da Cruz - Faial",
+                "new": "826"
               }
             ]
           }
@@ -5407,7 +5456,10 @@
                   ]
                 ]
               },
-              "source": "hand-read timetable"
+              "source": "hand-read timetable",
+              "new": {
+                "6": "300"
+              }
             },
             "lines": [
               {
@@ -5415,7 +5467,8 @@
                 "operator": "Rodoeste",
                 "dist": 0,
                 "timetable": "https://siga.madeira.gov.pt/horarios/2004",
-                "siga_name": "Arco De São Jorge"
+                "siga_name": "Arco De São Jorge",
+                "new": "300"
               }
             ]
           }
@@ -6019,7 +6072,10 @@
                   ]
                 ]
               },
-              "source": "hand-read timetable"
+              "source": "hand-read timetable",
+              "new": {
+                "6": "300"
+              }
             },
             "lines": [
               {
@@ -6027,7 +6083,8 @@
                 "operator": "Rodoeste",
                 "dist": 1,
                 "timetable": "https://siga.madeira.gov.pt/horarios/2004",
-                "siga_name": "Arco De São Jorge"
+                "siga_name": "Arco De São Jorge",
+                "new": "300"
               }
             ]
           }
@@ -6862,7 +6919,8 @@
                 "operator": "HF - Urbano",
                 "dist": 117,
                 "timetable": "https://siga.madeira.gov.pt/horarios/90",
-                "siga_name": "Funchal - Curral Das Freiras"
+                "siga_name": "Funchal - Curral Das Freiras",
+                "new": "181"
               }
             ]
           },
@@ -6995,7 +7053,10 @@
                   ]
                 ]
               },
-              "source": "hand-read timetable"
+              "source": "hand-read timetable",
+              "new": {
+                "80": "380"
+              }
             },
             "lines": []
           },
@@ -7318,7 +7379,10 @@
                   ]
                 ]
               },
-              "source": "hand-read timetable"
+              "source": "hand-read timetable",
+              "new": {
+                "6": "300"
+              }
             },
             "lines": [
               {
@@ -7326,7 +7390,8 @@
                 "operator": "Rodoeste",
                 "dist": 22,
                 "timetable": "https://siga.madeira.gov.pt/horarios/2004",
-                "siga_name": "Arco De São Jorge"
+                "siga_name": "Arco De São Jorge",
+                "new": "300"
               }
             ]
           },
@@ -7621,7 +7686,10 @@
                   ]
                 ]
               },
-              "source": "hand-read timetable"
+              "source": "hand-read timetable",
+              "new": {
+                "6": "300"
+              }
             },
             "lines": [
               {
@@ -7629,7 +7697,8 @@
                 "operator": "Rodoeste",
                 "dist": 111,
                 "timetable": "https://siga.madeira.gov.pt/horarios/2004",
-                "siga_name": "Arco De São Jorge"
+                "siga_name": "Arco De São Jorge",
+                "new": "300"
               }
             ]
           },
@@ -7864,7 +7933,10 @@
                   ]
                 ]
               },
-              "source": "hand-read timetable"
+              "source": "hand-read timetable",
+              "new": {
+                "6": "300"
+              }
             },
             "lines": [
               {
@@ -7872,7 +7944,8 @@
                 "operator": "Rodoeste",
                 "dist": 216,
                 "timetable": "https://siga.madeira.gov.pt/horarios/2004",
-                "siga_name": "Arco De São Jorge"
+                "siga_name": "Arco De São Jorge",
+                "new": "300"
               }
             ]
           }
@@ -8300,21 +8373,24 @@
                 "operator": "Horários do Funchal",
                 "dist": 43,
                 "timetable": "https://siga.madeira.gov.pt/horarios/5000",
-                "siga_name": "Santana"
+                "siga_name": "Santana",
+                "new": "801"
               },
               {
                 "line": "103",
                 "operator": "Horários do Funchal",
                 "dist": 43,
                 "timetable": "https://siga.madeira.gov.pt/horarios/5004",
-                "siga_name": "Arco São Jorge"
+                "siga_name": "Arco São Jorge",
+                "new": "850"
               },
               {
                 "line": "138",
                 "operator": "Horários do Funchal",
                 "dist": 43,
                 "timetable": "https://siga.madeira.gov.pt/horarios/5011",
-                "siga_name": "São Jorge"
+                "siga_name": "São Jorge",
+                "new": "875"
               }
             ]
           },
@@ -12457,14 +12533,16 @@
                 "operator": "Horários do Funchal",
                 "dist": 109,
                 "timetable": "https://siga.madeira.gov.pt/horarios/5000",
-                "siga_name": "Santana"
+                "siga_name": "Santana",
+                "new": "801"
               },
               {
                 "line": "103",
                 "operator": "Horários do Funchal",
                 "dist": 109,
                 "timetable": "https://siga.madeira.gov.pt/horarios/5004",
-                "siga_name": "Arco São Jorge"
+                "siga_name": "Arco São Jorge",
+                "new": "850"
               }
             ]
           }

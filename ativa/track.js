@@ -108,16 +108,16 @@
     var css = document.createElement('style');
     css.textContent =
       '.ma-appbar{--ab-bg:#F2EEE4;--ab-ink:#15201A;--ab-soft:#5F6F62;--ab-line:#E3DDD0;--ab-btn:#0F6E56;--ab-on:#fff;' +
-      'display:flex;align-items:center;gap:10px;padding:7px max(12px,env(safe-area-inset-right)) 7px max(8px,env(safe-area-inset-left));' +
+      'display:flex;align-items:center;gap:10px;padding:5px max(12px,env(safe-area-inset-right)) 5px max(4px,env(safe-area-inset-left));' +
       'background:var(--ab-bg);color:var(--ab-ink);border-bottom:1px solid var(--ab-line);font:13px/1.25 Inter,system-ui,-apple-system,sans-serif;position:relative;z-index:60}' +
       'html.dark .ma-appbar{--ab-bg:#171E19;--ab-ink:#E7ECE6;--ab-soft:#98A79B;--ab-line:#2A332C;--ab-btn:#7FC79C;--ab-on:#0D2418}' +
       '@media (prefers-color-scheme:dark){html:not(.light) .ma-appbar{--ab-bg:#171E19;--ab-ink:#E7ECE6;--ab-soft:#98A79B;--ab-line:#2A332C;--ab-btn:#7FC79C;--ab-on:#0D2418}}' +
-      '.ma-appbar button.x{flex:none;width:28px;height:28px;margin:0 -4px 0 0;padding:0;border:0;background:none;color:var(--ab-soft);font-size:20px;line-height:28px;cursor:pointer}' +
+      '.ma-appbar button.x{flex:none;width:40px;height:40px;margin:0 -8px 0 0;padding:0;border:0;background:none;color:var(--ab-soft);font-size:20px;line-height:40px;cursor:pointer}' +
       '.ma-appbar img{flex:none;width:36px;height:36px;border-radius:9px}' +
       '.ma-appbar .t{flex:1;min-width:0}.ma-appbar .t b{display:block;font-weight:600;font-size:14px}' +
       '.ma-appbar .t span{display:block;color:var(--ab-soft);font-size:12px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}' +
       '.ma-appbar .t a{color:var(--ab-soft);text-decoration:underline}' +
-      '.ma-appbar a.go{flex:none;padding:7px 14px;border-radius:999px;background:var(--ab-btn);color:var(--ab-on);font-weight:600;font-size:13px;text-decoration:none}';
+      '.ma-appbar a.go{flex:none;display:flex;align-items:center;min-height:40px;padding:0 16px;border-radius:999px;background:var(--ab-btn);color:var(--ab-on);font-weight:600;font-size:13px;text-decoration:none}';
     var bar = document.createElement('div');
     bar.className = 'ma-appbar';
     bar.setAttribute('role', 'region');

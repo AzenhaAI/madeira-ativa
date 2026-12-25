@@ -1,7 +1,7 @@
 {
   "note": "Which races run along each PR trail. Coverage is the share of the trail lying under a recorded race course (~55 m tolerance). Times shown belong to the race, not to the trail segment.",
-  "generated_at": "2026-08-11",
-  "count": 25,
+  "generated_at": "2026-12-25",
+  "count": 26,
   "trails": {
     "PR 1": [
       {
@@ -57,7 +57,7 @@
     "PR 10": [
       {
         "race": "MIUT",
-        "coverage_pct": 24,
+        "coverage_pct": 25,
         "series": "miut",
         "url": "/ativa/series/miut",
         "editions": 17,
@@ -72,7 +72,7 @@
       },
       {
         "race": "Ultra Madeira",
-        "coverage_pct": 23
+        "coverage_pct": 24
       }
     ],
     "PR 12": [
@@ -252,14 +252,39 @@
     ],
     "PR 3": [
       {
-        "race": "Porto Santo Trail",
-        "coverage_pct": 54
+        "race": "EcoTrail Madeira",
+        "coverage_pct": 55
+      },
+      {
+        "race": "Ultra Madeira",
+        "coverage_pct": 49
+      },
+      {
+        "race": "MIUT",
+        "coverage_pct": 41,
+        "series": "miut",
+        "url": "/ativa/series/miut",
+        "editions": 17,
+        "first_year": 2008,
+        "last_year": 2026,
+        "finishers": 22448,
+        "best": {
+          "time": "12:54:52",
+          "holder": "Paul Cornut-Chauvinc",
+          "distance_km": 115.0
+        }
       }
     ],
     "PR 3.1": [
       {
         "race": "EcoTrail Madeira",
         "coverage_pct": 61
+      }
+    ],
+    "PR 3|Porto Santo": [
+      {
+        "race": "Porto Santo Trail",
+        "coverage_pct": 54
       }
     ],
     "PR 4": [

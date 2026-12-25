@@ -79,13 +79,24 @@
     var tomorrow = d0.toISOString().slice(0, 10);
     if (!nb.length) return;
     el.innerHTML = L('🕒 Next bus: ', '🕒 Próximo autocarro: ', '🕒 Nächster Bus: ', '🕒 Ближайший автобус: ') + nb.map(function (b) {
-      return '<b>' + (b.today ? '' : b.day === tomorrow ? L('tomorrow ', 'amanhã ', 'morgen ', 'завтра ') : b.day.slice(8, 10) + '.' + b.day.slice(5, 7) + ' ') + b.time + '</b> ' + esc(b.line) + ' → ' + esc(b.to);
+      return '<b>' + (b.today ? '' : b.day === tomorrow ? L('tomorrow ', 'amanhã ', 'morgen ', 'завтра ') : b.day.slice(8, 10) + '.' + b.day.slice(5, 7) + ' ') + b.time + '</b> ' + esc(b.line) + (b.to ? ' → ' + dest(b.to) : '');
     }).join(' · ');
   }); });
 
   function esc(x) { return String(x == null ? '' : x).replace(/[&<>"']/g, function (c) { return '&#' + c.charCodeAt(0) + ';'; }); }
   function mins(hm) { var m = /^(\d\d):(\d\d)$/.exec(hm); return m ? +m[1] * 60 + +m[2] : null; }
   function hm(m) { return ('0' + Math.floor(m / 60)).slice(-2) + ':' + ('0' + (m % 60)).slice(-2); }
+  // A run that does not come up to the stop named above carries the stop it does
+  // leave from after a pin: "São Vicente · 📍 Túnel da Encumeada" goes from the
+  // tunnel, 3 km below the pass by road.
+  function ends(raw) { var p = String(raw || '').split(' · 📍'); return { to: p[0].trim(), from: (p[1] || '').trim() }; }
+  function dest(raw) {
+    var e = ends(raw), to = esc(e.to.replace(/ · /g, ' – ')), f = esc(e.from);
+    return e.from ? to + ' (' + L('from the ' + f + ' stop', 'da paragem ' + f, 'ab Haltestelle ' + f, 'от остановки ' + f) + ')' : to;
+  }
+  // The city lines name their turn-offs after the end of the line ("Monte Via
+  // Penteada", "Centro Autonomia"): nine variants of three directions.
+  function town(to) { var h = to.split(/ via | até | · |,/i)[0].trim().replace(/^Igreja /, ''), m = /^(Centro|Monte)(?= |$)/.exec(h); return m ? m[0] : h; }
   // The official feed's word on this trail today, shared by the two blocks
   // below. Porto Santo's codes are written differently in the feed ("PR 1")
   // and in our data ("PR1", "PR 2 VE"): compared without spaces and variants.
@@ -112,11 +123,15 @@
       var last = {};
       day.forEach(function (x) {
         var at = mins(x[0]); if (at == null || x.length < 2) return;
-        // "São Vicente · 📍 Túnel da Encumeada": the pin names the stop, which the block above already does.
-        var to = (x[2] || '').split(' · 📍')[0], k = to.split(/ via | · |,/)[0].trim();
-        if (!last[k] || at > last[k].at) last[k] = { at: at, time: x[0], line: x[1], to: to };
+        // A run from another stop is told apart: the reader is not standing there.
+        var e = ends(x[2]), w = town(e.to), k = w + '|' + e.from;
+        if (!last[k] || at > last[k].at) last[k] = { at: at, time: x[0], line: x[1], raw: x[2] || '', town: w, from: e.from };
       });
-      var all = Object.keys(last).map(function (k) { return last[k]; }).sort(function (a, b) { return a.at - b.at; });
+      // It is worth a line only when it leaves later than this stop's own to the same town.
+      var all = Object.keys(last).map(function (k) { return last[k]; }).filter(function (b) {
+        var own = last[b.town + '|'];
+        return !b.from || !own || own.at < b.at;
+      }).sort(function (a, b) { return a.at - b.at; });
       if (!all.length) return;
       var left = all.filter(function (b) { return b.at >= nowM; });
       if (!left.length) {
@@ -129,14 +144,17 @@
       var many = left.length > 1, late = false;
       var html = '🏁 ' + (many ? L('Last buses today', 'Últimos autocarros de hoje', 'Letzte Busse heute', 'Последние автобусы сегодня')
         : L('Last bus today', 'Último autocarro de hoje', 'Letzter Bus heute', 'Последний автобус сегодня')) + ': ' +
-        left.map(function (b) { return '<b>' + b.time + '</b> ' + esc(b.line) + (b.to ? ' → ' + esc(b.to) : ''); }).join(' · ');
-      var home = last.Funchal;
+        left.map(function (b) { return '<b>' + b.time + '</b> ' + esc(b.line) + (b.raw ? ' → ' + dest(b.raw) : ''); }).join(' · ');
+      // From a city stop the way home is the bus to its centre. Nobody is told
+      // to hurry for any other: on weekdays the only bus from Paul do Mar goes
+      // on to Porto Moniz. Only this stop's own runs count: the walk ends here.
+      var homeTown = last['Funchal|'] ? 'Funchal' : 'Centro', home = last[homeTown + '|'];
       if (home && home.at < nowM) {
         late = true;
-        html += ' — ' + L('the last one to Funchal left at ' + home.time, 'o último para o Funchal partiu às ' + home.time,
-          'der letzte nach Funchal fuhr um ' + home.time, 'последний на Фуншал ушёл в ' + home.time);
-      } else if (claim > 0 && t.minutes > 0 && !closed) {
-        var target = home || left[left.length - 1], by2 = target.at - t.minutes - 20, b = target.time;
+        html += ' — ' + L('the last one to ' + homeTown + ' left at ' + home.time, 'o último para o ' + homeTown + ' partiu às ' + home.time,
+          'der letzte nach ' + homeTown + ' fuhr um ' + home.time, 'последний на ' + (homeTown === 'Funchal' ? 'Фуншал' : homeTown) + ' ушёл в ' + home.time);
+      } else if (home && claim > 0 && t.minutes > 0 && !closed) {
+        var by2 = home.at - t.minutes - 20, b = home.time;
         if (by2 < nowM) {
           late = true;
           html += ' — ' + L('too late today to walk the trail and catch the ' + b, 'hoje já é tarde para fazer o percurso e apanhar o das ' + b,
