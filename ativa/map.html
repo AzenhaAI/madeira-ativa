@@ -339,7 +339,7 @@ html.light #near .nr-ev .km { color: #1a73e8; }
 <div class="header-bar">
   <h1><span data-lang="en">Madeira Trails</span><span data-lang="pt">Trilhos da Madeira</span></h1>
   <div class="stats">
-    <span><span class="dot dot-race"></span> <span id="stat-total">0</span> <span data-lang="en">trails</span><span data-lang="pt">trilhos</span></span>
+    <span><span class="dot dot-race"></span> <span id="stat-total">0</span> <span data-lang="en" id="stat-noun">trails</span><span data-lang="pt">trilhos</span></span>
   </div>
 </div>
 
@@ -520,6 +520,11 @@ function paintLang() {
     if (el.dataset.en == null) el.dataset.en = el.textContent;
     el.textContent = (I18N[document.documentElement.lang] || {})[el.dataset.en] || el.dataset.en;
   });
+  // "93 маршрута", "95 маршрутов": in Russian the noun follows the number.
+  if (document.documentElement.lang === 'ru') {
+    const n = +document.getElementById('stat-total').textContent, a = n % 100, b = n % 10;
+    document.getElementById('stat-noun').textContent = (a > 10 && a < 20) || b === 0 || b > 4 ? 'маршрутов' : b === 1 ? 'маршрут' : 'маршрута';
+  }
   if (window.paintLocate) window.paintLocate();
 }
 paintLang();
@@ -767,6 +772,7 @@ fetch('tracks.json')
   .then(r => r.json())
   .then(data => {
     document.getElementById('stat-total').textContent = data.garmin.length + data.races.length;
+    paintLang();
 
     const heatPoints = [];
 
