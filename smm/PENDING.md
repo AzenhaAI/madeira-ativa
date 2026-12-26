@@ -300,6 +300,31 @@ Madeira Ativa shows IPMA warnings for the island alongside today’s status of t
 
 https://azenha.ai/ativa/?utm_source=facebook&utm_medium=social&utm_campaign=weather
 
+## пн 25.01 — How AlfaCat grew (alfacat)
+Картинка: smm/jan/j13-build.png. Цифры из истории изменений AlfaCat; на сайте они не опубликованы, поэтому сверить их по сайту нельзя.
+
+**IG:**
+
+How AlfaCat grew: 118 instruments before 21 August, 1,315 on 21 August, 2,640 by 11 September. The screener went from 228 ms per keystroke to about 2.
+
+And one fix we are proud of: wheat was quoted in cents and London shares in pence. Now they are not.
+
+Built on Madeira by Azenha.AI.
+
+Link in bio.
+
+#BuildInPublic #IndieDev #FinTech #Madeira
+
+**FB:**
+
+How AlfaCat grew: 118 instruments before 21 August, 1,315 on 21 August, 2,640 by 11 September. The screener went from 228 ms per keystroke to about 2.
+
+And one fix we are proud of: wheat was quoted in cents and London shares in pence. Now they are not.
+
+Built on Madeira by Azenha.AI.
+
+https://azenha.ai/alfacat/?utm_source=facebook&utm_medium=social&utm_campaign=build
+
 Reels 2.01 (BullDozer): если в тексте «291 indicators», заменить на «300+ indicators».
 
 Цифры AlfaCat сверены с сайтом 12–13.12, их ещё раз проверим 11.01.
