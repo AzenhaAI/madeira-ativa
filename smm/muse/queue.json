@@ -1,604 +1,841 @@
 {
  "updated": "2026-12-26",
+ "source": "Azenha SMM Program (https://claude.ai/artifact/FtNrCSL4vrraLmQV4UKAU1), Meta queue",
  "owner_publishes": true,
- "source": "Azenha.AI SMM, Instagram + Facebook",
  "feed_url": "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/queue.json",
  "items": [
   {
-   "id": "2026-12-28-67-volta-cidade-do-funchal",
+   "id": "2026-12-28-s-o-silvestre-ativa",
    "date": "2026-12-28",
-   "time": "19:00",
-   "timezone": "Europe/Lisbon",
+   "time": "12:00",
+   "timezone": "Atlantic/Madeira",
    "platforms": [
     "instagram",
     "facebook"
    ],
    "format": "post",
    "app": "ativa",
-   "title": "67-я Volta à Cidade do Funchal",
-   "media": [
-    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/x3-race.png"
+   "title": "Пост 🎄 São Silvestre сегодня (Ativa)",
+   "media_instagram": [
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/1228-race-ig.png"
+   ],
+   "media_facebook": [
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/1228-race-fb.png"
    ],
    "cover": null,
-   "caption_instagram": "Tonight at 20:00: the 67th Volta à Cidade do Funchal, Madeira’s São Silvestre race.\n\nFor one evening the streets of Funchal become a running track. Run it or cheer from the pavement.\n\nRaces and results in Madeira Ativa. Link in bio.\n\n#SaoSilvestre #RoadRunning #Running #Madeira #MadeiraIsland",
-   "caption_facebook": "Tonight at 20:00: the 67th Volta à Cidade do Funchal, Madeira’s São Silvestre race.\n\nFor one evening the streets of Funchal become a running track. Run it or cheer from the pavement.\n\nRaces and results in Madeira Ativa.\n\nhttps://azenha.ai/ativa/?utm_source=facebook&utm_medium=social&utm_campaign=race",
-   "location": "Funchal",
+   "caption_instagram": "Tonight: São Silvestre on Madeira. 🏃\n\nThe 67th Volta à Cidade, Madeira's São Silvestre race, runs 5.85 km through the city streets tonight. Kids' races from 18:15 to 18:45, main race at 20:00.\n\nRun it or cheer from the pavement. Races and results in Madeira Ativa. Link in bio.\n\n#SaoSilvestre #RoadRunning #Running #Madeira #MadeiraIsland",
+   "caption_facebook": "Tonight: São Silvestre on Madeira. 🏃\n\nThe 67th Volta à Cidade, Madeira's São Silvestre race, runs 5.85 km through the city streets tonight. Kids' races from 18:15 to 18:45, main race at 20:00.\n\nRun it or cheer from the pavement. Races and results in Madeira Ativa.\n\nLink in the first comment.\n\n#SaoSilvestre #RoadRunning #Running",
+   "facebook_first_comment": "https://azenha.ai/ativa/events?utm_source=facebook&utm_medium=social&utm_campaign=race",
+   "alt_text": "Dark green card. Tonight, Monday 28 December: São Silvestre tonight. The 67th Volta à Cidade, Madeira's São Silvestre race: 5.85 km through the streets of the city. Kids' races 18:15 to 18:45, main race 20:00. Run it or cheer from the pavement. Madeira Ativa band with a QR code at the bottom.",
+   "story_image": "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/1228-race-story.png",
+   "story_link": "https://azenha.ai/ativa/events?utm_source=instagram&utm_medium=social&utm_campaign=race",
    "collaborator": null,
+   "note": "Ставить ВМЕСТО x3-race. Сторис с отдельной картинкой — сразу после поста. После выхода: первый комментарий со ссылкой в Facebook → закрепить. Вместо x3-race (там название столицы в заголовке). 67-я гонка (eventsmadeira), 5.85 км (events.json), детские 18:15–18:45, основной старт 20:00 (правила AARAM; в eventsmadeira 20:00, в events.json стоит 18:00 — утром сверить с AARAM, что гонка в силе и время то же). Файлы: ig/fb/story с QR под свою платформу, проверены. В сторис стикер-ссылку поставить в пустое место над полосой.",
    "status": "ready"
   },
   {
-   "id": "2026-12-30-",
-   "date": "2026-12-30",
+   "id": "2026-12-29-the-world-at-new-year-6-bulldozer-stats",
+   "date": "2026-12-29",
    "time": "19:00",
-   "timezone": "Europe/Lisbon",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "format": "reel",
-   "app": "ativa",
-   "title": "Суда на Новый год",
-   "media": [
-    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/r07-ships.mp4"
-   ],
-   "cover": "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/r07-ships-cover.png",
-   "caption_instagram": "New Year’s Eve is a cruise day on Madeira.\n\nOn the port schedule (APRAM, as of 17 November): Mein Schiff Relax and Balmoral arrive on 30 December, Mein Schiff 3 on the 31st and Mein Schiff 7 at 01:30 on 1 January. Schedules change, so check on the day.\n\nEvery ship, day by day, in Madeira Ativa. Link in bio.\n\n#NewYearsEve #CruiseShip #Madeira #MadeiraIsland #VisitMadeira",
-   "caption_facebook": "New Year’s Eve is a cruise day on Madeira.\n\nOn the port schedule (APRAM, as of 17 November): Mein Schiff Relax and Balmoral arrive on 30 December, Mein Schiff 3 on the 31st and Mein Schiff 7 at 01:30 on 1 January. Schedules change, so check on the day.\n\nEvery ship, day by day, in Madeira Ativa.\n\nhttps://azenha.ai/ativa/ships?utm_source=facebook&utm_medium=social&utm_campaign=newyear",
-   "location": "Funchal",
-   "collaborator": null,
-   "status": "ready"
-  },
-  {
-   "id": "2026-12-31-",
-   "date": "2026-12-31",
-   "time": "19:00",
-   "timezone": "Europe/Lisbon",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "format": "post",
-   "app": "ativa",
-   "title": "Салют над Фуншалом",
-   "media": [
-    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/x4-nye.png"
-   ],
-   "cover": null,
-   "caption_instagram": "Midnight over Funchal: about 8 minutes of fireworks from 58 firing positions.\n\nCruise ships fill the bay for the night. Madeira Ativa lists every ship the port expects.\n\nFeliz Ano Novo! Link in bio.\n\n#NewYearsEve #FelizAnoNovo #Fireworks #Madeira #MadeiraIsland #VisitMadeira",
-   "caption_facebook": "Midnight over Funchal: about 8 minutes of fireworks from 58 firing positions.\n\nCruise ships fill the bay for the night. Madeira Ativa lists every ship the port expects.\n\nFeliz Ano Novo!\n\nhttps://azenha.ai/ativa/ships?utm_source=facebook&utm_medium=social&utm_campaign=newyear",
-   "location": "Funchal",
-   "collaborator": null,
-   "status": "ready"
-  },
-  {
-   "id": "2027-01-02-bulldozer-stats",
-   "date": "2027-01-02",
-   "time": "19:00",
-   "timezone": "Europe/Lisbon",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "format": "reel",
-   "app": "bulldozer",
-   "title": "BullDozer Stats",
-   "media": [
-    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/r09-bulldozer.mp4"
-   ],
-   "cover": "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/r09-bulldozer-cover.png",
-   "caption_instagram": "300+ indicators. Every country ranked. Every number sourced.\n\nBullDozer Stats is the free world-data app from our studio, with a country quiz: one mystery country, five real statistics. Free, no account, no ads. Link in bio.\n\n#OpenData #WorldData #Statistics #DataViz #CountryQuiz #DataStudio",
-   "caption_facebook": "300+ indicators. Every country ranked. Every number sourced.\n\nBullDozer Stats is the free world-data app from our studio, with a country quiz: one mystery country, five real statistics. Free, no account, no ads.\n\nhttps://azenha.ai/bulldozer/?utm_source=facebook&utm_medium=social&utm_campaign=bulldozer",
-   "location": "Funchal",
-   "collaborator": null,
-   "status": "ready",
-   "note": "На обложке и в ролике видно «291 indicators», в подписи уже 300+."
-  },
-  {
-   "id": "2027-01-03-",
-   "date": "2027-01-03",
-   "time": "19:00",
-   "timezone": "Europe/Lisbon",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "format": "reel",
-   "app": "ativa",
-   "title": "Угадай леваду (анимация)",
-   "media": [
-    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/r02-levada.mp4"
-   ],
-   "cover": "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/r02-levada-cover.png",
-   "caption_instagram": "Guess the levada from its elevation profile. A, B or C? The answer is at the end.\n\nA) PR 6 Levada das 25 Fontes\nB) PR 1.1 Vereda da Ilha\nC) PR 8 Vereda da Ponta de São Lourenço\n\nMore profiles in Guess the Levada, free in Madeira Ativa. Link in bio.\n\n#Levadas #LevadaWalk #MadeiraHiking #PR1 #PR6 #PR8 #Madeira #MadeiraIsland",
-   "caption_facebook": "Guess the levada from its elevation profile. A, B or C? The answer is at the end.\n\nA) PR 6 Levada das 25 Fontes\nB) PR 1.1 Vereda da Ilha\nC) PR 8 Vereda da Ponta de São Lourenço\n\nMore profiles in Guess the Levada, free in Madeira Ativa.\n\nhttps://azenha.ai/ativa/levada-game?utm_source=facebook&utm_medium=social&utm_campaign=levada",
-   "location": "Funchal",
-   "collaborator": null,
-   "status": "ready"
-  },
-  {
-   "id": "2027-01-04-",
-   "date": "2027-01-04",
-   "time": "19:00",
-   "timezone": "Europe/Lisbon",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "format": "post",
-   "app": "ativa",
-   "title": "Рождество ещё не кончилось",
-   "media": [
-    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/x5-still.png"
-   ],
-   "cover": null,
-   "caption_instagram": "Christmas isn’t over yet on Madeira.\n\nCantar os Reis, the Epiphany songs, on 5 January at 19:00 in Praça do Povo. The Christmas Village is open until 6 January, the Christmas Market and the Ethnographic Village until 10 January.\n\nEvery date in Madeira Ativa. Link in bio.\n\n#CantarOsReis #NatalNaMadeira #MadeiraChristmas #Madeira #MadeiraIsland",
-   "caption_facebook": "Christmas isn’t over yet on Madeira.\n\nCantar os Reis, the Epiphany songs, on 5 January at 19:00 in Praça do Povo. The Christmas Village is open until 6 January, the Christmas Market and the Ethnographic Village until 10 January.\n\nEvery date in Madeira Ativa.\n\nhttps://azenha.ai/ativa/events?utm_source=facebook&utm_medium=social&utm_campaign=xmas",
-   "location": "Funchal",
-   "collaborator": null,
-   "status": "ready"
-  },
-  {
-   "id": "2027-01-05-alfacat",
-   "date": "2027-01-05",
-   "time": "19:00",
-   "timezone": "Europe/Lisbon",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "format": "reel",
-   "app": "alfacat",
-   "title": "AlfaCat",
-   "media": [
-    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/r10-alfacat.mp4"
-   ],
-   "cover": "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/r10-alfacat-cover.png",
-   "caption_instagram": "Markets without the noise: end-of-day data, theme baskets, a 2,600+ stock screener, Ask AI, news and a portfolio.\n\nAlfaCat is free, with no account and no ads. Made by our studio. Information, not investment advice. Link in bio.\n\n#StockMarket #MarketData #StockScreener #Fintech #MarketNews",
-   "caption_facebook": "Markets without the noise: end-of-day data, theme baskets, a 2,600+ stock screener, Ask AI, news and a portfolio.\n\nAlfaCat is free, with no account and no ads. Made by our studio. Information, not investment advice.\n\nhttps://azenha.ai/alfacat/?utm_source=facebook&utm_medium=social&utm_campaign=alfacat",
-   "location": "Funchal",
-   "collaborator": null,
-   "status": "ready"
-  },
-  {
-   "id": "2027-01-06-",
-   "date": "2027-01-06",
-   "time": "19:00",
-   "timezone": "Europe/Lisbon",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "format": "reel",
-   "app": "ativa",
-   "title": "Автобусы Мадейры",
-   "media": [
-    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/r04-bus.mp4"
-   ],
-   "cover": "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/r04-bus-cover.png",
-   "caption_instagram": "136 bus lines and 2,722 stops on Madeira.\n\nCash only on board: 2.05 € within one municipality, 2.65 € between municipalities, 6.70 € on the Aerobus. Cheaper with a GIRO card.\n\nEvery line, stop and next departure in Madeira Ativa. Link in bio.\n\n#Madeira #MadeiraIsland #MadeiraTravel #VisitMadeira #PublicTransport #TravelTips",
-   "caption_facebook": "136 bus lines and 2,722 stops on Madeira.\n\nCash only on board: 2.05 € within one municipality, 2.65 € between municipalities, 6.70 € on the Aerobus. Cheaper with a GIRO card.\n\nEvery line, stop and next departure in Madeira Ativa.\n\nhttps://azenha.ai/ativa/bus?utm_source=facebook&utm_medium=social&utm_campaign=bus",
-   "location": "Funchal",
-   "collaborator": "@horariosdofunchal",
-   "status": "ready"
-  },
-  {
-   "id": "2027-01-07-",
-   "date": "2027-01-07",
-   "time": "19:00",
-   "timezone": "Europe/Lisbon",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "format": "reel",
-   "app": "ativa",
-   "title": "Ориентирование",
-   "media": [
-    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/r08-orienteering.mp4"
-   ],
-   "cover": "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/r08-orienteering-cover.png",
-   "caption_instagram": "New to orienteering on Madeira?\n\nMap symbols, control descriptions, which class to enter, how a race works and how to join a local club. One page, in English, Portuguese, German and Russian, in Madeira Ativa. Link in bio.\n\n#Orienteering #Orientacao #Madeira #MadeiraIsland #TrailRunning #Outdoors",
-   "caption_facebook": "New to orienteering on Madeira?\n\nMap symbols, control descriptions, which class to enter, how a race works and how to join a local club. One page, in English, Portuguese, German and Russian, in Madeira Ativa.\n\nhttps://azenha.ai/ativa/orienteering?utm_source=facebook&utm_medium=social&utm_campaign=orienteering",
-   "location": "Funchal",
-   "collaborator": "@ass.orientacaomadeira",
-   "status": "ready"
-  },
-  {
-   "id": "2027-01-08-portugal-trusts",
-   "date": "2027-01-08",
-   "time": "19:00",
-   "timezone": "Europe/Lisbon",
+   "timezone": "Atlantic/Madeira",
    "platforms": [
     "instagram",
     "facebook"
    ],
    "format": "carousel",
    "app": "bulldozer",
-   "title": "Portugal trusts",
-   "media": [
-    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/j01-trust-1.png",
-    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/j01-trust-2.png"
+   "title": "карусель «The world at New Year», 6 слайдов (BullDozer Stats)",
+   "media_instagram": [
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/1229-bd-newyear-01-ig.png",
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/1229-bd-newyear-02-ig.png",
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/1229-bd-newyear-03-ig.png",
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/1229-bd-newyear-04-ig.png",
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/1229-bd-newyear-05-ig.png",
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/1229-bd-newyear-06-ig.png"
+   ],
+   "media_facebook": [
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/1229-bd-newyear-01-fb.png",
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/1229-bd-newyear-02-fb.png",
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/1229-bd-newyear-03-fb.png",
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/1229-bd-newyear-04-fb.png",
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/1229-bd-newyear-05-fb.png",
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/1229-bd-newyear-06-fb.png"
    ],
    "cover": null,
-   "caption_instagram": "Portugal trusts. 91.5% tend to trust scientists, second only to Sweden among 36 countries. 79.3% trust the EU, second only to Albania.\n\nAt the other end: in the United Kingdom 35.3% trust the EU and 20.2% trust the media.\n\nEurobarometer, spring 2026, country by country in BullDozer Stats.\n\nLink in bio.\n\n#Portugal #Eurobarometer #DataViz #OpenData #LivingInPortugal",
-   "caption_facebook": "Portugal trusts. 91.5% tend to trust scientists, second only to Sweden among 36 countries. 79.3% trust the EU, second only to Albania.\n\nAt the other end: in the United Kingdom 35.3% trust the EU and 20.2% trust the media.\n\nEurobarometer, spring 2026, country by country in BullDozer Stats.\n\nhttps://azenha.ai/bulldozer/?utm_source=facebook&utm_medium=social&utm_campaign=trust",
-   "location": "Funchal",
+   "caption_instagram": "The world at New Year: 2026 in 5 numbers 🌍\n\n👥 1.48 billion people in India, the most populous country\n💰 $32.6 trillion: the US economy, the largest\n📈 +22.3%: Guyana, the fastest growth of 191 economies\n🕊️ Iceland, the most peaceful of 160 countries\n⏳ 86.5 years: life expectancy in Monaco, the longest\n\nWhere does your country land? 300+ public datasets in BullDozer Stats, a source under every number. Link in bio.\n\n#NewYear #WorldData #DataViz #Statistics #Geography #OpenData",
+   "caption_facebook": "The world at New Year: 2026 in 5 numbers 🌍\n\n👥 1.48 billion people in India, the most populous country\n💰 $32.6 trillion: the US economy, the largest\n📈 +22.3%: Guyana, the fastest growth of 191 economies\n🕊️ Iceland, the most peaceful of 160 countries\n⏳ 86.5 years: life expectancy in Monaco, the longest\n\nSources: IMF World Economic Outlook, Oct 2026 (2026 estimates), Global Peace Index 2025, World Bank.\n\nWhere does your country land? 300+ public datasets, a source under every number.\n\nLink in the first comment.\n\n#NewYear #WorldData #DataViz",
+   "facebook_first_comment": "https://azenha.ai/bulldozer/?utm_source=facebook&utm_medium=social&utm_campaign=newyear",
+   "alt_text": "Six slides, \"The world at New Year\". 1: 2026 in 5 numbers. 2: India, 1.48 billion people, the most populous country in 2026 (IMF). 3: United States, $32.6 trillion GDP, the largest economy (IMF). 4: Guyana, +22.3% real GDP growth in 2026, the fastest of 191 economies (IMF). 5: Iceland, Global Peace Index score 1.095, the most peaceful of 160 countries (Global Peace Index 2025). 6: Monaco, 86.5 years of life expectancy, the longest of 216 countries and territories (World Bank, 2024).",
+   "story_image": null,
+   "story_link": null,
    "collaborator": null,
+   "note": "СЛОТ 29.12. Business Suite → Create post → 6 картинок по порядку: -ig для Instagram, -fb для Facebook. После выхода: первый комментарий со ссылкой в Facebook → закрепить. 6 слайдов 1080×1350, полоса BullDozer на каждом. QR ?s=instagram (файлы -ig) и ?s=facebook (файлы -fb) проверены. Источник указан на каждом слайде. Цифры: imf-population.json (Индия 1476.626 млн, 2026), imf-gdp-usd.json (США 32 642.4 млрд $), imf-gdp-growth.json (Гайана 22.3 %, 191 экономика), gpi-global-peace.json (Исландия 1.095, 160 стран, 2025), wb-life-expectancy.json (Монако 86.5 лет, 216 стран и территорий, 2024). Значения IMF за 2026 — оценки IMF (Oct 2026). Лицензия GPI: QoG «free for research use» — для коммерческого использования нужно разрешение IEP.",
    "status": "ready"
   },
   {
-   "id": "2027-01-09-madeira-in-numbers",
-   "date": "2027-01-09",
+   "id": "2026-12-30-reel-ativa",
+   "date": "2026-12-30",
+   "time": "12:00",
+   "timezone": "Atlantic/Madeira",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "format": "reel",
+   "app": "ativa",
+   "title": "Reel: суда на Новый год (Ativa)",
+   "media_instagram": [
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/1230-r07-ships-reel.mp4"
+   ],
+   "media_facebook": [
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/1230-r07-ships-reel.mp4"
+   ],
+   "cover": "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/1230-r07-ships-cover.png",
+   "caption_instagram": "New Year's Eve is a cruise day on Madeira 🛳️\n\nOn the port schedule (APRAM, as of 16 December):\nWed 30 Dec · Mein Schiff Relax, and Balmoral from 14:00\nThu 31 Dec · Balmoral, Mein Schiff 3, Ventura and Hamburg, plus the tall ship Santa Maria Manuela\nFri 1 Jan · Mein Schiff 7 at 01:30\n\nSchedules change, so check on the day.\n\nEvery ship, day by day, in Madeira Ativa. Link in bio.\n\n#NewYearsEve #CruiseShip #Madeira #MadeiraIsland #VisitMadeira",
+   "caption_facebook": "New Year's Eve is a cruise day on Madeira 🛳️\n\nOn the port schedule (APRAM, as of 16 December):\nWed 30 Dec · Mein Schiff Relax, and Balmoral from 14:00\nThu 31 Dec · Balmoral, Mein Schiff 3, Ventura and Hamburg, plus the tall ship Santa Maria Manuela\nFri 1 Jan · Mein Schiff 7 at 01:30\n\nSchedules change, so check on the day.\n\nEvery ship, day by day, in Madeira Ativa.\n\nLink in the first comment.\n\n#NewYearsEve #CruiseShip #Madeira",
+   "facebook_first_comment": "https://azenha.ai/ativa/ships?utm_source=facebook&utm_medium=social&utm_campaign=newyear",
+   "alt_text": "Animated cards on a green background: cruise ships for New Year's Eve on Madeira. Wednesday 30 December: Mein Schiff Relax 07:00 to 22:00, Balmoral from 14:00. Thursday 31 December: Balmoral, Mein Schiff 3, Ventura, Hamburg at anchor, and the tall ship Santa Maria Manuela at anchor. Friday 1 January: Mein Schiff 7 arrives at 01:30. Port schedule: APRAM, as of 16 December 2026. Ends with the Madeira Ativa card and a QR code.",
+   "story_image": null,
+   "story_link": "https://azenha.ai/ativa/ships?utm_source=instagram&utm_medium=social&utm_campaign=newyear",
+   "collaborator": null,
+   "note": "Ставить ВМЕСТО старого r07. Сначала утром сверить суда. После выхода: первый комментарий со ссылкой в Facebook → закрепить. Новый ролик вместо r07 из Social Kit (там в заголовке название города и нет QR): 5 карточек из cruise_calls.json (APRAM, fetched 16.12) + официальная концовка Ativa 3 с, 20.4 с; QR на карточке декодируется. Без звука — добавить музыку в приложении. Обложка 1230-r07-ships-cover.png (простой кадр). Утром 30.12 сверить суда (см. ADM); если список изменился — перерендерю. В тексте суда помечены «as of 16 December».",
+   "status": "ready"
+  },
+  {
+   "id": "2026-12-31-fireworks-midnight-over-madeira-ativa-st",
+   "date": "2026-12-31",
    "time": "19:00",
-   "timezone": "Europe/Lisbon",
+   "timezone": "Atlantic/Madeira",
    "platforms": [
     "instagram",
     "facebook"
    ],
    "format": "post",
    "app": "ativa",
-   "title": "Madeira in numbers",
-   "media": [
-    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/j05-numbers.png"
+   "title": "Fireworks: Midnight over Madeira (Ativa) + Story",
+   "media_instagram": [
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/1231-nye-ig.png"
+   ],
+   "media_facebook": [
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/1231-nye-fb.png"
    ],
    "cover": null,
-   "caption_instagram": "259,440 people live on Madeira. In 2025 the island counted 9.95 million tourist nights: about 38 for every resident.\n\nForeign arrivals: 1.47 million in 2025, up from 0.88 million in 2015.\n\nEurostat figures for the region, in Madeira Ativa.\n\nLink in bio.\n\n#Madeira #MadeiraIsland #Eurostat #Tourism #Funchal",
-   "caption_facebook": "259,440 people live on Madeira. In 2025 the island counted 9.95 million tourist nights: about 38 for every resident.\n\nForeign arrivals: 1.47 million in 2025, up from 0.88 million in 2015.\n\nEurostat figures for the region, in Madeira Ativa.\n\nhttps://azenha.ai/ativa/madeira_stat?utm_source=facebook&utm_medium=social&utm_campaign=numbers",
-   "location": "Funchal",
+   "caption_instagram": "Midnight over Madeira 🎆\n\nAbout 8 minutes of fireworks from 58 launch sites: 26 on the slopes above the bay, 25 along the shore, 5 at sea and 2 on Porto Santo. In 2006 Guinness World Records named it the largest fireworks display in the world.\n\nFour cruise ships and the tall ship Santa Maria Manuela are on the port schedule for 31 December (APRAM, as of 16 December).\n\nFeliz Ano Novo! Every ship the port expects is in Madeira Ativa. Link in bio.\n\n#NewYearsEve #FelizAnoNovo #Fireworks #Madeira #MadeiraIsland #VisitMadeira",
+   "caption_facebook": "Midnight over Madeira 🎆\n\nAbout 8 minutes of fireworks from 58 launch sites: 26 on the slopes above the bay, 25 along the shore, 5 at sea and 2 on Porto Santo. In 2006 Guinness World Records named it the largest fireworks display in the world.\n\nFour cruise ships and the tall ship Santa Maria Manuela are on the port schedule for 31 December (APRAM, as of 16 December).\n\nFeliz Ano Novo! Every ship the port expects, day by day.\n\nLink in the first comment.\n\n#NewYearsEve #FelizAnoNovo #Fireworks",
+   "facebook_first_comment": "https://azenha.ai/ativa/ships?utm_source=facebook&utm_medium=social&utm_campaign=newyear",
+   "alt_text": "Green card: 31 December, midnight. Midnight over Madeira. 8 minutes, 58 launch sites: 26 on the slopes above the bay, 25 along the shore, 5 at sea, 2 on Porto Santo. Guinness World Records, 2006: the largest fireworks display in the world. Four cruise ships and the tall ship Santa Maria Manuela are on the port schedule for 31 December. Programme: Events Madeira; ship calls: APRAM; checked 16 December 2026. Madeira Ativa band with a QR code.",
+   "story_image": "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/1231-nye-story.png",
+   "story_link": "https://azenha.ai/ativa/ships?utm_source=instagram&utm_medium=social&utm_campaign=newyear",
    "collaborator": null,
+   "note": "Ставить ВМЕСТО x4-nye. Сторис 19:30. После выхода: первый комментарий со ссылкой в Facebook → закрепить. Пересобрано из x4-nye (Social Kit), название города убрано. Факты со страницы Events Madeira «Espetáculo de Fim de Ano» (проверено 16.12; «8 минут» есть и в events.json): 8 минут, 58 postos (26 в амфитеатре, 25 у берега, 5 в море, 2 на Порту-Санту), Guinness 2006. Суда 31.12 — cruise_calls.json (APRAM, 16.12): Balmoral, Mein Schiff 3, Ventura, Hamburg + Santa Maria Manuela. Утром 31.12 сверить суда. QR: -ig ?s=instagram, -fb ?s=facebook, story ?s=instagram — проверены. Сторис: стикер-ссылку поставить в пустую нижнюю зону над полосой.",
    "status": "ready"
   },
   {
-   "id": "2027-01-11-2-646-instruments-one-app",
+   "id": "2027-01-01-new-year-phrases-6-papagaio",
+   "date": "2027-01-01",
+   "time": "19:00",
+   "timezone": "Atlantic/Madeira",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "format": "carousel",
+   "app": "papagaio",
+   "title": "карусель «New Year phrases», 6 слайдов (PapaGaio)",
+   "media_instagram": [
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/0101-pg-newyear-01-ig.png",
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/0101-pg-newyear-02-ig.png",
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/0101-pg-newyear-03-ig.png",
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/0101-pg-newyear-04-ig.png",
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/0101-pg-newyear-05-ig.png",
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/0101-pg-newyear-06-ig.png"
+   ],
+   "media_facebook": [
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/0101-pg-newyear-01-fb.png",
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/0101-pg-newyear-02-fb.png",
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/0101-pg-newyear-03-fb.png",
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/0101-pg-newyear-04-fb.png",
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/0101-pg-newyear-05-fb.png",
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/0101-pg-newyear-06-fb.png"
+   ],
+   "cover": null,
+   "caption_instagram": "New Year phrases they use in Portugal 🎉 Swipe for all five, with an example each:\n\n1. Feliz Ano Novo! · Happy New Year!\n2. Bom Ano! — Igualmente! · the short greeting and the reply\n3. um Próspero Ano Novo · the classic line on cards\n4. a passagem de ano · New Year's Eve, the night itself\n5. as doze passas · twelve raisins at midnight, a wish for each\n\nWhich one did you hear last night? Practise them free in PapaGaio. Link in bio.\n\n#FelizAnoNovo #EuropeanPortuguese #LearnPortuguese #Portugal #PortugueseLanguage",
+   "caption_facebook": "New Year phrases they use in Portugal 🎉 Swipe for all five, with an example each:\n\n1. Feliz Ano Novo! · Happy New Year!\n2. Bom Ano! — Igualmente! · the short greeting and the reply\n3. um Próspero Ano Novo · the classic line on cards\n4. a passagem de ano · New Year's Eve, the night itself\n5. as doze passas · twelve raisins at midnight, a wish for each\n\nPractise them free in PapaGaio.\n\nDid you eat your twelve raisins?\nLink in the first comment.\n\n#FelizAnoNovo #EuropeanPortuguese #LearnPortuguese",
+   "facebook_first_comment": "https://azenha.ai/papagaio/?utm_source=facebook&utm_medium=social&utm_campaign=newyear",
+   "alt_text": "Six dark green slides with green accents. 1: New Year phrases they use in Portugal, 5 phrases for the passagem de ano. 2: Feliz Ano Novo! Happy New Year! Example: \"Feliz Ano Novo! Que 2027 te traga muita saúde.\" 3: Bom Ano! — Igualmente! Happy New Year! Same to you! 4: um Próspero Ano Novo, a prosperous New Year: \"Boas Festas e um Próspero Ano Novo!\" 5: a passagem de ano, New Year's Eve: \"O que vais fazer na passagem de ano?\" 6: as doze passas, the twelve raisins: \"À meia-noite comem-se doze passas, uma por cada badalada.\" PapaGaio band with a QR code on each slide.",
+   "story_image": null,
+   "story_link": null,
+   "collaborator": null,
+   "note": "СЛОТ 1.01. Business Suite → Create post → 6 картинок по порядку: -ig для Instagram, -fb для Facebook. Ролик с теми же фразами в этот день идёт в TikTok и Shorts. После выхода: первый комментарий со ссылкой в Facebook → закрепить. Файлы EXISTS: 0101-pg-newyear-01..06-ig.png (QR ?s=instagram) и -fb.png (?s=facebook). 6 слайдов: обложка + 5 фраз с примерами.",
+   "status": "ready"
+  },
+  {
+   "id": "2027-01-02-reel-r09-the-world-in-numbers-bulldozer-",
+   "date": "2027-01-02",
+   "time": "19:00",
+   "timezone": "Atlantic/Madeira",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "format": "reel",
+   "app": "bulldozer",
+   "title": "Reel r09: The world in numbers (BullDozer Stats)",
+   "media_instagram": [
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/0102-r09-bulldozer-reel.mp4"
+   ],
+   "media_facebook": [
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/0102-r09-bulldozer-reel.mp4"
+   ],
+   "cover": "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/0102-r09-bulldozer-cover.png",
+   "caption_instagram": "The world in numbers. Sourced. 🌍\n\n300+ public datasets, a source under every number. Play the country quiz: one mystery country, clue by clue. Can you guess it?\n\nBullDozer Stats is free, no account, no ads. Link in bio.\n\n#WorldData #DataViz #Statistics #Geography #OpenData #CountryQuiz",
+   "caption_facebook": "The world in numbers. Sourced. 🌍\n\n300+ public datasets, a source under every number. Play the country quiz: one mystery country, clue by clue. Can you guess it?\n\nFree, no account, no ads.\n\nLink in the first comment.\n\n#WorldData #DataViz #Statistics",
+   "facebook_first_comment": "https://azenha.ai/bulldozer/?utm_source=facebook&utm_medium=social&utm_campaign=bulldozer",
+   "alt_text": "Silent vertical video about BullDozer Stats: 300+ public datasets, every number sourced, a country quiz with one mystery country, free, no account, no ads. Ends with the BullDozer Stats card with store badges and a QR code.",
+   "story_image": null,
+   "story_link": "https://azenha.ai/bulldozer/?utm_source=instagram&utm_medium=social&utm_campaign=bulldozer",
+   "collaborator": null,
+   "note": "Ставить ВМЕСТО старого r09, где «291 indicators». После выхода: первый комментарий со ссылкой в Facebook → закрепить. Файлы EXISTS: 0102-r09-bulldozer-reel.mp4 (12 с, концовка BullDozer с QR) и обложка 0102-r09-bulldozer-cover.png. Без звука — добавить музыку в приложении. На экране: «300+ public datasets, every number sourced», «Country quiz: one mystery country, clue by clue», «Free · no account · no ads».",
+   "status": "ready"
+  },
+  {
+   "id": "2027-01-03-reel-r02-guess-the-levada-ativa",
+   "date": "2027-01-03",
+   "time": "19:00",
+   "timezone": "Atlantic/Madeira",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "format": "reel",
+   "app": "ativa",
+   "title": "Reel r02: Guess the levada (Ativa)",
+   "media_instagram": [
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/0103-r02-levada-reel.mp4"
+   ],
+   "media_facebook": [
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/0103-r02-levada-reel.mp4"
+   ],
+   "cover": "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/0103-r02-levada-cover.png",
+   "caption_instagram": "Guess the levada from its elevation profile: 1,692 m down to 507 m.\nA) PR 6 Levada das 25 Fontes\nB) PR 1.1 Vereda da Ilha\nC) PR 8 Vereda da Ponta de São Lourenço\nA, B or C? The answer is at the end.\n\nMore profiles in Guess the Levada, free in Madeira Ativa. Link in bio.\n\n#Levadas #LevadaWalk #MadeiraHiking #PR1 #PR6 #PR8 #Madeira",
+   "caption_facebook": "Guess the levada from its elevation profile: 1,692 m down to 507 m.\nA) PR 6 Levada das 25 Fontes\nB) PR 1.1 Vereda da Ilha\nC) PR 8 Vereda da Ponta de São Lourenço\nA, B or C? The answer is at the end.\n\nMore profiles in Guess the Levada, free in Madeira Ativa.\n\nLink in the first comment.\n\n#Levadas #LevadaWalk #MadeiraHiking",
+   "facebook_first_comment": "https://azenha.ai/ativa/levada-game?utm_source=facebook&utm_medium=social&utm_campaign=levada",
+   "alt_text": "Silent vertical quiz: an elevation profile falls from 1,692 m to 507 m, three trail options. Answer: B, PR 1.1 Vereda da Ilha. Ends with the Madeira Ativa card with store badges and a QR code.",
+   "story_image": null,
+   "story_link": null,
+   "collaborator": null,
+   "note": " Утром проверить, что PR 1.1, PR 6 и PR 8 открыты. После выхода: первый комментарий со ссылкой в Facebook → закрепить. Ролик r02 без звука: добавить музыку в приложении (TikTok/YouTube). В конце официальная карточка Ativa с QR (проверено: azenha.ai/qr/ativa). Ответ в ролике: B, PR 1.1 Vereda da Ilha (профиль из levadas.json: 1692 → 507 м). Все три тропы открыты на 16.12 (trails_status.json) — утром 3.01 проверить. X-видео не делаем. Pinterest-видео по желанию, доска Madeira Levada Hikes.",
+   "status": "ready"
+  },
+  {
+   "id": "2027-01-04-christmas-isn-t-over-yet-ativa-story",
+   "date": "2027-01-04",
+   "time": "12:00",
+   "timezone": "Atlantic/Madeira",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "format": "post",
+   "app": "ativa",
+   "title": "Пост: Christmas isn’t over yet (Ativa) + Story",
+   "media_instagram": [
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/0104-x5-still-ig.png"
+   ],
+   "media_facebook": [
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/0104-x5-still-fb.png"
+   ],
+   "cover": null,
+   "caption_instagram": "Christmas isn't over yet on Madeira.\n\nCantar os Reis, the Epiphany songs, on 5 January: 15:00 at the Porto Moniz town hall and 19:00 in the Jardim Municipal. The Christmas Village on Praça do Município is open until 6 January, Christmas in Ribeira Brava until 9 January, and the Christmas Market on Av. Arriaga and the Ethnographic Village on Largo da Restauração until 10 January.\n\nEvery date in Madeira Ativa. Link in bio.\n\n#CantarOsReis #NatalNaMadeira #MadeiraChristmas #Madeira #MadeiraIsland",
+   "caption_facebook": "Christmas isn't over yet on Madeira.\n\nCantar os Reis, the Epiphany songs, on 5 January: 15:00 at the Porto Moniz town hall and 19:00 in the Jardim Municipal. The Christmas Village on Praça do Município is open until 6 January, Christmas in Ribeira Brava until 9 January, and the Christmas Market on Av. Arriaga and the Ethnographic Village on Largo da Restauração until 10 January.\n\nEvery date in Madeira Ativa.\n\nLink in the first comment.\n\n#CantarOsReis #NatalNaMadeira #MadeiraChristmas",
+   "facebook_first_comment": "https://azenha.ai/ativa/events?utm_source=facebook&utm_medium=social&utm_campaign=xmas",
+   "alt_text": "Poster on dark green: \"Still on in January. Christmas isn't over yet.\" A list of dates: 5 Jan 15:00, Cantar os Reis, Epiphany songs, Porto Moniz town hall; 5 Jan 19:00, Cantar os Reis, Jardim Municipal; until 6 Jan, Christmas Village, Praça do Município; until 9 Jan, Christmas in Ribeira Brava on the seafront; until 10 Jan, Christmas Market on Av. Arriaga and Ethnographic Village on Largo da Restauração. Madeira Ativa band with QR code at the bottom.",
+   "story_image": "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/story-2027-01-04.png",
+   "story_link": null,
+   "collaborator": null,
+   "note": "Ставить ВМЕСТО x5-still и сторис из очереди Meta: там Cantar os Reis на Praça do Povo, а в официальном календаре Visit Madeira — Jardim Municipal. После выхода: первый комментарий со ссылкой в Facebook → закрепить. Картинки: 0104-x5-still-ig.png (QR ?s=instagram) и 0104-x5-still-fb.png (QR ?s=facebook), проверены. ВАЖНО: Vamos Cantar os Reis 5.01 — DRC/events.json 19:00 Jardim Municipal, eventsmadeira 18:00; на картинке 19:00. Утром сверить; если 18:00 — поправить текст (картинку можно оставить только при совпадении). Старый текст из Social Kit говорил «Praça do Povo» — неверно, не использовать. Сторис по желанию.",
+   "status": "ready"
+  },
+  {
+   "id": "2027-01-05-reel-r10-alfacat",
+   "date": "2027-01-05",
+   "time": "19:00",
+   "timezone": "Atlantic/Madeira",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "format": "reel",
+   "app": "alfacat",
+   "title": "Reel r10: AlfaCat",
+   "media_instagram": [
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/0105-r10-alfacat-reel.mp4"
+   ],
+   "media_facebook": [
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/0105-r10-alfacat-reel.mp4"
+   ],
+   "cover": "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/0105-r10-alfacat-cover.png",
+   "caption_instagram": "Markets without the noise: end-of-day market data, theme baskets, a screener of 2,500+ stocks, Ask AI, news and a portfolio.\n\nAlfaCat is free, with no account and no ads. Information, not investment advice. Link in bio.\n\n#StockMarket #MarketData #StockScreener #Stocks #MarketNews",
+   "caption_facebook": "Markets without the noise: end-of-day market data, theme baskets, a screener of 2,500+ stocks, Ask AI, news and a portfolio.\n\nAlfaCat is free, with no account and no ads. Information, not investment advice.\n\nLink in the first comment.\n\n#StockMarket #MarketData #StockScreener",
+   "facebook_first_comment": "https://azenha.ai/alfacat/?utm_source=facebook&utm_medium=social&utm_campaign=alfacat",
+   "alt_text": "Silent vertical video about AlfaCat: end-of-day market data, theme baskets, a screener of 2,500+ stocks, Ask AI, news and a portfolio. Ends with the AlfaCat card with store badges and a QR code.",
+   "story_image": null,
+   "story_link": null,
+   "collaborator": null,
+   "note": "Ставить ВМЕСТО старого r10, где «2,600+ stock screener». После выхода: первый комментарий со ссылкой в Facebook → закрепить. Ролик r10 без звука: добавить музыку в приложении. На экране «Screener: 2,500+ stocks» — подтверждено: в search.json AlfaCat 2 548 акций (us 1524, asia 634, eu 330, ca 60; ETF/крипта/FX не считаются). НЕ писать «2,600+». Конечная карточка AlfaCat с QR проверена (azenha.ai/qr/alfacat).",
+   "status": "ready"
+  },
+  {
+   "id": "2027-01-06-reel-r04-madeira-by-bus-ativa",
+   "date": "2027-01-06",
+   "time": "19:00",
+   "timezone": "Atlantic/Madeira",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "format": "reel",
+   "app": "ativa",
+   "title": "Reel r04: Madeira by bus (Ativa)",
+   "media_instagram": [
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/0106-r04-bus-reel.mp4"
+   ],
+   "media_facebook": [
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/0106-r04-bus-reel.mp4"
+   ],
+   "cover": "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/0106-r04-bus-cover.png",
+   "caption_instagram": "136 bus lines and 2,722 stops on Madeira.\n\nCash only on board: 2.05 € within one municipality, 2.65 € between municipalities, 6.70 € on the Aerobus. Cheaper with a GIRO card: 1.45 € and 2.00 €.\n\nEvery line, stop and next departure in Madeira Ativa. Link in bio.\n\n#Madeira #MadeiraIsland #MadeiraTravel #VisitMadeira #PublicTransport #TravelTips",
+   "caption_facebook": "136 bus lines and 2,722 stops on Madeira.\n\nCash only on board: 2.05 € within one municipality, 2.65 € between municipalities, 6.70 € on the Aerobus. Cheaper with a GIRO card: 1.45 € and 2.00 €.\n\nEvery line, stop and next departure in Madeira Ativa.\n\nLink in the first comment.\n\n#Madeira #MadeiraIsland #MadeiraTravel",
+   "facebook_first_comment": "https://azenha.ai/ativa/bus?utm_source=facebook&utm_medium=social&utm_campaign=bus",
+   "alt_text": "Animated card on dark green, \"Madeira by bus\": 136 bus lines and 2,722 stops. \"Cash only on board.\" One ride in the same municipality 2.05 €, between municipalities 2.65 €, Aerobus 6.70 €, cheaper with a GIRO card. Ends with the Madeira Ativa app card and QR code.",
+   "story_image": null,
+   "story_link": null,
+   "collaborator": "@horariosdofunchal",
+   "note": " После выхода: первый комментарий со ссылкой в Facebook → закрепить. Ролик r04 без звука: публиковать из приложения Instagram и добавить музыку. Цифры: 136 линий / 2722 остановки (ativa/bus/network.json), тарифы Portaria 128/2026 (bus.html: 2.05 / 2.65 / 6.70, GIRO 1.45 / 2.00). 6.01 утром проверить azenha.ai/ativa/bus — если тарифы изменились, поправить текст. В Social Kit r04 был предложен на 12.12, но по расписанию 12.12 вышел ролик PR 10 — проверить ленту, не выходил ли r04 раньше.",
+   "status": "ready"
+  },
+  {
+   "id": "2027-01-07-reel-r08-orienteering-ativa",
+   "date": "2027-01-07",
+   "time": "19:00",
+   "timezone": "Atlantic/Madeira",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "format": "reel",
+   "app": "ativa",
+   "title": "Reel r08: orienteering (Ativa)",
+   "media_instagram": [
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/0107-r08-orienteering-reel.mp4"
+   ],
+   "media_facebook": [
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/0107-r08-orienteering-reel.mp4"
+   ],
+   "cover": "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/0107-r08-orienteering-cover.png",
+   "caption_instagram": "New to orienteering on Madeira?\n\nMap symbols, control descriptions, which class to enter, how a race works and how to join a local club. One page, in English, Portuguese, German and Russian, in Madeira Ativa.\n\nFirst chance to try: the Night Sprint of the Madeira Orienteering Festival, Saturday 9 January, 18:15, in the Botanical Garden. Link in bio.\n\n#Orienteering #Orientacao #Madeira #MadeiraIsland #TrailRunning #Outdoors",
+   "caption_facebook": "New to orienteering on Madeira?\n\nMap symbols, control descriptions, which class to enter, how a race works and how to join a local club. One page, in English, Portuguese, German and Russian, in Madeira Ativa.\n\nFirst chance to try: the Night Sprint of the Madeira Orienteering Festival, Saturday 9 January, 18:15, in the Botanical Garden.\n\nLink in the first comment.\n\n#Orienteering #Orientacao #Madeira",
+   "facebook_first_comment": "https://azenha.ai/ativa/orienteering?utm_source=facebook&utm_medium=social&utm_campaign=orienteering",
+   "alt_text": "Animated card on dark green, \"Orienteering on Madeira. New to orienteering? Start here:\" a checklist: map symbols, control descriptions, which class to enter, how a race works, how to join a local club. Ends with the Madeira Ativa app card and QR code.",
+   "story_image": null,
+   "story_link": null,
+   "collaborator": "@ass.orientacaomadeira",
+   "note": " После выхода: первый комментарий со ссылкой в Facebook → закрепить. Ролик r08 без звука: публиковать из приложения Instagram с музыкой. Языки страницы (en/pt/de/ru) сверены с ativa/orienteering.html. Абзац про Night Sprint 9.01 (Botanical Garden, 18:15, €5) есть только в events.json — утром подтвердить у организатора (CNSV); если не подтверждается — удалить абзац «First chance to try…».",
+   "status": "ready"
+  },
+  {
+   "id": "2027-01-08-portugal-trusts-bulldozer-stats",
+   "date": "2027-01-08",
+   "time": "19:00",
+   "timezone": "Atlantic/Madeira",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "format": "carousel",
+   "app": "bulldozer",
+   "title": "карусель Portugal trusts (BullDozer Stats)",
+   "media_instagram": [
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/j01-trust-1-ig.png",
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/j01-trust-2-ig.png"
+   ],
+   "media_facebook": [
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/j01-trust-1-fb.png",
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/j01-trust-2-fb.png"
+   ],
+   "cover": null,
+   "caption_instagram": "Portugal trusts. 91.5% tend to trust scientists, second only to Sweden among 36 countries. 79.3% trust the EU, second only to Albania.\n\nAt the other end: in the United Kingdom 35.3% trust the EU and 20.2% trust the media.\n\nEurobarometer, spring 2026, country by country in BullDozer Stats.\n\nSearch “BullDozer Stats” on the App Store or Google Play, or tap the link in bio.\n\n#Portugal #Eurobarometer #DataViz #OpenData #LivingInPortugal",
+   "caption_facebook": "Portugal trusts. 91.5% tend to trust scientists, second only to Sweden among 36 countries. 79.3% trust the EU, second only to Albania.\n\nAt the other end: in the United Kingdom 35.3% trust the EU and 20.2% trust the media.\n\nEurobarometer, spring 2026, country by country in BullDozer Stats.\n\nWhich number surprised you most?\nLink in the first comment.\n\n#Portugal #DataViz",
+   "facebook_first_comment": "BullDozer Stats, free: https://azenha.ai/bulldozer/?utm_source=facebook&utm_medium=social&utm_campaign=trust",
+   "alt_text": "Two slides. Share of people in Portugal who tend to trust: scientists 91.5% (2nd of 36 countries), the EU 79.3%, the police 84.7%, the media 66.2%, the government 54.0%. The United Kingdom: EU 35.3%, media 20.2%, government 25.8%. BullDozer Stats band with store badges and a QR code.",
+   "story_image": "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/story-2027-01-08.png",
+   "story_link": null,
+   "collaborator": null,
+   "note": "Карусель из 2 слайдов. Если пост уже стоит в Planner — менять не обязательно, цифры те же. Business Suite → Create post: Instagram — файл -ig, Facebook — файл -fb (тексты разные). Alt text: ⋯ на картинке → Edit alt text. Schedule у обеих сетей. После выхода: первый комментарий со ссылкой в Facebook → закрепить; сторис из поста (✈ → Add to story) со стикером-ссылкой.",
+   "status": "ready"
+  },
+  {
+   "id": "2027-01-09-madeira-in-numbers-madeira-ativa",
+   "date": "2027-01-09",
+   "time": "19:00",
+   "timezone": "Atlantic/Madeira",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "format": "post",
+   "app": "ativa",
+   "title": "Madeira in numbers (Madeira Ativa)",
+   "media_instagram": [
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/j05-numbers-ig.png"
+   ],
+   "media_facebook": [
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/j05-numbers-fb.png"
+   ],
+   "cover": null,
+   "caption_instagram": "259,440 people live on Madeira. In 2025 the island counted 9.95 million tourist nights: about 38 for every resident.\n\nForeign arrivals: 1.47 million in 2025, up from 0.88 million in 2015.\n\nEurostat figures for the region.\n\nSearch “Madeira Ativa” on the App Store or Google Play, or tap the link in bio.\n\n#Madeira #MadeiraIsland #Eurostat #Tourism #VisitMadeira",
+   "caption_facebook": "259,440 people live on Madeira. In 2025 the island counted 9.95 million tourist nights: about 38 for every resident.\n\nForeign arrivals: 1.47 million in 2025, up from 0.88 million in 2015.\n\nEurostat figures for the region.\n\nHave you been one of them?\nLink in the first comment.\n\n#Madeira #Tourism",
+   "facebook_first_comment": "Madeira Ativa, free: https://azenha.ai/ativa/madeira_stat?utm_source=facebook&utm_medium=social&utm_campaign=numbers",
+   "alt_text": "Madeira in numbers, 2025: 259,440 islanders, 9.95 million tourist nights, 1.47 million foreign arrivals against 0.88 million in 2015. Madeira Ativa band with store badges and a QR code.",
+   "story_image": "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/story-2027-01-09.png",
+   "story_link": null,
+   "collaborator": null,
+   "note": "Business Suite → Create post: Instagram — файл -ig, Facebook — файл -fb (тексты разные). Alt text: ⋯ на картинке → Edit alt text. Schedule у обеих сетей. После выхода: первый комментарий со ссылкой в Facebook → закрепить; сторис из поста (✈ → Add to story) со стикером-ссылкой.",
+   "status": "ready"
+  },
+  {
+   "id": "2027-01-11-2-548-stocks-one-app-alfacat",
    "date": "2027-01-11",
    "time": "19:00",
-   "timezone": "Europe/Lisbon",
+   "timezone": "Atlantic/Madeira",
    "platforms": [
     "instagram",
     "facebook"
    ],
    "format": "post",
    "app": "alfacat",
-   "title": "2,646 instruments, one app",
-   "media": [
-    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/j02-book.png"
+   "title": "2,548 stocks, one app (AlfaCat)",
+   "media_instagram": [
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/j02-book-ig.png"
+   ],
+   "media_facebook": [
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/j02-book-fb.png"
    ],
    "cover": null,
-   "caption_instagram": "2,646 instruments in one free app: 1,524 US stocks, 634 in Asia, 330 in Europe, 60 in Canada, 50 ETFs, plus currencies, crypto and commodities.\n\nEnd-of-day data, news, theme baskets, a screener and a portfolio that stays on your phone. No account, no ads.\n\nInformation, not investment advice.\n\nLink in bio.\n\n#Markets #Stocks #ETF #Investing #FinTech",
-   "caption_facebook": "2,646 instruments in one free app: 1,524 US stocks, 634 in Asia, 330 in Europe, 60 in Canada, 50 ETFs, plus currencies, crypto and commodities.\n\nEnd-of-day data, news, theme baskets, a screener and a portfolio that stays on your phone. No account, no ads.\n\nInformation, not investment advice.\n\nhttps://azenha.ai/alfacat/?utm_source=facebook&utm_medium=social&utm_campaign=alfacat",
-   "location": "Funchal",
+   "caption_instagram": "2,548 stocks in one free app: 1,524 in the US, 634 in Asia, 330 in Europe and 60 in Canada.\n\nEnd-of-day data, news, theme baskets, a screener and a portfolio that stays on your phone. No account, no ads.\n\nInformation, not investment advice.\n\nSearch “AlfaCat” on the App Store or Google Play, or tap the link in bio.\n\n#Markets #Stocks #StockScreener #Investing #FinTech",
+   "caption_facebook": "2,548 stocks in one free app: 1,524 in the US, 634 in Asia, 330 in Europe and 60 in Canada.\n\nEnd-of-day data, news, theme baskets, a screener and a portfolio that stays on your phone. No account, no ads.\n\nInformation, not investment advice.\n\nWhich market do you follow?\nLink in the first comment.\n\n#Stocks #Investing",
+   "facebook_first_comment": "AlfaCat, free: https://azenha.ai/alfacat/?utm_source=facebook&utm_medium=social&utm_campaign=alfacat",
+   "alt_text": "AlfaCat covers 2,548 stocks: United States 1,524, Asia 634, Europe 330, Canada 60. No account, no ads. AlfaCat band with store badges and a QR code.",
+   "story_image": null,
+   "story_link": null,
    "collaborator": null,
+   "note": "ИЗМЕНЕНО против PENDING.md: было «2,646 instruments» с ETF, валютами и криптой; по правилу AlfaCat — только акции. Числа сверены с azenha.ai/alfacat/tickers 26.12; утром 11.01 проверить ещё раз. Business Suite → Create post: Instagram — файл -ig, Facebook — файл -fb (тексты разные). Alt text: ⋯ на картинке → Edit alt text. Schedule у обеих сетей. После выхода: первый комментарий со ссылкой в Facebook → закрепить; сторис из поста (✈ → Add to story) со стикером-ссылкой.",
    "status": "ready"
   },
   {
-   "id": "2027-01-12-earnings-season-in-one-picture",
+   "id": "2027-01-12-earnings-season-starts-this-week-alfacat",
    "date": "2027-01-12",
    "time": "19:00",
-   "timezone": "Europe/Lisbon",
+   "timezone": "Atlantic/Madeira",
    "platforms": [
     "instagram",
     "facebook"
    ],
    "format": "post",
    "app": "alfacat",
-   "title": "Earnings season in one picture",
-   "media": [
-    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/j04-earnings.png"
+   "title": "Earnings season starts this week (AlfaCat)",
+   "media_instagram": [
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/j04-earnings-ig.png"
+   ],
+   "media_facebook": [
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/j04-earnings-fb.png"
    ],
    "cover": null,
-   "caption_instagram": "Earnings season starts this week.\n\n347 reports are scheduled for January. TSMC on the 13th, the big US banks on the 14th, Netflix on the 18th. Microsoft, Meta and Tesla on the 26th. Apple, ASML, Visa and Mastercard on the 27th, the busiest day with 76 reports.\n\nThe full calendar, with times and estimates, in AlfaCat. Dates can move.\n\nLink in bio.\n\n#EarningsSeason #Stocks #Markets #Investing",
-   "caption_facebook": "Earnings season starts this week.\n\n347 reports are scheduled for January. TSMC on the 13th, the big US banks on the 14th, Netflix on the 18th. Microsoft, Meta and Tesla on the 26th. Apple, ASML, Visa and Mastercard on the 27th, the busiest day with 76 reports.\n\nThe full calendar, with times and estimates, in AlfaCat. Dates can move.\n\nhttps://azenha.ai/alfacat/calendar/?utm_source=facebook&utm_medium=social&utm_campaign=earnings",
-   "location": "Funchal",
+   "caption_instagram": "Earnings season starts this week.\n\nTSMC and JPMorgan Chase report on Thursday, 14 January. Netflix follows on Thursday, 21 January. All three dates are confirmed by the companies.\n\nCharts, news and plain-English terms for every one of them in AlfaCat. Information, not investment advice.\n\nSearch “AlfaCat” on the App Store or Google Play, or tap the link in bio.\n\n#EarningsSeason #Stocks #Markets #Investing",
+   "caption_facebook": "Earnings season starts this week.\n\nTSMC and JPMorgan Chase report on Thursday, 14 January. Netflix follows on Thursday, 21 January. All three dates are confirmed by the companies.\n\nCharts, news and plain-English terms for every one of them in AlfaCat. Information, not investment advice.\n\nWhose report are you waiting for?\nLink in the first comment.\n\n#EarningsSeason #Stocks",
+   "facebook_first_comment": "AlfaCat, free: https://azenha.ai/alfacat/?utm_source=facebook&utm_medium=social&utm_campaign=earnings",
+   "alt_text": "Earnings season, January 2027: TSMC on Thursday 14 January, JPMorgan Chase on Thursday 14 January, Netflix on Thursday 21 January. AlfaCat band with store badges and a QR code.",
+   "story_image": null,
+   "story_link": null,
    "collaborator": null,
+   "note": "ИЗМЕНЕНО против PENDING.md: старую картинку j04 и текст НЕ ставить — там Netflix 18.01 (биржи США закрыты) и TSMC 13.01. Подтверждено компаниями: TSMC 14.01, JPMorgan 14.01, Netflix 21.01. На странице AlfaCat Earnings calendar даты тоже неверные, поэтому ссылка ведёт на главную AlfaCat. Business Suite → Create post: Instagram — файл -ig, Facebook — файл -fb (тексты разные). Alt text: ⋯ на картинке → Edit alt text. Schedule у обеих сетей. После выхода: первый комментарий со ссылкой в Facebook → закрепить; сторис из поста (✈ → Add to story) со стикером-ссылкой.",
    "status": "ready"
   },
   {
-   "id": "2027-01-13-can-you-beat-a-chimp",
+   "id": "2027-01-13-can-you-beat-a-chimp-bulldozer-stats",
    "date": "2027-01-13",
    "time": "19:00",
-   "timezone": "Europe/Lisbon",
+   "timezone": "Atlantic/Madeira",
    "platforms": [
     "instagram",
     "facebook"
    ],
    "format": "post",
    "app": "bulldozer",
-   "title": "Can you beat a chimp?",
-   "media": [
-    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/j03-chimp.png"
+   "title": "Can you beat a chimp? (BullDozer Stats)",
+   "media_instagram": [
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/j03-chimp-ig.png"
+   ],
+   "media_facebook": [
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/j03-chimp-fb.png"
    ],
    "cover": null,
-   "caption_instagram": "Can you beat a chimp?\n\nOne mystery country per round, up to five real statistics as clues, the flag last. Ten rounds, 50 points. A chimp clicking at random gets about 12.\n\nPlay in BullDozer Stats and post your score in the comments.\n\nLink in bio.\n\n#Quiz #Geography #TriviaNight #DataViz",
-   "caption_facebook": "Can you beat a chimp?\n\nOne mystery country per round, up to five real statistics as clues, the flag last. Ten rounds, 50 points. A chimp clicking at random gets about 12.\n\nPlay in BullDozer Stats and post your score in the comments.\n\nhttps://azenha.ai/bulldozer/quiz/?utm_source=facebook&utm_medium=social&utm_campaign=quiz",
-   "location": "Funchal",
+   "caption_instagram": "Can you beat a chimp?\n\nOne mystery country per round, up to five real statistics as clues, the flag last. Ten rounds, 50 points. A chimp clicking at random gets about 12.\n\nPlay in BullDozer Stats and post your score in the comments.\n\nSearch “BullDozer Stats” on the App Store or Google Play, or tap the link in bio.\n\n#Quiz #Geography #CountryQuiz #DataViz",
+   "caption_facebook": "Can you beat a chimp?\n\nOne mystery country per round, up to five real statistics as clues, the flag last. Ten rounds, 50 points. A chimp clicking at random gets about 12.\n\nPlay in BullDozer Stats and post your score in the comments.\n\nWhat did you score?\nLink in the first comment.\n\n#Quiz #Geography",
+   "facebook_first_comment": "BullDozer Stats, free: https://azenha.ai/bulldozer/quiz/?utm_source=facebook&utm_medium=social&utm_campaign=quiz",
+   "alt_text": "Country quiz: one mystery country per round, up to five real statistics as clues, ten rounds, 50 points. A chimp clicking at random gets about 12 of 50. BullDozer Stats band with store badges and a QR code.",
+   "story_image": null,
+   "story_link": null,
    "collaborator": null,
+   "note": "Business Suite → Create post: Instagram — файл -ig, Facebook — файл -fb (тексты разные). Alt text: ⋯ на картинке → Edit alt text. Schedule у обеих сетей. После выхода: первый комментарий со ссылкой в Facebook → закрепить; сторис из поста (✈ → Add to story) со стикером-ссылкой.",
    "status": "ready"
   },
   {
-   "id": "2027-01-14-translate-without-leaving",
+   "id": "2027-01-14-translate-without-leaving-papagaio",
    "date": "2027-01-14",
    "time": "19:00",
-   "timezone": "Europe/Lisbon",
+   "timezone": "Atlantic/Madeira",
    "platforms": [
     "instagram",
     "facebook"
    ],
    "format": "post",
    "app": "papagaio",
-   "title": "Translate without leaving",
-   "media": [
-    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/j18-papagaio.png"
+   "title": "Translate without leaving (PapaGaio)",
+   "media_instagram": [
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/j18-papagaio-ig.png"
+   ],
+   "media_facebook": [
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/j18-papagaio-fb.png"
    ],
    "cover": null,
-   "caption_instagram": "Translate without leaving what you are doing.\n\nOn iPhone and iPad, set PapaGaio as your system translator. In Chrome and Safari, select a word and the answer appears next to it. In Telegram, type @papagaio_ebot in any chat.\n\nAlways European Portuguese, with Brazilian words flagged: autocarro, not ônibus.\n\nLink in bio.\n\n#EuropeanPortuguese #LearnPortuguese #ptPT #LivingInPortugal #ExpatsInPortugal",
-   "caption_facebook": "Translate without leaving what you are doing.\n\nOn iPhone and iPad, set PapaGaio as your system translator. In Chrome and Safari, select a word and the answer appears next to it. In Telegram, type @papagaio_ebot in any chat.\n\nAlways European Portuguese, with Brazilian words flagged: autocarro, not ônibus.\n\nhttps://azenha.ai/papagaio/features/?utm_source=facebook&utm_medium=social&utm_campaign=everywhere",
-   "location": "Funchal",
+   "caption_instagram": "Translate without leaving what you are doing.\n\nOn iPhone and iPad, set PapaGaio as your system translator. In Chrome and Safari, select a word and the answer appears next to it. In Telegram, type @papagaio_ebot in any chat.\n\nAlways European Portuguese, with Brazilian words flagged: autocarro, not ônibus.\n\nSearch “PapaGaio” on the App Store or Google Play, or tap the link in bio.\n\n#EuropeanPortuguese #LearnPortuguese #ptPT #LivingInPortugal #ExpatsInPortugal",
+   "caption_facebook": "Translate without leaving what you are doing.\n\nOn iPhone and iPad, set PapaGaio as your system translator. In Chrome and Safari, select a word and the answer appears next to it. In Telegram, type @papagaio_ebot in any chat.\n\nAlways European Portuguese, with Brazilian words flagged: autocarro, not ônibus.\n\nWhere do you look words up most often?\nLink in the first comment.\n\n#EuropeanPortuguese #LearnPortuguese",
+   "facebook_first_comment": "PapaGaio, free: https://azenha.ai/papagaio/features/?utm_source=facebook&utm_medium=social&utm_campaign=everywhere",
+   "alt_text": "PapaGaio everywhere: system translator on iPhone and iPad, select a word in Chrome and Safari, @papagaio_ebot in any Telegram chat. Always European Portuguese. PapaGaio band with store badges and a QR code.",
+   "story_image": null,
+   "story_link": null,
    "collaborator": null,
+   "note": "Business Suite → Create post: Instagram — файл -ig, Facebook — файл -fb (тексты разные). Alt text: ⋯ на картинке → Edit alt text. Schedule у обеих сетей. После выхода: первый комментарий со ссылкой в Facebook → закрепить; сторис из поста (✈ → Add to story) со стикером-ссылкой.",
    "status": "ready"
   },
   {
-   "id": "2027-01-15-club-running-on-madeira",
+   "id": "2027-01-15-club-running-on-madeira-madeira-ativa",
    "date": "2027-01-15",
    "time": "19:00",
-   "timezone": "Europe/Lisbon",
+   "timezone": "Atlantic/Madeira",
    "platforms": [
     "instagram",
     "facebook"
    ],
    "format": "post",
    "app": "ativa",
-   "title": "Club running on Madeira",
-   "media": [
-    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/j08-clubs.png"
+   "title": "Club running on Madeira (Madeira Ativa)",
+   "media_instagram": [
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/j08-clubs-ig.png"
+   ],
+   "media_facebook": [
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/j08-clubs-fb.png"
    ],
    "cover": null,
-   "caption_instagram": "7,185 club names appear in the race results in Madeira Ativa.\n\nMost finishers: Clube de Montanha do Funchal with 1,624, then Porto da Cruz Trail Team (950), Clube Naval de São Vicente (942), ACD Jardim da Serra (878) and CD Infante (855).\n\nFind your club and its results in Madeira Ativa.\n\nLink in bio.\n\n#TrailRunning #Madeira #MadeiraIsland #RunningClub #MIUT",
-   "caption_facebook": "7,185 club names appear in the race results in Madeira Ativa.\n\nMost finishers: Clube de Montanha do Funchal with 1,624, then Porto da Cruz Trail Team (950), Clube Naval de São Vicente (942), ACD Jardim da Serra (878) and CD Infante (855).\n\nFind your club and its results in Madeira Ativa.\n\nhttps://azenha.ai/ativa/?utm_source=facebook&utm_medium=social&utm_campaign=clubs",
-   "location": "Funchal",
+   "caption_instagram": "7,185 club names appear in the race results in Madeira Ativa.\n\nMost finishers: Clube de Montanha do Funchal with 1,624, then Porto da Cruz Trail Team (950), Clube Naval de São Vicente (942), ACD Jardim da Serra (878) and CD Infante (855).\n\nFind your club and its results in Madeira Ativa.\n\nSearch “Madeira Ativa” on the App Store or Google Play, or tap the link in bio.\n\n#TrailRunning #Madeira #MadeiraIsland #RunningClub #MIUT",
+   "caption_facebook": "7,185 club names appear in the race results in Madeira Ativa.\n\nMost finishers: Clube de Montanha do Funchal with 1,624, then Porto da Cruz Trail Team (950), Clube Naval de São Vicente (942), ACD Jardim da Serra (878) and CD Infante (855).\n\nFind your club and its results in Madeira Ativa.\n\nIs your club on the list? Tag your teammates.\nLink in the first comment.\n\n#TrailRunning #Madeira",
+   "facebook_first_comment": "Madeira Ativa, free: https://azenha.ai/ativa/?utm_source=facebook&utm_medium=social&utm_campaign=clubs",
+   "alt_text": "7,185 club names in Madeira race results. Finishers: Clube de Montanha do Funchal 1,624, Porto da Cruz Trail Team 950, Clube Naval de São Vicente 942, ACD Jardim da Serra 878, CD Infante 855. Madeira Ativa band with store badges and a QR code.",
+   "story_image": null,
+   "story_link": null,
    "collaborator": "@aaram.1997",
+   "note": "Business Suite → Create post: Instagram — файл -ig, Facebook — файл -fb (тексты разные). Alt text: ⋯ на картинке → Edit alt text. Schedule у обеих сетей. После выхода: первый комментарий со ссылкой в Facebook → закрепить; сторис из поста (✈ → Add to story) со стикером-ссылкой.",
    "status": "ready"
   },
   {
-   "id": "2027-01-16-the-it-depends-country",
+   "id": "2027-01-16-say-it-like-portugal-1-se-calhar-papagai",
    "date": "2027-01-16",
    "time": "19:00",
-   "timezone": "Europe/Lisbon",
+   "timezone": "Atlantic/Madeira",
    "platforms": [
     "instagram",
     "facebook"
    ],
    "format": "post",
-   "app": "bulldozer",
-   "title": "The “it depends” country",
-   "media": [
-    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/j06-hofstede.png"
+   "app": "papagaio",
+   "title": "Say it like Portugal #1: se calhar (PapaGaio)",
+   "media_instagram": [
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/pg-01-ig.png"
+   ],
+   "media_facebook": [
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/pg-01-fb.png"
    ],
    "cover": null,
-   "caption_instagram": "Ever heard “depende” as an answer in Portugal?\n\nOn Hofstede’s uncertainty avoidance scale Portugal scores 104, second only to Greece (112). Germany scores 65, the United States 46.\n\nOn individualism, Portugal scores 27, the United States 91.\n\nCultural dimensions for every country in BullDozer Stats.\n\nLink in bio.\n\n#Portugal #Culture #Hofstede #LivingInPortugal #ExpatLife",
-   "caption_facebook": "Ever heard “depende” as an answer in Portugal?\n\nOn Hofstede’s uncertainty avoidance scale Portugal scores 104, second only to Greece (112). Germany scores 65, the United States 46.\n\nOn individualism, Portugal scores 27, the United States 91.\n\nCultural dimensions for every country in BullDozer Stats.\n\nhttps://azenha.ai/bulldozer/stories/cultural-dimensions/?utm_source=facebook&utm_medium=social&utm_campaign=hofstede",
-   "location": "Funchal",
+   "caption_instagram": "Say it like Portugal: se calhar\n\n= maybe, perhaps\n\nIn Portugal you hear it far more often than talvez.\n\n🗣 Se calhar vou amanhã.\nMaybe I’ll go tomorrow.\n\nWhere would you use it? 👇\n\nSearch “PapaGaio” on the App Store or Google Play. Link in bio.\n\n#EuropeanPortuguese #LearnPortuguese #Portugal #PortuguesePhrases",
+   "caption_facebook": "Say it like Portugal: se calhar\n\n= maybe, perhaps\n\nIn Portugal you hear it far more often than talvez.\n\n🗣 Se calhar vou amanhã.\nMaybe I’ll go tomorrow.\n\nWhere would you use it? 👇\n\nSearch “PapaGaio” on the App Store or Google Play.\n\n#EuropeanPortuguese #LearnPortuguese #Portugal #PortuguesePhrases",
+   "facebook_first_comment": "More everyday phrases with audio: https://azenha.ai/papagaio/phrasebook/?utm_source=facebook&utm_medium=social&utm_campaign=phrases",
+   "alt_text": "Card: say it like Portugal. se calhar means maybe, perhaps. In Portugal you hear it far more often than talvez. Example: Se calhar vou amanhã. Maybe I’ll go tomorrow. PapaGaio app band with store badges and a QR code.",
+   "story_image": null,
+   "story_link": null,
    "collaborator": null,
+   "note": "Из банка. По плану 2027 — 13.01, но в Instagram и Facebook тот день занят очередью Meta; Threads и Pinterest остаются 13.01. Business Suite → Create post: Instagram — файл -ig, Facebook — файл -fb (тексты разные). Alt text: ⋯ на картинке → Edit alt text. Schedule у обеих сетей. После выхода: первый комментарий со ссылкой в Facebook → закрепить; сторис из поста (✈ → Add to story) со стикером-ссылкой.",
    "status": "ready"
   },
   {
-   "id": "2027-01-18-ten-years-rebased-to-100",
+   "id": "2027-01-18-portugal-or-brazil-1-bus-autocarro-nibus",
    "date": "2027-01-18",
    "time": "19:00",
-   "timezone": "Europe/Lisbon",
+   "timezone": "Atlantic/Madeira",
    "platforms": [
     "instagram",
     "facebook"
    ],
    "format": "post",
-   "app": "alfacat",
-   "title": "Ten years, rebased to 100",
-   "media": [
-    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/j07-10y.png"
+   "app": "papagaio",
+   "title": "Portugal or Brazil #1: bus — autocarro / ônibus (PapaGaio)",
+   "media_instagram": [
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/pb-01-ig.png"
+   ],
+   "media_facebook": [
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/pb-01-fb.png"
    ],
    "cover": null,
-   "caption_instagram": "Start at 100 in November 2016. Ten years later: Bitcoin 7,693, Nasdaq-100 569, S&P 500 334, gold 296, WTI oil 159, wheat 145.\n\nWeekly data to 30 November 2026, on the 10Y view of the AlfaCat chart. Past data, not a forecast. Information, not investment advice.\n\nLink in bio.\n\n#Markets #Bitcoin #Gold #SP500 #DataViz",
-   "caption_facebook": "Start at 100 in November 2016. Ten years later: Bitcoin 7,693, Nasdaq-100 569, S&P 500 334, gold 296, WTI oil 159, wheat 145.\n\nWeekly data to 30 November 2026, on the 10Y view of the AlfaCat chart. Past data, not a forecast. Information, not investment advice.\n\nhttps://azenha.ai/alfacat/?utm_source=facebook&utm_medium=social&utm_campaign=tenyears",
-   "location": "Funchal",
+   "caption_instagram": "Portugal or Brazil: how do you say “bus”?\n\n🇵🇹 Portugal says autocarro.\n🇧🇷 Brazil says ônibus.\n\nApanho o autocarro.\nI take the bus.\n\nBoth are Portuguese. If you are heading to Portugal, learn this one. Which did you know? 👇\n\nSearch “PapaGaio” on the App Store or Google Play. Link in bio.\n\n#EuropeanPortuguese #LearnPortuguese #Portugal #PortugueseLanguage #PortugalOrBrazil",
+   "caption_facebook": "Portugal or Brazil: how do you say “bus”?\n\n🇵🇹 Portugal says autocarro.\n🇧🇷 Brazil says ônibus.\n\nApanho o autocarro.\nI take the bus.\n\nBoth are Portuguese. If you are heading to Portugal, learn this one. Which did you know? 👇\n\nSearch “PapaGaio” on the App Store or Google Play.\n\n#EuropeanPortuguese #LearnPortuguese #Portugal #PortugueseLanguage #PortugalOrBrazil",
+   "facebook_first_comment": "The word in the PapaGaio dictionary: https://azenha.ai/papagaio/palavra/autocarro?utm_source=facebook&utm_medium=social&utm_campaign=ptbr",
+   "alt_text": "Card: Portugal or Brazil, how do you say bus? Portugal says autocarro. Brazil says ônibus. Example: Apanho o autocarro. I take the bus. PapaGaio app band with store badges and a QR code.",
+   "story_image": null,
+   "story_link": null,
    "collaborator": null,
+   "note": "Из банка. По плану 2027 — 20.01, но в Instagram и Facebook тот день занят очередью Meta; Threads и Pinterest остаются 20.01. Business Suite → Create post: Instagram — файл -ig, Facebook — файл -fb (тексты разные). Alt text: ⋯ на картинке → Edit alt text. Schedule у обеих сетей. После выхода: первый комментарий со ссылкой в Facebook → закрепить; сторис из поста (✈ → Add to story) со стикером-ссылкой.",
    "status": "ready"
   },
   {
-   "id": "2027-01-19-fly-over-the-island",
+   "id": "2027-01-19-fly-over-the-island-madeira-ativa",
    "date": "2027-01-19",
    "time": "19:00",
-   "timezone": "Europe/Lisbon",
+   "timezone": "Atlantic/Madeira",
    "platforms": [
     "instagram",
     "facebook"
    ],
    "format": "post",
    "app": "ativa",
-   "title": "Fly over the island",
-   "media": [
-    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/j12-maps.png"
+   "title": "Fly over the island (Madeira Ativa)",
+   "media_instagram": [
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/j12-maps-ig.png"
+   ],
+   "media_facebook": [
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/j12-maps-fb.png"
    ],
    "cover": null,
-   "caption_instagram": "Fly over Madeira from your sofa.\n\nA 3D map of the island, an aerial view and a fly-through, next to the 44 official trails and their status today. And live webcams to check the clouds before you drive up.\n\nAll in Madeira Ativa.\n\nLink in bio.\n\n#Madeira #MadeiraIsland #Levadas #MadeiraHiking #Maps",
-   "caption_facebook": "Fly over Madeira from your sofa.\n\nA 3D map of the island, an aerial view and a fly-through, next to the 44 official trails and their status today. And live webcams to check the clouds before you drive up.\n\nAll in Madeira Ativa.\n\nhttps://azenha.ai/ativa/maps/?utm_source=facebook&utm_medium=social&utm_campaign=maps",
-   "location": "Funchal",
+   "caption_instagram": "Fly over Madeira from your sofa.\n\nA 3D map of the island, an aerial view and a fly-through, next to the 44 official trails and their status today. And live webcams to check the clouds before you drive up.\n\nAll in Madeira Ativa.\n\nSearch “Madeira Ativa” on the App Store or Google Play, or tap the link in bio.\n\n#Madeira #MadeiraIsland #Levadas #MadeiraHiking #Maps",
+   "caption_facebook": "Fly over Madeira from your sofa.\n\nA 3D map of the island, an aerial view and a fly-through, next to the 44 official trails and their status today. And live webcams to check the clouds before you drive up.\n\nAll in Madeira Ativa.\n\nWhere would you fly first?\nLink in the first comment.\n\n#Madeira #MadeiraHiking",
+   "facebook_first_comment": "Madeira Ativa, free: https://azenha.ai/ativa/maps/?utm_source=facebook&utm_medium=social&utm_campaign=maps",
+   "alt_text": "Fly over the island: a 3D map of Madeira, an aerial view and a fly-through, next to the 44 official trails and their status today, plus live webcams. Madeira Ativa band with store badges and a QR code.",
+   "story_image": null,
+   "story_link": null,
    "collaborator": null,
+   "note": "Business Suite → Create post: Instagram — файл -ig, Facebook — файл -fb (тексты разные). Alt text: ⋯ на картинке → Edit alt text. Schedule у обеих сетей. После выхода: первый комментарий со ссылкой в Facebook → закрепить; сторис из поста (✈ → Add to story) со стикером-ссылкой.",
    "status": "ready"
   },
   {
-   "id": "2027-01-20-a-safe-harbour",
+   "id": "2027-01-20-a-safe-harbour-bulldozer-stats",
    "date": "2027-01-20",
    "time": "19:00",
-   "timezone": "Europe/Lisbon",
+   "timezone": "Atlantic/Madeira",
    "platforms": [
     "instagram",
     "facebook"
    ],
    "format": "post",
    "app": "bulldozer",
-   "title": "A safe harbour",
-   "media": [
-    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/j09-safe.png"
+   "title": "A safe harbour (BullDozer Stats)",
+   "media_instagram": [
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/j09-safe-ig.png"
+   ],
+   "media_facebook": [
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/j09-safe-fb.png"
    ],
    "cover": null,
-   "caption_instagram": "Portugal is the 7th most peaceful of 160 countries in the Global Peace Index 2025, with a score of 1.37. Germany 1.53, the United Kingdom 1.63, the United States 2.44. Lower is more peaceful.\n\nHomicides: 0.7 per 100,000 people (2022).\n\nPortugal’s full profile in BullDozer Stats.\n\nLink in bio.\n\n#Portugal #Safety #LivingInPortugal #ExpatsInPortugal #DataViz",
-   "caption_facebook": "Portugal is the 7th most peaceful of 160 countries in the Global Peace Index 2025, with a score of 1.37. Germany 1.53, the United Kingdom 1.63, the United States 2.44. Lower is more peaceful.\n\nHomicides: 0.7 per 100,000 people (2022).\n\nPortugal’s full profile in BullDozer Stats.\n\nhttps://azenha.ai/bulldozer/country/portugal/?utm_source=facebook&utm_medium=social&utm_campaign=safe",
-   "location": "Funchal",
+   "caption_instagram": "Portugal is the 7th most peaceful of 160 countries in the Global Peace Index 2025, with a score of 1.37. Germany 1.53, the United Kingdom 1.63, the United States 2.44. Lower is more peaceful.\n\nHomicides: 0.7 per 100,000 people (2022).\n\nPortugal’s full profile in BullDozer Stats.\n\nSearch “BullDozer Stats” on the App Store or Google Play, or tap the link in bio.\n\n#Portugal #Safety #LivingInPortugal #ExpatsInPortugal #DataViz",
+   "caption_facebook": "Portugal is the 7th most peaceful of 160 countries in the Global Peace Index 2025, with a score of 1.37. Germany 1.53, the United Kingdom 1.63, the United States 2.44. Lower is more peaceful.\n\nHomicides: 0.7 per 100,000 people (2022).\n\nPortugal’s full profile in BullDozer Stats.\n\nDid you expect the top ten?\nLink in the first comment.\n\n#Portugal #LivingInPortugal",
+   "facebook_first_comment": "BullDozer Stats, free: https://azenha.ai/bulldozer/country/portugal/?utm_source=facebook&utm_medium=social&utm_campaign=safe",
+   "alt_text": "Portugal is the 7th most peaceful of 160 countries in the Global Peace Index 2025, with 0.7 homicides per 100,000 people in 2022. BullDozer Stats band with store badges and a QR code.",
+   "story_image": null,
+   "story_link": null,
    "collaborator": null,
+   "note": "Цифры сверены с данными BullDozer 26.12. Global Peace Index: лицензия «free for research use», для коммерческого использования нужно разрешение IEP. Business Suite → Create post: Instagram — файл -ig, Facebook — файл -fb (тексты разные). Alt text: ⋯ на картинке → Edit alt text. Schedule у обеих сетей. После выхода: первый комментарий со ссылкой в Facebook → закрепить; сторис из поста (✈ → Add to story) со стикером-ссылкой.",
    "status": "ready"
   },
   {
-   "id": "2027-01-21-35-market-terms-in-plain-english",
+   "id": "2027-01-21-35-market-terms-in-plain-english-alfacat",
    "date": "2027-01-21",
    "time": "19:00",
-   "timezone": "Europe/Lisbon",
+   "timezone": "Atlantic/Madeira",
    "platforms": [
     "instagram",
     "facebook"
    ],
    "format": "post",
    "app": "alfacat",
-   "title": "35 market terms in plain English",
-   "media": [
-    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/j10-glossary.png"
+   "title": "35 market terms in plain English (AlfaCat)",
+   "media_instagram": [
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/j10-glossary-ig.png"
+   ],
+   "media_facebook": [
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/j10-glossary-fb.png"
    ],
    "cover": null,
-   "caption_instagram": "35 market terms in plain English. RSI, beta, drawdown, Sharpe, VWAP and more, in five groups: basics, fundamentals, technical, risk and trading.\n\nOur favourite line: “RSI… a tendency, not a signal.”\n\nThe AlfaCat glossary is free.\n\nLink in bio.\n\n#Investing101 #Markets #Finance #Glossary",
-   "caption_facebook": "35 market terms in plain English. RSI, beta, drawdown, Sharpe, VWAP and more, in five groups: basics, fundamentals, technical, risk and trading.\n\nOur favourite line: “RSI… a tendency, not a signal.”\n\nThe AlfaCat glossary is free.\n\nhttps://azenha.ai/alfacat/glossary/?utm_source=facebook&utm_medium=social&utm_campaign=glossary",
-   "location": "Funchal",
+   "caption_instagram": "35 market terms in plain English. RSI, beta, drawdown, Sharpe, VWAP and more, in five groups: basics, fundamentals, technical, risk and trading.\n\nOur favourite line: “RSI… a tendency, not a signal.”\n\nThe AlfaCat glossary is free.\n\nSearch “AlfaCat” on the App Store or Google Play, or tap the link in bio.\n\n#Investing101 #Stocks #Finance #Glossary",
+   "caption_facebook": "35 market terms in plain English. RSI, beta, drawdown, Sharpe, VWAP and more, in five groups: basics, fundamentals, technical, risk and trading.\n\nOur favourite line: “RSI… a tendency, not a signal.”\n\nThe AlfaCat glossary is free.\n\nWhich term should we explain next?\nLink in the first comment.\n\n#Investing101 #Stocks",
+   "facebook_first_comment": "AlfaCat, free: https://azenha.ai/alfacat/glossary/?utm_source=facebook&utm_medium=social&utm_campaign=glossary",
+   "alt_text": "35 market terms in plain English: RSI, momentum 0 to 100; beta, moves vs the market; drawdown, fall from a peak; Sharpe, return per unit of risk; VWAP, average price by volume. AlfaCat band with store badges and a QR code.",
+   "story_image": null,
+   "story_link": null,
    "collaborator": null,
+   "note": "Business Suite → Create post: Instagram — файл -ig, Facebook — файл -fb (тексты разные). Alt text: ⋯ на картинке → Edit alt text. Schedule у обеих сетей. После выхода: первый комментарий со ссылкой в Facebook → закрепить; сторис из поста (✈ → Add to story) со стикером-ссылкой.",
    "status": "ready"
   },
   {
-   "id": "2027-01-22-green-long-lived-and-older",
+   "id": "2027-01-22-green-and-long-lived-bulldozer-stats",
    "date": "2027-01-22",
    "time": "19:00",
-   "timezone": "Europe/Lisbon",
+   "timezone": "Atlantic/Madeira",
    "platforms": [
     "instagram",
     "facebook"
    ],
    "format": "post",
    "app": "bulldozer",
-   "title": "Green, long-lived and older",
-   "media": [
-    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/j11-green.png"
+   "title": "Green and long-lived (BullDozer Stats)",
+   "media_instagram": [
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/j11-green-ig.png"
+   ],
+   "media_facebook": [
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/j11-green-fb.png"
    ],
    "cover": null,
-   "caption_instagram": "Portugal in three numbers.\n\n85.2% of its electricity came from renewables in 2024, up 11 points in a year (Germany: 58.6%). Life expectancy: 82.4 years. Median age: 46.2, one of the oldest populations in the world.\n\nEvery indicator, ranked, in BullDozer Stats.\n\nLink in bio.\n\n#Portugal #RenewableEnergy #Demographics #DataViz",
-   "caption_facebook": "Portugal in three numbers.\n\n85.2% of its electricity came from renewables in 2024, up 11 points in a year (Germany: 58.6%). Life expectancy: 82.4 years. Median age: 46.2, one of the oldest populations in the world.\n\nEvery indicator, ranked, in BullDozer Stats.\n\nhttps://azenha.ai/bulldozer/country/portugal/?utm_source=facebook&utm_medium=social&utm_campaign=portugal",
-   "location": "Funchal",
+   "caption_instagram": "Portugal, green and long-lived.\n\n85.2% of its electricity came from renewables in 2024, up from 74.5% a year earlier. Germany: 58.6%. Life expectancy: 82.4 years.\n\nEvery indicator, ranked, in BullDozer Stats.\n\nSearch “BullDozer Stats” on the App Store or Google Play, or tap the link in bio.\n\n#Portugal #RenewableEnergy #CleanEnergy #DataViz",
+   "caption_facebook": "Portugal, green and long-lived.\n\n85.2% of its electricity came from renewables in 2024, up from 74.5% a year earlier. Germany: 58.6%. Life expectancy: 82.4 years.\n\nEvery indicator, ranked, in BullDozer Stats.\n\nHow green is the power where you live?\nLink in the first comment.\n\n#Portugal #RenewableEnergy",
+   "facebook_first_comment": "BullDozer Stats, free: https://azenha.ai/bulldozer/country/portugal/?utm_source=facebook&utm_medium=social&utm_campaign=portugal",
+   "alt_text": "Portugal in numbers: 85.2% renewable electricity in 2024, up from 74.5% in 2023; Germany 58.6%; life expectancy 82.4 years. BullDozer Stats band with store badges and a QR code.",
+   "story_image": null,
+   "story_link": null,
    "collaborator": null,
+   "note": "ИЗМЕНЕНО против PENDING.md: убран медианный возраст («one of the oldest populations») — Португалию показываем только с хорошей стороны, к тому же цифра была за 2023 год. Business Suite → Create post: Instagram — файл -ig, Facebook — файл -fb (тексты разные). Alt text: ⋯ на картинке → Edit alt text. Schedule у обеих сетей. После выхода: первый комментарий со ссылкой в Facebook → закрепить; сторис из поста (✈ → Add to story) со стикером-ссылкой.",
    "status": "ready"
   },
   {
-   "id": "2027-01-23-weather-warnings-first",
+   "id": "2027-01-23-weather-warnings-first-madeira-ativa",
    "date": "2027-01-23",
    "time": "19:00",
-   "timezone": "Europe/Lisbon",
+   "timezone": "Atlantic/Madeira",
    "platforms": [
     "instagram",
     "facebook"
    ],
    "format": "post",
    "app": "ativa",
-   "title": "Weather warnings, first",
-   "media": [
-    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/j15-ipma.png"
+   "title": "Weather warnings, first (Madeira Ativa)",
+   "media_instagram": [
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/j15-ipma-ig.png"
+   ],
+   "media_facebook": [
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/j15-ipma-fb.png"
    ],
    "cover": null,
-   "caption_instagram": "Before every levada walk: check the weather warnings.\n\nMadeira Ativa shows IPMA warnings for the island alongside today’s status of the 44 official trails, so wind, rain and closures are in one place.\n\nLink in bio.\n\n#Madeira #Levadas #MadeiraHiking #SafetyFirst #MadeiraIsland",
-   "caption_facebook": "Before every levada walk: check the weather warnings.\n\nMadeira Ativa shows IPMA warnings for the island alongside today’s status of the 44 official trails, so wind, rain and closures are in one place.\n\nhttps://azenha.ai/ativa/?utm_source=facebook&utm_medium=social&utm_campaign=weather",
-   "location": "Funchal",
+   "caption_instagram": "Before every levada walk: check the weather warnings.\n\nMadeira Ativa shows IPMA warnings for the island alongside today’s status of the 44 official trails, so wind, rain and closures are in one place.\n\nSearch “Madeira Ativa” on the App Store or Google Play, or tap the link in bio.\n\n#Madeira #Levadas #MadeiraHiking #SafetyFirst #MadeiraIsland",
+   "caption_facebook": "Before every levada walk: check the weather warnings.\n\nMadeira Ativa shows IPMA warnings for the island alongside today’s status of the 44 official trails, so wind, rain and closures are in one place.\n\nSave this for your next walk.\nLink in the first comment.\n\n#Madeira #Levadas",
+   "facebook_first_comment": "Madeira Ativa, free: https://azenha.ai/ativa/?utm_source=facebook&utm_medium=social&utm_campaign=weather",
+   "alt_text": "Weather warnings, first: Madeira Ativa shows IPMA weather warnings alongside today’s status of the 44 official trails. Check before every levada walk. Madeira Ativa band with store badges and a QR code.",
+   "story_image": null,
+   "story_link": null,
    "collaborator": null,
+   "note": "Business Suite → Create post: Instagram — файл -ig, Facebook — файл -fb (тексты разные). Alt text: ⋯ на картинке → Edit alt text. Schedule у обеих сетей. После выхода: первый комментарий со ссылкой в Facebook → закрепить; сторис из поста (✈ → Add to story) со стикером-ссылкой.",
    "status": "ready"
   },
   {
-   "id": "2027-01-25-how-alfacat-grew",
+   "id": "2027-01-25-how-alfacat-grew-alfacat",
    "date": "2027-01-25",
    "time": "19:00",
-   "timezone": "Europe/Lisbon",
+   "timezone": "Atlantic/Madeira",
    "platforms": [
     "instagram",
     "facebook"
    ],
    "format": "post",
    "app": "alfacat",
-   "title": "How AlfaCat grew",
-   "media": [
-    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/j13-build.png"
+   "title": "How AlfaCat grew (AlfaCat)",
+   "media_instagram": [
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/j13-build-ig.png"
+   ],
+   "media_facebook": [
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/j13-build-fb.png"
    ],
    "cover": null,
-   "caption_instagram": "How AlfaCat grew: 118 instruments before 21 August, 1,315 on 21 August, 2,640 by 11 September. The screener went from 228 ms per keystroke to about 2.\n\nAnd one fix we are proud of: wheat was quoted in cents and London shares in pence. Now they are not.\n\nBuilt on Madeira by Azenha.AI.\n\nLink in bio.\n\n#BuildInPublic #IndieDev #FinTech #Madeira",
-   "caption_facebook": "How AlfaCat grew: 118 instruments before 21 August, 1,315 on 21 August, 2,640 by 11 September. The screener went from 228 ms per keystroke to about 2.\n\nAnd one fix we are proud of: wheat was quoted in cents and London shares in pence. Now they are not.\n\nBuilt on Madeira by Azenha.AI.\n\nhttps://azenha.ai/alfacat/?utm_source=facebook&utm_medium=social&utm_campaign=build",
-   "location": "Funchal",
+   "caption_instagram": "How AlfaCat grew: 118 instruments before 21 August, 1,315 on 21 August, 2,640 by 11 September. The screener went from 228 ms per keystroke to about 2.\n\nAnd one fix we are proud of: wheat was quoted in cents and London shares in pence. Now they are not.\n\nBuilt on Madeira by Azenha.AI.\n\nSearch “AlfaCat” on the App Store or Google Play, or tap the link in bio.\n\n#BuildInPublic #IndieDev #FinTech #Madeira",
+   "caption_facebook": "How AlfaCat grew: 118 instruments before 21 August, 1,315 on 21 August, 2,640 by 11 September. The screener went from 228 ms per keystroke to about 2.\n\nAnd one fix we are proud of: wheat was quoted in cents and London shares in pence. Now they are not.\n\nBuilt on Madeira by Azenha.AI.\n\nWhat should we build next?\nLink in the first comment.\n\n#BuildInPublic #IndieDev",
+   "facebook_first_comment": "AlfaCat, free: https://azenha.ai/alfacat/?utm_source=facebook&utm_medium=social&utm_campaign=build",
+   "alt_text": "How AlfaCat grew: 118 instruments before 21 August, 1,315 on 21 August, 2,640 on 11 September 2026. Screener response per keystroke: from 228 ms to about 2 ms. AlfaCat band with store badges and a QR code.",
+   "story_image": null,
+   "story_link": null,
    "collaborator": null,
-   "status": "ready",
-   "note": "Цифры из истории изменений AlfaCat, на сайте не сверены."
+   "note": "Цифры только из истории изменений AlfaCat, второго источника нет. Если сомневаешься — пропусти. Business Suite → Create post: Instagram — файл -ig, Facebook — файл -fb (тексты разные). Alt text: ⋯ на картинке → Edit alt text. Schedule у обеих сетей. После выхода: первый комментарий со ссылкой в Facebook → закрепить; сторис из поста (✈ → Add to story) со стикером-ссылкой.",
+   "status": "ready"
   },
   {
-   "id": "2027-01-26-expat-internet-check",
+   "id": "2027-01-26-say-it-like-portugal-2-pois-papagaio",
    "date": "2027-01-26",
    "time": "19:00",
-   "timezone": "Europe/Lisbon",
+   "timezone": "Atlantic/Madeira",
    "platforms": [
     "instagram",
     "facebook"
    ],
    "format": "post",
-   "app": "bulldozer",
-   "title": "Expat internet check",
-   "media": [
-    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/j14-internet.png"
+   "app": "papagaio",
+   "title": "Say it like Portugal #2: pois é (PapaGaio)",
+   "media_instagram": [
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/pg-02-ig.png"
+   ],
+   "media_facebook": [
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/pg-02-fb.png"
    ],
    "cover": null,
-   "caption_instagram": "Moving to Portugal? An internet check.\n\nMedian download speed measured by M-Lab: 37.5 Mbps in Portugal, 31.8 in Germany (2023). Fixed broadband: 45.2 subscriptions per 100 people, 10th in the world (2024).\n\nYet only 80.9% use the internet every week, against 99.5% in the Netherlands (2024).\n\nSources and methods in BullDozer Stats.\n\nLink in bio.\n\n#DigitalNomads #LivingInPortugal #Internet #RemoteWork",
-   "caption_facebook": "Moving to Portugal? An internet check.\n\nMedian download speed measured by M-Lab: 37.5 Mbps in Portugal, 31.8 in Germany (2023). Fixed broadband: 45.2 subscriptions per 100 people, 10th in the world (2024).\n\nYet only 80.9% use the internet every week, against 99.5% in the Netherlands (2024).\n\nSources and methods in BullDozer Stats.\n\nhttps://azenha.ai/bulldozer/dataset/mlab-download-speed/?utm_source=facebook&utm_medium=social&utm_campaign=internet",
-   "location": "Funchal",
+   "caption_instagram": "Say it like Portugal: pois é\n\n= yeah, that’s how it is\n\nAgreement with a shrug. You will hear it constantly.\n\n🗣 Está tudo caro. — Pois é.\nEverything is expensive. — Yeah, tell me about it.\n\nWhere would you use it? 👇\n\nSearch “PapaGaio” on the App Store or Google Play. Link in bio.\n\n#EuropeanPortuguese #LearnPortuguese #Portugal #PortuguesePhrases",
+   "caption_facebook": "Say it like Portugal: pois é\n\n= yeah, that’s how it is\n\nAgreement with a shrug. You will hear it constantly.\n\n🗣 Está tudo caro. — Pois é.\nEverything is expensive. — Yeah, tell me about it.\n\nWhere would you use it? 👇\n\nSearch “PapaGaio” on the App Store or Google Play.\n\n#EuropeanPortuguese #LearnPortuguese #Portugal #PortuguesePhrases",
+   "facebook_first_comment": "More everyday phrases with audio: https://azenha.ai/papagaio/phrasebook/?utm_source=facebook&utm_medium=social&utm_campaign=phrases",
+   "alt_text": "Card: say it like Portugal. pois é means yeah, that’s how it is. Agreement with a shrug. You will hear it constantly. Example: Está tudo caro. — Pois é. Everything is expensive. — Yeah, tell me about it. PapaGaio app band with store badges and a QR code.",
+   "story_image": null,
+   "story_link": null,
    "collaborator": null,
+   "note": "Из банка. По плану 2027 — 27.01, но в Instagram и Facebook тот день занят очередью Meta; Threads и Pinterest остаются 27.01. Business Suite → Create post: Instagram — файл -ig, Facebook — файл -fb (тексты разные). Alt text: ⋯ на картинке → Edit alt text. Schedule у обеих сетей. После выхода: первый комментарий со ссылкой в Facebook → закрепить; сторис из поста (✈ → Add to story) со стикером-ссылкой.",
    "status": "ready"
   },
   {
-   "id": "2027-01-27-it-won-t-tell-you-what-to-buy",
+   "id": "2027-01-27-it-won-t-tell-you-what-to-buy-alfacat",
    "date": "2027-01-27",
    "time": "19:00",
-   "timezone": "Europe/Lisbon",
+   "timezone": "Atlantic/Madeira",
    "platforms": [
     "instagram",
     "facebook"
    ],
    "format": "post",
    "app": "alfacat",
-   "title": "It won’t tell you what to buy",
-   "media": [
-    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/j16-ask.png"
+   "title": "It won’t tell you what to buy (AlfaCat)",
+   "media_instagram": [
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/j16-ask-ig.png"
+   ],
+   "media_facebook": [
+    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/j16-ask-fb.png"
    ],
    "cover": null,
-   "caption_instagram": "An AI that won’t tell you what to buy.\n\nAsk AlfaCat what a metric means, where a stock sits among 2,646 instruments and who leads. Buy, sell or hold questions are declined before anything is sent.\n\nYour portfolio is stored only in your browser. Information, not investment advice.\n\nLink in bio.\n\n#AI #Markets #Privacy #FinTech",
-   "caption_facebook": "An AI that won’t tell you what to buy.\n\nAsk AlfaCat what a metric means, where a stock sits among 2,646 instruments and who leads. Buy, sell or hold questions are declined before anything is sent.\n\nYour portfolio is stored only in your browser. Information, not investment advice.\n\nhttps://azenha.ai/alfacat/ask/?utm_source=facebook&utm_medium=social&utm_campaign=askai",
-   "location": "Funchal",
+   "caption_instagram": "An AI that won’t tell you what to buy.\n\nAsk AlfaCat what a metric means, where a stock sits among its peers and who leads. Buy, sell or hold questions are declined before anything is sent.\n\nYour portfolio is stored only in your browser. Information, not investment advice.\n\nSearch “AlfaCat” on the App Store or Google Play, or tap the link in bio.\n\n#AI #Stocks #Privacy #FinTech",
+   "caption_facebook": "An AI that won’t tell you what to buy.\n\nAsk AlfaCat what a metric means, where a stock sits among its peers and who leads. Buy, sell or hold questions are declined before anything is sent.\n\nYour portfolio is stored only in your browser. Information, not investment advice.\n\nWould you trust an AI that says no?\nLink in the first comment.\n\n#AI #Stocks",
+   "facebook_first_comment": "AlfaCat, free: https://azenha.ai/alfacat/ask/?utm_source=facebook&utm_medium=social&utm_campaign=askai",
+   "alt_text": "Ask AI, the honest way: it won’t tell you what to buy. Buy, sell or hold questions are declined. The portfolio is stored only in your browser. AlfaCat band with store badges and a QR code.",
+   "story_image": null,
+   "story_link": null,
    "collaborator": null,
-   "status": "ready"
-  },
-  {
-   "id": "2027-01-29-happy-it-s-complicated",
-   "date": "2027-01-29",
-   "time": "19:00",
-   "timezone": "Europe/Lisbon",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "format": "post",
-   "app": "bulldozer",
-   "title": "Happy? It’s complicated",
-   "media": [
-    "https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/media/j17-happy.png"
-   ],
-   "cover": null,
-   "caption_instagram": "How happy is Portugal? 6.03 out of 10, 69th of 147 countries in the World Happiness Report 2026. Finland leads with 7.76, Germany scores 6.88.\n\nOf the six factors behind the score, Portugal ranks lowest on generosity and perceived corruption.\n\nThe full story in BullDozer Stats.\n\nLink in bio.\n\n#Happiness #Portugal #WorldHappinessReport #DataViz",
-   "caption_facebook": "How happy is Portugal? 6.03 out of 10, 69th of 147 countries in the World Happiness Report 2026. Finland leads with 7.76, Germany scores 6.88.\n\nOf the six factors behind the score, Portugal ranks lowest on generosity and perceived corruption.\n\nThe full story in BullDozer Stats.\n\nhttps://azenha.ai/bulldozer/stories/happiest-countries/?utm_source=facebook&utm_medium=social&utm_campaign=happiness",
-   "location": "Funchal",
-   "collaborator": null,
+   "note": "Из январского календаря Meta (в PENDING.md его нет). Business Suite → Create post: Instagram — файл -ig, Facebook — файл -fb (тексты разные). Alt text: ⋯ на картинке → Edit alt text. Schedule у обеих сетей. После выхода: первый комментарий со ссылкой в Facebook → закрепить; сторис из поста (✈ → Add to story) со стикером-ссылкой.",
    "status": "ready"
   }
  ]

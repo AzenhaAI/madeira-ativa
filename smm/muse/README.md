@@ -1,37 +1,33 @@
-# Очередь постов Azenha.AI для Meta Muse
+# Очередь Meta для Muse (Instagram, Facebook, Threads)
 
 Лента: https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/queue.json
 
-В ленте все посты и Reels для Instagram @azenha.ai и Facebook Azenha.AI с 28.12.2026 по 29.01.2027. Каждый выходит в 19:00 по Лиссабону. Картинки и ролики лежат в `media/` (прямые ссылки есть в ленте):
-- на картинках официальный блок со значками App Store и Google Play и QR;
-- в конце каждого Reels 2,5 секунды официальной концовки приложения.
+Источник: общая программа «Azenha SMM Program» (https://claude.ai/artifact/FtNrCSL4vrraLmQV4UKAU1), очередь Meta с 28.12.2026 по 27.01.2027, 28 публикаций. Тексты и файлы взяты оттуда без изменений.
+- Файлы отдельно для Instagram (`media_instagram`) и Facebook (`media_facebook`): в QR зашита разная площадка.
+- В подписи Facebook ссылки нет, она идёт первым комментарием (`facebook_first_comment`), который нужно закрепить.
+- У каждой публикации есть `alt_text`, у некоторых картинка для сторис (`story_image`) и ссылка для стикера (`story_link`).
+- В `note` указано, что проверить в день выхода: статус троп, время забега, суда.
+- 10.01 в ленте нет: файл ролика придёт в вечернем пакете накануне.
 
-Ленту ведёт SMM-сессия «Instagram + Facebook». Новые посты появляются в ней сами. Публикует только владелец: Muse ставит пост в расписание только после вашего подтверждения.
+Facebook Azenha.AI — это **страница** в бизнес-портфолио, а не профессиональный профиль. В Accounts Center подключайте именно страницу Azenha.AI.
 
-## Команда для Muse
-
-Скопируйте в Muse целиком:
+## Первое сообщение для Muse
 
 ```
-Open this feed: https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/queue.json
-
-For every item with status "ready" whose date is within the next 30 days and that is not already in my scheduled posts:
-- schedule it on Instagram @azenha.ai and on the Facebook Page Azenha.AI at the item's date and time (Europe/Lisbon);
-- format: "post" = single image, "carousel" = all images in order, "reel" = the video with the cover image;
-- use caption_instagram on Instagram and caption_facebook on Facebook, exactly as written;
-- location: Funchal.
-Do not publish anything now. Show me the list of what you will schedule and wait for my approval.
-If an item has a "collaborator", remind me to invite that account after it goes live.
+Here is our Meta queue: https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/queue.json
+Each item has date, time (Atlantic/Madeira), format, media_instagram, media_facebook, cover, caption_instagram, caption_facebook, facebook_first_comment, alt_text, story_image, story_link, collaborator and note.
+Test with the item dated 2026-12-28 only:
+- Instagram: schedule the post with media_instagram, caption_instagram and alt_text at its time; then the story with story_image and a link sticker to story_link.
+- Facebook Page Azenha.AI: media_facebook with caption_facebook; after it is live, add facebook_first_comment as the first comment.
+- Threads @azenha.ai: a short version of caption_instagram, no hashtags, at the same time.
+Use texts and files exactly as given. Show me the exact drafts and wait for my approval before scheduling or publishing anything.
 ```
 
-Раз в несколько дней повторяйте ту же команду: Muse добавит даты, которые вошли в окно 30 дней.
+Если тест прошёл без сюрпризов, дальше: «Do the same for every item dated within the next 7 days that is not already scheduled.»
 
-## Если Muse не открывает ссылки
-
-Ежедневное письмо на agent@azenha.ai содержит те же тексты и файлы. Внесите пост в Business Suite вручную, как раньше.
-
-## Проверить перед публикацией
-
-- 2.01, BullDozer Reels: в самом ролике и на обложке осталось «291 indicators», в подписи уже «300+».
-- 25.01, AlfaCat «How AlfaCat grew»: цифры взяты из истории изменений, на сайте их нет.
+## Проверить перед выходом
+- 28.12: утром сверить с AARAM, что забег в силе и старт в 20:00.
+- 30.12: утром сверить суда.
+- 3.01: утром проверить, что PR 1.1, PR 6 и PR 8 открыты.
 - Соавторы: 6.01 @horariosdofunchal, 7.01 @ass.orientacaomadeira, 15.01 @aaram.1997.
+- 25.01: цифры только из истории изменений AlfaCat. Если сомневаетесь, пропустите.
