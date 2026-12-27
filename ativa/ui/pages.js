@@ -512,7 +512,7 @@
           return /Cimenteiro/.test(b) ? t('cement carrier', 'cimenteiro') : /Norte/.test(b) ? t('ferry / cargo', 'ferry / carga') : t('at anchor', 'ao largo');
         };
         var calls = data.ships.calls.filter(function (x) { return x.superseded !== true && x.superseded !== 'True' && x.arrival && x.departure; });
-        var on = function (day) { return calls.filter(function (x) { return x.arrival.slice(0, 10) <= day && x.departure.slice(0, 10) >= day; }); };
+        var on = function (day) { return calls.filter(function (x) { return inPort(x, day); }); };
         var hrs = function (x, day) { return x.arrival.slice(0, 10) === day ? x.arrival.slice(11, 16) + '–' + (x.departure.slice(0, 10) === day ? x.departure.slice(11, 16) : MA.day(x.departure.slice(0, 10)).w + ' ' + x.departure.slice(11, 16)) : ''; };
         var line = function (day, label) {
           // One line per ship and day: APRAM splits a stay over midnight in two.
@@ -598,7 +598,7 @@
       history.replaceState(history.state, '', u);
     }
     function catOf(e) { return CATS[e.category] ? e.category : 'other'; }
-    function hit(e) { return (kind === 'all' || kindOf(e) === kind) && (kind !== 'festivals' || !sub || catOf(e) === sub) && (!favs || FAV[evKey(e)]) && (!text || fold([e.name, e.location, e.about, aboutText(e), kindLabel(e)].join(' ')).indexOf(text) >= 0); }
+    function hit(e) { return (kind === 'all' || kindOf(e) === kind || (kind === 'kids' && e.category === 'family')) && (kind !== 'festivals' || !sub || catOf(e) === sub) && (!favs || FAV[evKey(e)]) && (!text || fold([e.name, e.location, e.about, aboutText(e), kindLabel(e)].join(' ')).indexOf(text) >= 0); }
     Promise.all([getEvents(), MA.get('/ativa/watchlist.json')]).then(function (r) {
       E = dedupe(upcoming((r[0] && r[0].events) || []));
       W = (r[1] && r[1].items) || [];
@@ -980,6 +980,13 @@
     var r = function (n) { return n < 1000 ? Math.round(n / 10) * 10 : Math.round(n / 100) * 100; };
     return { pax: r(pax), crew: r(crew), all: r(pax) + r(crew), more: more };
   }
+  // In port on a day: not a ship that sails before six that morning (the liners
+  // of New Year's Eve leave right after the fireworks), nor, today, one gone.
+  function inPort(x, day) {
+    if (x.arrival.slice(0, 10) > day || x.departure.slice(0, 10) < day) return false;
+    if (x.arrival.slice(0, 10) < day && x.departure < day + 'T06:00') return false;
+    return day !== MA.today() || x.departure.slice(0, 16) > day + 'T' + new Intl.DateTimeFormat('en-GB', { timeZone: 'Atlantic/Madeira', hour: '2-digit', minute: '2-digit', hour12: false }).format(new Date());
+  }
   function num(n) { return n.toLocaleString(MA.lang() === 'en' ? 'en-GB' : 'pt-PT'); }
   function aboardText(a) {
     return t('about {0} people on board: {1} passengers + {2} crew', 'cerca de {0} pessoas a bordo: {1} passageiros + {2} tripulantes')
@@ -1021,7 +1028,7 @@
           (W.all ? '<p class="sub" style="margin:2px 0 0">' + aboardText(W) + '</p>' : '') + '</div>');
       }
       for (var day = today, i = 0; day <= last && i < 21; day = MA.addDays(day, 1), i++) {
-        var on = calls.filter(function (x) { return x.arrival.slice(0, 10) <= day && x.departure.slice(0, 10) >= day; });
+        var on = calls.filter(function (x) { return inPort(x, day); });
         // One card line per ship: APRAM splits a stay over midnight in two.
         var seen = {}; on = on.filter(function (x) { var k = x.ship.toUpperCase(); if (seen[k]) return false; seen[k] = 1; return true; });
         var pax = on.filter(passenger), other = on.filter(function (x) { return !passenger(x); });
