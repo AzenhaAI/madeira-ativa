@@ -1,18 +1,6 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "items": [
-  {
-   "date": "2026-12-23",
-   "time": "19:00",
-   "app": "Ativa",
-   "title": "Noites do Mercado: last night",
-   "image": "stories/2026-12-23.png",
-   "link": "https://azenha.ai/ativa/events?utm_source=instagram&utm_medium=social&utm_campaign=xmas",
-   "sticker": "Christmas events",
-   "highlight": "Ativa",
-   "highlight_cover": null,
-   "note": "Последняя ночь Noites do Mercado"
-  },
   {
    "date": "2026-12-25",
    "time": "19:00",
@@ -43,11 +31,11 @@
    "app": "Ativa",
    "title": "67th Volta à Cidade do Funchal",
    "image": "stories/2026-12-28.png",
-   "link": "https://azenha.ai/ativa/?utm_source=instagram&utm_medium=social&utm_campaign=race",
+   "link": "https://azenha.ai/ativa/events?utm_source=instagram&utm_medium=social&utm_campaign=race",
    "sticker": "Race results",
    "highlight": "Ativa",
    "highlight_cover": null,
-   "note": "Пост в 19:00, забег в 20:00"
+   "note": "Пост в 19:00, забег в 20:00 · картинка из общей программы"
   },
   {
    "date": "2026-12-30",
@@ -71,7 +59,7 @@
    "sticker": "Ships for NYE",
    "highlight": "Ativa",
    "highlight_cover": null,
-   "note": "Пост в 19:00"
+   "note": "Пост в 19:00 · картинка из общей программы"
   },
   {
    "date": "2027-01-02",
@@ -107,7 +95,7 @@
    "sticker": "What’s still on",
    "highlight": "Ativa",
    "highlight_cover": null,
-   "note": "Пост в 19:00. @funchal_municipio"
+   "note": "Пост в 19:00. @funchal_municipio · картинка из общей программы"
   },
   {
    "date": "2027-01-05",
@@ -155,7 +143,7 @@
    "sticker": "Portugal in data",
    "highlight": "BullDozer",
    "highlight_cover": null,
-   "note": "Карусель в 19:00"
+   "note": "Карусель в 19:00 · картинка из общей программы"
   },
   {
    "date": "2027-01-09",
@@ -167,7 +155,7 @@
    "sticker": "Madeira in numbers",
    "highlight": "Ativa",
    "highlight_cover": null,
-   "note": "Пост в 19:00"
+   "note": "Пост в 19:00 · картинка из общей программы"
   }
  ]
 }
