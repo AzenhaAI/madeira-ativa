@@ -518,13 +518,14 @@
           // One line per ship and day: APRAM splits a stay over midnight in two.
           seen = {};
           var nowIso = MA.today() + 'T' + new Intl.DateTimeFormat('en-GB', { timeZone: 'Atlantic/Madeira', hour: '2-digit', minute: '2-digit', hour12: false }).format(new Date());
-          return on(day).filter(function (x) { return day !== today || x.departure.slice(0, 16) > nowIso; })
+          var here = on(day).filter(function (x) { return day !== today || x.departure.slice(0, 16) > nowIso; })
             .filter(function (x) { var k2 = x.ship.toUpperCase(); if (seen[k2]) return false; seen[k2] = 1; return true; })
-            .sort(function (x, y) { return cruise(y) - cruise(x); })
-            .map(function (x) {
+            .sort(function (x, y) { return cruise(y) - cruise(x); });
+          var a = aboard(here, data.cap);
+          return here.map(function (x) {
               var hh = hrs(x, day);
               return '<div><span class="when">' + label + ':</span> <b>' + esc(x.ship) + '</b> <small>' + kind(x.berth, x) + (hh ? ' · ' + hh : '') + '</small></div>';
-            }).join('');
+            }).join('') + (a.all ? '<div><small>👥 ' + t('about {0} people on board', 'cerca de {0} pessoas a bordo').replace('{0}', num(a.all) + (a.more ? '+' : '')) + '</small></div>' : '');
         };
         var body = line(today, t('Today', 'Hoje')) + line(tmr, t('Tomorrow', 'Amanhã'));
         if (body) h += '<div class="nc wide-cell"><a class="cell-link" href="/ativa/ships"><span class="ni" aria-hidden="true">🛳️</span><div class="nb"><div class="lbl">' + t('Port of Funchal', 'Porto do Funchal') + ' ›</div><div class="ships">' + body + '</div></div></a></div>';
@@ -965,6 +966,26 @@
   // One decimal the way each language writes it: 22.9 in English, 22,9 elsewhere.
   function dec1(v) { var x = (+v).toFixed(1); return MA.lang() === 'en' ? x : x.replace('.', ','); }
 
+  // The people on the passenger ships of a list: normal capacity plus the full
+  // crew, each rounded to the hundred they are good for. `more`: a passenger
+  // ship whose size is not known is in port too.
+  function aboard(list, cap) {
+    var pax = 0, crew = 0, more = false;
+    list.forEach(function (x) {
+      var c = cap[x.ship.toUpperCase()];
+      if (c && c.pax) pax += c.pax;
+      if (c && c.crew) crew += c.crew;
+      if (c ? c.kind !== 'sail' && !(c.pax && c.crew) : /Sul/.test(x.berth)) more = true;
+    });
+    var r = function (n) { return n < 1000 ? Math.round(n / 10) * 10 : Math.round(n / 100) * 100; };
+    return { pax: r(pax), crew: r(crew), all: r(pax) + r(crew), more: more };
+  }
+  function num(n) { return n.toLocaleString(MA.lang() === 'en' ? 'en-GB' : 'pt-PT'); }
+  function aboardText(a) {
+    return t('about {0} people on board: {1} passengers + {2} crew', 'cerca de {0} pessoas a bordo: {1} passageiros + {2} tripulantes')
+      .replace('{0}', num(a.all) + (a.more ? '+' : '')).replace('{1}', num(a.pax)).replace('{2}', num(a.crew));
+  }
+
   function ships() {
     var calls = null, cap = {};
     Promise.all([MA.get('/ativa/cruise_calls.json'), MA.get('/ativa/ship_capacity.json')]).then(function (r) {
@@ -985,13 +1006,26 @@
       if (!calls) return;
       var today = MA.today(), last = calls.reduce(function (m, x) { return x.departure.slice(0, 10) > m ? x.departure.slice(0, 10) : m; }, today);
       var out = [];
+      // Who arrives in the next seven days, each call once: APRAM may list one
+      // call twice (06:00 and 07:00), and a stay lasts over several days below.
+      var end = MA.addDays(today, 6), week = [];
+      calls.filter(function (x) { var d = x.arrival.slice(0, 10); return d >= today && d <= end && x.departure > x.arrival && passenger(x); })
+        .sort(function (a, b) { return a.arrival < b.arrival ? -1 : 1; })
+        .forEach(function (x) {
+          if (!week.some(function (y) { return y.ship.toUpperCase() === x.ship.toUpperCase() && x.arrival < y.departure; })) week.push(x);
+        });
+      if (week.length) {
+        var W = aboard(week, cap);
+        out.push('<div class="card"><div class="dayhead"><b>' + t('Arriving in the next 7 days', 'Chegadas nos próximos 7 dias') + '</b><span class="pill mute">' +
+          t('ship calls: {0}', 'escalas: {0}').replace('{0}', week.length) + '</span></div>' +
+          (W.all ? '<p class="sub" style="margin:2px 0 0">' + aboardText(W) + '</p>' : '') + '</div>');
+      }
       for (var day = today, i = 0; day <= last && i < 21; day = MA.addDays(day, 1), i++) {
         var on = calls.filter(function (x) { return x.arrival.slice(0, 10) <= day && x.departure.slice(0, 10) >= day; });
         // One card line per ship: APRAM splits a stay over midnight in two.
         var seen = {}; on = on.filter(function (x) { var k = x.ship.toUpperCase(); if (seen[k]) return false; seen[k] = 1; return true; });
         var pax = on.filter(passenger), other = on.filter(function (x) { return !passenger(x); });
-        var known = 0, unknown = 0;
-        pax.forEach(function (x) { var c = cap[x.ship.toUpperCase()]; if (c && c.pax) known += c.pax; else if (!c || c.kind !== 'sail') unknown++; });
+        var A = aboard(pax, cap), known = A.pax;
         var badge = known >= 5000 ? ['bad', t('Very busy', 'Muito movimentado')] : known >= 2500 ? ['warn', t('Busy', 'Movimentado')]
           : pax.length ? ['mute', t('Cruise day', 'Dia de cruzeiro')] : ['ok', t('Quiet', 'Calmo')];
         var D = MA.day(day), hrs = function (x) {
@@ -1004,12 +1038,12 @@
           var c = cap[x.ship.toUpperCase()];
           return '<div class="shiprow' + (small ? ' small' : '') + '"><span><b>' + esc(x.ship) + '</b> <small class="sub2">' + kind(x) + ' · ' + hrs(x) +
             (x.from || x.to ? ' · ' + esc(port(x.from)) + ' → ' + esc(port(x.to)) : '') + '</small></span>' +
-            (c && c.pax ? '<span class="pax">' + c.pax.toLocaleString(MA.lang() === 'en' ? 'en-GB' : 'pt-PT') + ' ' + t('pax', 'pass.') + '</span>' : '') + '</div>';
+            (c && c.pax ? '<span class="pax">' + num(c.pax) + ' ' + t('pax', 'pass.') + (c.crew ? '<br>+ ' + num(c.crew) + ' ' + t('crew', 'trip.') : '') + '</span>' : '') + '</div>';
         };
         out.push('<div class="card' + (i === 0 ? ' today' : '') + '"><div class="dayhead"><span><b>' + D.w + ', ' + D.d + ' ' + D.m + '</b>' +
           (i === 0 ? ' <small class="sub2">' + t('today', 'hoje') + '</small>' : i === 1 ? ' <small class="sub2">' + t('tomorrow', 'amanhã') + '</small>' : '') + '</span>' +
           '<span class="pill ' + badge[0] + '">' + badge[1] + '</span></div>' +
-          (known ? '<p class="sub" style="margin:2px 0 6px">' + t('about {0} passengers ashore', 'cerca de {0} passageiros em terra').replace('{0}', (Math.round(known / 100) * 100).toLocaleString(MA.lang() === 'en' ? 'en-GB' : 'pt-PT') + (unknown ? '+' : '')) + '</p>' : '') +
+          (A.all ? '<p class="sub" style="margin:2px 0 6px">' + aboardText(A) + '</p>' : '') +
           pax.sort(function (a, b) { return a.arrival < b.arrival ? -1 : 1; }).map(function (x) { return row(x); }).join('') +
           (other.length ? other.map(function (x) { return row(x, true); }).join('') : '') +
           (!on.length ? '<p class="sub" style="margin:4px 0 0">' + t('No ships listed.', 'Sem navios previstos.') + '</p>' : '') + '</div>');

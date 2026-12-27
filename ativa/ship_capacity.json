@@ -1,108 +1,125 @@
 {
- "note": "Passenger capacity at double occupancy (lower berths), for the 'passengers ashore' estimate on the ships page. One source per ship.",
- "built": "2026-10-28",
+ "note": "Passenger capacity at double occupancy (lower berths) and the ship's full crew, for the 'people on board' estimate on the ships page and Home. One source per ship; crew_src where the crew comes from another.",
+ "built": "2026-12-27",
  "ships": {
   "CELEBRITY XCEL": {
    "pax": 3276,
    "max": 3950,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Celebrity-Xcel-2195"
+   "src": "https://www.cruisemapper.com/ships/Celebrity-Xcel-2195",
+   "crew": 1377
   },
   "CELEBRITY APEX": {
    "pax": 2918,
    "max": 3521,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Celebrity-Apex-1587"
+   "src": "https://www.cruisemapper.com/ships/Celebrity-Apex-1587",
+   "crew": 1320
   },
   "AMADEA": {
    "pax": 508,
    "max": 624,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Amadea-555"
+   "src": "https://www.cruisemapper.com/ships/Amadea-555",
+   "crew": 280
   },
   "NORWEGIAN ESCAPE": {
    "pax": 4266,
    "max": 5218,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Norwegian-Escape-878"
+   "src": "https://www.cruisemapper.com/ships/Norwegian-Escape-878",
+   "crew": 1733
   },
   "NIEUW STATENDAM": {
    "pax": 2666,
    "max": 3214,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/ms-Nieuw-Statendam-1337"
+   "src": "https://www.cruisemapper.com/ships/ms-Nieuw-Statendam-1337",
+   "crew": 1025
   },
   "IONA": {
    "pax": 5206,
    "max": 6264,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Iona-1858"
+   "src": "https://www.cruisemapper.com/ships/Iona-1858",
+   "crew": 1762
   },
   "MSC VIRTUOSA": {
    "pax": 4810,
    "max": 6334,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/MSC-Virtuosa-1981"
+   "src": "https://www.cruisemapper.com/ships/MSC-Virtuosa-1981",
+   "crew": 1704
   },
   "NORWEGIAN STAR": {
    "pax": 2348,
    "max": 2813,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Norwegian-Star-706"
+   "src": "https://www.cruisemapper.com/ships/Norwegian-Star-706",
+   "crew": 1031
   },
   "VENTURA": {
    "pax": 3078,
    "max": 3727,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Ventura-669"
+   "src": "https://www.cruisemapper.com/ships/Ventura-669",
+   "crew": 1250
   },
   "NORWEGIAN VIVA": {
    "pax": 3219,
    "max": 3950,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Norwegian-Viva-2217"
+   "src": "https://www.cruisemapper.com/ships/Norwegian-Viva-2217",
+   "crew": 1388
   },
   "AZURA": {
    "pax": 3100,
    "max": 3737,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Azura-741"
+   "src": "https://www.cruisemapper.com/ships/Azura-741",
+   "crew": 1250
   },
   "SORLANDET": {
    "pax": 74,
    "kind": "sail",
    "src": "https://sailtraininginternational.org/vessel/sorlandet/",
-   "note": "sail-training trainees on voyage (plus 26 permanent crew); 150 passengers on local-waters day sails"
+   "note": "sail-training trainees on voyage (plus 26 permanent crew); 150 passengers on local-waters day sails",
+   "crew": 26
   },
   "BRITANNIA": {
    "pax": 3647,
    "max": 4406,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Britannia-1028"
+   "src": "https://www.cruisemapper.com/ships/Britannia-1028",
+   "crew": 1350
   },
   "HANSEATIC SPIRIT": {
    "pax": 199,
    "max": 230,
    "kind": "expedition",
-   "src": "https://www.cruisemapper.com/ships/Hanseatic-Spirit-1867"
+   "src": "https://www.cruisemapper.com/ships/Hanseatic-Spirit-1867",
+   "crew": 170
   },
   "LIBERTY OF THE SEAS": {
    "pax": 3814,
    "max": 4567,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Liberty-Of-The-Seas-731"
+   "src": "https://www.cruisemapper.com/ships/Liberty-Of-The-Seas-731",
+   "crew": 1360
   },
   "LE LAPEROUSE": {
    "pax": 184,
    "max": 264,
    "kind": "expedition",
-   "src": "https://www.cruisemapper.com/ships/Le-Laperouse-1506"
+   "src": "https://www.cruisemapper.com/ships/Le-Laperouse-1506",
+   "crew": 112
   },
   "MEIN SCHIFF 6": {
    "pax": 2534,
    "max": 2700,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Mein-Schiff-6-1333"
+   "src": "https://www.cruisemapper.com/ships/Mein-Schiff-6-1333",
+   "crew": 1000
   },
   "KISMET": {
    "pax": 12,
@@ -114,432 +131,507 @@
    "pax": 1338,
    "max": 1656,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Fred-Olsen-Bolette-544"
+   "src": "https://www.cruisemapper.com/ships/Fred-Olsen-Bolette-544",
+   "crew": 615
   },
   "MSC MERAVIGLIA": {
    "pax": 4488,
    "max": 5386,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/MSC-Meraviglia-1187"
+   "src": "https://www.cruisemapper.com/ships/MSC-Meraviglia-1187",
+   "crew": 1536
   },
   "AIDAPRIMA": {
    "pax": 3286,
    "max": 3400,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/AIDAprima-747"
+   "src": "https://www.cruisemapper.com/ships/AIDAprima-747",
+   "crew": 900
   },
   "VIKING SEA": {
    "pax": 928,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Viking-Sea-1032"
+   "src": "https://www.cruisemapper.com/ships/Viking-Sea-1032",
+   "crew": 465
   },
   "ILMA": {
    "pax": 448,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Ritz-Carlton-Ilma-2101"
+   "src": "https://www.cruisemapper.com/ships/Ritz-Carlton-Ilma-2101",
+   "crew": 374
   },
   "SEVEN SEAS MARINER": {
    "pax": 708,
    "max": 779,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Seven-Seas-Mariner-605"
+   "src": "https://www.cruisemapper.com/ships/Seven-Seas-Mariner-605",
+   "crew": 445
   },
   "ARCADIA": {
    "pax": 2094,
    "max": 2458,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Arcadia-626"
+   "src": "https://www.cruisemapper.com/ships/Arcadia-626",
+   "crew": 866
   },
   "MEIN SCHIFF 3": {
    "pax": 2506,
    "max": 2700,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Mein-Schiff-3-816"
+   "src": "https://www.cruisemapper.com/ships/Mein-Schiff-3-816",
+   "crew": 1000
   },
   "MSC GRANDIOSA": {
    "pax": 4888,
    "max": 6334,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/MSC-Grandiosa-1008"
+   "src": "https://www.cruisemapper.com/ships/MSC-Grandiosa-1008",
+   "crew": 1704
   },
   "BOREALIS": {
    "pax": 1360,
    "max": 1685,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Fred-Olsen-Borealis-717"
+   "src": "https://www.cruisemapper.com/ships/Fred-Olsen-Borealis-717",
+   "crew": 615
   },
   "NATIONAL GEOGRAPHIC ENDURANCE": {
    "pax": 126,
    "max": 148,
    "kind": "expedition",
-   "src": "https://www.cruisemapper.com/ships/National-Geographic-Endurance-1711"
+   "src": "https://www.cruisemapper.com/ships/National-Geographic-Endurance-1711",
+   "crew": 112
   },
   "SPIRIT OF ADVENTURE": {
    "pax": 999,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Spirit-of-Adventure-2140"
+   "src": "https://www.cruisemapper.com/ships/Spirit-of-Adventure-2140",
+   "crew": 505
   },
   "ROYAL CLIPPER": {
    "pax": 227,
    "kind": "sail",
    "src": "https://www.cruisemapper.com/ships/Royal-Clipper-808",
-   "note": "guests on a commercial sailing cruise ship"
+   "note": "guests on a commercial sailing cruise ship",
+   "crew": 106
   },
   "SILVER MUSE": {
    "pax": 612,
    "max": 734,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Silver-Muse-1206"
+   "src": "https://www.cruisemapper.com/ships/Silver-Muse-1206",
+   "crew": 408
   },
   "GULDEN LEEUW": {
    "pax": 60,
    "kind": "sail",
    "src": "https://sailtraininginternational.org/vessel/gulden-leeuw/",
-   "note": "sail-training trainees on voyage (plus 24 permanent crew); up to 200 passengers on day sails"
+   "note": "sail-training trainees on voyage (plus 24 permanent crew); up to 200 passengers on day sails",
+   "crew": 24
   },
   "ARTANIA": {
    "pax": 1188,
    "max": 1260,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Artania-554"
+   "src": "https://www.cruisemapper.com/ships/Artania-554",
+   "crew": 537
   },
   "EXPLORA I": {
    "pax": 922,
    "max": 1473,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/MSC-Explora-1-2014"
+   "src": "https://www.cruisemapper.com/ships/MSC-Explora-1-2014",
+   "crew": 640
   },
   "AIDASTELLA": {
    "pax": 2194,
    "max": 2700,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/AIDAstella-715"
+   "src": "https://www.cruisemapper.com/ships/AIDAstella-715",
+   "crew": 609
   },
   "AIDANOVA": {
    "pax": 5400,
    "max": 6600,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/AIDAnova-1854"
+   "src": "https://www.cruisemapper.com/ships/AIDAnova-1854",
+   "crew": 1500
   },
   "AIDAPERLA": {
    "pax": 3286,
    "max": 3400,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/AIDAperla-1243"
+   "src": "https://www.cruisemapper.com/ships/AIDAperla-1243",
+   "crew": 900
   },
   "AIDAMAR": {
    "pax": 2194,
    "max": 2686,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/AIDAmar-663"
+   "src": "https://www.cruisemapper.com/ships/AIDAmar-663",
+   "crew": 609
   },
   "AIDASOL": {
    "pax": 2194,
    "max": 2686,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/AIDAsol-732"
+   "src": "https://www.cruisemapper.com/ships/AIDAsol-732",
+   "crew": 609
   },
   "AIDABELLA": {
    "pax": 2050,
    "max": 2500,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/AIDAbella-653"
+   "src": "https://www.cruisemapper.com/ships/AIDAbella-653",
+   "crew": 587
   },
   "AIDADIVA": {
    "pax": 2050,
    "max": 2500,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/AIDAdiva-659"
+   "src": "https://www.cruisemapper.com/ships/AIDAdiva-659",
+   "crew": 587
   },
   "AIDABLU": {
    "pax": 2192,
    "max": 2500,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/AIDAblu-624"
+   "src": "https://www.cruisemapper.com/ships/AIDAblu-624",
+   "crew": 607
   },
   "AIDACOSMA": {
    "pax": 5400,
    "max": 6600,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/AIDAcosma-2076"
+   "src": "https://www.cruisemapper.com/ships/AIDAcosma-2076",
+   "crew": 1500
   },
   "MSC EURIBIA": {
    "pax": 4828,
    "max": 6327,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/MSC-Euribia-2204"
+   "src": "https://www.cruisemapper.com/ships/MSC-Euribia-2204",
+   "crew": 1704
   },
   "MSC WORLD EUROPA": {
    "pax": 5240,
    "max": 6782,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/MSC-World-Europa-2183"
+   "src": "https://www.cruisemapper.com/ships/MSC-World-Europa-2183",
+   "crew": 2138
   },
   "MSC POESIA": {
    "pax": 2550,
    "max": 3060,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/MSC-Poesia-643"
+   "src": "https://www.cruisemapper.com/ships/MSC-Poesia-643",
+   "crew": 1039
   },
   "MSC ORCHESTRA": {
    "pax": 2550,
    "max": 3060,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/MSC-Orchestra-619"
+   "src": "https://www.cruisemapper.com/ships/MSC-Orchestra-619",
+   "crew": 1054
   },
   "MSC SPLENDIDA": {
    "pax": 3274,
    "max": 4363,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/MSC-Splendida-675"
+   "src": "https://www.cruisemapper.com/ships/MSC-Splendida-675",
+   "crew": 1370
   },
   "MSC PREZIOSA": {
    "pax": 3502,
    "max": 4378,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/MSC-Preziosa-788"
+   "src": "https://www.cruisemapper.com/ships/MSC-Preziosa-788",
+   "crew": 1388
   },
   "MSC FANTASIA": {
    "pax": 3274,
    "max": 3929,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/MSC-Fantasia-736"
+   "src": "https://www.cruisemapper.com/ships/MSC-Fantasia-736",
+   "crew": 1637
   },
   "MSC SEASIDE": {
    "pax": 4134,
    "max": 5336,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/MSC-Seaside-1205"
+   "src": "https://www.cruisemapper.com/ships/MSC-Seaside-1205",
+   "crew": 1413
   },
   "COSTA FAVOLOSA": {
    "pax": 3014,
    "max": 3617,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Costa-Favolosa-599"
+   "src": "https://www.cruisemapper.com/ships/Costa-Favolosa-599",
+   "crew": 1100
   },
   "COSTA FASCINOSA": {
    "pax": 3014,
    "max": 3617,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Costa-Fascinosa-590"
+   "src": "https://www.cruisemapper.com/ships/Costa-Fascinosa-590",
+   "crew": 1100
   },
   "COSTA PACIFICA": {
    "pax": 3014,
    "max": 3780,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Costa-Pacifica-679"
+   "src": "https://www.cruisemapper.com/ships/Costa-Pacifica-679",
+   "crew": 1100
   },
   "COSTA TOSCANA": {
    "pax": 5322,
    "max": 6338,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Costa-Toscana-2079"
+   "src": "https://www.cruisemapper.com/ships/Costa-Toscana-2079",
+   "crew": 1678
   },
   "COSTA SMERALDA": {
    "pax": 5282,
    "max": 6554,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Costa-Smeralda-2027"
+   "src": "https://www.cruisemapper.com/ships/Costa-Smeralda-2027",
+   "crew": 1678
   },
   "ARVIA": {
    "pax": 5206,
    "max": 6264,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Arvia-2158"
+   "src": "https://www.cruisemapper.com/ships/Arvia-2158",
+   "crew": 1762
   },
   "AURORA": {
    "pax": 1874,
    "max": 2258,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Aurora-648"
+   "src": "https://www.cruisemapper.com/ships/Aurora-648",
+   "crew": 860
   },
   "QUEEN MARY 2": {
    "pax": 2726,
    "max": 3271,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Queen-Mary-2-721"
+   "src": "https://www.cruisemapper.com/ships/Queen-Mary-2-721",
+   "crew": 1253
   },
   "QUEEN VICTORIA": {
    "pax": 2074,
    "max": 2489,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Queen-Victoria-630"
+   "src": "https://www.cruisemapper.com/ships/Queen-Victoria-630",
+   "crew": 900
   },
   "QUEEN ANNE": {
    "pax": 2996,
    "max": 3353,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Queen-Anne-2141"
+   "src": "https://www.cruisemapper.com/ships/Queen-Anne-2141",
+   "crew": 1225
   },
   "QUEEN ELIZABETH": {
    "pax": 2081,
    "max": 2503,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Queen-Elizabeth-620"
+   "src": "https://www.cruisemapper.com/ships/Queen-Elizabeth-620",
+   "crew": 900
   },
   "MEIN SCHIFF 1": {
    "pax": 2534,
    "max": 2894,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Mein-Schiff-1-743"
+   "src": "https://www.cruisemapper.com/ships/Mein-Schiff-1-743",
+   "crew": 1000
   },
   "MEIN SCHIFF 2": {
    "pax": 2534,
    "max": 2894,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Mein-Schiff-2-738"
+   "src": "https://www.cruisemapper.com/ships/Mein-Schiff-2-738",
+   "crew": 1000
   },
   "MEIN SCHIFF 4": {
    "pax": 2506,
    "max": 2700,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Mein-Schiff-4-1031"
+   "src": "https://www.cruisemapper.com/ships/Mein-Schiff-4-1031",
+   "crew": 1000
   },
   "MEIN SCHIFF 5": {
    "pax": 2534,
    "max": 2700,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Mein-Schiff-5-1070"
+   "src": "https://www.cruisemapper.com/ships/Mein-Schiff-5-1070",
+   "crew": 1000
   },
   "MEIN SCHIFF 7": {
    "pax": 2534,
    "max": 2894,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Mein-Schiff-7-1570"
+   "src": "https://www.cruisemapper.com/ships/Mein-Schiff-7-1570",
+   "crew": 1000
   },
   "BALMORAL": {
    "pax": 1350,
    "max": 1420,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Fred-Olsen-Balmoral-596"
+   "src": "https://www.cruisemapper.com/ships/Fred-Olsen-Balmoral-596",
+   "crew": 510
   },
   "VIKING STAR": {
    "pax": 930,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Viking-Star-974"
+   "src": "https://www.cruisemapper.com/ships/Viking-Star-974",
+   "crew": 465
   },
   "VIKING SKY": {
    "pax": 928,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Viking-Sky-972"
+   "src": "https://www.cruisemapper.com/ships/Viking-Sky-972",
+   "crew": 465
   },
   "VIKING JUPITER": {
    "pax": 928,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Viking-Jupiter-1980"
+   "src": "https://www.cruisemapper.com/ships/Viking-Jupiter-1980",
+   "crew": 465
   },
   "VIKING MARS": {
    "pax": 928,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Viking-Mars-2199"
+   "src": "https://www.cruisemapper.com/ships/Viking-Mars-2199",
+   "crew": 465
   },
   "VIKING VENUS": {
    "pax": 930,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Viking-Venus-1967"
+   "src": "https://www.cruisemapper.com/ships/Viking-Venus-1967",
+   "crew": 465
   },
   "VIKING NEPTUNE": {
    "pax": 928,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Viking-Neptune-2198"
+   "src": "https://www.cruisemapper.com/ships/Viking-Neptune-2198",
+   "crew": 465
   },
   "VIKING SATURN": {
    "pax": 928,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Viking-Saturn-1966"
+   "src": "https://www.cruisemapper.com/ships/Viking-Saturn-1966",
+   "crew": 465
   },
   "ANTHEM OF THE SEAS": {
    "pax": 4168,
    "max": 4825,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Anthem-of-the-Seas-801"
+   "src": "https://www.cruisemapper.com/ships/Anthem-of-the-Seas-801",
+   "crew": 1300
   },
   "SYMPHONY OF THE SEAS": {
    "pax": 5518,
    "max": 6780,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Symphony-Of-The-Seas-1730"
+   "src": "https://www.cruisemapper.com/ships/Symphony-Of-The-Seas-1730",
+   "crew": 2394
   },
   "ODYSSEY OF THE SEAS": {
    "pax": 4284,
    "max": 5510,
    "kind": "cruise",
-   "src": "https://en.wikipedia.org/wiki/Odyssey_of_the_Seas"
+   "src": "https://en.wikipedia.org/wiki/Odyssey_of_the_Seas",
+   "crew": 1300,
+   "crew_src": "https://www.cruisemapper.com/ships/Odyssey-Of-The-Seas-1862"
   },
   "INDEPENDENCE OF THE SEAS": {
    "pax": 3836,
    "max": 4603,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Independence-Of-The-Seas-531"
+   "src": "https://www.cruisemapper.com/ships/Independence-Of-The-Seas-531",
+   "crew": 1360
   },
   "ENCHANTED PRINCESS": {
    "pax": 3668,
    "max": 4402,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Enchanted-Princess-2156"
+   "src": "https://www.cruisemapper.com/ships/Enchanted-Princess-2156",
+   "crew": 1346
   },
   "SKY PRINCESS": {
    "pax": 3668,
    "max": 4610,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Sky-Princess-2154"
+   "src": "https://www.cruisemapper.com/ships/Sky-Princess-2154",
+   "crew": 1411
   },
   "MARELLA DISCOVERY": {
    "pax": 1830,
    "max": 2074,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Marella-Discovery-712"
+   "src": "https://www.cruisemapper.com/ships/Marella-Discovery-712",
+   "crew": 760
   },
   "MARELLA EXPLORER": {
    "pax": 1924,
    "max": 2681,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Marella-Explorer-1814"
+   "src": "https://www.cruisemapper.com/ships/Marella-Explorer-1814",
+   "crew": 900
   },
   "MARELLA VOYAGER": {
    "pax": 1912,
    "max": 2669,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Marella-Voyager-682"
+   "src": "https://www.cruisemapper.com/ships/Marella-Voyager-682",
+   "crew": 909
   },
   "VASCO DA GAMA": {
    "pax": 1260,
    "max": 1512,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Vasco-da-Gama-Nicko-575"
+   "src": "https://www.cruisemapper.com/ships/Vasco-da-Gama-Nicko-575",
+   "crew": 588
   },
   "RENAISSANCE": {
    "pax": 1285,
    "max": 1510,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/CFC-Renaissance-670"
+   "src": "https://www.cruisemapper.com/ships/CFC-Renaissance-670",
+   "crew": 560
   },
   "CROWN PRINCESS": {
    "pax": 3062,
    "max": 3674,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Crown-Princess-660"
+   "src": "https://www.cruisemapper.com/ships/Crown-Princess-660",
+   "crew": 1200
   },
   "EUROPA": {
    "pax": 408,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/ms-Europa-728"
+   "src": "https://www.cruisemapper.com/ships/ms-Europa-728",
+   "crew": 285
   },
   "EUROPA 2": {
    "pax": 516,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/ms-Europa-2-571"
+   "src": "https://www.cruisemapper.com/ships/ms-Europa-2-571",
+   "crew": 370
   },
   "HAMBURG": {
    "pax": 394,
    "max": 420,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/MS-Hamburg-1012"
+   "src": "https://www.cruisemapper.com/ships/MS-Hamburg-1012",
+   "crew": 170
   },
   "VIKING POLARIS": {
    "pax": 378,
    "kind": "expedition",
-   "src": "https://www.cruisemapper.com/ships/Viking-Polaris-1809"
+   "src": "https://www.cruisemapper.com/ships/Viking-Polaris-1809",
+   "crew": 260
   },
   "SEABOURN OVATION": {
    "pax": 604,
@@ -550,162 +642,191 @@
    "pax": 576,
    "max": 691,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Silver-Dawn-1991"
+   "src": "https://www.cruisemapper.com/ships/Silver-Dawn-1991",
+   "crew": 408
   },
   "NORWEGIAN EPIC": {
    "pax": 4244,
    "max": 5093,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Norwegian-Epic-642"
+   "src": "https://www.cruisemapper.com/ships/Norwegian-Epic-642",
+   "crew": 1724
   },
   "NORWEGIAN DAWN": {
    "pax": 2340,
    "max": 2808,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Norwegian-Dawn-699"
+   "src": "https://www.cruisemapper.com/ships/Norwegian-Dawn-699",
+   "crew": 1032
   },
   "NORWEGIAN PRIMA": {
    "pax": 3215,
    "max": 3950,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Norwegian-Prima-2216"
+   "src": "https://www.cruisemapper.com/ships/Norwegian-Prima-2216",
+   "crew": 1388
   },
   "CARNIVAL PRIDE": {
    "pax": 2124,
    "max": 2549,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Carnival-Pride-655"
+   "src": "https://www.cruisemapper.com/ships/Carnival-Pride-655",
+   "crew": 930
   },
   "CELEBRITY SILHOUETTE": {
    "pax": 2902,
    "max": 3475,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Celebrity-Silhouette-537"
+   "src": "https://www.cruisemapper.com/ships/Celebrity-Silhouette-537",
+   "crew": 1000
   },
   "CELEBRITY REFLECTION": {
    "pax": 3046,
    "max": 3655,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Celebrity-Reflection-685"
+   "src": "https://www.cruisemapper.com/ships/Celebrity-Reflection-685",
+   "crew": 1000
   },
   "CELEBRITY BEYOND": {
    "pax": 3276,
    "max": 3950,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Celebrity-Beyond-1690"
+   "src": "https://www.cruisemapper.com/ships/Celebrity-Beyond-1690",
+   "crew": 1400
   },
   "ROTTERDAM": {
    "pax": 2668,
    "max": 3218,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/ms-Rotterdam-2166"
+   "src": "https://www.cruisemapper.com/ships/ms-Rotterdam-2166",
+   "crew": 1025
   },
   "ZUIDERDAM": {
    "pax": 1970,
    "max": 2364,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/ms-Zuiderdam-647"
+   "src": "https://www.cruisemapper.com/ships/ms-Zuiderdam-647",
+   "crew": 817
   },
   "VOLENDAM": {
    "pax": 1432,
    "max": 1718,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/ms-Volendam-708"
+   "src": "https://www.cruisemapper.com/ships/ms-Volendam-708",
+   "crew": 647
   },
   "SUN PRINCESS": {
    "pax": 4320,
    "max": 5189,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Sun-Princess-2167"
+   "src": "https://www.cruisemapper.com/ships/Sun-Princess-2167",
+   "crew": 1550
   },
   "ALLURA": {
    "pax": 1218,
    "max": 1469,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Oceania-Allura-2126"
+   "src": "https://www.cruisemapper.com/ships/Oceania-Allura-2126",
+   "crew": 800
   },
   "VISTA": {
    "pax": 1218,
    "max": 1469,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Oceania-Vista-2123"
+   "src": "https://www.cruisemapper.com/ships/Oceania-Vista-2123",
+   "crew": 800
   },
   "MARINA": {
    "pax": 1258,
    "max": 1447,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Oceania-Marina-606"
+   "src": "https://www.cruisemapper.com/ships/Oceania-Marina-606",
+   "crew": 800
   },
   "SIRENA": {
    "pax": 698,
    "max": 803,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Oceania-Sirena-591"
+   "src": "https://www.cruisemapper.com/ships/Oceania-Sirena-591",
+   "crew": 375
   },
   "SPIRIT OF DISCOVERY": {
    "pax": 999,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Spirit-of-Discovery-1829"
+   "src": "https://www.cruisemapper.com/ships/Spirit-of-Discovery-1829",
+   "crew": 530
   },
   "AMBITION": {
    "pax": 1248,
    "max": 1428,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Ambition-761"
+   "src": "https://www.cruisemapper.com/ships/Ambition-761",
+   "crew": 670
   },
   "AMBIENCE": {
    "pax": 1596,
    "max": 1915,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Ambience-552"
+   "src": "https://www.cruisemapper.com/ships/Ambience-552",
+   "crew": 660
   },
   "SEVEN SEAS SPLENDOR": {
    "pax": 754,
    "max": 829,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Seven-Seas-Splendor-2153"
+   "src": "https://www.cruisemapper.com/ships/Seven-Seas-Splendor-2153",
+   "crew": 542
   },
   "SEVEN SEAS GRANDEUR": {
    "pax": 754,
    "max": 829,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Seven-Seas-Grandeur-2155"
+   "src": "https://www.cruisemapper.com/ships/Seven-Seas-Grandeur-2155",
+   "crew": 542
   },
   "STAR PRIDE": {
    "pax": 343,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Star-Pride-668"
+   "src": "https://www.cruisemapper.com/ships/Star-Pride-668",
+   "crew": 190
   },
   "STAR LEGEND": {
    "pax": 343,
    "kind": "cruise",
-   "src": "https://www.cruisemapper.com/ships/Star-Legend-564"
+   "src": "https://www.cruisemapper.com/ships/Star-Legend-564",
+   "crew": 190
   },
   "SEA CLOUD SPIRIT": {
    "pax": 136,
    "kind": "sail",
-   "src": "https://www.cruisemapper.com/ships/Sea-Cloud-Spirit-1957"
+   "src": "https://www.cruisemapper.com/ships/Sea-Cloud-Spirit-1957",
+   "crew": 85
   },
   "STAR FLYER": {
    "pax": 170,
    "kind": "sail",
-   "src": "https://www.cruisemapper.com/ships/Star-Flyer-810"
+   "src": "https://www.cruisemapper.com/ships/Star-Flyer-810",
+   "crew": 72
   },
   "WIND SURF": {
-   "pax": 376,
+   "pax": 346,
    "kind": "sail",
-   "src": "https://www.cruisemapper.com/ships/Wind-Surf-714"
+   "src": "https://www.cruisemapper.com/ships/Wind-Surf-714",
+   "crew": 213
   },
   "LE BOREAL": {
    "pax": 264,
    "kind": "expedition",
-   "src": "https://en.wikipedia.org/wiki/Le_Boreal"
+   "src": "https://en.wikipedia.org/wiki/Le_Boreal",
+   "crew": 140,
+   "crew_src": "https://www.cruisemapper.com/ships/Le-Boreal-757"
   },
   "LE CHAMPLAIN": {
    "pax": 184,
    "max": 264,
    "kind": "expedition",
-   "src": "https://www.cruisemapper.com/ships/Le-Champlain-1505"
+   "src": "https://www.cruisemapper.com/ships/Le-Champlain-1505",
+   "crew": 112
   },
   "SANTA MARIA MANUELA": {
    "kind": "sail",
@@ -716,13 +837,78 @@
    "pax": 2170,
    "max": 2362,
    "kind": "cruise",
-   "src": "https://www.vacationstogo.com/cruise_ship/Celebrity_Infinity.cfm"
+   "src": "https://www.vacationstogo.com/cruise_ship/Celebrity_Infinity.cfm",
+   "crew": 997,
+   "crew_src": "https://www.cruisemapper.com/ships/Celebrity-Infinity-658"
   },
   "AIDALUNA": {
    "pax": 2050,
    "max": 2100,
    "kind": "cruise",
-   "src": "https://www.travelweekly.com/Cruise/AIDA-Cruises/AIDAluna"
+   "src": "https://www.travelweekly.com/Cruise/AIDA-Cruises/AIDAluna",
+   "crew": 587,
+   "crew_src": "https://www.cruisemapper.com/ships/AIDAluna-716"
+  },
+  "AMERA": {
+   "pax": 835,
+   "crew": 460,
+   "kind": "cruise",
+   "src": "https://www.cruisemapper.com/ships/Amera-742"
+  },
+  "CELEBRITY ASCENT": {
+   "pax": 3276,
+   "max": 3950,
+   "crew": 1400,
+   "kind": "cruise",
+   "src": "https://www.cruisemapper.com/ships/Celebrity-Ascent-2194"
+  },
+  "LE DUMONT D'URVILLE": {
+   "pax": 184,
+   "max": 264,
+   "crew": 112,
+   "kind": "expedition",
+   "src": "https://www.cruisemapper.com/ships/Le-Dumont-dUrville-1508"
+  },
+  "EXPLORA II": {
+   "pax": 922,
+   "max": 1473,
+   "crew": 640,
+   "kind": "cruise",
+   "src": "https://www.cruisemapper.com/ships/MSC-Explora-2-2015"
+  },
+  "MARELLA DISCOVERY 2": {
+   "pax": 1832,
+   "max": 2198,
+   "crew": 735,
+   "kind": "cruise",
+   "src": "https://www.cruisemapper.com/ships/Marella-Discovery-2-651"
+  },
+  "MEIN SCHIFF RELAX": {
+   "pax": 3890,
+   "max": 3984,
+   "crew": 1535,
+   "kind": "cruise",
+   "src": "https://www.cruisemapper.com/ships/Mein-Schiff-Relax-1723"
+  },
+  "SEVEN SEAS NAVIGATOR": {
+   "pax": 490,
+   "max": 557,
+   "crew": 345,
+   "kind": "cruise",
+   "src": "https://www.cruisemapper.com/ships/Seven-Seas-Navigator-633"
+  },
+  "SILVER SPIRIT": {
+   "pax": 608,
+   "max": 648,
+   "crew": 412,
+   "kind": "cruise",
+   "src": "https://www.cruisemapper.com/ships/Silver-Spirit-722"
+  },
+  "SEABOURN QUEST": {
+   "pax": 450,
+   "crew": 335,
+   "kind": "cruise",
+   "src": "https://en.wikipedia.org/wiki/Seabourn_Quest"
   }
  },
  "missing": [

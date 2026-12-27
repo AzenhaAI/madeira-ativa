@@ -1,8 +1,8 @@
 {
   "note": "Ship calls at the port of Funchal from APRAM. Times are Madeira local time, as the port publishes them. Accumulates; a call no longer listed before its arrival is marked superseded.",
   "source": "https://apram.pt/movimento-navios?port=ptfnc",
-  "fetched": "2026-12-24T12:54:08",
-  "count": 223,
+  "fetched": "2026-12-27T06:38:07",
+  "count": 224,
   "calls": [
     {
       "ship": "SANTA MARIA MANUELA",
@@ -2062,6 +2062,16 @@
       "from": "Las Palmas (Gran Canaria)",
       "departure": "2026-12-25T22:00",
       "to": "Santa Cruz De Tenerife",
+      "superseded": false
+    },
+    {
+      "ship": "CELEBRITY INFINITY",
+      "berth": "Funchal - Terminal Norte",
+      "agent": "JFM Shipping, Lda.",
+      "arrival": "2026-12-26T06:00",
+      "from": "Santa Cruz De Tenerife",
+      "departure": "2026-12-27T20:00",
+      "to": "Casablanca",
       "superseded": false
     },
     {

@@ -1,8 +1,8 @@
 {
   "note": "Cultural agenda of the Regional Directorate for Culture. Accumulates: the site lists only what is current. Dates carry no year on the page and are derived from the printed weekday, which identifies the year uniquely.",
   "source": "https://cultura.madeira.gov.pt/index.php/agenda-cultural",
-  "fetched": "2026-12-24T23:42:23",
-  "count": 267,
+  "fetched": "2026-12-27T06:29:35",
+  "count": 268,
   "items": [
     {
       "id": "114",
@@ -2643,6 +2643,16 @@
       "time": "15:00",
       "place": "Teatro Municipal Baltazar Dias",
       "category": "Theatre"
+    },
+    {
+      "id": "539",
+      "title": "A Orquestra Clássica da Madeira apresenta Concerto Lírico",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/a-orquestra-classica-da-madeira-apresenta-concerto-lirico",
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "time": "18:00",
+      "place": "Hotel VidaMar",
+      "category": "Music"
     },
     {
       "id": "536",

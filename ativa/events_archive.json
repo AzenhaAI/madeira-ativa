@@ -1,7 +1,7 @@
 {
   "note": "Past events — preserved so history is never lost on rebuild",
-  "generated_at": "2026-12-25",
-  "count": 4956,
+  "generated_at": "2026-12-27",
+  "count": 4982,
   "events": [
     {
       "mode": "trail",
@@ -49197,6 +49197,260 @@
       "url": "https://t.me/festas_madeira/2983",
       "event_type": "festival",
       "category": "religious"
+    },
+    {
+      "mode": "festivals",
+      "name": "A Lapinha Caseiro Nativity Scenes",
+      "date": "2026-12-25",
+      "location": "Ribeira Brava",
+      "url": "https://t.me/festas_madeira/2945",
+      "event_type": "festival",
+      "category": "exhibition"
+    },
+    {
+      "mode": "festivals",
+      "name": "Arraial · São Pedro",
+      "date": "2026-12-25",
+      "location": "São Pedro",
+      "url": "https://t.me/festas_madeira/2973",
+      "event_type": "festival",
+      "category": "arraial"
+    },
+    {
+      "mode": "festivals",
+      "name": "Christmas in Camacha",
+      "date": "2026-12-25",
+      "location": "Igreja Paroquial da Camacha, Santa Cruz",
+      "url": "",
+      "event_type": "festival",
+      "time": "00:00",
+      "price": "Free",
+      "organizer": "Casa do Povo da Camacha",
+      "category": "festival"
+    },
+    {
+      "mode": "festivals",
+      "name": "Christmas in Santana",
+      "date": "2026-12-25",
+      "location": "Praça da Cidade, Santana",
+      "url": "",
+      "event_type": "festival",
+      "time": "10:00",
+      "price": "Free",
+      "organizer": "Município de Santana",
+      "category": "festival"
+    },
+    {
+      "mode": "festivals",
+      "name": "Dia da Sem Faial S. Roque do Faial Obs",
+      "date": "2026-12-25",
+      "location": "Faial",
+      "url": "https://t.me/festas_madeira/2994",
+      "event_type": "festival",
+      "category": "arraial"
+    },
+    {
+      "mode": "festivals",
+      "name": "Festival · Ribeira Brava",
+      "date": "2026-12-25",
+      "location": "Ribeira Brava",
+      "url": "https://t.me/festas_madeira/2965",
+      "event_type": "festival",
+      "category": "festival"
+    },
+    {
+      "mode": "festivals",
+      "name": "Festival · Sé",
+      "date": "2026-12-25",
+      "location": "Sé",
+      "url": "https://t.me/festas_madeira/2978",
+      "event_type": "festival",
+      "category": "festival"
+    },
+    {
+      "mode": "festivals",
+      "name": "Intenções e Colaboradores das MISSAS DO PARTO",
+      "date": "2026-12-25",
+      "location": "Santa Maria Maior",
+      "url": "https://t.me/festas_madeira/2867",
+      "event_type": "festival",
+      "category": "religious"
+    },
+    {
+      "mode": "festivals",
+      "name": "Religioso · Ponta Delgada",
+      "date": "2026-12-25",
+      "location": "Ponta Delgada",
+      "url": "https://t.me/festas_madeira/2869",
+      "event_type": "festival",
+      "category": "religious"
+    },
+    {
+      "mode": "festivals",
+      "name": "Ribeira no parto",
+      "date": "2026-12-25",
+      "location": "Ribeira Brava",
+      "url": "https://t.me/festas_madeira/2974",
+      "event_type": "festival",
+      "category": "arraial"
+    },
+    {
+      "mode": "other",
+      "name": "Madeira Running - Xmas Edition",
+      "date": "2026-12-25",
+      "location": "Av. Do Mar, Funchal",
+      "url": "",
+      "event_type": "",
+      "time": "09:00",
+      "organizer": "Jaclyn Brazier",
+      "category": "sport"
+    },
+    {
+      "mode": "festivals",
+      "name": "\"Romantic Winter Wonderland\"",
+      "date": "2026-12-26",
+      "location": "Auditório do Centro de Congressos da Madeira",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/musica/a-associacao-cultural-e-artistica-imperatriz-sissi-apresenta-romantic-winter-wonderland",
+      "event_type": "festival",
+      "time": "19:00",
+      "price": "€30.75",
+      "organizer": "Associação Cultural e Artística Imperatriz Sissy",
+      "category": "concert",
+      "about": "Prepare-se para uma viagem musical inesquecível, que celebra o espírito e as tradições natalícias, através de um repertório diversificado e repleto de encanto."
+    },
+    {
+      "mode": "festivals",
+      "name": "A Lapinha Caseiro Nativity Scenes",
+      "date": "2026-12-26",
+      "location": "Ribeira Brava",
+      "url": "https://t.me/festas_madeira/2945",
+      "event_type": "festival",
+      "category": "exhibition"
+    },
+    {
+      "mode": "festivals",
+      "name": "Arraial · São Pedro",
+      "date": "2026-12-26",
+      "location": "São Pedro",
+      "url": "https://t.me/festas_madeira/2973",
+      "event_type": "festival",
+      "category": "arraial"
+    },
+    {
+      "mode": "festivals",
+      "name": "Christmas Village in Ponta do Sol",
+      "date": "2026-12-26",
+      "location": "Streets of the Village, Ponta do Sol",
+      "url": "",
+      "event_type": "festival",
+      "time": "17:30",
+      "price": "Free",
+      "organizer": "Município da Ponta do Sol",
+      "category": "festival"
+    },
+    {
+      "mode": "festivals",
+      "name": "Christmas in Santana",
+      "date": "2026-12-26",
+      "location": "Praça da Cidade, Santana",
+      "url": "",
+      "event_type": "festival",
+      "time": "10:00",
+      "price": "Free",
+      "organizer": "Município de Santana",
+      "category": "festival"
+    },
+    {
+      "mode": "festivals",
+      "name": "Dia da Sem Faial S. Roque do Faial Obs",
+      "date": "2026-12-26",
+      "location": "Faial",
+      "url": "https://t.me/festas_madeira/2994",
+      "event_type": "festival",
+      "category": "arraial"
+    },
+    {
+      "mode": "festivals",
+      "name": "Festival · Ribeira Brava",
+      "date": "2026-12-26",
+      "location": "Ribeira Brava",
+      "url": "https://t.me/festas_madeira/2965",
+      "event_type": "festival",
+      "category": "festival"
+    },
+    {
+      "mode": "festivals",
+      "name": "Festival · Sé",
+      "date": "2026-12-26",
+      "location": "Sé",
+      "url": "https://t.me/festas_madeira/2978",
+      "event_type": "festival",
+      "category": "festival"
+    },
+    {
+      "mode": "festivals",
+      "name": "Intenções e Colaboradores das MISSAS DO PARTO",
+      "date": "2026-12-26",
+      "location": "Santa Maria Maior",
+      "url": "https://t.me/festas_madeira/2867",
+      "event_type": "festival",
+      "category": "religious"
+    },
+    {
+      "mode": "festivals",
+      "name": "JASSOCIAÇÃO CULTURAL E ARTÍSTICA IMPERATRIZ SISSI",
+      "date": "2026-12-26",
+      "location": "Sé",
+      "url": "https://t.me/festas_madeira/2893",
+      "event_type": "festival",
+      "category": "concert"
+    },
+    {
+      "mode": "festivals",
+      "name": "O Caminho de Uma Mãe (1958)",
+      "date": "2026-12-26",
+      "location": "Cinemas NOS Fórum Madeira, Funchal",
+      "url": "",
+      "event_type": "festival",
+      "time": "21:00",
+      "organizer": "Screenings Funchal",
+      "category": "cinema"
+    },
+    {
+      "mode": "festivals",
+      "name": "Presépio da'Cruz",
+      "date": "2026-12-26",
+      "location": "Porto Da Cruz",
+      "url": "https://t.me/festas_madeira/2995",
+      "event_type": "festival",
+      "category": "religious"
+    },
+    {
+      "mode": "festivals",
+      "name": "Religioso · Ponta Delgada",
+      "date": "2026-12-26",
+      "location": "Ponta Delgada",
+      "url": "https://t.me/festas_madeira/2869",
+      "event_type": "festival",
+      "category": "religious"
+    },
+    {
+      "mode": "festivals",
+      "name": "Ribeira no parto",
+      "date": "2026-12-26",
+      "location": "Ribeira Brava",
+      "url": "https://t.me/festas_madeira/2974",
+      "event_type": "festival",
+      "category": "arraial"
+    },
+    {
+      "mode": "festivals",
+      "name": "Seca Pipas Ponta do Sol",
+      "date": "2026-12-26",
+      "location": "Ponta Do Sol",
+      "url": "https://t.me/festas_madeira/2857",
+      "event_type": "festival",
+      "category": "arraial"
     }
   ]
 }

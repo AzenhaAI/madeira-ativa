@@ -1,7 +1,7 @@
 {
  "note": "eventsmadeira.com events with dates read off each page, from scripts/fetch_eventsmadeira.py. Past editions accumulate.",
  "source": "https://eventsmadeira.com/wp-json/wp/v2/event",
- "fetched": "2026-12-24T23:31:32+00:00",
+ "fetched": "2026-12-27T06:31:26+00:00",
  "count": 246,
  "items": [
   {
@@ -4269,7 +4269,7 @@
    "about": "Encerrado a 25 de dezembro e a 1 de janeiro. No coração do Funchal, o Mercadinho de Natal reúne alguns dos sabores e produtos mais emblemáticos da Madeira. Frutas frescas, plantas, bolo do caco, poncha, Vinho Madeira, mel de cana e seus derivados, bem como iguarias da gastronomia…",
    "free": false,
    "modified": "2026-11-23T11:10:14",
-   "fetched": "2026-11-24"
+   "fetched": "2026-12-25"
   },
   {
    "id": 5302,
@@ -4294,7 +4294,7 @@
    "about": "Encerrado a 25 de dezembro. No Largo da Restauração, a Aldeia Etnográfica recria uma aldeia tradicional madeirense, dando a conhecer costumes e tradições das, através da gastronomia, do artesanato e do folclore. Entre antiguidades e réplicas de objetos ligados às…",
    "free": false,
    "modified": "2026-11-23T11:13:01",
-   "fetched": "2026-11-24"
+   "fetched": "2026-12-25"
   },
   {
    "id": 30289,
@@ -4660,7 +4660,7 @@
    "about": "Entre os dias 15 e 23 de dezembro, ainda de madrugada, as igrejas da Madeira acolhem as tradicionais Missas do Parto, um novenário que marca o início das celebrações religiosas de Natal. Considerada uma das tradições mais genuínas da…",
    "free": false,
    "modified": "2026-11-23T11:26:04",
-   "fetched": "2026-11-24"
+   "fetched": "2026-12-25"
   },
   {
    "id": 20865,
@@ -4921,7 +4921,7 @@
    "about": "Oito minutos de fogo de artifício assinalam a chegada de 2027, iluminando o céu do Funchal e do Porto Santo. Este ano, o espetáculo inspira-se no tema «Sonho de um Menino Madeirense – Uma Viagem Mística e Cósmica», traduzindo em.",
    "free": false,
    "modified": "2026-11-23T12:21:30",
-   "fetched": "2026-11-24"
+   "fetched": "2026-12-25"
   },
   {
    "id": 30357,
@@ -5015,7 +5015,7 @@
    "about": "O Madeira Plunge regressa para a sua 11.ª edição, convidando madeirenses e visitantes a começar o novo ano com um mergulho solidário no mar, no Complexo Balnear do Lido, no Funchal. Inspirado na tradição neerlandesa do Nieuwjaarsduik, este…",
    "free": false,
    "modified": "2026-11-26T09:58:57",
-   "fetched": "2026-11-26"
+   "fetched": "2026-12-27"
   },
   {
    "id": 17228,
@@ -5038,7 +5038,7 @@
    "about": "Na noite de 5 de janeiro, o Jardim Municipal recebe o concerto de Cantar dos Reis, aberto ao público, que reúne vários grupos da Região para celebrar uma das tradições mais genuínas do Natal madeirense. A iniciativa evoca o costume.",
    "free": false,
    "modified": "2026-11-23T12:28:03",
-   "fetched": "2026-11-24"
+   "fetched": "2026-12-25"
   },
   {
    "id": 12299,
