@@ -1007,7 +1007,7 @@
       if (c) return c.kind === 'sail' ? t('tall ship', 'veleiro') : c.kind === 'expedition' ? t('expedition ship', 'navio de expedição') : t('cruise', 'cruzeiro');
       return /Sul/.test(x.berth) ? t('cruise', 'cruzeiro') : /Cimenteiro/.test(x.berth) ? t('cement carrier', 'cimenteiro') : /Norte/.test(x.berth) ? t('ferry / cargo', 'ferry / carga') : t('at anchor', 'ao largo');
     }
-    function port(p) { return p ? p.replace(/'S\b/g, "'s") : '?'; }
+    function port(p) { return /Alto Mar/.test(p || '') ? t('open sea', 'alto mar') : p ? p.replace(/'S\b/g, "'s") : '?'; }
     function passenger(x) { return !!cap[x.ship.toUpperCase()] || /Sul/.test(x.berth); }
     function paint() {
       if (!calls) return;
@@ -1032,7 +1032,9 @@
         // One card line per ship: APRAM splits a stay over midnight in two.
         var seen = {}; on = on.filter(function (x) { var k = x.ship.toUpperCase(); if (seen[k]) return false; seen[k] = 1; return true; });
         var pax = on.filter(passenger), other = on.filter(function (x) { return !passenger(x); });
-        var A = aboard(pax, cap), known = A.pax;
+        var A = aboard(pax, cap);
+        // How busy the day is: a liner that comes at 21:30 fills the next one.
+        var known = aboard(pax.filter(function (x) { return x.arrival < day + 'T18:00'; }), cap).pax;
         var badge = known >= 5000 ? ['bad', t('Very busy', 'Muito movimentado')] : known >= 2500 ? ['warn', t('Busy', 'Movimentado')]
           : pax.length ? ['mute', t('Cruise day', 'Dia de cruzeiro')] : ['ok', t('Quiet', 'Calmo')];
         var D = MA.day(day), hrs = function (x) {
@@ -1045,7 +1047,7 @@
           var c = cap[x.ship.toUpperCase()];
           return '<div class="shiprow' + (small ? ' small' : '') + '"><span><b>' + esc(x.ship) + '</b> <small class="sub2">' + kind(x) + ' · ' + hrs(x) +
             (x.from || x.to ? ' · ' + esc(port(x.from)) + ' → ' + esc(port(x.to)) : '') + '</small></span>' +
-            (c && c.pax ? '<span class="pax">' + num(c.pax) + ' ' + t('pax', 'pass.') + (c.crew ? '<br>+ ' + num(c.crew) + ' ' + t('crew', 'trip.') : '') + '</span>' : '') + '</div>';
+            (c && c.pax ? '<span class="pax">' + num(c.pax) + ' ' + t('passengers', 'pass.') + (c.crew ? '<br>+ ' + num(c.crew) + ' ' + t('crew', 'trip.') : '') + '</span>' : '') + '</div>';
         };
         out.push('<div class="card' + (i === 0 ? ' today' : '') + '"><div class="dayhead"><span><b>' + D.w + ', ' + D.d + ' ' + D.m + '</b>' +
           (i === 0 ? ' <small class="sub2">' + t('today', 'hoje') + '</small>' : i === 1 ? ' <small class="sub2">' + t('tomorrow', 'amanhã') + '</small>' : '') + '</span>' +
