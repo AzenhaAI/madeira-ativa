@@ -129,7 +129,9 @@
       "location": "Ribeira Brava",
       "url": "https://t.me/festas_madeira/2945",
       "event_type": "festival",
-      "category": "exhibition"
+      "category": "exhibition",
+      "date_end": "2026-12-30",
+      "since": "2026-12-16"
     },
     {
       "mode": "festivals",
@@ -323,7 +325,9 @@
       "location": "Sé",
       "url": "https://t.me/festas_madeira/2978",
       "event_type": "festival",
-      "category": "festival"
+      "category": "festival",
+      "date_end": "2026-12-30",
+      "since": "2026-12-21"
     },
     {
       "mode": "festivals",
@@ -353,7 +357,9 @@
       "location": "Santa Maria Maior",
       "url": "https://t.me/festas_madeira/2867",
       "event_type": "festival",
-      "category": "religious"
+      "category": "religious",
+      "date_end": "2027-01-05",
+      "since": "2026-12-15"
     },
     {
       "mode": "festivals",
@@ -960,7 +966,7 @@
       "price": "Free",
       "organizer": "Secretaria Regional de Turismo, Ambiente e Cultura",
       "category": "festival",
-      "about": "Oito minutos de fogo de artifício assinalam a chegada de 2027, iluminando o céu do Funchal e do Porto Santo. Este ano, o espetáculo inspira-se no tema «Sonho de um Menino Madeirense – Uma Viagem Mística e Cósmica», traduzindo em."
+      "about": "Oito minutos de fogo de artifício assinalam a chegada de 2027, iluminando o céu do Funchal e do Porto Santo."
     },
     {
       "mode": "festivals",
@@ -1350,7 +1356,8 @@
       "location": "Sé",
       "url": "https://t.me/festas_madeira/2988",
       "event_type": "festival",
-      "category": "culture"
+      "category": "culture",
+      "date_end": "2027-01-09"
     },
     {
       "mode": "festivals",
@@ -1743,7 +1750,7 @@
       "event_type": "festival",
       "time": "12:00",
       "category": "arraial",
-      "about": "A Festa dos Compadres marca a abertura da época de Carnaval na Madeira, uma tradição com mais de 50 anos celebrada com grande entusiasmo no município de Santana, iniciativa agendada entre os dias 28, 30 e 31 de janeiro e."
+      "about": "A Festa dos Compadres marca a abertura da época de Carnaval na Madeira, uma tradição com mais de 50 anos celebrada com grande entusiasmo no município de Santana, iniciativa agendada entre os dias 28, 30 e 31 de janeiro…"
     },
     {
       "mode": "festivals",
@@ -1800,7 +1807,7 @@
       "event_type": "festival",
       "time": "12:00",
       "category": "arraial",
-      "about": "A Festa dos Compadres marca a abertura da época de Carnaval na Madeira, uma tradição com mais de 50 anos celebrada com grande entusiasmo no município de Santana, iniciativa agendada entre os dias 28, 30 e 31 de janeiro e."
+      "about": "A Festa dos Compadres marca a abertura da época de Carnaval na Madeira, uma tradição com mais de 50 anos celebrada com grande entusiasmo no município de Santana, iniciativa agendada entre os dias 28, 30 e 31 de janeiro…"
     },
     {
       "mode": "festivals",
@@ -1812,7 +1819,7 @@
       "time": "09:00",
       "category": "food",
       "date_end": "2027-01-31",
-      "about": "A décima primeira edição da Mostra da Poncha e do Mel é organizada pela Casa do Povo da Serra de Água e realiza-se de 30 a 31 de janeiro.Esta festa homenageia a famosa bebida regional e os produtos necessários à."
+      "about": "A décima primeira edição da Mostra da Poncha e do Mel é organizada pela Casa do Povo da Serra de Água e realiza-se de 30 a 31 de janeiro."
     },
     {
       "mode": "festivals",
@@ -1835,7 +1842,7 @@
       "event_type": "festival",
       "time": "12:00",
       "category": "arraial",
-      "about": "A Festa dos Compadres marca a abertura da época de Carnaval na Madeira, uma tradição com mais de 50 anos celebrada com grande entusiasmo no município de Santana, iniciativa agendada entre os dias 28, 30 e 31 de janeiro e."
+      "about": "A Festa dos Compadres marca a abertura da época de Carnaval na Madeira, uma tradição com mais de 50 anos celebrada com grande entusiasmo no município de Santana, iniciativa agendada entre os dias 28, 30 e 31 de janeiro…"
     },
     {
       "mode": "road",
@@ -1922,7 +1929,8 @@
       "location": "Sé",
       "url": "https://t.me/festas_madeira/2999",
       "event_type": "festival",
-      "category": "culture"
+      "category": "culture",
+      "date_end": "2027-02-06"
     },
     {
       "mode": "festivals",
@@ -2038,7 +2046,8 @@
       "location": "Sé",
       "url": "https://t.me/festas_madeira/2972",
       "event_type": "festival",
-      "category": "workshop"
+      "category": "workshop",
+      "date_end": "2027-03-06"
     },
     {
       "mode": "kids",
@@ -2208,7 +2217,7 @@
       "time": "10:00",
       "category": "market",
       "date_end": "2027-05-30",
-      "about": "Descubra o autêntico sabor da Madeira no nosso Mercadinho das Flores e Produtos Regionais durante a Festa da Flor 2027.Entre flores exuberantes, delicie-se com a doçaria regional, o bolo do caco, a sidra, a cerveja artesanal e a poncha com."
+      "about": "Descubra o autêntico sabor da Madeira no nosso Mercadinho das Flores e Produtos Regionais durante a Festa da Flor 2027."
     },
     {
       "mode": "festivals",
@@ -2355,7 +2364,7 @@
       "event_type": "festival",
       "time": "10:00",
       "category": "culture",
-      "about": "Esta iniciativa, que decorre na Praça do Povo, entre os dias 28 e 30 de maio, é organizada pelo Clube de Automóveis Clássicos da Madeira com o propósito de mostrar e premiar os melhores e mais elegantes veículos antigos e."
+      "about": "Esta iniciativa, que decorre na Praça do Povo, entre os dias 28 e 30 de maio, é organizada pelo Clube de Automóveis Clássicos da Madeira com o propósito de mostrar e premiar os melhores e mais elegantes veículos antigos…"
     },
     {
       "mode": "road",
@@ -2385,7 +2394,7 @@
       "event_type": "festival",
       "time": "10:00",
       "category": "culture",
-      "about": "Esta iniciativa, que decorre na Praça do Povo, entre os dias 28 e 30 de maio, é organizada pelo Clube de Automóveis Clássicos da Madeira com o propósito de mostrar e premiar os melhores e mais elegantes veículos antigos e."
+      "about": "Esta iniciativa, que decorre na Praça do Povo, entre os dias 28 e 30 de maio, é organizada pelo Clube de Automóveis Clássicos da Madeira com o propósito de mostrar e premiar os melhores e mais elegantes veículos antigos…"
     },
     {
       "mode": "festivals",
@@ -2562,7 +2571,7 @@
       "time": "21:30",
       "category": "festival",
       "date_end": "2027-07-10",
-      "about": "Desde o ano 2000 que o Funchal Jazz Festival acolhe os maiores nomes do panorama musical nacional e tem recebido alguns dos maiores vultos do jazz mundial. No Jardim Municipal e no jardim do Parque de Santa Catarina, com a."
+      "about": "Desde o ano 2000 que o Funchal Jazz Festival acolhe os maiores nomes do panorama musical nacional e tem recebido alguns dos maiores vultos do jazz mundial."
     },
     {
       "mode": "festivals",
@@ -2602,7 +2611,7 @@
       "time": "10:00",
       "category": "concert",
       "date_end": "2027-07-18",
-      "about": "Com data marcada para 17 e 18 de julho, os jardins da Quinta Magnólia voltam, assim, a apresentar, além do seu encanto natural, todo o glamour e atmosfera única, naquele fim-de-semana, com a presença de automóveis, motas e bicicletas da."
+      "about": "Com data marcada para 17 e 18 de julho, os jardins da Quinta Magnólia voltam, assim, a apresentar, além do seu encanto natural, todo o glamour e atmosfera única, naquele fim-de-semana, com a presença de automóveis, motas e bicicletas…"
     },
     {
       "mode": "road",
@@ -2655,7 +2664,7 @@
       "time": "08:00",
       "category": "sport",
       "date_end": "2027-08-07",
-      "about": "Desde 1959 que o Rali da Madeira atrai muitos entusiastas do mundo automóvel à nossa Região. Ano após ano, a prova que seduz os nomes mais sonantes do panorama europeu e mundial do automobilismo tem consegui­do manter a qualidade e."
+      "about": "Desde 1959 que o Rali da Madeira atrai muitos entusiastas do mundo automóvel à nossa Região."
     },
     {
       "mode": "road",

@@ -104,6 +104,10 @@
   // page shows, drawn here so the 16 pages need no markup of their own. Not
   // inside the app, where the reader already has it.
   (function () {
+    if (/\/(map3d|mapfly|mapbay)(\.html)?$|\/maps\/./.test(location.pathname)) return;  // full-screen maps
+    var lang = document.documentElement.lang || 'en';
+    var on = { pt: 'Descarregar na', de: 'Laden im', ru: 'Загрузите в' }[lang] || 'Download on the';
+    var get = { pt: 'Disponível no', de: 'Jetzt bei', ru: 'Доступно в' }[lang] || 'Get it on';
     var host = document.querySelector('footer') || document.querySelector('.wrap') || document.body;
     var box = document.createElement('div');
     box.className = 'ma-stores';
@@ -111,9 +115,9 @@
     var play = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00d7fe" d="M4.6 2.6a1 1 0 0 0-.5.9v17a1 1 0 0 0 .5.9l9.1-9.4-9.1-9.4Z"/><path fill="#00f076" d="m14.8 10.9 2.9-3-9.9-5.6 7 8.6Z"/><path fill="#ff3a44" d="m14.8 13.1-7 8.6 9.9-5.6-2.9-3Z"/><path fill="#ffd500" d="m18.9 10.9-2.4-1.4-3 3.5 3 3.5 2.4-1.4c.9-.5.9-1.7 0-2.2Z"/></svg>';
     box.innerHTML =
       '<a class="ma-store" href="https://apps.apple.com/app/madeira-ativa/id6796836699" target="_blank" rel="noopener">' + apple +
-        '<span><small>' + (pt ? 'Descarregar na' : 'Download on the') + '</small>App Store</span></a>' +
+        '<span><small>' + on + '</small>App Store</span></a>' +
       '<a class="ma-store" href="https://play.google.com/store/apps/details?id=ai.azenha.ativa" target="_blank" rel="noopener">' + play +
-        '<span><small>' + (pt ? 'Disponível no' : 'Get it on') + '</small>Google Play</span></a>';
+        '<span><small>' + get + '</small>Google Play</span></a>';
     var st = document.createElement('style');
     st.textContent =
       '.ma-stores{display:flex;flex-wrap:nowrap;gap:8px;justify-content:center;margin:28px auto 18px;max-width:760px;padding:0 4px}' +

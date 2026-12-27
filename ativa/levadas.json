@@ -210,8 +210,8 @@
       "access": {
         "ends": [
           {
-            "lat": 32.76014,
-            "lon": -16.94334,
+            "lat": 32.7589,
+            "lon": -16.94282,
             "elev": 1819,
             "parking": null,
             "bus": null,
@@ -1041,13 +1041,13 @@
       "status": "open",
       "island": "Madeira",
       "distance_km": 5.3,
-      "ascent_m": 210,
-      "descent_m": 109,
+      "ascent_m": 136,
+      "descent_m": 108,
       "profile": [
-        547,
-        565,
         553,
         559,
+        559,
+        565,
         565,
         576,
         576,
@@ -1062,18 +1062,18 @@
         543,
         575,
         581,
-        594,
-        594,
-        594,
-        594,
+        593,
+        593,
+        593,
+        593,
         593,
         591,
         574,
         572,
         567,
         530,
-        518,
-        518,
+        527,
+        527,
         527,
         527,
         549,
@@ -1081,9 +1081,9 @@
         562,
         568,
         587,
-        626,
-        654,
-        654
+        593,
+        593,
+        593
       ],
       "profile_breaks": [],
       "roundtrip": false,
@@ -1110,13 +1110,12 @@
         "alt_max": 573,
         "alt_min": 535
       },
-      "profile_tidy": true,
       "access": {
         "ends": [
           {
             "lat": 32.79576,
             "lon": -16.93691,
-            "elev": 654,
+            "elev": 593,
             "parking": null,
             "bus": null,
             "lines": []
@@ -1124,7 +1123,7 @@
           {
             "lat": 32.81695,
             "lon": -16.92462,
-            "elev": 547,
+            "elev": 553,
             "parking": {
               "dist": 11,
               "name": "",
@@ -1146,7 +1145,8 @@
         "demanding_pct": 0,
         "tunnels": 1,
         "tunnel_m": 14
-      }
+      },
+      "profile_tidy": true
     },
     {
       "code": "PR 19",
@@ -1266,18 +1266,18 @@
             ]
           },
           {
-            "lat": 32.75296,
-            "lon": -17.22401,
+            "lat": 32.75261,
+            "lon": -17.22394,
             "elev": 92,
             "parking": {
-              "dist": 69,
+              "dist": 40,
               "name": "",
               "fee": "no",
               "lat": 32.75238,
               "lon": -17.22427
             },
             "bus": {
-              "dist": 0,
+              "dist": 39,
               "stop": "Paul do Mar",
               "lines": [
                 "80"
@@ -1357,7 +1357,7 @@
               {
                 "line": "80",
                 "operator": "Rodoeste",
-                "dist": 48,
+                "dist": 88,
                 "timetable": "https://siga.madeira.gov.pt/horarios/2009",
                 "siga_name": "Porto Moniz Via Calheta",
                 "new": "380"
@@ -1436,15 +1436,15 @@
       "access": {
         "ends": [
           {
-            "lat": 33.09042,
-            "lon": -16.32319,
+            "lat": 33.08104,
+            "lon": -16.33306,
             "elev": 342,
             "parking": null,
             "bus": null
           },
           {
-            "lat": 33.08104,
-            "lon": -16.33306,
+            "lat": 33.09074,
+            "lon": -16.32746,
             "elev": 247,
             "parking": null,
             "bus": null
@@ -1531,8 +1531,8 @@
             "bus": null
           },
           {
-            "lat": 33.09042,
-            "lon": -16.32319,
+            "lat": 33.09074,
+            "lon": -16.32746,
             "elev": 319,
             "parking": null,
             "bus": null
@@ -2525,7 +2525,7 @@
           {
             "lat": 32.74716,
             "lon": -16.82576,
-            "elev": 577,
+            "elev": 588,
             "parking": {
               "dist": 82,
               "name": "",
@@ -2546,10 +2546,16 @@
             ]
           },
           {
-            "lat": 32.75002,
-            "lon": -16.79471,
-            "elev": 535,
-            "parking": null,
+            "lat": 32.73752,
+            "lon": -16.79787,
+            "elev": 203,
+            "parking": {
+              "dist": 223,
+              "name": "",
+              "fee": "",
+              "lat": 32.7358,
+              "lon": -16.7991
+            },
             "bus": null,
             "lines": []
           }
@@ -3064,11 +3070,11 @@
       "access": {
         "ends": [
           {
-            "lat": 32.77145,
-            "lon": -17.15371,
+            "lat": 32.76894,
+            "lon": -17.15361,
             "elev": 1172,
             "parking": {
-              "dist": 289,
+              "dist": 10,
               "name": "",
               "fee": "",
               "lat": 32.76885,
@@ -3078,16 +3084,10 @@
             "lines": []
           },
           {
-            "lat": 32.75882,
-            "lon": -17.13435,
+            "lat": 32.7617,
+            "lon": -17.13509,
             "elev": 1047,
-            "parking": {
-              "dist": 437,
-              "name": "Rabaçal",
-              "fee": "no",
-              "lat": 32.7549,
-              "lon": -17.13393
-            },
+            "parking": null,
             "bus": null,
             "lines": []
           }
@@ -3957,7 +3957,7 @@
       "status": "open",
       "island": "Madeira",
       "distance_km": 8.7,
-      "ascent_m": 292,
+      "ascent_m": 258,
       "descent_m": 115,
       "profile": [
         897,
@@ -3975,8 +3975,8 @@
         957,
         926,
         887,
-        884,
-        884,
+        887,
+        887,
         887,
         901,
         926,
@@ -3986,22 +3986,22 @@
         935,
         923,
         923,
+        923,
+        922,
         922,
         922,
         923,
-        917,
-        917,
+        924,
         932,
         932,
         924,
-        982,
         924,
         911,
         908,
         908,
-        896,
-        896,
         908,
+        896,
+        896,
         896,
         881,
         874,
@@ -4018,10 +4018,10 @@
         1022,
         1027,
         1027,
-        1043,
-        1052,
-        1074,
-        1074
+        1040,
+        1040,
+        1040,
+        1040
       ],
       "profile_breaks": [],
       "roundtrip": false,
@@ -4048,13 +4048,12 @@
         "alt_max": 1020,
         "alt_min": 872
       },
-      "profile_tidy": true,
       "access": {
         "ends": [
           {
             "lat": 32.76759,
             "lon": -16.94834,
-            "elev": 1074,
+            "elev": 1040,
             "parking": null,
             "bus": null,
             "lines": []
@@ -4084,7 +4083,8 @@
         "demanding_pct": 0,
         "tunnels": 13,
         "tunnel_m": 709
-      }
+      },
+      "profile_tidy": true
     },
     {
       "code": "PR 9.1",
@@ -4140,15 +4140,15 @@
       "access": {
         "ends": [
           {
-            "lat": 32.78095,
-            "lon": -16.90706,
+            "lat": 32.78367,
+            "lon": -16.90578,
             "elev": 895,
             "parking": {
-              "dist": 309,
+              "dist": 86,
               "name": "",
-              "fee": "no",
-              "lat": 32.78296,
-              "lon": -16.90478
+              "fee": "yes",
+              "lat": 32.78442,
+              "lon": -16.90557
             },
             "bus": null,
             "lines": []
@@ -4237,10 +4237,10 @@
       "official": {
         "distance": "2.7 km (5.4 km round trip)",
         "difficulty": "Moderate",
-        "duration": "1:30 hours",
+        "duration": "3 hours",
         "start_end": "ER 120 / Terra Chã",
         "altitude": "450 m / 184 m",
-        "duration_min": 90,
+        "duration_min": 180,
         "alt_max": 450,
         "alt_min": 184
       },
@@ -4257,7 +4257,7 @@
           {
             "lat": 33.09668,
             "lon": -16.31475,
-            "elev": 298,
+            "elev": 180,
             "parking": null,
             "bus": null
           }
@@ -5845,10 +5845,16 @@
       "access": {
         "ends": [
           {
-            "lat": 32.79968,
-            "lon": -17.14471,
+            "lat": 32.80619,
+            "lon": -17.1408,
             "elev": 1110,
-            "parking": null,
+            "parking": {
+              "dist": 40,
+              "name": "Levada dos Cedros",
+              "fee": "no",
+              "lat": 32.80655,
+              "lon": -17.1408
+            },
             "bus": null,
             "lines": []
           },
@@ -5886,18 +5892,18 @@
       "status": "closed",
       "island": "Madeira",
       "distance_km": 3.9,
-      "ascent_m": 338,
-      "descent_m": 259,
+      "ascent_m": 78,
+      "descent_m": 36,
       "profile": [
         608,
         608,
         608,
         608,
         608,
-        613,
-        613,
         608,
         608,
+        613,
+        613,
         613,
         621,
         650,
@@ -5907,15 +5913,15 @@
         614,
         614,
         617,
-        688,
-        851,
-        910,
-        910,
-        910,
-        722,
-        687,
-        687,
-        683
+        650,
+        650,
+        650,
+        650,
+        650,
+        650,
+        650,
+        650,
+        650
       ],
       "profile_breaks": [],
       "roundtrip": false,
@@ -5942,13 +5948,12 @@
         "alt_max": 630,
         "alt_min": 600
       },
-      "profile_tidy": true,
       "access": {
         "ends": [
           {
             "lat": 32.78836,
             "lon": -17.07713,
-            "elev": 683,
+            "elev": 650,
             "parking": null,
             "bus": null,
             "lines": []
@@ -5978,7 +5983,8 @@
         "demanding_pct": 0,
         "tunnels": 4,
         "tunnel_m": 1253
-      }
+      },
+      "profile_tidy": true
     },
     {
       "code": "PR 17",
@@ -7411,18 +7417,18 @@
       "access": {
         "ends": [
           {
-            "lat": 32.75437,
-            "lon": -17.01816,
+            "lat": 32.75446,
+            "lon": -17.01892,
             "elev": 961,
             "parking": {
-              "dist": 122,
+              "dist": 65,
               "name": "",
               "fee": "no",
               "lat": 32.75404,
               "lon": -17.0194
             },
             "bus": {
-              "dist": 39,
+              "dist": 40,
               "stop": "Encumeada",
               "lines": [
                 "6"
@@ -7677,7 +7683,7 @@
               {
                 "line": "6",
                 "operator": "Rodoeste",
-                "dist": 22,
+                "dist": 15,
                 "timetable": "https://siga.madeira.gov.pt/horarios/2004",
                 "siga_name": "Arco De São Jorge",
                 "new": "300"
@@ -8377,24 +8383,24 @@
       "access": {
         "ends": [
           {
-            "lat": 32.75762,
-            "lon": -17.0604,
+            "lat": 32.74357,
+            "lon": -17.05754,
             "elev": 1542,
+            "parking": null,
+            "bus": null,
+            "lines": []
+          },
+          {
+            "lat": 32.7575,
+            "lon": -17.05947,
+            "elev": 1535,
             "parking": {
-              "dist": 96,
+              "dist": 8,
               "name": "",
               "fee": "no",
               "lat": 32.75749,
               "lon": -17.05938
             },
-            "bus": null,
-            "lines": []
-          },
-          {
-            "lat": 32.74032,
-            "lon": -17.06092,
-            "elev": 1535,
-            "parking": null,
             "bus": null,
             "lines": []
           }
@@ -8517,10 +8523,16 @@
       "access": {
         "ends": [
           {
-            "lat": 32.78763,
-            "lon": -17.13819,
+            "lat": 32.78153,
+            "lon": -17.12698,
             "elev": 1220,
-            "parking": null,
+            "parking": {
+              "dist": 8,
+              "name": "",
+              "fee": "no",
+              "lat": 32.78152,
+              "lon": -17.12707
+            },
             "bus": null,
             "lines": []
           },
@@ -8628,8 +8640,8 @@
       "access": {
         "ends": [
           {
-            "lat": 33.07503,
-            "lon": -16.32034,
+            "lat": 33.07367,
+            "lon": -16.32388,
             "elev": 143,
             "parking": null,
             "bus": null

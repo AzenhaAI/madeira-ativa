@@ -38,7 +38,7 @@
   .topbar a:hover { color: #fff; }
   .title { color: #fff; font-weight: 700; font-size: 14px; }
   .legend {
-    position: absolute; bottom: 16px; left: 50%; transform: translateX(-50%); z-index: 5;
+    position: absolute; bottom: calc(16px + var(--tabbar, 0px)); left: 50%; transform: translateX(-50%); z-index: 5;
     display: flex; gap: 14px; background: rgba(20,32,26,0.82); backdrop-filter: blur(8px);
     padding: 9px 16px; border-radius: 999px; color: #d7e3da; font-size: 13px; white-space: nowrap;
   }
@@ -51,9 +51,9 @@
   @media (pointer: coarse) { .hint-mouse { display:none; } .hint-touch { display:block; } }
   @media (max-width: 600px) {
     .maplibregl-ctrl-bottom-left { bottom: 58px; }
-    .hint { bottom: 96px; }
+    .hint { bottom: calc(96px + var(--tabbar, 0px)); }
   }
-  .hint { position:absolute; bottom:62px; left:50%; transform:translateX(-50%); z-index:5; color:#9fb0a6; font-size:12px; background:rgba(20,32,26,0.7); padding:6px 10px; border-radius:8px; }
+  .hint { position:absolute; bottom:calc(62px + var(--tabbar, 0px)); left:50%; transform:translateX(-50%); z-index:5; color:#9fb0a6; font-size:12px; background:rgba(20,32,26,0.7); padding:6px 10px; border-radius:8px; }
   .layers { position:absolute; top:58px; left:12px; z-index:5; display:flex; flex-direction:column; gap:6px; background:rgba(20,32,26,0.82); backdrop-filter:blur(8px); border:1px solid rgba(255,255,255,0.12); border-radius:10px; padding:9px 11px; }
   .layers-title { font-size:11px; font-weight:700; letter-spacing:0.05em; text-transform:uppercase; color:#8fa39a; margin-bottom:1px; }
   .layer-btn { display:flex; align-items:center; gap:8px; background:none; border:0; color:#d7e3da; font:inherit; font-size:13px; font-weight:600; cursor:pointer; padding:2px 0; text-align:left; }
@@ -106,7 +106,7 @@
   <span><i style="background:#e23b2e"></i> Closed</span>
 </div>
 
-<script src="/ativa/map-words.js?v=20261225a"></script>
+<script src="/ativa/map-words.js?v=20261227b"></script>
 <script>
 const STATUS_COLOR = { open: '#2e9e5b', partial: '#e0902a', closed: '#e23b2e' };
 
@@ -247,6 +247,6 @@ fetch('trails_geo.json').then(r => r.json()).then(data => {
   buildMap(features);
 }).catch(() => buildMap([]));
 </script>
-<script src="/ativa/tabbar.js?v=20261009g" defer></script>
+<script src="/ativa/tabbar.js?v=20261227b" defer></script>
 </body>
 </html>

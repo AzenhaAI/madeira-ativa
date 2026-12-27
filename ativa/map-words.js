@@ -21,8 +21,8 @@
     'Open': ['Aberto', 'Offen', 'Открыт'],
     'Partially open': ['Parcialmente aberto', 'Teilweise offen', 'Частично открыт'],
     'Closed': ['Encerrado', 'Gesperrt', 'Закрыт'],
-    '⏸ Pause orbit': ['⏸ Parar rotação', '⏸ Drehung anhalten', '⏸ Остановить вращение'],
-    '▶ Resume orbit': ['▶ Retomar rotação', '▶ Weiterdrehen', '▶ Продолжить вращение'],
+    '⏸ Pause orbit': ['⏸ Parar rotação', '⏸ Drehung anhalten', '⏸ Пауза'],
+    '▶ Resume orbit': ['▶ Retomar rotação', '▶ Weiterdrehen', '▶ Вращать'],
     '▶ Fly along': ['▶ Sobrevoar', '▶ Entlangfliegen', '▶ Пролететь вдоль'],
   };
   var KEY = {};  // a word in any language -> the English one

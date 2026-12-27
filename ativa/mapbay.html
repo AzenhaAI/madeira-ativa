@@ -46,7 +46,7 @@
   .layer-btn .dot { width: 13px; height: 13px; border-radius: 3px; border: 1px solid rgba(255,255,255,0.3); flex-shrink: 0; }
   .layer-btn.on .dot { background: currentColor; border-color: currentColor; }
   .layer-btn:hover { color: #fff; }
-  .legend { position: absolute; bottom: 16px; left: 50%; transform: translateX(-50%); z-index: 5; display: flex; gap: 14px;
+  .legend { position: absolute; bottom: calc(16px + var(--tabbar, 0px)); left: 50%; transform: translateX(-50%); z-index: 5; display: flex; gap: 14px;
     background: rgba(6,9,14,0.78); backdrop-filter: blur(8px); padding: 9px 16px; border-radius: 999px; color: #d7e3da; font-size: 13px; }
   .legend span { display: inline-flex; align-items: center; gap: 6px; } .legend i { width: 14px; height: 4px; border-radius: 2px; }
 </style>
@@ -90,7 +90,7 @@
   <span><i style="background:#ff5a4d"></i> Closed</span>
 </div>
 
-<script src="/ativa/map-words.js?v=20261225a"></script>
+<script src="/ativa/map-words.js?v=20261227b"></script>
 <script>
 const STATUS_COLOR = { open: '#3ee07f', partial: '#ffb24d', closed: '#ff5a4d' };
 const CENTER = [-16.95, 32.74];
@@ -248,6 +248,6 @@ fetch('trails_geo.json').then(r => r.json()).then(data => {
   build(features);
 }).catch(() => build([]));
 </script>
-<script src="/ativa/tabbar.js?v=20261009g" defer></script>
+<script src="/ativa/tabbar.js?v=20261227b" defer></script>
 </body>
 </html>

@@ -78,9 +78,9 @@
   var BANNER_KEY = 'ma-appbar-closed', BANNER_DAYS = 14;
   var BANNER = {
     en: { play: 'Free app on Google Play', apple: 'Free app on the App Store', get: 'Get', close: 'Close' },
-    pt: { play: 'App grátis no Google Play', apple: 'App grátis na App Store', get: 'Obter', close: 'Fechar' },
-    de: { play: 'Gratis-App bei Google Play', apple: 'Gratis-App im App Store', get: 'Laden', close: 'Schließen' },
-    ru: { play: 'Бесплатно в Google Play', apple: 'Бесплатно в App Store', get: 'Скачать', close: 'Закрыть' },
+    pt: { play: 'Grátis no Google Play', apple: 'App grátis na App Store', get: 'Obter', close: 'Fechar' },
+    de: { play: 'Gratis im Play Store', apple: 'Gratis-App im App Store', get: 'Laden', close: 'Schließen' },
+    ru: { play: 'Бесплатно в Play', apple: 'Бесплатно в App Store', get: 'Скачать', close: 'Закрыть' },
   };
   function bannerWanted() {
     if (!ios && !android) return '';
