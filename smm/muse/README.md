@@ -1,3 +1,9 @@
+# ⚠️ OBSOLETE (30.12.2026)
+
+OBSOLETE since 2026-12-30. Do not use. The Meta schedule (Instagram @azenha.ai, Facebook Page Azenha.AI) now comes only from the Azenha SMM Program: use the 'Задание для Muse (Instagram + Facebook)' text of each day.
+
+---
+
 # Очередь Meta для Muse (Instagram, Facebook, Threads)
 
 Лента: https://raw.githubusercontent.com/AzenhaAI/madeira-ativa/smm-stories/smm/muse/queue.json
