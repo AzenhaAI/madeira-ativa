@@ -25,11 +25,19 @@
   .lseg{display:flex;border:1px solid var(--line);border-radius:999px;padding:2px}
   .lseg a{font-size:12px;font-weight:700;padding:6px 8px;border-radius:999px;color:var(--soft);text-decoration:none}
   .lseg a.on{background:#1F4D32;color:#fff}
+  .lmore{position:relative}
+  .lmore summary{list-style:none;font-size:12px;font-weight:700;padding:6px 8px;border-radius:999px;color:var(--soft);cursor:pointer;white-space:nowrap}
+  .lmore summary::-webkit-details-marker{display:none}
+  .lmore summary.on{background:#1F4D32;color:#fff}
+  .lmenu{position:absolute;top:calc(100% + 8px);right:0;z-index:60;min-width:168px;padding:6px;background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+  .lseg .lmenu a{display:block;font-size:15px;font-weight:500;padding:10px 12px;border-radius:9px;color:var(--ink)}
+  .lseg .lmenu a.on{color:#fff}
   .brand-link{display:inline-flex;align-items:center;gap:10px;text-decoration:none}
   .brand-link:hover{opacity:.8}
   .brand-icon{width:32px;height:32px;border-radius:7px}
   .brand-name{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:18px;color:var(--accent)}
   .theme-btn{border:1px solid var(--line);background:none;border-radius:999px;width:34px;height:34px;font-size:15px;cursor:pointer;color:var(--soft)}
+  @media (max-width:359px){.brand-name{display:none}}
   .crumb{font-size:13px;color:var(--soft);margin:14px 0 4px}
   .crumb a{color:var(--soft);text-decoration:none}.crumb a:hover{color:var(--accent)}
   h1{font-family:Fraunces,Georgia,serif;font-size:30px;font-weight:600;line-height:1.12;margin:6px 0 4px}

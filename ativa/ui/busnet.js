@@ -90,7 +90,7 @@
   function plural(n, one, many) { return n + ' ' + (n === 1 ? one : many); }
   // OSM joins alternative names with ";" ("Rua do Matadouro;03 - Campo da Barca").
   function stopName(i) { return NET.stops[i][1].split(';')[0].trim(); }
-  function km(m) { var v = (m / 1000).toFixed(1); return (MA.lang && MA.lang() !== 'en' ? v.replace('.', ',') : v) + (MA.lang && MA.lang() === 'ru' ? ' км' : ' km'); }
+  function km(m) { var v = (m / 1000).toFixed(1); return (MA.lang && MA.lang() !== 'en' ? v.replace('.', ',') : v) + ' ' + (MA.unit ? MA.unit('km') : 'km'); }
   function norm(s) { return String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/\s+/g, ' ').trim(); }
   // How a name sounds, so "Canico", "Caniso" and "Caniço" meet, and "Machiko"
   // finds Machico: ç/z/ss -> s, c and qu -> k (s before e/i), Portuguese ch -> x,
@@ -453,7 +453,7 @@
     return { date: p.slice(0, 10), min: +p.slice(11, 13) * 60 + +p.slice(14, 16) };
   }
   function dur(m) {
-    var ru = MA.lang && MA.lang() === 'ru', h = ru ? ' ч ' : ' h ', mn = ru ? ' мин' : ' min';
+    var ru = MA.lang && /^(ru|uk)$/.test(MA.lang()), uk = ru && MA.lang() === 'uk', h = uk ? ' год ' : ru ? ' ч ' : ' h ', mn = uk ? ' хв' : ru ? ' мин' : ' min';
     return m >= 60 ? Math.floor(m / 60) + h + ('0' + m % 60).slice(-2) + mn : m + mn;
   }
   // "09 - SAM Terminal" -> "SAM Terminal": the Aerobus' stop numbers read as noise here.
@@ -1293,6 +1293,30 @@
     navigator.geolocation.getCurrentPosition(got, fail, { enableHighAccuracy: true, timeout: 12000, maximumAge: 30000 });
   }
 
+  // Journeys for another page (desk.js, the planner on the big-screen Home):
+  // stops of a town by name or within a walk of a point, and the earliest
+  // arrival leaving at or after a minute of the day.
+  window.MABus = function () {
+    return Promise.all([NET || MA.get('/ativa/bus/network.json'), loadTimed()]).then(function (r) {
+      if (!r[0] || !r[1]) return null;
+      NET = NET || r[0];
+      return {
+        stops: function (x) {
+          var s = typeof x === 'string' ? candidates(x) : nearStops(x);
+          return s._far || !Object.keys(s).some(function (k) { return k[0] !== '_'; }) ? null : s;
+        },
+        trip: function (SA, SB, iso, t0) {
+          var best = null;
+          raptor(dayTable(r[1], iso), SA, SB, t0).forEach(function (j) {
+            var last = j.legs[j.legs.length - 1];
+            if ((last.walkAfter || 0) + j.walkEnd > 60) return;
+            if (!best || j.arr < best.arr || (j.arr === best.arr && j.dep > best.dep)) best = j;
+          });
+          return best && { dep: best.dep, arr: best.arr, lines: best.legs.map(function (l) { return l.line; }).filter(Boolean) };
+        }
+      };
+    });
+  };
   function init() {
     if (!window.L || !document.getElementById('busmap')) return;
     var form = document.getElementById('bnForm'), pending = false;

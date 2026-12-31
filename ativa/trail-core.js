@@ -213,6 +213,19 @@ function ruPlural(n, one, few, many) {
 function pathFacts(x, lang) {
   if (!x || !x.length_km) return [];
   var pt = lang === 'pt', de = lang === 'de', ru = lang === 'ru', out = [];
+  // The languages under "Others" have whole sentences in their dictionary, with
+  // the figures in braces (ativa-next/lang/, from scripts/build_next.py).
+  var X = window.MA && MA.x && MA.x();
+  if (X) {
+    var say = function (en, v) { return MA.t(en).replace(/\{(\w)\}/g, function (_, k) { return v[k]; }); };
+    if ((x.mapped_pct || 0) < 30) out.push(MA.t('Railings: too little of the route is mapped to say'));
+    else if (x.railing_pct || x.no_railing_pct) out.push(say('Railing recorded on {a}% of the route, none on {b}%, unknown on {c}%', { a: x.railing_pct, b: x.no_railing_pct, c: Math.max(0, 100 - x.railing_pct - x.no_railing_pct) }));
+    else out.push(MA.t('No railing recorded on any section'));
+    if (x.narrow_pct) out.push(say('{a}% of the path 0.5 m wide or less', { a: x.narrow_pct }));
+    if (x.tunnels) out.push(say('Tunnels: {n} ({m} m) — bring a torch', { n: x.tunnels, m: x.tunnel_m }));
+    if (x.demanding_pct) out.push(say('{a}% demanding mountain terrain', { a: x.demanding_pct }));
+    return out;
+  }
   // Under a third of the route mapped: too little to speak of railings at all
   // ("no railing recorded" read as "there are none").
   if ((x.mapped_pct || 0) < 30) {

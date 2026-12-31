@@ -4,11 +4,24 @@
 // keeps them in step afterwards.
 (function () {
   var html = document.documentElement;
-  // Russian is the fourth, reached from the menu only: the header keeps
-  // EN / PT / DE, and any of those brings you back.
-  var LANGS = ['en', 'pt', 'de', 'ru'];
-  var NEXT_LANG = { en: 'pt', pt: 'de', de: 'ru', ru: 'en' };
-  var LANG_NAME = { en: 'English', pt: 'Português', de: 'Deutsch', ru: 'Русский' };
+  // All ten are at the top of the menu. English, Portuguese, German and Russian
+  // are written into the pages; the languages of MA_MORE (set in each page's
+  // <head>, from MORE_LANGS in build_next.py) ride on the English at run time: their dictionary, lang/<code>.js
+  // (window.MA_X), is loaded only by a reader of that language, and twins()
+  // writes it over the English halves of the page.
+  var MORE = window.MA_MORE || [];
+  var LANGS = ['en', 'pt', 'de', 'ru'].concat(MORE);
+  function isMore(l) { return MORE.indexOf(l) >= 0; }
+  // The loaded dictionary, when it is the one of the language on show.
+  function X() { return window.MA_X && window.MA_X.lang === html.lang ? window.MA_X : null; }
+  function loadMore(l, done) {
+    if (window.MA_X && window.MA_X.lang === l) return done(true);
+    var s = document.createElement('script');
+    s.src = window.MA_LANG_SRC(l);
+    s.onload = function () { done(true); };
+    s.onerror = function () { s.remove(); done(false); };
+    document.head.appendChild(s);
+  }
 
   // "1 event", not "1 events" (Russian has its own table, MA_RU_N).
   var ONE = {
@@ -31,11 +44,14 @@
     var m = location.pathname.match(/^\/ativa(?:\/(pt|de|ru))?(?:\/(.*))?$/);
     if (!m || !Object.prototype.hasOwnProperty.call(TWIN_PAGES, (m[2] || '').replace(/\/$/, ''))) return false;
     var here = m[1] || 'en', sub = TWIN_PAGES[(m[2] || '').replace(/\/$/, '')];
-    if (here === l) return false;
+    // The languages of MA_MORE have no addresses of their own: they show on the
+    // English page, so only a reader on a /pt/, /de/ or /ru/ page has to move.
+    if (isMore(l)) { if (here === 'en') return false; }
+    else if (here === l) return false;
     var q = new URLSearchParams(location.search); q.delete('lang');
     store('lang', l);
     var s = q.toString();
-    location.href = '/ativa/' + (l === 'en' ? '' : l + '/') + sub + (s ? '?' + s : '') + location.hash;
+    location.href = '/ativa/' + (l === 'en' || isMore(l) ? '' : l + '/') + sub + (s ? '?' + s : '') + location.hash;
     return true;
   }
 
@@ -48,29 +64,49 @@
   // ---- language
   var listeners = [];
   window.MA = {
-    lang: function () { return LANGS.indexOf(html.lang) > 0 ? html.lang : 'en'; },
+    // (English too when a dictionary of MA_MORE did not load.)
+    lang: function () { return LANGS.indexOf(html.lang) > 0 && (!isMore(html.lang) || X()) ? html.lang : 'en'; },
     // German comes from window.MA_DE (de.js, built from scripts/data/strings_de.json),
     // keyed by the English; a string not translated yet stays English.
-    t: function (en, pt) { var l = MA.lang(); return l === 'pt' ? (pt == null ? en : pt) : l === 'de' ? ((window.MA_DE || {})[en] || en) : l === 'ru' ? ((window.MA_RU || {})[en] || en) : en; },
+    t: function (en, pt) { var l = MA.lang(), x = X(); return x ? (x.s[en] || en) : l === 'pt' ? (pt == null ? en : pt) : l === 'de' ? ((window.MA_DE || {})[en] || en) : l === 'ru' ? ((window.MA_RU || {})[en] || en) : en; },
     // "161 событие", "44 маршрута": Russian counts need one of three forms.
     // Elsewhere: the number and the translated word.
     n: function (num, en, pt) {
-      var f = MA.lang() === 'ru' && (window.MA_RU_N || {})[en];
-      if (!f) {
-        var one = num === 1 && ONE[en] && ONE[en][MA.lang()];
-        return num + ' ' + (one || MA.t(en, pt));
-      }
-      var a = Math.abs(num) % 100, b = a % 10;
-      return num + ' ' + (a > 10 && a < 20 ? f[2] : b === 1 ? f[0] : b >= 2 && b <= 4 ? f[1] : f[2]);
+      var w = MA.form(num, en);
+      if (w) return num + ' ' + w;
+      var one = num === 1 && ONE[en] && ONE[en][MA.lang()];
+      return num + ' ' + (one || MA.t(en, pt));
     },
+    // The counted word alone, where its forms are listed; null where they are
+    // not. Three forms (1 / 2–4 / 5+) in Russian, Ukrainian and Polish — Polish
+    // keeps the first for 1 itself — and two (1 / the rest) elsewhere.
+    form: function (num, en) {
+      var x = X(), f = MA.lang() === 'ru' ? (window.MA_RU_N || {})[en] : x && x.n[en];
+      if (!f) return null;
+      var n = Math.abs(num), a = n % 100, b = a % 10;
+      if (f.length === 2) return n === 1 ? f[0] : f[1];
+      if (html.lang === 'pl' && b === 1 && n !== 1) return f[2];
+      return a > 10 && a < 20 ? f[2] : b === 1 ? f[0] : b >= 2 && b <= 4 ? f[1] : f[2];
+    },
+    // The dictionary of a language from MA_MORE (dates, units, locale), or null.
+    x: X,
+    // Languages the data files have; the others read their English.
+    dataLang: function () { return X() ? 'en' : MA.lang(); },
+    // "km", "m", "km/h" as the language writes them.
+    unit: function (u) {
+      var x = X();
+      return MA.lang() === 'ru' ? ({ km: 'км', m: 'м', 'km/h': 'км/ч' })[u] || u : (x && x.unit[u]) || u;
+    },
+    twins: twins,
     onLang: function (fn) { listeners.push(fn); },
     setLang: function (l) {
       if (LANGS.indexOf(l) < 0) l = 'en';
+      wanted = l;
       if (crossLang(l)) return;
-      html.lang = l; store('lang', l);
-      document.querySelectorAll('.seg [data-set]').forEach(function (b) { b.classList.toggle('on', b.dataset.set === l); });
-      listeners.forEach(function (fn) { try { fn(l); } catch (e) { console.error(e); } });
-      retitle(); paintLangNext();
+      // Its dictionary first, so the page never stands half switched; if that
+      // cannot be fetched (offline), the page stays in the language it was in.
+      if (isMore(l)) loadMore(l, function (ok) { if (ok && wanted === l) show(l); });
+      else show(l);
     },
     esc: function (s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); },
     get: function (u) { return fetch(u).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }); },
@@ -78,7 +114,8 @@
     addDays: function (iso, n) { var d = new Date(iso + 'T00:00:00Z'); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); },
     day: function (iso) {
       var d = new Date(iso + 'T00:00:00Z');
-      var l = MA.lang();
+      var l = MA.lang(), x = X();
+      if (x) return { d: d.getUTCDate(), w: x.wd[d.getUTCDay()], m: x.mo[d.getUTCMonth()] };
       var W = l === 'pt' ? ['dom', 'seg', 'ter', 'qua', 'qui', 'sex', 'sáb'] : l === 'de' ? ['So', 'Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa'] : l === 'ru' ? ['Вс', 'Пн', 'Вт', 'Ср', 'Чт', 'Пт', 'Сб'] : ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
       var M = l === 'pt' ? ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez'] : l === 'de' ? ['Jan', 'Feb', 'Mär', 'Apr', 'Mai', 'Jun', 'Jul', 'Aug', 'Sep', 'Okt', 'Nov', 'Dez'] : l === 'ru' ? ['янв', 'фев', 'мар', 'апр', 'мая', 'июн', 'июл', 'авг', 'сен', 'окт', 'ноя', 'дек'] : ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
       return { d: d.getUTCDate(), w: W[d.getUTCDay()], m: M[d.getUTCMonth()] };
@@ -86,9 +123,10 @@
     emo: function (c) { return c >= 95 ? '⛈' : c >= 80 ? '🌧' : c >= 61 ? '🌧' : c >= 51 ? '🌦' : c >= 45 ? '🌫' : c === 3 ? '☁️' : c >= 1 ? '🌤' : '☀️'; },
     // A trail's own page, in the reader's language: last buses, fee, open
     // alternatives and events live there. The slug is slugify() of
-    // scripts/gen_trail_pages.py. Inside the app (?app=1) the light page stays.
+    // scripts/gen_trail_pages.py. Inside the app (?app=1) the light page stays,
+    // and the languages of MA_MORE get it too: it is the one that speaks them.
     trailUrl: function (l) {
-      if (html.classList.contains('app')) return '/ativa/route?code=' + encodeURIComponent(l.code) + (l.island === 'Porto Santo' ? '&island=ps' : '');
+      if (html.classList.contains('app') || X()) return '/ativa/route?code=' + encodeURIComponent(l.code) + (l.island === 'Porto Santo' ? '&island=ps' : '');
       var slug = (l.code + ' ' + l.name).normalize('NFKD').replace(/[^\x00-\x7f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
       var g = MA.lang();
       return '/ativa/' + (g === 'en' ? '' : g + '/') + 'trail/' + slug;
@@ -97,12 +135,86 @@
     codeSort: function (a, b) { return String(a).localeCompare(String(b), undefined, { numeric: true }); },
   };
 
+  // ---- the languages of MA_MORE on the page's own text
+  // The English half of each pair is swapped for its translation, looked up by
+  // its inner HTML as the build's dictionaries are; the original is kept, to go
+  // back. A string without a translation stays English.
+  var COUNT = /(<bdi class="race-count">)([^<]*)(<\/bdi>)/;
+  var originals = new Map(), byText = null, byTextOf = null, seen = null;
+  function squash(s) { return s.replace(/\s+/g, ' ').trim(); }
+  // Keys as the browser serialises them (&amp;, quotes, entities).
+  function index(x) {
+    if (byTextOf === x) return byText;
+    var box = document.createElement('template');
+    byText = {}; byTextOf = x;
+    Object.keys(x.s).forEach(function (k) {
+      var n = squash(k);
+      if (/[<&>]/.test(k)) { box.innerHTML = k; n = squash(box.innerHTML); }
+      byText[n] = x.s[k];
+    });
+    return byText;
+  }
+  function twinOne(el, dict) {
+    var src = originals.has(el) ? originals.get(el) : el.innerHTML;
+    // The build writes the race count into the page; the dictionary has 0.
+    var c = COUNT.exec(el.innerHTML), v = dict[squash(src.replace(COUNT, '$10$3'))];
+    if (!v) return;
+    if (!originals.has(el)) originals.set(el, src);
+    el.innerHTML = c ? v.replace(COUNT, function (m, a, b, z) { return a + c[2] + z; }) : v;
+  }
+  var EN_HALF = '[data-l="en"],[data-lang="en"]';
+  function twins() {
+    var x = X();
+    if (!x) {
+      if (seen) { seen.disconnect(); seen = null; }
+      originals.forEach(function (src, el) {
+        var c = COUNT.exec(el.innerHTML);
+        el.innerHTML = c ? src.replace(COUNT, function (m, a, b, z) { return a + c[2] + z; }) : src;
+      });
+      originals.clear();
+      return;
+    }
+    var dict = index(x);
+    document.querySelectorAll(EN_HALF).forEach(function (el) { twinOne(el, dict); });
+    // Pairs a page script writes later.
+    if (!seen && document.body) {
+      seen = new MutationObserver(function (list) {
+        var y = X(); if (!y) return;
+        var d = index(y);
+        list.forEach(function (m) { m.addedNodes.forEach(function (n) {
+          if (n.nodeType !== 1) return;
+          if (n.matches(EN_HALF) && !originals.has(n)) twinOne(n, d);
+          n.querySelectorAll(EN_HALF).forEach(function (el) { if (!originals.has(el)) twinOne(el, d); });
+        }); });
+      });
+      seen.observe(document.body, { childList: true, subtree: true });
+    }
+  }
+
+  var wanted = null;
+  function show(l) {
+    html.lang = l; store('lang', l);
+    twins(); paintLang();
+    listeners.forEach(function (fn) { try { fn(l); } catch (e) { console.error(e); } });
+    retitle();
+  }
+  // The chosen language is filled in the menu; the menu button carries its code.
+  function paintLang() {
+    var l = MA.lang();
+    document.querySelectorAll('[data-set]').forEach(function (b) {
+      var on = b.dataset.set === l;
+      b.classList.toggle('on', on);
+      if (on) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current');
+    });
+    document.querySelectorAll('[data-code-now]').forEach(function (b) { b.textContent = l === 'uk' ? 'UA' : l.toUpperCase(); });
+  }
+
   // The tab title follows the language too (the trail page sets its own).
   var titleEn = document.title;
   function retitle() {
     var b = document.body; if (!b || b.dataset.page === 'trail') return;
-    var l = MA.lang();
-    document.title = l === 'pt' ? (b.dataset.titlePt || titleEn) : l === 'de' ? (b.dataset.titleDe || titleEn) : l === 'ru' ? (b.dataset.titleRu || titleEn) : titleEn;
+    var l = MA.lang(), x = X();
+    document.title = x ? (x.s[titleEn] || titleEn) : l === 'pt' ? (b.dataset.titlePt || titleEn) : l === 'de' ? (b.dataset.titleDe || titleEn) : l === 'ru' ? (b.dataset.titleRu || titleEn) : titleEn;
   }
 
   // ---- theme
@@ -122,10 +234,6 @@
   }
 
   // ---- menu
-  // The language row in the menu names the next language in the cycle.
-  function paintLangNext() {
-    document.querySelectorAll('[data-lang-next]').forEach(function (b) { b.textContent = '🌐 ' + LANG_NAME[NEXT_LANG[MA.lang()]]; });
-  }
   var menuFrom = null;
   function openMenu(open) {
     var d = document.getElementById('drawer'), s = document.getElementById('scrim');
@@ -139,21 +247,20 @@
   }
 
   document.addEventListener('click', function (e) {
-    var t = e.target.closest('[data-set],[data-lang-next],[data-theme-btn],[data-menu],[data-close],#scrim');
+    var t = e.target.closest('[data-set],[data-theme-btn],[data-menu],[data-close],#scrim');
     if (!t) return;
-    if (t.dataset.set) { MA.setLang(t.dataset.set); }
-    else if (t.hasAttribute('data-lang-next')) { MA.setLang(NEXT_LANG[MA.lang()]); openMenu(false); }
+    if (t.dataset.set) { MA.setLang(t.dataset.set); if (t.closest('#drawer')) openMenu(false); }
     else if (t.hasAttribute('data-theme-btn')) { toggleTheme(); }
     else if (t.hasAttribute('data-menu')) { openMenu(true); }
     else { openMenu(false); }
   });
-  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') openMenu(false); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { var d = document.getElementById('drawer'); if (d && !d.hidden) openMenu(false); } });
 
   function ready() {
-    document.querySelectorAll('.seg [data-set]').forEach(function (b) { b.classList.toggle('on', b.dataset.set === MA.lang()); });
+    twins();
+    paintLang();
     paintTheme();
     retitle();
-    paintLangNext();
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', ready); else ready();
 })();

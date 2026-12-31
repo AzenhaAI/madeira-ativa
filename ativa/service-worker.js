@@ -1,4 +1,4 @@
-const CACHE_NAME = "madeira-ativa-v69";
+const CACHE_NAME = "madeira-ativa-v70";
 const CORE_ASSETS = [
   // "/ativa/" only — NOT "/ativa/index.html". Cloudflare Pages answers the
   // .html form with a 308 to the clean URL, and the Cache API refuses to store
@@ -58,7 +58,9 @@ self.addEventListener("fetch", (event) => {
   // same — ipma.js was, the day it shipped: the page kept running the first
   // version while the HTML beside it had moved on. The vendored libraries under
   // /vendor/ never change in place, so they stay cache-first.
-  if (url.pathname.endsWith(".json") ||
+  // So does everything under /api/: a forecast kept cache-first was the same
+  // one for as long as the cache lived (the big-screen home asks one URL daily).
+  if (url.pathname.startsWith("/ativa/api/") || url.pathname.endsWith(".json") ||
       (url.pathname.endsWith(".js") && !url.pathname.includes("/vendor/"))) {
     event.respondWith(networkFirst(request));
     return;

@@ -4,7 +4,7 @@
 <!-- shell: framed by /ativa-next, which brings its own header -->
 <script>if(/[?&]shell=1/.test(location.search))document.documentElement.classList.add('shell')</script><style>html.shell .header-bar,html.shell .back-link,html.shell .topbar,html.shell .lang-toggle{display:none!important}html.shell #map{top:0!important}</style>
 <!-- Language: ?lang= (en/pt/de/ru) when a page embeds the map, else the embedding page's own, else the saved choice (en/pt). -->
-<script>(function(){var ok=/^(en|pt|de|ru)$/,q=new URLSearchParams(location.search).get("lang"),l=null;if(!ok.test(q||"")){try{q=window.parent!==window?window.parent.document.documentElement.lang:null}catch(e){q=null}}if(ok.test(q||""))l=q;else{try{l=localStorage.getItem("lang")}catch(e){}if(!ok.test(l||""))l="en"}document.documentElement.lang=l;})();</script>
+<script>(function(){var ok=/^(en|pt|de|ru|fr|pl|es|it|nl|uk)$/,q=new URLSearchParams(location.search).get("lang"),l=null;if(!ok.test(q||"")){try{q=window.parent!==window?window.parent.document.documentElement.lang:null}catch(e){q=null}}if(ok.test(q||""))l=q;else{try{l=localStorage.getItem("lang")}catch(e){}if(!ok.test(l||""))l="en"}document.documentElement.lang=l;})();</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Madeira Trails Map — Interactive · Madeira Ativa</title>
@@ -333,6 +333,7 @@ html.light #near .nr-ev .km { color: #1a73e8; }
   }
   </script>
 <style id="ma-ru-hide">[data-lang="ru"]{display:none!important}html[lang="ru"] [data-lang="ru"]{display:revert!important}</style>
+<style>html:not([lang="pt"]) [data-lang="pt"]{display:none!important}</style>
 </head>
 <body>
 
@@ -511,26 +512,34 @@ const I18N = {
     'Your position stays on this device.': 'Ваше местоположение не покидает устройство.', 'in {p}': '{p}, рядом с вами', 'until': 'до', 'today': 'сегодня', 'Details': 'Подробнее', 'Close': 'Закрыть',
   },
 };
+// The languages under the header's "Others": the page around this frame has
+// their dictionary loaded (window.MA_X, ui.js).
+function frameX() {
+  try { const x = window.parent.MA_X; return x && x.lang === document.documentElement.lang ? x : null; } catch (e) { return null; }
+}
+const kmUnit = () => /^(ru|uk)$/.test(document.documentElement.lang) ? 'км' : 'km';
 function tx(en, pt) {
-  const l = document.documentElement.lang;
+  const l = document.documentElement.lang, x = frameX();
+  if (x) return x.s[en] || en;
   return l === 'pt' ? pt : ((I18N[l] || {})[en] || en);
 }
 function paintLang() {
   document.querySelectorAll('[data-lang="en"]').forEach(el => {
     if (el.dataset.en == null) el.dataset.en = el.textContent;
-    el.textContent = (I18N[document.documentElement.lang] || {})[el.dataset.en] || el.dataset.en;
+    el.textContent = ((frameX() || {}).s || I18N[document.documentElement.lang] || {})[el.dataset.en] || el.dataset.en;
   });
   // "93 маршрута", "95 маршрутов": in Russian the noun follows the number.
   if (document.documentElement.lang === 'ru') {
     const n = +document.getElementById('stat-total').textContent, a = n % 100, b = n % 10;
     document.getElementById('stat-noun').textContent = (a > 10 && a < 20) || b === 0 || b > 4 ? 'маршрутов' : b === 1 ? 'маршрут' : 'маршрута';
   }
+  if (frameX()) document.getElementById('stat-noun').textContent = window.parent.MA.form(+document.getElementById('stat-total').textContent, 'trails');
   if (window.paintLocate) window.paintLocate();
 }
 paintLang();
 // The embedding page passes a language switch on (same origin only).
 window.addEventListener('message', e => {
-  if (e.origin !== location.origin || !e.data || !/^(en|pt|de|ru)$/.test(e.data.lang || '')) return;
+  if (e.origin !== location.origin || !e.data || !/^(en|pt|de|ru|fr|pl|es|it|nl|uk)$/.test(e.data.lang || '')) return;
   document.documentElement.lang = e.data.lang;
   paintLang();
 });
@@ -795,7 +804,7 @@ fetch('tracks.json')
 
       line.bindTooltip(name, { sticky: true, className: 'trail-tip' });
 
-      let popupHtml = `<h3>${name}</h3><p>~${km} ${document.documentElement.lang === 'ru' ? 'км' : 'km'} ${tx('(longest route)', '(percurso mais longo)')}</p>`;
+      let popupHtml = `<h3>${name}</h3><p>~${km} ${kmUnit()} ${tx('(longest route)', '(percurso mais longo)')}</p>`;
       if (track.variants && track.variants.length) {
         popupHtml += `<p style="margin-top:4px;color:#ccc;">${tx('Also:', 'Também:')} ${track.variants.join(', ')}</p>`;
       }
@@ -892,7 +901,7 @@ function estimateKm(pts) {
   const today = () => new Date().toLocaleDateString('en-CA', { timeZone: 'Atlantic/Madeira' });
   const dayLabel = iso => new Date(iso + 'T12:00:00Z').toLocaleDateString(locale(), Object.assign({ weekday: 'short', day: 'numeric', month: 'short', timeZone: 'UTC' },
     iso.slice(0, 4) !== today().slice(0, 4) ? { year: 'numeric' } : {}));
-  const kmLabel = d => (d < 10 ? d.toFixed(1).replace('.', getLang() === 'en' ? '.' : ',') : Math.round(d)) + ' ' + (getLang() === 'ru' ? 'км' : 'km');
+  const kmLabel = d => (d < 10 ? d.toFixed(1).replace('.', getLang() === 'en' ? '.' : ',') : Math.round(d)) + ' ' + kmUnit();
   function farLabel(x) {
     const town = townOf(x.e.location);
     if (town && x.d < 4) return T('in {p}').replace('{p}', town);

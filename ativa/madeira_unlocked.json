@@ -1,8 +1,8 @@
 {
   "note": "One-off events from madeira-unlocked.com, in Ativa's categories only. Facts from the page's schema.org markup; no editorial text. Accumulates.",
   "source": "https://www.madeira-unlocked.com/sitemap/events.xml",
-  "fetched": "2026-12-27T06:29:23",
-  "count": 966,
+  "fetched": "2026-12-31T07:15:57",
+  "count": 975,
   "items": [
     {
       "id": "visita-livre-na-quinta-pedagogica-da-camacha-2026-01-01",
@@ -13325,6 +13325,21 @@
       "source_category": "sport-fitness"
     },
     {
+      "id": "concerto-fim-de-ano-madeira-classical-orchestra-2026-12-28",
+      "title": "Concerto fim de ano, Madeira Classical Orchestra",
+      "url": "https://www.madeira-unlocked.com/en/events/concerto-fim-de-ano-madeira-classical-orchestra-2026-12-28",
+      "start": "2026-12-28T18:00:00+00:00",
+      "end": "2026-12-28T19:30:00+00:00",
+      "date": "2026-12-28",
+      "time": "18:00",
+      "venue": "Teatro Municipal Baltazar Dias",
+      "municipality": "Funchal",
+      "price": 32,
+      "organizer": "Associação Notas e Sinfonias Atlânticas",
+      "category": "concert",
+      "source_category": "music-concerts"
+    },
+    {
       "id": "christmas-in-camacha-2026-12-28",
       "title": "Christmas in Camacha",
       "url": "https://www.madeira-unlocked.com/en/events/christmas-in-camacha-2026-12-28",
@@ -13426,6 +13441,21 @@
       "municipality": "Funchal",
       "price": 25,
       "organizer": "Madeira Guitar Nights: Funchal Guitar Quartet in Concert",
+      "category": "concert",
+      "source_category": "music-concerts"
+    },
+    {
+      "id": "napa-end-of-year-concert-2026-12-29",
+      "title": "NAPA – End-of-Year Concert",
+      "url": "https://www.madeira-unlocked.com/en/events/napa-end-of-year-concert-2026-12-29",
+      "start": "2026-12-29T21:00:00+00:00",
+      "end": "2026-12-30T00:00:00+00:00",
+      "date": "2026-12-29",
+      "time": "21:00",
+      "venue": "Barreirinha Bar Café",
+      "municipality": "Funchal",
+      "price": 0,
+      "organizer": "Associação Cultural do Socorro",
       "category": "concert",
       "source_category": "music-concerts"
     },
@@ -13640,6 +13670,21 @@
       "source_category": "festivals-parades"
     },
     {
+      "id": "firefighters-first-swim-of-the-year-2027-01-01",
+      "title": "Firefighters’ First Swim of the Year",
+      "url": "https://www.madeira-unlocked.com/en/events/firefighters-first-swim-of-the-year-2027-01-01",
+      "start": "2027-01-01T08:30:00+00:00",
+      "end": "2027-01-01T10:30:00+00:00",
+      "date": "2027-01-01",
+      "time": "08:30",
+      "venue": "Praia de Machico",
+      "municipality": "Machico",
+      "price": 0,
+      "organizer": "Bombeiros Unidos",
+      "category": "sport",
+      "source_category": "sport-fitness"
+    },
+    {
       "id": "christmas-in-santana-2027-01-01",
       "title": "Christmas in Santana",
       "url": "https://www.madeira-unlocked.com/en/events/christmas-in-santana-2027-01-01",
@@ -13850,6 +13895,21 @@
       "source_category": "festivals-parades"
     },
     {
+      "id": "mercadinho-da-camacha-2027-01-03",
+      "title": "Mercadinho da Camacha",
+      "url": "https://www.madeira-unlocked.com/en/events/mercadinho-da-camacha-2027-01-03",
+      "start": "2027-01-03T11:30:00+00:00",
+      "end": "2027-01-03T13:00:00+00:00",
+      "date": "2027-01-03",
+      "time": "11:30",
+      "venue": "Mercadinho da Camacha",
+      "municipality": "Santa Cruz",
+      "price": 0,
+      "organizer": "Município De Santa Cruz",
+      "category": "market",
+      "source_category": "market"
+    },
+    {
       "id": "christmas-lights-and-feast-of-the-immaculate-conception-2027-01-03",
       "title": "Nativity Scene Competition Awards and Street Entertainment",
       "url": "https://www.madeira-unlocked.com/en/events/christmas-lights-and-feast-of-the-immaculate-conception-2027-01-03",
@@ -13878,6 +13938,21 @@
       "organizer": "Município da Ponta do Sol",
       "category": "festival",
       "source_category": "festivals-parades"
+    },
+    {
+      "id": "new-year-s-concert-concerto-de-ano-novo-2027-01-03",
+      "title": "New Year’s Concert – Concerto de Ano Novo",
+      "url": "https://www.madeira-unlocked.com/en/events/new-year-s-concert-concerto-de-ano-novo-2027-01-03",
+      "start": "2027-01-03T20:00:00+00:00",
+      "end": "2027-01-03T21:00:00+00:00",
+      "date": "2027-01-03",
+      "time": "20:00",
+      "venue": "Sé Catedral do Funchal",
+      "municipality": "Funchal",
+      "price": 20,
+      "organizer": "Tatiana Vizir",
+      "category": "concert",
+      "source_category": "music-concerts"
     },
     {
       "id": "christmas-lights-and-feast-of-the-immaculate-conception-2027-01-05",
@@ -14071,6 +14146,51 @@
       "municipality": "Funchal",
       "price": 32,
       "organizer": "Oh Lã Lã Fibre Lab",
+      "category": "workshop",
+      "source_category": "handicraft-workshops"
+    },
+    {
+      "id": "pottery-workshop-mug-chavena-2027-01-09",
+      "title": "Pottery Workshop. Mug / Chavena",
+      "url": "https://www.madeira-unlocked.com/en/events/pottery-workshop-mug-chavena-2027-01-09",
+      "start": "2027-01-09T14:00:00+00:00",
+      "end": "2027-01-09T16:30:00+00:00",
+      "date": "2027-01-09",
+      "time": "14:00",
+      "venue": "Olá Art Studio",
+      "municipality": "Porto Moniz",
+      "price": 30,
+      "organizer": "Ola Art Studio",
+      "category": "workshop",
+      "source_category": "handicraft-workshops"
+    },
+    {
+      "id": "concerto-de-reis-three-kings-concert-2027-01-09",
+      "title": "Concerto de Reis – Three Kings Concert",
+      "url": "https://www.madeira-unlocked.com/en/events/concerto-de-reis-three-kings-concert-2027-01-09",
+      "start": "2027-01-09T16:00:00+00:00",
+      "end": "2027-01-09T18:00:00+00:00",
+      "date": "2027-01-09",
+      "time": "16:00",
+      "venue": "Colégio de Santa Teresinha",
+      "municipality": "Funchal",
+      "price": 0,
+      "organizer": "O Conservatório – Escola das Artes da Madeira",
+      "category": "concert",
+      "source_category": "music-concerts"
+    },
+    {
+      "id": "pottery-workshop-freestyle-2027-01-09",
+      "title": "Pottery Workshop. Freestyle",
+      "url": "https://www.madeira-unlocked.com/en/events/pottery-workshop-freestyle-2027-01-09",
+      "start": "2027-01-09T17:00:00+00:00",
+      "end": "2027-01-09T19:30:00+00:00",
+      "date": "2027-01-09",
+      "time": "17:00",
+      "venue": "Olá Art Studio",
+      "municipality": "Porto Moniz",
+      "price": 35,
+      "organizer": "Ola Art Studio",
       "category": "workshop",
       "source_category": "handicraft-workshops"
     },
@@ -14311,6 +14431,21 @@
       "municipality": "Funchal",
       "price": 25,
       "organizer": "MAMMA - Museum of Art and Music of Madeira",
+      "category": "concert",
+      "source_category": "music-concerts"
+    },
+    {
+      "id": "fado-funchal-helder-moutinho-monica-pinto-2027-01-21",
+      "title": "Fado Funchal – Hélder Moutinho & Mónica Pinto",
+      "url": "https://www.madeira-unlocked.com/en/events/fado-funchal-helder-moutinho-monica-pinto-2027-01-21",
+      "start": "2027-01-21T19:00:00+00:00",
+      "end": "2027-01-21T20:00:00+00:00",
+      "date": "2027-01-21",
+      "time": "19:00",
+      "venue": "Teatro Municipal Baltazar Dias",
+      "municipality": "Funchal",
+      "price": 16.11,
+      "organizer": "TEATRO MUNICIPAL BALTAZAR DIAS",
       "category": "concert",
       "source_category": "music-concerts"
     },

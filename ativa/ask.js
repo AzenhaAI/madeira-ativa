@@ -102,11 +102,15 @@
     MRM: 'Горы', MCN: 'Северное побережье', MCS: 'Южное побережье', MPS: 'Porto Santo',
   };
 
-  function L(o) { return (ru && o.ru) || (de && o.de) || o[lang]; }
-  function tri(en, pt, dd, rr) { return ru ? rr : de ? dd : lang === 'pt' ? pt : en; }
-  // Russian units and decimal comma; every other language keeps what it had.
-  function U(u) { return ru ? ({ m: 'м', km: 'км', 'km/h': 'км/ч' })[u] : u; }
-  function num(x) { return ru ? String(x).replace('.', ',') : String(x); }
+  // The languages under "Others" (ui.js): their dictionary is keyed by the
+  // English, so each table above serves them through its en. m() fills {x}.
+  function X() { return window.MA && MA.x ? MA.x() : null; }
+  function m(en, v) { return MA.t(en).replace(/\{(\w+)\}/g, function (_, k) { return v[k]; }); }
+  function L(o) { return X() ? (o.en ? MA.t(o.en) : '') : (ru && o.ru) || (de && o.de) || o[lang]; }
+  function tri(en, pt, dd, rr) { return X() ? MA.t(en) : ru ? rr : de ? dd : lang === 'pt' ? pt : en; }
+  // Russian units and decimal comma; the languages under "Others" theirs.
+  function U(u) { return X() ? MA.unit(u) : ru ? ({ m: 'м', km: 'км', 'km/h': 'км/ч' })[u] : u; }
+  function num(x) { return ru || X() ? String(x).replace('.', ',') : String(x); }
   // 1 событие, 2 события, 5 событий.
   function plural(n, one, few, many) {
     var a = n % 10, b = n % 100;
@@ -125,11 +129,11 @@
     return new Intl.DateTimeFormat('sv-SE', { timeZone: 'Atlantic/Madeira', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
   }
   function addDays(iso, n) { var d = new Date(iso + 'T00:00:00Z'); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); }
-  function dayLabel(iso) { var d = new Date(iso + 'T00:00:00Z'); return DAYS[ru ? 'ru' : de ? 'de' : lang][d.getUTCDay()] + ' ' + d.getUTCDate(); }
+  function dayLabel(iso) { var d = new Date(iso + 'T00:00:00Z'); return (X() ? X().wd : DAYS[ru ? 'ru' : de ? 'de' : lang])[d.getUTCDay()] + ' ' + d.getUTCDate(); }
   // "10 Jan", with the year for a day about a year away or more.
   function lastDay(iso) {
     var far = Date.parse(iso) - Date.now() > 330 * 864e5;
-    return new Date(iso + 'T12:00:00Z').toLocaleDateString(tri('en-GB', 'pt-PT', 'de-DE', 'ru-RU'), { day: 'numeric', month: 'short', year: far ? 'numeric' : undefined, timeZone: 'UTC' });
+    return new Date(iso + 'T12:00:00Z').toLocaleDateString(X() ? X().locale : tri('en-GB', 'pt-PT', 'de-DE', 'ru-RU'), { day: 'numeric', month: 'short', year: far ? 'numeric' : undefined, timeZone: 'UTC' });
   }
   function emo(c) { return c >= 95 ? '⛈' : c >= 80 ? '🌧' : c >= 61 ? '🌧' : c >= 51 ? '🌦' : c >= 45 ? '🌫' : c === 3 ? '☁️' : c >= 1 ? '🌤' : '☀️'; }
 
@@ -219,7 +223,7 @@
       if (reach) s.push(reach);
 
       var html = '<p class="a-sum">' + s.join(' ') + '</p><dl class="a-facts">';
-      var badge = l.status === 'closed' ? t('stClosed') : l.status === 'partial' ? t('stPartial') : t('stOpen');
+      var badge = X() ? MA.t(l.status === 'closed' ? 'closed' : l.status === 'partial' ? 'partly open' : 'open') : l.status === 'closed' ? t('stClosed') : l.status === 'partial' ? t('stPartial') : t('stOpen');
       html += '<dt>' + tri('Status', 'Estado', 'Status', 'Статус') + '</dt><dd><span class="a-badge ' + esc(l.status) + '">' + badge + '</span></dd>';
       html += '<dt>' + t('walk') + '</dt><dd>' + num(walkKm(l) || '?') + ' ' + U('km') + ' · ↑' + walkClimb(l) + ' ' + U('m') + ' ' + t('climb') +
         (time ? ' · ⏱ ' + time : '') + ' · ' + L(df) + ' · ' + t(l.roundtrip ? 'loop' : backKm(l) ? 'thereBack' : 'oneWay') + '</dd>';
@@ -263,6 +267,7 @@
     var pt = { upper: 'do extremo superior', lower: 'do extremo inferior', one: 'de um dos extremos', start: 'do início' };
     var dd = { upper: 'vom oberen Ende', lower: 'vom unteren Ende', one: 'von einem Ende', start: 'vom Start' };
     var rr = { upper: 'от верхнего конца', lower: 'от нижнего конца', one: 'от одного из концов', start: 'от старта' };
+    if (X()) return m('car park {n} m from ' + en[end], { n: dist });
     return tri('car park ' + dist + ' m from ' + en[end], 'parque a ' + dist + ' m ' + pt[end], 'Parkplatz ' + dist + ' m ' + dd[end],
       'парковка в ' + dist + ' м ' + rr[end]);
   }
@@ -351,7 +356,7 @@
           }).map(function (z) { return ipmaL(api.ZONES[z], z); }).join(', ') + '</li>';
       });
       var html = '<p class="a-sum">' + (parts.length ? parts.join(' · ') + '.' : t('failed')) + ' ' +
-        (wl.length ? tri(wl.length + ' IPMA warning' + (wl.length > 1 ? 's' : '') + ' in force.', wl.length + ' aviso(s) do IPMA em vigor.', wl.length + ' IPMA-Warnung' + (wl.length > 1 ? 'en' : '') + ' aktiv.',
+        (wl.length ? X() ? m('IPMA warnings in force: {n}.', { n: wl.length }) : tri(wl.length + ' IPMA warning' + (wl.length > 1 ? 's' : '') + ' in force.', wl.length + ' aviso(s) do IPMA em vigor.', wl.length + ' IPMA-Warnung' + (wl.length > 1 ? 'en' : '') + ' aktiv.',
           plural(wl.length, 'Действует', 'Действуют', 'Действует') + ' ' + wl.length + ' ' + plural(wl.length, 'предупреждение', 'предупреждения', 'предупреждений') + ' IPMA.') : t('noWarnAll')) + '</p>';
       if (wl.length) html += '<p class="a-sub">' + t('warnings') + '</p><ul class="a-list">' + wl.join('') + '</ul>';
       return html;
@@ -392,8 +397,8 @@
       });
       if (!list.length) return '<p class="a-sum">' + t('noEvents') + '</p><p class="a-links"><a href="/ativa/">' + t('allEvents') + ' →</a></p>';
       var shown = list.slice(0, 8);
-      var html = '<p class="a-sum">' + list.length + ' ' + (list.length === 1 ? tri('event', 'evento', 'Event', 'событие') :
-        tri('events', 'eventos', 'Events', plural(list.length, 'событие', 'события', 'событий'))) +
+      var html = '<p class="a-sum">' + (X() ? MA.n(list.length, 'events') : list.length + ' ' + (list.length === 1 ? tri('event', 'evento', 'Event', 'событие') :
+        tri('events', 'eventos', 'Events', plural(list.length, 'событие', 'события', 'событий')))) +
         ' ' + label + '.' + '</p><ul class="a-list">';
       shown.forEach(function (e) {
         var name = String(e.name || '').replace(/^"([^"]*)"$/, '$1');
@@ -483,7 +488,7 @@
       fetch('/ativa/api/ask', {
         method: 'POST',
         headers: { 'content-type': 'application/json' },
-        body: JSON.stringify({ q: qs, lang: ru ? 'ru' : de ? 'de' : lang, facts: facts }),
+        body: JSON.stringify({ q: qs, lang: X() ? X().lang : ru ? 'ru' : de ? 'de' : lang, facts: facts }),
       }).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
         if (qs !== last) return;
         if (!j || !j.answer) { box.remove(); return; }
@@ -496,7 +501,8 @@
     document.querySelectorAll('[data-ask]').forEach(function (b) {
       b.addEventListener('click', function () {
         var q = b.getAttribute('data-ask-' + (document.documentElement.lang || 'en')) || b.getAttribute('data-ask');
-        input.value = q; run(q);
+        // The matcher reads English; the field shows the question as it was pressed.
+        input.value = X() ? b.textContent.trim() : q; run(q);
       });
     });
     new MutationObserver(function () { setLang(); if (last) run(last); })

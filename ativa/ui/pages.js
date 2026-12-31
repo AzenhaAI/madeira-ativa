@@ -6,7 +6,7 @@
   var esc = MA.esc, t = MA.t;
   var page = document.body.dataset.page;
 
-  function KMH() { return MA.lang() === 'ru' ? ' км/ч' : ' km/h'; }
+  function KMH() { return ' ' + MA.unit('km/h'); }
   var KINDS = {
     trail: ['Trail', 'Trail'], road: ['Road', 'Estrada'], orienteering: ['Orient', 'Orientação'], cycling: ['Bike', 'Bike'],
     kids: ['Kids', 'Crianças'], pro: ['Pro', 'Pro'], swim: ['Swim', 'Natação'], festivals: ['Festa', 'Festa'], other: ['Other', 'Outros'],
@@ -34,7 +34,7 @@
       : '<span class="pill ok">' + t('open', 'aberto') + '</span>';
   }
   // Objects keyed en/pt from the shared scripts: German falls back to the English.
-  function pick(o) { return o ? (o[MA.lang()] || o.en || '') : ''; }
+  function pick(o) { return o ? (MA.x() ? t(o.en) : o[MA.lang()] || o.en || '') : ''; }
   function diff(l) { var o = l.official || {}; return o.difficulty ? MA.t(o.difficulty, DIFF_PT[o.difficulty] || o.difficulty) : (window.difficulty ? pick(difficulty(l)) : ''); }
   var DIFF_PT = { 'Easy': 'Fácil', 'Moderate': 'Moderado', 'Difficult': 'Difícil', 'Very difficult': 'Muito difícil' };
   // Visit Madeira writes durations in English ("5 hours", "6:30 hours").
@@ -42,13 +42,15 @@
     if (!x) return '';
     if (MA.lang() === 'pt') return String(x).replace(/\bhours\b/g, 'horas').replace(/\bhour\b/g, 'hora').replace(/\bminutes\b/g, 'minutos');
     if (MA.lang() === 'de') return String(x).replace(/\bhours?\b/g, 'Std.').replace(/\bminutes\b/g, 'Min.');
-    if (MA.lang() === 'ru') return String(x).replace(/\bhours?\b/g, 'ч').replace(/\bminutes\b/g, 'мин')
+    if (MA.lang() === 'ru') return String(x).replace(/\bhours?\b/g, 'ч').replace(/\bminutes\b/g, 'мин');
+    var X = MA.x();
+    if (X) return String(x).replace(/\bhours?\b/g, X.dur[0]).replace(/\bminutes\b/g, X.dur[1]);
     return x;
   }
   // backKm, walkKm and walkClimb are trail-core.js's: the walk, not the path.
   function kmText(l) {
     var b = backKm(l), k = walkKm(l);
-    return k ? dec1(k).replace(/[.,]0$/, '') + (MA.lang() === 'ru' ? ' км' : ' km') + (b ? ' ' + t('there and back', 'ida e volta') : '') : '';
+    return k ? dec1(k).replace(/[.,]0$/, '') + ' ' + MA.unit('km') + (b ? ' ' + t('there and back', 'ida e volta') : '') : '';
   }
   function time(l) { var o = l.official || {}; return dur(o.duration); }
 
@@ -97,7 +99,7 @@
   // Descriptions in the reader's language (scripts/translate_event_about.py);
   // one not translated yet stays as the organiser wrote it.
   var ABOUT = {};
-  function aboutText(e) { return (ABOUT[e.about] || {})[MA.lang()] || e.about || ''; }
+  function aboutText(e) { var a = ABOUT[e.about] || {}; return a[MA.lang()] || (MA.x() && a.en) || e.about || ''; }
   function aboutLine(e) { return e.about ? '<span class="ab">' + esc(aboutText(e)) + '</span>' : ''; }
   function getEvents() {
     return Promise.all([MA.get('/ativa/events.json'), MA.get('/ativa/event_about.json')]).then(function (r) { ABOUT = r[1] || {}; return r[0]; });
@@ -268,8 +270,9 @@
     ru: ['январе', 'феврале', 'марте', 'апреле', 'мае', 'июне', 'июле', 'августе', 'сентябре', 'октябре', 'ноябре', 'декабре'],
   };
   function expected(s) {
-    var m = /^Expected in (\w+) (\d{4})$/.exec(s || ''), i = m ? MONTHS.en.indexOf(m[1]) : -1, l = MA.lang();
+    var m = /^Expected in (\w+) (\d{4})$/.exec(s || ''), i = m ? MONTHS.en.indexOf(m[1]) : -1, l = MA.lang(), X = MA.x();
     if (i < 0) return { text: s || '', mon: '' };
+    if (X) return { mon: X.mo1[i], text: t('Expected: {month} {year}').replace('{month}', X.months[i]).replace('{year}', m[2]) };
     var mo = MONTHS[l][i], y = m[2];
     return { mon: l === 'ru' && i === 4 ? 'май' : MA.day(y + '-' + ('0' + (i + 1)).slice(-2) + '-01').m,
       text: l === 'pt' ? 'Previsto para ' + mo + ' de ' + y : l === 'de' ? 'Erwartet im ' + mo + ' ' + y : l === 'ru' ? 'Ожидается в ' + mo + ' ' + y : s };
@@ -486,7 +489,7 @@
         // Levadas by status, each number a link to that list; under it today's best open ones.
         // Counted from levadas.json, the list the links open, so the numbers match it.
         var arr = (data.lev && data.lev.levadas) || data.st.trails || [], n = function (k) { return arr.filter(function (x) { return x.status === k; }).length; };
-        var lk = function (f, num, en, pt, dot) { return '<a href="/ativa/levada?f=' + f + '"><i class="dot ' + dot + '"></i><b>' + num + '</b> ' + t(en, pt) + '</a>'; };
+        var lk = function (f, num, en, pt, dot) { return '<a href="/ativa/levada?f=' + f + '"><i class="dot ' + dot + '"></i><b>' + num + '</b> ' + (MA.form(num, en) || t(en, pt)) + '</a>'; };
         h += '<div class="nc wide-cell"><span class="ni" aria-hidden="true">🥾</span><div class="nb"><div class="lbl">' + t('Levadas', 'Levadas') + '</div><div class="val st3">' + lk('open', n('open'), 'open', 'abertas', 'ok') +
           ' · ' + lk('partial', n('partial'), 'partly', 'parciais', 'warn') + ' · ' + lk('closed', n('closed'), 'closed', 'encerradas', 'bad') + '</div>' +
           // IFCN's own warning, when the block above its status table is one
@@ -521,11 +524,12 @@
           var here = on(day).filter(function (x) { return day !== today || x.departure.slice(0, 16) > nowIso; })
             .filter(function (x) { var k2 = x.ship.toUpperCase(); if (seen[k2]) return false; seen[k2] = 1; return true; })
             .sort(function (x, y) { return cruise(y) - cruise(x); });
-          var a = aboard(here, data.cap);
+          // Tomorrow in one line of names: hours and people are on the ships page.
+          if (day !== today) return here.length ? '<div><span class="when">' + label + ':</span> <small>' + here.map(function (x) { return esc(x.ship); }).join(', ') + '</small></div>' : '';
           return here.map(function (x) {
               var hh = hrs(x, day);
               return '<div><span class="when">' + label + ':</span> <b>' + esc(x.ship) + '</b> <small>' + kind(x.berth, x) + (hh ? ' · ' + hh : '') + '</small></div>';
-            }).join('') + (a.all ? '<div><small>👥 ' + t('about {0} people on board', 'cerca de {0} pessoas a bordo').replace('{0}', num(a.all) + (a.more ? '+' : '')) + '</small></div>' : '');
+            }).join('');
         };
         var body = line(today, t('Today', 'Hoje')) + line(tmr, t('Tomorrow', 'Amanhã'));
         if (body) h += '<div class="nc wide-cell"><a class="cell-link" href="/ativa/ships"><span class="ni" aria-hidden="true">🛳️</span><div class="nb"><div class="lbl">' + t('Port of Funchal', 'Porto do Funchal') + ' ›</div><div class="ships">' + body + '</div></div></a></div>';
@@ -741,7 +745,14 @@
       T = L.find(function (x) { return x.code === code && (ps ? x.island === 'Porto Santo' : x.island !== 'Porto Santo'); }) || L.find(function (x) { return x.code === code; });
       if (!T) { $('#name').textContent = t('Trail not found', 'Percurso não encontrado'); return; }
       // This address is still linked from outside; the trail's own page has more.
-      if (!document.documentElement.classList.contains('app')) { location.replace(MA.trailUrl(T)); return; }
+      // Not so for a language that page is not written in (MA.x): there this one
+      // stays, until the reader picks another.
+      var own = function () {
+        if (document.documentElement.classList.contains('app') || MA.x()) return false;
+        location.replace(MA.trailUrl(T)); return true;
+      };
+      if (own()) return;
+      MA.onLang(own);
       // Next to a closed or partly open trail, only open ones are an alternative.
       // Same island only: Porto Santo's nearest Madeira trail is 50 km of sea away.
       T._near = L.filter(function (o) { return o !== T && o.center && T.center && (o.island || 'Madeira') === (T.island || 'Madeira') && (T.status === 'open' || o.status === 'open'); }).map(function (o) {
@@ -870,19 +881,27 @@
       N = Array.isArray(j) ? j : (j && (j.items || Object.values(j).find(Array.isArray))) || [];
       rerender(paint);
     });
-    // Headlines are translated into six languages by the pipeline; the reading
-    // language is the reader's choice, separate from the interface language.
-    var RL = [['', 'Original', 'Original'], ['en', 'EN', 'EN'], ['pt', 'PT', 'PT'], ['de', 'DE', 'DE'], ['pl', 'PL', 'PL'], ['uk', 'UA', 'UA'], ['ru', 'RU', 'RU']];
+    // Headlines are translated into the site's languages by the pipeline
+    // (TARGET_LANGS in fetch_news.py). They follow the interface language; a
+    // choice made here holds until that changes.
+    var ALL = [['', 'Original', 'Original'], ['en', 'EN'], ['pt', 'PT'], ['de', 'DE'], ['ru', 'RU'], ['fr', 'FR'], ['pl', 'PL'], ['es', 'ES'], ['it', 'IT'], ['nl', 'NL'], ['uk', 'UA']];
+    // Only those this feed carries.
+    function RL() { return ALL.filter(function (x) { return !x[0] || N.some(function (n) { return n.titles && n.titles[x[0]]; }); }); }
     var rl = null; try { rl = localStorage.getItem('news-lang'); } catch (e) {}
-    function readLang() { return rl === null ? MA.lang() : rl; }
+    MA.onLang(function () { rl = null; try { localStorage.removeItem('news-lang'); } catch (e) {} });
+    function readLang() {
+      var has = function (l) { return RL().some(function (x) { return x[0] === l; }); }, l = MA.lang();
+      return rl !== null && has(rl) ? rl : has(l) ? l : 'en';
+    }
+    // A headline with no translation into the language is read in English.
     function pick(n, field, plural) {
-      var l = readLang(), own = (n.lang || '').toLowerCase();
+      var l = readLang(), own = (n.lang || '').toLowerCase(), T = n[plural] || {};
       if (!l || own === l) return n[field] || '';
-      return (n[plural] && n[plural][l]) || n[field] || '';
+      return T[l] || (own !== 'en' && T.en) || n[field] || '';
     }
     function title(n) { return pick(n, 'title', 'titles'); }
     function paint() {
-      chips($('#rl'), RL.map(function (x) { return [x[0], t(x[1], x[2])]; }), readLang(), function (v) {
+      chips($('#rl'), RL().map(function (x) { return [x[0], x[2] ? t(x[1], x[2]) : x[1]]; }), readLang(), function (v) {
         rl = v; try { localStorage.setItem('news-lang', v); } catch (e) {} paint();
       });
       chips($('#cats'), C.map(function (c) { return [c[0], t(c[1], c[2])]; }), cat, function (v) { cat = v; paint(); });
@@ -950,12 +969,14 @@
         return '<h2>' + t(g[0][0], g[0][1]) + '</h2>' + g[1].map(function (c) {
           var tl = (trails[c[1]] || []).sort(function (a, b) { return MA.codeSort(a.code, b.code); });
           return '<div class="card"><div style="display:flex;align-items:center;gap:12px;justify-content:space-between;flex-wrap:wrap"><span><b>' + esc(c[0]) + '</b>' +
-            (c[2] ? ' <small class="sub2">' + c[2] + (MA.lang() === 'ru' ? ' м' : ' m') + '</small>' : '') + '</span>' +
+            (c[2] ? ' <small class="sub2">' + c[2] + ' ' + MA.unit('m') + '</small>' : '') + '</span>' +
             '<a class="btn" href="https://www.netmadeira.com/webcams-madeira/' + c[1] + '" target="_blank" rel="noopener">' + t('Watch live', 'Ver em direto') + ' ↗</a></div>' +
             (tl.length ? '<div class="chips" style="margin-top:10px">' + tl.map(function (l) {
               return '<a class="chip" href="' + MA.trailUrl(l) + '">' + esc(l.code + ' ' + l.name) + '</a>'; }).join('') + '</div>' : '') + '</div>';
         }).join('');
-      }).join('');
+      }).join('') + '<h2>' + t('Airport', 'Aeroporto') + '</h2><div class="card"><div style="display:flex;align-items:center;gap:12px;justify-content:space-between;flex-wrap:wrap">' +
+        '<span style="flex:1 1 200px"><b>Madeira Airport Spotting</b><br><small class="sub2">' + t('Landings filmed by plane spotters, some of them live.', 'Aterragens filmadas por spotters, algumas em direto.') + '</small></span>' +
+        '<a class="btn" href="https://www.youtube.com/@MadeiraAirport" target="_blank" rel="noopener">YouTube ↗</a></div></div>';
     }
   }
 
@@ -987,7 +1008,7 @@
     if (x.arrival.slice(0, 10) < day && x.departure < day + 'T06:00') return false;
     return day !== MA.today() || x.departure.slice(0, 16) > day + 'T' + new Intl.DateTimeFormat('en-GB', { timeZone: 'Atlantic/Madeira', hour: '2-digit', minute: '2-digit', hour12: false }).format(new Date());
   }
-  function num(n) { return n.toLocaleString(MA.lang() === 'en' ? 'en-GB' : 'pt-PT'); }
+  function num(n) { return n.toLocaleString(MA.x() ? MA.x().locale : MA.lang() === 'en' ? 'en-GB' : 'pt-PT'); }
   function aboardText(a) {
     return t('about {0} people on board: {1} passengers + {2} crew', 'cerca de {0} pessoas a bordo: {1} passageiros + {2} tripulantes')
       .replace('{0}', num(a.all) + (a.more ? '+' : '')).replace('{1}', num(a.pax)).replace('{2}', num(a.crew));
@@ -1089,6 +1110,35 @@
     }
   }
 
+  // ------------------------------------------------------------ big screens
+  // Home from 1100 px up is desk.js: map, hour, planner. It is loaded only
+  // there, or for a shared day (?day=) opened on a phone.
+  MA.ui = { fmt: fmt, dedupe: dedupe, upcoming: upcoming, onDay: onDay, byTime: byTime, kindLabel: kindLabel, longDate: longDate, time: time, diff: diff, dec1: dec1,
+    openEvent: function (e) { EVS[evKey(e)] = e; openEvent(e); },
+    dur: function (m) {
+      var x = MA.x(), l = MA.lang(), hh = Math.floor(m / 60), mm = m % 60, u = x ? x.dur : l === 'ru' ? ['ч', 'мин'] : l === 'de' ? ['Std.', 'Min.'] : ['h', 'min'];
+      return hh ? hh + ' ' + u[0] + (mm ? ' ' + (mm < 10 ? '0' : '') + mm : '') : mm + ' ' + u[1];
+    } };
+  function desk() {
+    var h = document.documentElement, mq = window.matchMedia('(min-width:1100px)'), asked = false;
+    if (h.classList.contains('app') || !document.getElementById('desk')) return;
+    var shared = new URLSearchParams(location.search).has('day');
+    function css(u) { var l = document.createElement('link'); l.rel = 'stylesheet'; l.href = u; document.head.appendChild(l); }
+    function js(u) { return new Promise(function (ok, no) { var s = document.createElement('script'); s.src = u; s.onload = ok; s.onerror = no; document.head.appendChild(s); }); }
+    function apply() {
+      h.classList.toggle('desk', mq.matches);
+      if (asked) { if (MA.deskResize) MA.deskResize(); return; }
+      if (!mq.matches && !shared) return;
+      asked = true;
+      css('/ativa/vendor/leaflet.css'); css(MA_LANG_SRC('en').replace('lang/en.js', 'desk.css'));
+      Promise.all([js('/ativa/vendor/leaflet.js'), js('/ativa/vendor/qrcode.js')]).then(function () { return js(MA_LANG_SRC('en').replace('lang/en.js', 'desk.js')); })
+        // Nothing to show without them: the phone's page comes back.
+        .catch(function () { h.classList.remove('desk'); });
+    }
+    if (mq.addEventListener) mq.addEventListener('change', apply); else mq.addListener(apply);
+    apply();
+  }
   var INIT = { home: home, events: events, levadas: levadas, trail: trail, news: news, webcams: webcams, ships: ships, bus: bus };
   if (INIT[page]) INIT[page]();
+  if (page === 'home') desk();
 })();

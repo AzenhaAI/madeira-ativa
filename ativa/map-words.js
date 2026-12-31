@@ -30,9 +30,14 @@
   function lang() {
     var l = new URLSearchParams(location.search).get('lang');
     if (!l) try { l = localStorage.getItem('lang'); } catch (e) {}
-    return ['pt', 'de', 'ru'].indexOf(l) < 0 ? 'en' : l;
+    return ['pt', 'de', 'ru'].indexOf(l) >= 0 || (frameX() || {}).lang === l ? l : 'en';
   }
+  // The languages under the header's "Others": the page around this frame has
+  // their dictionary loaded (window.MA_X, ui.js).
+  function frameX() { try { return window.parent.MA_X || null; } catch (e) { return null; } }
   window.W = function (en) {
+    var x = frameX();
+    if (x && x.lang === lang()) return x.s[en] || en;
     var i = ['pt', 'de', 'ru'].indexOf(lang());
     return i >= 0 && W[en] ? W[en][i] : en;
   };

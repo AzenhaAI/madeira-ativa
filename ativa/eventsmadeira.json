@@ -1,7 +1,7 @@
 {
  "note": "eventsmadeira.com events with dates read off each page, from scripts/fetch_eventsmadeira.py. Past editions accumulate.",
  "source": "https://eventsmadeira.com/wp-json/wp/v2/event",
- "fetched": "2026-12-27T06:31:26+00:00",
+ "fetched": "2026-12-31T07:17:15+00:00",
  "count": 246,
  "items": [
   {
@@ -4340,8 +4340,8 @@
    ],
    "about": "Reconhecida como a Orquestra de Bandolins mais antiga e mais jovem da Europa, uma distinção de relevância numa região de excelência no seio da comunidade europeia, a Orquestra de Bandolins da Madeira® apresenta-se na Temporada Artística…",
    "free": false,
-   "modified": "2026-12-02T11:19:57",
-   "fetched": "2026-12-02"
+   "modified": "2026-12-28T09:37:26",
+   "fetched": "2026-12-29"
   },
   {
    "id": 17433,
@@ -4920,8 +4920,8 @@
    ],
    "about": "Oito minutos de fogo de artifício assinalam a chegada de 2027, iluminando o céu do Funchal e do Porto Santo. Este ano, o espetáculo inspira-se no tema «Sonho de um Menino Madeirense – Uma Viagem Mística e Cósmica», traduzindo em.",
    "free": false,
-   "modified": "2026-11-23T12:21:30",
-   "fetched": "2026-12-25"
+   "modified": "2026-12-29T20:04:47",
+   "fetched": "2026-12-29"
   },
   {
    "id": 30357,

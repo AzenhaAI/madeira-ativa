@@ -43,11 +43,19 @@
   .lseg{display:flex;border:1px solid var(--line);border-radius:999px;padding:2px}
   .lseg a{font-size:12px;font-weight:700;padding:6px 8px;border-radius:999px;color:var(--soft);text-decoration:none}
   .lseg a.on{background:#1F4D32;color:#fff}
+  .lmore{position:relative}
+  .lmore summary{list-style:none;font-size:13px;font-weight:700;padding:11px 12px;border-radius:999px;color:var(--soft);cursor:pointer;white-space:nowrap}
+  .lmore summary::-webkit-details-marker{display:none}
+  .lmore summary.on{background:#1F4D32;color:#fff}
+  .lmenu{position:absolute;top:calc(100% + 8px);right:0;z-index:60;min-width:168px;padding:6px;background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+  .lseg .lmenu a{display:block;font-size:15px;font-weight:500;padding:10px 12px;border-radius:9px;color:var(--ink)}
+  .lseg .lmenu a.on{color:#fff}
   .brand-link{display:inline-flex;align-items:center;gap:10px;text-decoration:none}
   .brand-link:hover{opacity:.8}
   .brand-icon{width:32px;height:32px;border-radius:7px}
   .brand-name{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:18px;color:var(--accent)}
   .theme-btn{border:1px solid var(--line);background:none;border-radius:999px;width:34px;height:34px;font-size:15px;cursor:pointer;color:var(--soft)}
+  @media (max-width:359px){.brand-name{display:none}}
   .crumb{font-size:13px;color:var(--soft);margin:14px 0 4px}
   .crumb a{color:var(--soft);text-decoration:none}.crumb a:hover{color:var(--accent)}
   h1{font-family:Fraunces,Georgia,serif;font-size:30px;font-weight:600;line-height:1.12;margin:6px 0 4px}
@@ -151,7 +159,7 @@
       </svg>
       <span class="brand-name">Madeira Ativa</span>
     </a>
-    <span class="bar-r"><span class="lseg"><a href="/ativa/trail/pr-4-levada-do-barreiro" hreflang="en" data-set="en">EN</a><a class="on" href="/ativa/pt/trail/pr-4-levada-do-barreiro" hreflang="pt-PT" data-set="pt">PT</a><a href="/ativa/de/trail/pr-4-levada-do-barreiro" hreflang="de" data-set="de">DE</a><a href="/ativa/ru/trail/pr-4-levada-do-barreiro" hreflang="ru" data-set="ru">RU</a></span><button class="theme-btn" id="themeBtn" aria-label="Tema">🌙</button></span>
+    <span class="bar-r"><span class="lseg"><details class="lmore"><summary aria-label="Language">PT ▾</summary><div class="lmenu"><a href="/ativa/trail/pr-4-levada-do-barreiro" hreflang="en" data-set="en">English</a><a class="on" href="/ativa/pt/trail/pr-4-levada-do-barreiro" hreflang="pt-PT" data-set="pt">Português</a><a href="/ativa/de/trail/pr-4-levada-do-barreiro" hreflang="de" data-set="de">Deutsch</a><a href="/ativa/ru/trail/pr-4-levada-do-barreiro" lang="ru" data-set="ru">Русский</a><a href="/ativa/route?code=PR%204" lang="fr" data-set="fr">Français</a><a href="/ativa/route?code=PR%204" lang="pl" data-set="pl">Polski</a><a href="/ativa/route?code=PR%204" lang="es" data-set="es">Español</a><a href="/ativa/route?code=PR%204" lang="it" data-set="it">Italiano</a><a href="/ativa/route?code=PR%204" lang="nl" data-set="nl">Nederlands</a><a href="/ativa/route?code=PR%204" lang="uk" data-set="uk">Українська</a></div></details></span><button class="theme-btn" id="themeBtn" aria-label="Tema">🌙</button></span>
   </div>
   <p class="crumb"><a href="/ativa/pt/">Madeira Ativa</a> › <a href="/ativa/pt/levada">Levadas e veredas</a> › PR 4</p>
   <h1><span class="code">PR 4</span><br>Levada do Barreiro<span class="badge closed">fechado</span></h1>
@@ -194,7 +202,7 @@ function eff(){return h.classList.contains('dark')||(!h.classList.contains('ligh
 function paint(){if(b)b.textContent=eff()?'☀️':'🌙';}
 function flip(){var dk=eff();h.classList.remove('dark','light');h.classList.add(dk?'light':'dark');localStorage.setItem('ma-theme',dk?'light':'dark');paint();}
 if(b)b.addEventListener('click',flip);paint();})();</script>
-<script>document.querySelectorAll('.lseg a[data-set]').forEach(function(a){a.addEventListener('click',function(){try{localStorage.setItem('lang',a.getAttribute('data-set'))}catch(e){}});});</script>
+<script>document.querySelectorAll('.lseg a[data-set]').forEach(function(a){a.addEventListener('click',function(){try{localStorage.setItem('lang',a.getAttribute('data-set'))}catch(e){}});});document.addEventListener('click',function(e){var d=document.querySelector('.lmore[open]');if(d&&!d.contains(e.target))d.open=false});</script>
 <script>window.TRAIL={"code":"PR 4","minutes":130,"claims":[0,2],"near":[{"code":"PR 3","island":"Madeira","name":"Vereda do Burro","href":"/ativa/pt/trail/pr-3-vereda-do-burro","km":0.9},{"code":"PR 3.1","island":"Madeira","name":"Caminho Real do Monte","href":"/ativa/pt/trail/pr-3-1-caminho-real-do-monte","km":0.9},{"code":"PR 1","island":"Madeira","name":"Vereda do Areeiro","href":"/ativa/pt/trail/pr-1-vereda-do-areeiro","km":1.1},{"code":"PR 11","island":"Madeira","name":"Vereda dos Balcões","href":"/ativa/pt/trail/pr-11-vereda-dos-balcoes","km":3.7},{"code":"PR 10","island":"Madeira","name":"Levada do Furado","href":"/ativa/pt/trail/pr-10-levada-do-furado","km":3.7},{"code":"PR 1.2","island":"Madeira","name":"Vereda do Pico Ruivo","href":"/ativa/pt/trail/pr-1-2-vereda-do-pico-ruivo","km":4.0},{"code":"PR 1.3","island":"Madeira","name":"Vereda da Encumeada","href":"/ativa/pt/trail/pr-1-3-vereda-da-encumeada","km":4.1},{"code":"PR 1.1","island":"Madeira","name":"Vereda da Ilha","href":"/ativa/pt/trail/pr-1-1-vereda-da-ilha","km":4.1},{"code":"PR 2","island":"Madeira","name":"Vereda do Urzal","href":"/ativa/pt/trail/pr-2-vereda-do-urzal","km":4.3},{"code":"PR 9","island":"Madeira","name":"Levada do Caldeirão Verde","href":"/ativa/pt/trail/pr-9-levada-do-caldeirao-verde","km":5.1}],"island":"Madeira","center":[32.7059089,-16.9170079],"profile":[1622],"ascent_m":0,"departures":[null,null]};</script>
 <script src="/ativa/trail-core.js?v=20261225c"></script>
 <script src="/ativa/ipma.js?v=20261001" defer></script>
