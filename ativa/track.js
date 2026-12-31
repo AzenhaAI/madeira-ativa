@@ -102,9 +102,12 @@
     var store = bannerWanted();
     if (!store) return;
     var s = BANNER[document.documentElement.lang] || BANNER.en;
+    // Campaign tags as on every store link of azenha.ai (scripts/store_links.py):
+    // Play reads UTM tags only inside referrer=, App Store Connect groups by ct.
     var href = store === 'google_play'
-      ? 'https://play.google.com/store/apps/details?id=ai.azenha.ativa&utm_source=site&utm_medium=mobile_banner&utm_campaign=' + page
-      : 'https://apps.apple.com/app/madeira-ativa/id6796836699?pt=129240922&ct=mobile_banner&mt=8';
+      ? 'https://play.google.com/store/apps/details?id=ai.azenha.ativa&referrer=' +
+        encodeURIComponent('utm_source=azenha.ai&utm_medium=web&utm_campaign=ativa&utm_content=mobile-banner')
+      : 'https://apps.apple.com/app/madeira-ativa/id6796836699?pt=129240922&ct=web-ativa-mobile-banner&mt=8';
     var css = document.createElement('style');
     css.textContent =
       '.ma-appbar{--ab-bg:#F2EEE4;--ab-ink:#15201A;--ab-soft:#5F6F62;--ab-line:#E3DDD0;--ab-btn:#0F6E56;--ab-on:#fff;' +
