@@ -1,7 +1,7 @@
 {
   "note": "Past events — preserved so history is never lost on rebuild",
-  "generated_at": "2026-12-31",
-  "count": 5037,
+  "generated_at": "2027-01-02",
+  "count": 5053,
   "events": [
     {
       "mode": "trail",
@@ -50088,6 +50088,184 @@
       "date_end": "2026-12-30",
       "since": "2026-12-17",
       "about": "O tradicional Festival de Coros de Natal volta a animar a quadra natalícia com seis concertos, que terão lugar em várias igrejas da cidade do Funchal e no palco da Placa Central da Avenida Arriaga."
+    },
+    {
+      "mode": "festivals",
+      "name": "\"Imagens e Memórias do Porto Santo\"",
+      "date": "2026-12-31",
+      "location": "Câmara Municipal do Porto Santo",
+      "url": "https://cultura.madeira.gov.pt/index.php/agenda-cultural/exposicoes/imagens-e-memorias-do-porto-santo",
+      "event_type": "festival",
+      "price": "Free",
+      "category": "exhibition",
+      "date_end": "2026-12-31",
+      "since": "2026-09-14",
+      "about": "A mostra reúne mais de 130 fotografias antigas que retratam quase um século da história e do quotidiano da \"ilha dourada\". Os registos abrangem um período que vai desde o final do século XIX até à década de 1970. Entrada livre"
+    },
+    {
+      "mode": "festivals",
+      "name": "Casino da Madeira NYE",
+      "date": "2026-12-31",
+      "location": "Casino da Madeira, Funchal",
+      "url": "",
+      "event_type": "festival",
+      "time": "19:30",
+      "organizer": "Casino da Madeira",
+      "category": "concert"
+    },
+    {
+      "mode": "festivals",
+      "name": "Espetáculo de Fim de Ano",
+      "date": "2026-12-31",
+      "location": "Funchal | Porto Santo",
+      "url": "https://eventsmadeira.com/evento/espetaculo-de-fim-de-ano/",
+      "event_type": "festival",
+      "time": "23:59",
+      "price": "Free",
+      "organizer": "Secretaria Regional de Turismo, Ambiente e Cultura",
+      "category": "festival",
+      "about": "Oito minutos de fogo de artifício assinalam a chegada de 2027, iluminando o céu do Funchal e do Porto Santo."
+    },
+    {
+      "mode": "festivals",
+      "name": "New Year's Eve Firework Display",
+      "date": "2026-12-31",
+      "location": "Funchal, Madeira",
+      "url": "https://visitmadeira.com/en/whats-on/events/",
+      "event_type": "festival"
+    },
+    {
+      "mode": "festivals",
+      "name": "New Year’s Eve in Machico",
+      "date": "2026-12-31",
+      "location": "Praça do Fórum, Machico",
+      "url": "",
+      "event_type": "festival",
+      "time": "21:30",
+      "price": "Free",
+      "organizer": "Câmara Municipal de Machico",
+      "category": "festival"
+    },
+    {
+      "mode": "festivals",
+      "name": "Special Madeira Guitar Nights: Funchal Guitar Quartet in concert",
+      "date": "2026-12-31",
+      "location": "The St. Andrew's Presbyterian Church of Funchal - R. Conselheiro José Silvestre Ribeiro 47, 9000-045 Funchal",
+      "url": "",
+      "event_type": "festival",
+      "time": "21:00",
+      "price": "€25",
+      "organizer": "Madeira Guitar Nights: Funchal Guitar Quartet in Concert",
+      "category": "concert"
+    },
+    {
+      "mode": "festivals",
+      "name": "Arraial · São Pedro",
+      "date": "2027-01-01",
+      "location": "São Pedro",
+      "url": "https://t.me/festas_madeira/2973",
+      "event_type": "festival",
+      "category": "arraial"
+    },
+    {
+      "mode": "festivals",
+      "name": "CONCERTO ESPECIAL  ANO NOVO - Madeira Mandolin Orchestra",
+      "date": "2027-01-01",
+      "location": "Assembleia Legislativa da Madeira, Funchal",
+      "url": "",
+      "event_type": "festival",
+      "time": "18:00",
+      "price": "€30",
+      "organizer": "Madeira Mandolin Orchestra",
+      "category": "concert"
+    },
+    {
+      "mode": "festivals",
+      "name": "Christmas Village in Ponta do Sol",
+      "date": "2027-01-01",
+      "location": "Streets of the Village, Ponta do Sol",
+      "url": "",
+      "event_type": "festival",
+      "time": "17:00",
+      "price": "Free",
+      "organizer": "Município da Ponta do Sol",
+      "category": "festival"
+    },
+    {
+      "mode": "festivals",
+      "name": "Christmas in Santana",
+      "date": "2027-01-01",
+      "location": "Praça da Cidade, Santana",
+      "url": "",
+      "event_type": "festival",
+      "time": "10:00",
+      "price": "Free",
+      "organizer": "Município de Santana",
+      "category": "festival"
+    },
+    {
+      "mode": "festivals",
+      "name": "Concerto de Ano Novo",
+      "date": "2027-01-01",
+      "location": "Teatro Municipal Baltazar Dias",
+      "url": "https://www.ocmadeira.pt/concertos/proximos-eventos/orquestra-cla-ssica-da-madeira/287-concerto-de-ano-novo.html",
+      "event_type": "festival",
+      "time": "17:00",
+      "price": "€35",
+      "organizer": "Orquestra Clássica da Madeira",
+      "category": "concert",
+      "about": "Maestro: Luís Andrade Solista: Victor Teixeira [Machete ] ESGOTADO | SOLD OUT"
+    },
+    {
+      "mode": "festivals",
+      "name": "New Year Fireworks",
+      "date": "2027-01-01",
+      "location": "Miradouro do Porto de Abrigo, Porto Moniz",
+      "url": "",
+      "event_type": "festival",
+      "time": "00:00",
+      "price": "Free",
+      "organizer": "Município do Porto Moniz",
+      "category": "festival"
+    },
+    {
+      "mode": "festivals",
+      "name": "Ribeira no parto",
+      "date": "2027-01-01",
+      "location": "Ribeira Brava",
+      "url": "https://t.me/festas_madeira/2974",
+      "event_type": "festival",
+      "category": "arraial"
+    },
+    {
+      "mode": "festivals",
+      "name": "Ribeira” no parto",
+      "date": "2027-01-01",
+      "location": "Ribeira Brava",
+      "url": "https://t.me/festas_madeira/2974",
+      "event_type": "festival"
+    },
+    {
+      "mode": "other",
+      "name": "Madeira Plunge 2027, New Year’s Day Charity Sea Dip",
+      "date": "2027-01-01",
+      "location": "Lido Bathing Complex, Funchal",
+      "url": "",
+      "event_type": "",
+      "time": "10:00",
+      "organizer": "Madeira Plunge",
+      "category": "sport"
+    },
+    {
+      "mode": "swim",
+      "name": "Firefighters’ First Swim of the Year",
+      "date": "2027-01-01",
+      "location": "Praia de Machico",
+      "url": "",
+      "event_type": "swimming",
+      "time": "08:30",
+      "organizer": "Bombeiros Unidos",
+      "category": "sport"
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "note": "Ship calls at the port of Funchal from APRAM. Times are Madeira local time, as the port publishes them. Accumulates; a call no longer listed before its arrival is marked superseded.",
   "source": "https://apram.pt/movimento-navios?port=ptfnc",
-  "fetched": "2026-12-31T13:31:36",
-  "count": 240,
+  "fetched": "2027-01-02T07:11:15",
+  "count": 244,
   "calls": [
     {
       "ship": "SANTA MARIA MANUELA",
@@ -2291,7 +2291,7 @@
       "arrival": "2026-12-31T09:30",
       "from": "Porto Santo Island",
       "departure": "2027-01-02T11:59",
-      "to": "Lisboa",
+      "to": "Aveiro",
       "superseded": false
     },
     {
@@ -2312,6 +2312,26 @@
       "from": "Santa Cruz De La Palma",
       "departure": "2027-01-01T20:00",
       "to": "Puerto Del Rosario-Fuerteventura",
+      "superseded": false
+    },
+    {
+      "ship": "HAMBURG",
+      "berth": "Funchal - Fundeadouro",
+      "agent": "Transinsular (Madeira)-Transp. Marit. Insulares, Lda.",
+      "arrival": "2026-12-31T11:30",
+      "from": "Portos Desconhecidos / Alto Mar (Ao Largo)",
+      "departure": "2027-01-01T16:59",
+      "to": "Portimão",
+      "superseded": false
+    },
+    {
+      "ship": "MEIN SCHIFF 7",
+      "berth": "Funchal - Terminal Sul",
+      "agent": "JFM Shipping, Lda.",
+      "arrival": "2026-12-31T21:45",
+      "from": "Santa Cruz De La Palma",
+      "departure": "2027-01-02T20:00",
+      "to": "San Sebastian De La Gomera",
       "superseded": false
     },
     {
@@ -2360,7 +2380,7 @@
       "agent": "Blatas, Lda.",
       "arrival": "2027-01-04T07:00",
       "from": "Las Palmas (Gran Canaria)",
-      "departure": "2027-01-04T23:00",
+      "departure": "2027-01-04T22:30",
       "to": "Santa Cruz De Tenerife",
       "superseded": false
     },
@@ -2395,6 +2415,16 @@
       "superseded": false
     },
     {
+      "ship": "MEIN SCHIFF 7",
+      "berth": "Funchal - Terminal Sul",
+      "agent": "JFM Shipping, Lda.",
+      "arrival": "2027-01-09T10:00",
+      "from": "Las Palmas (Gran Canaria)",
+      "departure": "2027-01-10T18:00",
+      "to": "Santa Cruz De Tenerife",
+      "superseded": false
+    },
+    {
       "ship": "AZURA",
       "berth": "Funchal - Terminal Sul",
       "agent": "Blatas, Lda.",
@@ -2402,6 +2432,16 @@
       "from": "Santa Cruz De Tenerife",
       "departure": "2027-01-11T22:00",
       "to": "Puerto Del Rosario-Fuerteventura",
+      "superseded": false
+    },
+    {
+      "ship": "QUEEN MARY 2",
+      "berth": "Funchal - Terminal Sul",
+      "agent": "Blatas, Lda.",
+      "arrival": "2027-01-15T06:30",
+      "from": "Southampton",
+      "departure": "2027-01-15T17:30",
+      "to": "Tortola",
       "superseded": false
     }
   ]

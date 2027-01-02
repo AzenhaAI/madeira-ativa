@@ -1,13 +1,13 @@
 {
   "note": "Annual races and fairs not yet announced by their organisers. Rebuilt daily.",
-  "generated_at": "2026-12-31",
+  "generated_at": "2027-01-02",
   "items": [
     {
       "name": "SkySpeed da Ribeira dos Socorridos",
       "mode": "trail",
       "expected": "Expected in January 2027",
       "watch_dates": [
-        "2027-01-01"
+        "2027-01-02"
       ],
       "location": "Câmara de Lobos, Madeira",
       "status": "watching for a confirmed 2027 date (known schedule)",
@@ -100,6 +100,17 @@
       "location": "Santana, Madeira",
       "status": "watching for a confirmed 2027 date (race history)",
       "url": "https://madeiraskyrunning.com/"
+    },
+    {
+      "name": "Funchal Vertical Kilometer",
+      "mode": "trail",
+      "expected": "Expected in July 2027",
+      "watch_dates": [
+        "2027-07-01"
+      ],
+      "location": "Funchal, Madeira",
+      "status": "watching for a confirmed 2027 date (known schedule)",
+      "url": "https://fcmportugal.com/modalidades/skyrunning/"
     }
   ]
 }
